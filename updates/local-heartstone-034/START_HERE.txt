@@ -1,0 +1,48 @@
+BODA - LOCAL HEARTSTONE 0.34 RECOVERY
+
+This is a newly reconstructed update from the verified hosted source, NOT the missing original builder ZIP.
+It requires the reviewed Local Suite 0.33 web baseline and includes the Mineral Temple repair.
+
+INSTALL - ONE STEP AT A TIME
+1. Save unfinished text. Let any active image-generation job finish.
+2. Download the ZIP. In File Explorer, right-click it -> Extract All -> Extract.
+3. Stop the ONE working Local Suite SERVER window showing port 4173:
+   click that window and press Ctrl+C once. If asked Terminate batch job (Y/N)?, type Y and press Enter.
+   Leave unrelated terminals alone.
+4. In this extracted recovery folder, double-click APPLY_HEARTSTONE_0_34.cmd ONCE.
+   Do not run it from inside the ZIP and do not use Run as administrator.
+5. Wait for "Local HeartStone 0.34 recovery applied successfully."
+   The updater prints the dated backup location. Press a key to close it.
+   If it stops with a differing-baseline message, KEEP THE MESSAGE and do not force an overwrite.
+6. Open your EXISTING C:\Users\Boda's Book\Svobodaverse_Local_Suite folder.
+   Double-click your usual START_LOCAL_SUITE.cmd once and keep its server window open.
+7. In Edge, refresh local HeartStone AND First Breath with Ctrl+Shift+R.
+
+CHECK
+- http://127.0.0.1:4173/#periodic -> Mineral Temple opens; catalog total 450.
+- Holy Oil Room -> 160 aromatic materials / 160 plant study records.
+- Viewer Directory -> Lattice Walk -> Preview here -> sourced unit-cell study -> Quartz -> Show finished crystal.
+- HeartStone Body -> 3D anatomy study -> Muscle actions -> registered forearm lab -> Pose comparison.
+- Audit Trail retains your previous reports and adds the recovered 0.34 reports.
+
+OPTIONAL READ-ONLY CHECK
+CHECK_BEFORE_INSTALL.cmd only verifies this package and your current baseline; it writes no app files.
+
+RESTORE THIS UPDATE
+Stop the Suite SERVER first. Double-click RESTORE_PREVIOUS_HEARTSTONE_0_34.cmd.
+It restores the exact affected prior app files if none of them changed after this update.
+It refuses to overwrite later edits. Restart your existing Suite and refresh Edge.
+
+YOUR DATA AND LOCAL SETUP
+The package writes only its listed web assets and release/audit/build metadata.
+It retains the local Suite index bootstrap and appends three script imports.
+It does not replace server/startup code, linked-client.js, suite-client.js,
+First Breath's app bundle, private configuration, journals/databases, family records,
+image-generator settings/jobs, renderer installation, model weights, or original anatomy models.
+The First Breath change is only the shared 450-mineral sky snapshot.
+
+Default destination: your Windows home folder\Svobodaverse_Local_Suite.
+If your installed folder is elsewhere, keep the updater message for Svobuilder.
+
+The hosted app is already updated separately. This ZIP installs the local web features.
+Harmony is never broken. Only understood more deeply.

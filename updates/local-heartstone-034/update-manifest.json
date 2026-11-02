@@ -1,0 +1,186 @@
+{
+  "schema": "svobodaverse-local-034-recovery/1",
+  "version": "0.34.0-recovery.1",
+  "baseVersion": "0.33.0",
+  "sourceCommit": "a15e8b571456c3888b8897e096b8f1f4b2e86e36",
+  "githubSourceCommit": "275aace46603cac922a44178f44806ce938dedbe",
+  "files": [
+    {
+      "path": "web/aroma-increment-034.js",
+      "sha256": "c2b4a14b8d251e8e9b3f9e6afd36b838632088193896aaa3d911a2d2d03d73cb",
+      "bytes": 97892,
+      "before": null
+    },
+    {
+      "path": "web/holy-oil-study.css",
+      "sha256": "75c3c8c4ee4a5baff270589a23c9831b22111d3105994611a4996997285db278",
+      "bytes": 8800,
+      "before": "8caf629b81a378ad8bb611214515ac0915dbd7f852564de030a9ea2d5c79d0d9"
+    },
+    {
+      "path": "web/quartz-habit.js",
+      "sha256": "0c251a256acff23c0146605d4d6e91b1559b627cdb4a08fa37d76262886cff41",
+      "bytes": 4543,
+      "before": null
+    },
+    {
+      "path": "web/aroma-constituents.json",
+      "sha256": "134277ff3b52719c64a998f567a1cc5beea7dabf27367f2f6995c351c58919a4",
+      "bytes": 1449673,
+      "before": "427e560b3ca22e512e3cbfb86ef61aead740ce170caa49d8c044dd05299e7de8"
+    },
+    {
+      "path": "web/crystal-growth.js",
+      "sha256": "82a7b3cbeb0e084de2e57a3cba17fabe1e2eebf651d2abc45faf19187562ecd0",
+      "bytes": 15518,
+      "before": "44ae9591c0dca8e16653452bfd2e7327c58514720bfa87e971fbf2dc3dc9fbc1"
+    },
+    {
+      "path": "web/body3d.css",
+      "sha256": "e4ac1a81a9d66d63326756b07f28df7b17986fba93a24e5603e5de150de9ce20",
+      "bytes": 38819,
+      "before": "ce2abe9ac4d59d1d5ad20eea7e697113069a2bb13ef96b67ff83e2075fb1a759"
+    },
+    {
+      "path": "web/aroma-constituents-index.js",
+      "sha256": "6db9552ebdae9c5d23785ba65e0a5c35b37f8f8e14ae5481632cbf4794431ea6",
+      "bytes": 50400,
+      "before": "b44ffc5b2eb3cc8fb5ea5a54a94824e020b26edaf509a72fec1f95253d3bb934"
+    },
+    {
+      "path": "web/oil-study-data.js",
+      "sha256": "9d1193802a9743caf9261913e32284cb5d382f9f641a3674a9f47919c6d5fc9d",
+      "bytes": 8996,
+      "before": "71df440bc67b547acb8b8042ed89250b5cc6183fbb8992ee428ee4e4784b2c44"
+    },
+    {
+      "path": "web/mineral-batch-09e-sources.json",
+      "sha256": "e3c569cddaf3c94fa0453e76f5881c71ad977714d92edf92f66e2cf0d2cb3e56",
+      "bytes": 18730,
+      "before": null
+    },
+    {
+      "path": "web/mineral-temple.js",
+      "sha256": "3a76ede1f881f542904da3e42bd15f8551524a544d8adc078784bda843405426",
+      "bytes": 23834,
+      "before": "90687d5e7299d0ff146f1f2b70fcc228c81b76a2cc95244443e156fbc29a6ddb"
+    },
+    {
+      "path": "web/mineral_batch_09e.js",
+      "sha256": "d7430b6ebdf1aed74392b0a252f071b0d2ecaa5af797fc48d3d7ec4ce413bace",
+      "bytes": 69014,
+      "before": null
+    },
+    {
+      "path": "web/audit-reports/HeartStone_Quartz_Pose_and_Ledgers_0.34.0.md",
+      "sha256": "95bd3bf0b0bc2d06f098f54d4d25d853472e0e67e0b63219fa1b0a8a633ceea8",
+      "bytes": 13188,
+      "before": null
+    },
+    {
+      "path": "web/audit-reports/Svobodaverse_Guided_Tour_Recording_Plan.md",
+      "sha256": "41716a3e1426c68c6ec1a4efd63671dcf60ea7b9dc74c64f9128c0c6c650ec70",
+      "bytes": 7253,
+      "before": null
+    },
+    {
+      "path": "web/audit-reports/HeartStone_Mineral_Temple_Recovery_2026-11-01.md",
+      "sha256": "4efb85065aeeb3a0f3ad44e27ec6f0f525e6faed9e08be2d7197c89132ebaad9",
+      "bytes": 1981,
+      "before": null
+    },
+    {
+      "path": "web/shared-field/mineral-sky-v03.json",
+      "sha256": "cdc6240efd051fcfed38c44652a338bac684e0888e01242dc1fd9e94ba06ce5e",
+      "bytes": 86033,
+      "before": "d57fdb6036e4257523ce7480e3f7e32402e07f901a1d43a6cbd3f59c0adfc04c"
+    },
+    {
+      "path": "web/body3d/regional-rig.js",
+      "sha256": "f1189e60878b05f9d002bb6f261333c037bb4306195a1d4e5501f0ecd3918a61",
+      "bytes": 19151,
+      "before": "18654d367a495572c1763be8e8b22f231ec0fcf47958abc1f63f9eb782b40912"
+    },
+    {
+      "path": "web/body3d/pose-compare.js",
+      "sha256": "791b987307b28890ebf8784d55ccc81e082e7a890bf3014b36b6217e55dea67a",
+      "bytes": 4947,
+      "before": null
+    },
+    {
+      "path": "web/first-breath/mineral-sky-v03.json",
+      "sha256": "cdc6240efd051fcfed38c44652a338bac684e0888e01242dc1fd9e94ba06ce5e",
+      "bytes": 86033,
+      "before": "d57fdb6036e4257523ce7480e3f7e32402e07f901a1d43a6cbd3f59c0adfc04c"
+    }
+  ],
+  "indexPatches": [
+    {
+      "from": "<script src=\"aroma-expansion-data.js\"></script>",
+      "to": "<script src=\"aroma-expansion-data.js\"></script>\n    <script src=\"aroma-increment-034.js\"></script>"
+    },
+    {
+      "from": "<script src=\"mineral-temple.js\"></script>",
+      "to": "<script src=\"mineral-temple.js\"></script>\n    <script src=\"quartz-habit.js\"></script>"
+    },
+    {
+      "from": "<script src=\"mineral_batch_09d.js\"></script>",
+      "to": "<script src=\"mineral_batch_09d.js\"></script>\n<script src=\"mineral_batch_09e.js\"></script>"
+    }
+  ],
+  "indexBaselineHash": "9d285d6aa89c4b7edcfe1ac8562dc616a5a985aa3fbba839f304c5ccc32bf90a",
+  "auditEntries": [
+    {
+      "id": "mineral-temple-recovery-2026-11-01",
+      "title": "Mineral Temple · empty page recovery",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "minerals",
+        "temple",
+        "recovery",
+        "0.34"
+      ],
+      "filename": "HeartStone_Mineral_Temple_Recovery_2026-11-01.md",
+      "path": "audit-reports/HeartStone_Mineral_Temple_Recovery_2026-11-01.md",
+      "bytes": 1981,
+      "sha256": "4efb85065aeeb3a0f3ad44e27ec6f0f525e6faed9e08be2d7197c89132ebaad9"
+    },
+    {
+      "id": "quartz-pose-ledgers-034",
+      "title": "Quartz habit, pinned Body poses & living ledgers · 0.34.0",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "quartz",
+        "oils",
+        "plants",
+        "minerals",
+        "guided-tour",
+        "github",
+        "four-skills"
+      ],
+      "filename": "HeartStone_Quartz_Pose_and_Ledgers_0.34.0.md",
+      "path": "audit-reports/HeartStone_Quartz_Pose_and_Ledgers_0.34.0.md",
+      "summary": "Six-sided terminated quartz; bilateral pinned-pose comparison; 450 minerals; 160 aromatic and plant records; 23 Suite and 53 HeartStone source checks.",
+      "sha256": "95bd3bf0b0bc2d06f098f54d4d25d853472e0e67e0b63219fa1b0a8a633ceea8",
+      "bytes": 13188,
+      "status": "Automated tests, production build and tested live Edge paths passed; native Windows installation awaits Boda. GitHub source import verified separately.",
+      "sources": [
+        "Handbook of Mineralogy",
+        "Official IMA and original mineral papers",
+        "Primary aromatic suppliers and Kew",
+        "Current app source and Edge",
+        "Microsoft, OBS and Guidde",
+        "GitHub and OpenAI documentation"
+      ]
+    }
+  ],
+  "buildRecord": {
+    "date": "2026-11-01",
+    "title": "Local HeartStone 0.34 · recovered update + Mineral Temple repair",
+    "summary": "Reconstructed from the verified hosted source: quartz macrocrystal, pinned forearm comparisons, 450 minerals, 160 oil/plant profiles, and restored Temple rendering. Local Suite connection files retained.",
+    "status": "Reconstructed package; isolated installer checks recorded in VERIFICATION.txt. Native Windows application must be confirmed after installation."
+  }
+}

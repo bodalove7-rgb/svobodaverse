@@ -1,0 +1,13 @@
+LOCAL HEARTSTONE 0.34 RECOVERY - VERIFICATION
+
+8 updater fixture checks passed: apply/reapply/exact restore; differing/missing baseline refusal; incomplete payload and changed metadata refusal; later-edit/corrupt-backup refusal; custom local index/audit preservation; ambiguous-index/symlink refusal; rollback after simulated write failure; refusal while port 4173 is running.
+
+9 app integration checks passed against a full isolated copy of the reconstructed local 0.33 Suite after applying this updater: 160 oil/plant records and 22 unranked constituent links; all 450 mineral IDs and sky projections; all 450 Temple cards and 118 elements/search/paging; 105 molecular models and bounded cell growth; quartz topology/families and source-cell return; pinned-point displacement and hinge invalidation.
+
+All 16 protected source anatomy/model hashes match the preceding 0.33 baseline before and after application. All 133 local index script references resolve. Local bootstrap scripts remain, without hosted-companion insertion.
+
+Source: hosted commit a15e8b571456c3888b8897e096b8f1f4b2e86e36, preserved in GitHub import 275aace46603cac922a44178f44806ce938dedbe. The local baseline was reconstructed using the saved guarded 0.25.1 and 0.26-0.33 updates. This is a newly reconstructed 0.34 recovery package, not the missing original ZIP.
+
+These tests ran in isolated Linux Node fixtures, including apostrophes/spaces in paths. They are not a native Windows CMD installation. The real Windows update and subsequent Edge check remain the installation acceptance step.
+
+The fixture test source is retained under tests/. It runs from the GitHub updates/local-heartstone-034 folder against apps/local-suite.

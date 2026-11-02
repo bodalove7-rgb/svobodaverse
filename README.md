@@ -28,3 +28,9 @@ This is a source snapshot imported onto the existing README commit, not the orig
 This repository retains source, authored catalog data, supplied reference assets, configuration examples and historical reports. It excludes runtime journals, personal family records, databases, private pairing/connection configuration, API keys, generated image galleries, renderer installations and model weights. A source repository is not a live-data backup. GitHub pushes do not automatically update Sites or your Windows installation.
 
 Original scientific sources, asset licenses, attribution and evidence limits are retained alongside the app files. Educational anatomy, chemistry and authored correspondences keep their distinct evidence labels.
+
+## Reconstructed local 0.34 update
+
+`updates/local-heartstone-034/` contains the new guarded recovery updater, payload, backup/restore launchers, source hashes and test results. It installs the hosted 0.34 features plus the Mineral Temple recovery onto the reviewed local 0.33 baseline while retaining local connection and runtime data. This is a new reconstruction, not the missing original ZIP. Read its `START_HERE.txt` before applying. Stop port 4173, apply once, restart your normal Suite and hard-refresh Edge.
+
+8 updater checks and 9 app integration checks pass; all 16 protected anatomy files remain unchanged. The baseline under `apps/local-suite` remains 0.33 so the recovery and its exact prior state are reproducible.

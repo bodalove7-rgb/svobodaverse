@@ -1,0 +1,137 @@
+[
+  {
+    "path": "APPLY_HEARTSTONE_0_34.cmd",
+    "bytes": 293,
+    "sha256": "55e219f5b2ad6209200a37eac2eaf19953cb8044b97b7a5b08e43aa355a2edeb"
+  },
+  {
+    "path": "CHECK_BEFORE_INSTALL.cmd",
+    "bytes": 301,
+    "sha256": "995c76634e00ee7383f6e639e7037e527621c9d6fd4048b53a96a208b60ed908"
+  },
+  {
+    "path": "PROTECTED_SOURCE_HASHES.json",
+    "bytes": 2210,
+    "sha256": "b01360afebda9543407b21793fbb1dcef89e0422f4cc5d34028776e69142b24e"
+  },
+  {
+    "path": "RESTORE_PREVIOUS_HEARTSTONE_0_34.cmd",
+    "bytes": 303,
+    "sha256": "7a7c98662f269467457636b3da87b718e1b01beb53d2fd78853636424212c456"
+  },
+  {
+    "path": "START_HERE.txt",
+    "bytes": 2926,
+    "sha256": "2d16e56adf77e4e957ccd3cec5c1376a1d0af0df4671f7fec09028877f486e85"
+  },
+  {
+    "path": "VERIFICATION.txt",
+    "bytes": 1700,
+    "sha256": "d4f14f6876a33b04d2cb2eaa2e40297a2b6494fbd2fd59c1134981cb6c386093"
+  },
+  {
+    "path": "payload/web/aroma-constituents-index.js",
+    "bytes": 50400,
+    "sha256": "6db9552ebdae9c5d23785ba65e0a5c35b37f8f8e14ae5481632cbf4794431ea6"
+  },
+  {
+    "path": "payload/web/aroma-constituents.json",
+    "bytes": 1449673,
+    "sha256": "134277ff3b52719c64a998f567a1cc5beea7dabf27367f2f6995c351c58919a4"
+  },
+  {
+    "path": "payload/web/aroma-increment-034.js",
+    "bytes": 97892,
+    "sha256": "c2b4a14b8d251e8e9b3f9e6afd36b838632088193896aaa3d911a2d2d03d73cb"
+  },
+  {
+    "path": "payload/web/audit-reports/HeartStone_Mineral_Temple_Recovery_2026-11-01.md",
+    "bytes": 1981,
+    "sha256": "4efb85065aeeb3a0f3ad44e27ec6f0f525e6faed9e08be2d7197c89132ebaad9"
+  },
+  {
+    "path": "payload/web/audit-reports/HeartStone_Quartz_Pose_and_Ledgers_0.34.0.md",
+    "bytes": 13188,
+    "sha256": "95bd3bf0b0bc2d06f098f54d4d25d853472e0e67e0b63219fa1b0a8a633ceea8"
+  },
+  {
+    "path": "payload/web/audit-reports/Svobodaverse_Guided_Tour_Recording_Plan.md",
+    "bytes": 7253,
+    "sha256": "41716a3e1426c68c6ec1a4efd63671dcf60ea7b9dc74c64f9128c0c6c650ec70"
+  },
+  {
+    "path": "payload/web/body3d/pose-compare.js",
+    "bytes": 4947,
+    "sha256": "791b987307b28890ebf8784d55ccc81e082e7a890bf3014b36b6217e55dea67a"
+  },
+  {
+    "path": "payload/web/body3d/regional-rig.js",
+    "bytes": 19151,
+    "sha256": "f1189e60878b05f9d002bb6f261333c037bb4306195a1d4e5501f0ecd3918a61"
+  },
+  {
+    "path": "payload/web/body3d.css",
+    "bytes": 38819,
+    "sha256": "e4ac1a81a9d66d63326756b07f28df7b17986fba93a24e5603e5de150de9ce20"
+  },
+  {
+    "path": "payload/web/crystal-growth.js",
+    "bytes": 15518,
+    "sha256": "82a7b3cbeb0e084de2e57a3cba17fabe1e2eebf651d2abc45faf19187562ecd0"
+  },
+  {
+    "path": "payload/web/first-breath/mineral-sky-v03.json",
+    "bytes": 86033,
+    "sha256": "cdc6240efd051fcfed38c44652a338bac684e0888e01242dc1fd9e94ba06ce5e"
+  },
+  {
+    "path": "payload/web/holy-oil-study.css",
+    "bytes": 8800,
+    "sha256": "75c3c8c4ee4a5baff270589a23c9831b22111d3105994611a4996997285db278"
+  },
+  {
+    "path": "payload/web/mineral-batch-09e-sources.json",
+    "bytes": 18730,
+    "sha256": "e3c569cddaf3c94fa0453e76f5881c71ad977714d92edf92f66e2cf0d2cb3e56"
+  },
+  {
+    "path": "payload/web/mineral-temple.js",
+    "bytes": 23834,
+    "sha256": "3a76ede1f881f542904da3e42bd15f8551524a544d8adc078784bda843405426"
+  },
+  {
+    "path": "payload/web/mineral_batch_09e.js",
+    "bytes": 69014,
+    "sha256": "d7430b6ebdf1aed74392b0a252f071b0d2ecaa5af797fc48d3d7ec4ce413bace"
+  },
+  {
+    "path": "payload/web/oil-study-data.js",
+    "bytes": 8996,
+    "sha256": "9d1193802a9743caf9261913e32284cb5d382f9f641a3674a9f47919c6d5fc9d"
+  },
+  {
+    "path": "payload/web/quartz-habit.js",
+    "bytes": 4543,
+    "sha256": "0c251a256acff23c0146605d4d6e91b1559b627cdb4a08fa37d76262886cff41"
+  },
+  {
+    "path": "payload/web/shared-field/mineral-sky-v03.json",
+    "bytes": 86033,
+    "sha256": "cdc6240efd051fcfed38c44652a338bac684e0888e01242dc1fd9e94ba06ce5e"
+  },
+  {
+    "path": "tests/installer.test.cjs",
+    "bytes": 6598,
+    "sha256": "a0d703884192a31e0d31876abbe1c920f4a38f3ac2403818b7aea4d5b6ec484b"
+  },
+  {
+    "path": "update-manifest.json",
+    "bytes": 7255,
+    "sha256": "5abfaa511efe2f8e3f28f2904f5940526581e58a0e069bbd55e457deded37c13"
+  },
+  {
+    "path": "update.cjs",
+    "bytes": 10446,
+    "sha256": "88c5c95dea3e433294fe5081d0ed838193bc656c85b0b4c569e408ff3f020e2f"
+  }
+]

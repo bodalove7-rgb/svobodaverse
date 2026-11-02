@@ -1,0 +1,66 @@
+[
+  {
+    "path": "public/body3d/regional-rig.json",
+    "sha256": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9"
+  },
+  {
+    "path": "public/body3d/regional-rig-left.json",
+    "sha256": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79"
+  },
+  {
+    "path": "public/body3d/registration.json",
+    "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff"
+  },
+  {
+    "path": "public/body3d/provenance.json",
+    "sha256": "e94c5ecbcaeca88a1d1e8847c213fe634388d3fe6f7be2139ef0f6a1d80a1168"
+  },
+  {
+    "path": "public/body3d/reflex-regions.json",
+    "sha256": "32401790847f3a64f2129ab71f9b8e19d41061bb96ee632241cc7bf0af6318c6"
+  },
+  {
+    "path": "public/body3d/structure-catalog.js",
+    "sha256": "ca406045cbcf09b80e397ca86ff27a7d53c20ac953ed9d9392aced0dbf66b8da"
+  },
+  {
+    "path": "public/body3d/models/lymphatic.glb",
+    "sha256": "471811df54da8774a31c9d9995f55572f7caa7192a375531d1b5bef2987eb636"
+  },
+  {
+    "path": "public/body3d/models/ligaments.glb",
+    "sha256": "0a534a7dbc1507e2e151b8ff101925a99d8a31414f1b6195e67cceebe667bd82"
+  },
+  {
+    "path": "public/body3d/models/muscles.glb",
+    "sha256": "f290a69f84b899f1b9f2dc60c771f4e1cb12194f5bfb2be697d26de2c505ace9"
+  },
+  {
+    "path": "public/body3d/models/fascia.glb",
+    "sha256": "555c3020f8fec2877c405ba5c11de7000e10c0863838de364169026130e971c2"
+  },
+  {
+    "path": "public/body3d/models/veins.glb",
+    "sha256": "9f72980fcaa074fb5d83eb6f9bbbff03216161e7c6afb4890e625a21422614bb"
+  },
+  {
+    "path": "public/body3d/models/nerves.glb",
+    "sha256": "4c84983f06202c8f0c0f1f362dd9e01bc13d8f6b3394c7f58ba1983890afd483"
+  },
+  {
+    "path": "public/body3d/models/arteries.glb",
+    "sha256": "05360f03f9bf36c2fc7b42d6c112f5b4e70c36f573cc2bc1133773704663df25"
+  },
+  {
+    "path": "public/body3d/models/organs.glb",
+    "sha256": "c30dc26806cd3a380bc625dd1407c3a08d8cbe3808c6c3d1d79d13c697cfe304"
+  },
+  {
+    "path": "public/body3d/models/skin.glb",
+    "sha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639"
+  },
+  {
+    "path": "public/body3d/models/skeleton.glb",
+    "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb"
+  }
+]
