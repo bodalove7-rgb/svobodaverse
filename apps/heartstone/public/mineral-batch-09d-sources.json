@@ -1,0 +1,184 @@
+{
+  "schema": "svobodaverse-mineral-candidates/1",
+  "createdAt": "2026-11-01",
+  "purpose": "Research-only fourth ten-record increment for Batch09; parent integration owns app changes.",
+  "baseline": {
+    "count": 430,
+    "normalizedIdCount": 430,
+    "ledgerId": "batch-09",
+    "ledgerExistingCount": 30,
+    "projectedCatalogCount": 440,
+    "projectedLedgerCount": 40,
+    "targetLedgerCount": 50,
+    "statusAfterAdoption": "partial"
+  },
+  "theme": "Inside the Spinel Architecture — mixed valence, precious metals, tin and planetary kinship",
+  "sequence": "Cadmium–indium comparison; iridium/rhodium/platinum trio; chromium–antimony and mixed-valence chromium; tetragonal Cu/Ag tin pair; meteoritic manganese; selenium return.",
+  "sources": [
+    {
+      "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+      "sha256": "2257c653491b346669ee5d38c98226a2bddbec0562a3675043730a01ca146973",
+      "verification": "Official PDF downloaded; all ten rows and statuses read.",
+      "pageCount": 244
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cadmoindite",
+      "name": "Cadmoindite",
+      "imaStatus": "A",
+      "imaPageOneBased": 34,
+      "idealFormula": "CdIn2S4",
+      "subgroup": "Linnaeite subgroup (2–3)",
+      "hardnessMohs": null,
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "1e0b17bbfb3324b0e406ed7b12b929429faecde85f8f350a51e3b7c60fa0fe89"
+    },
+    {
+      "id": "cuproiridsite",
+      "name": "Cuproiridsite",
+      "imaStatus": "A",
+      "imaPageOneBased": 52,
+      "idealFormula": "Cu(Ir3+Ir4+)S4",
+      "subgroup": "Carrollite subgroup (1–3.5)",
+      "hardnessMohs": null,
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "5c1f15924185e57b3754a68128253d1cd51a9a89906519bab061bf68365977b2"
+    },
+    {
+      "id": "cuprorhodsite",
+      "name": "Cuprorhodsite",
+      "imaStatus": "Rd",
+      "imaPageOneBased": 52,
+      "idealFormula": "(Cu+0.5Fe3+0.5)Rh3+2S4",
+      "subgroup": "Linnaeite subgroup (2–3)",
+      "hardnessMohs": null,
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "ad2e9b8e973cd1ddc4297d93b5a5b16a7b29719983cd8cb51a4e70b5a140335f"
+    },
+    {
+      "id": "malanite",
+      "name": "Malanite",
+      "imaStatus": "Rd",
+      "imaPageOneBased": 133,
+      "idealFormula": "Cu+(Ir3+Pt4+)S4",
+      "subgroup": "Carrollite subgroup (1–3.5)",
+      "hardnessMohs": "5",
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "abd9acbd2acf076fcfdadbdca599425e3fb44d573724c39595d126d395d44efe"
+    },
+    {
+      "id": "florensovite",
+      "name": "Florensovite",
+      "imaStatus": "A",
+      "imaPageOneBased": 74,
+      "idealFormula": "Cu(Cr1.5Sb0.5)S4",
+      "subgroup": "Carrollite subgroup (1–3.5)",
+      "hardnessMohs": "5",
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "a5da9d6e652ad50c0a20fef1741a99eb1d1754e79658948e4aaaed9a3355508c"
+    },
+    {
+      "id": "cuprokalininite",
+      "name": "Cuprokalininite",
+      "imaStatus": "A",
+      "imaPageOneBased": 52,
+      "idealFormula": "Cu(Cr3+Cr4+)S4",
+      "subgroup": "Carrollite subgroup (1–3.5)",
+      "hardnessMohs": "4.5–5",
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "24b2a7b15a655be762321816f1486f528f580069eadb8923c0f75e9e1b63b127"
+    },
+    {
+      "id": "rhodostannite",
+      "name": "Rhodostannite",
+      "imaStatus": "Rd",
+      "imaPageOneBased": 185,
+      "idealFormula": "Cu+(Fe2+0.5Sn4+1.5)S4",
+      "subgroup": "Carrollite subgroup (1–3.5)",
+      "hardnessMohs": null,
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "44d655538718c5721fd461cefc69350fda17418ea17eca6de22bd7cfe0e0a67e"
+    },
+    {
+      "id": "toyohaite",
+      "name": "Toyohaite",
+      "imaStatus": "Rd",
+      "imaPageOneBased": 219,
+      "idealFormula": "Ag+(Fe2+0.5Sn4+1.5)S4",
+      "subgroup": "Carrollite subgroup (1–3.5)",
+      "hardnessMohs": null,
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "a9c47dc5b2212fea471f705c6417a98757b4640df3fc82bac23cd6b91d408001"
+    },
+    {
+      "id": "joegoldsteinite",
+      "name": "Joegoldsteinite",
+      "imaStatus": "A",
+      "imaPageOneBased": 105,
+      "idealFormula": "MnCr2S4",
+      "subgroup": "Linnaeite subgroup (2–3)",
+      "hardnessMohs": null,
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "4d3bd274a5d02bf4188e7d2692858f674a2f4a4c5786340db79721bacfd89eb4"
+    },
+    {
+      "id": "trustedtite",
+      "name": "Trüstedtite",
+      "imaStatus": "A",
+      "imaPageOneBased": 221,
+      "idealFormula": "Ni2+Ni3+2Se4",
+      "subgroup": "Bornhardtite subgroup (2–3)",
+      "hardnessMohs": "Approximately 2.5",
+      "typeLocalityPriorityVerified": false,
+      "hasAtomicCoordinates": false,
+      "handbookSha256": "71207ecbf11166b588831add35e5632a0240e88f88ffed6b29458c430c466ed5"
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "id": "toyohaite",
+      "problem": "Handbook PDF is internally mismatched: Toyohaite header over treasurite text/data.",
+      "disposition": "Excluded all Handbook physical/chemical/locality data; used original1991 publisher abstract plus current IMA and2019 classification."
+    },
+    {
+      "id": "joegoldsteinite",
+      "problem": "Handbook occurrence sentence CV3 differs from its distribution and original paper IVA/EH4 records.",
+      "disposition": "Use original author repository abstract for two actual meteorite occurrences."
+    },
+    {
+      "id": "cuprokalininite",
+      "problem": "Handbook powder-pattern line names Khibiny while occurrence/distribution/reference identify Slyudyanka.",
+      "disposition": "No Khibiny locality or powder-pattern assignment adopted."
+    },
+    {
+      "id": "xingzhongite",
+      "problem": "Current official list status Q, questionable.",
+      "disposition": "Not added; replaced with approved Joegoldsteinite."
+    }
+  ],
+  "guardrails": [
+    "No Vickers-to-Mohs conversion",
+    "No source-coordinate or therapeutic claim",
+    "No source photograph recoloring",
+    "Authored Five Phase/channel proposal separated from sourced mineral identity",
+    "All original430profiles preserved by integration contract"
+  ],
+  "validation": {
+    "catalogBaselineCount": 430,
+    "candidateCount": 10,
+    "normalizedCrossBaselineCollisions": 0,
+    "normalizedCandidateCollisions": 0,
+    "projectedCount": 440,
+    "requiredProfileFieldsComplete": true
+  }
+}

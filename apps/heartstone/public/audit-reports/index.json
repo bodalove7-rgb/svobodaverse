@@ -1,0 +1,1441 @@
+{
+  "schema": "svobodaverse-audit-trail/1",
+  "asOf": "2026-11-01 America/Phoenix",
+  "reports": [
+    {
+      "id": "mineral-temple-recovery-2026-11-01",
+      "title": "Mineral Temple · empty page recovery",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "minerals",
+        "temple",
+        "recovery",
+        "0.34"
+      ],
+      "filename": "HeartStone_Mineral_Temple_Recovery_2026-11-01.md",
+      "path": "audit-reports/HeartStone_Mineral_Temple_Recovery_2026-11-01.md",
+      "bytes": 1981,
+      "sha256": "4efb85065aeeb3a0f3ad44e27ec6f0f525e6faed9e08be2d7197c89132ebaad9"
+    },
+    {
+      "id": "quartz-pose-ledgers-034",
+      "title": "Quartz habit, pinned Body poses & living ledgers · 0.34.0",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "quartz",
+        "oils",
+        "plants",
+        "minerals",
+        "guided-tour",
+        "github",
+        "four-skills"
+      ],
+      "filename": "HeartStone_Quartz_Pose_and_Ledgers_0.34.0.md",
+      "path": "audit-reports/HeartStone_Quartz_Pose_and_Ledgers_0.34.0.md",
+      "summary": "Six-sided terminated quartz; bilateral pinned-pose comparison; 450 minerals; 160 aromatic and plant records; 23 Suite and 53 HeartStone source checks.",
+      "sha256": "95bd3bf0b0bc2d06f098f54d4d25d853472e0e67e0b63219fa1b0a8a633ceea8",
+      "bytes": 13188,
+      "status": "Automated tests, production build and tested live Edge paths passed; native Windows installation awaits Boda. GitHub source import verified separately.",
+      "sources": [
+        "Handbook of Mineralogy",
+        "Official IMA and original mineral papers",
+        "Primary aromatic suppliers and Kew",
+        "Current app source and Edge",
+        "Microsoft, OBS and Guidde",
+        "GitHub and OpenAI documentation"
+      ]
+    },
+    {
+      "id": "directions-aroma-crystal-033",
+      "title": "Body directions, aromatic chemistry & crystal study · 0.33.0",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "oils",
+        "plants",
+        "minerals",
+        "chemistry",
+        "lattice",
+        "four-skills"
+      ],
+      "filename": "HeartStone_Directions_Aroma_Crystal_0.33.0.md",
+      "path": "audit-reports/HeartStone_Directions_Aroma_Crystal_0.33.0.md",
+      "summary": "Camera-relative Body compass; 150 aromatic / 150 plant records; 105 PubChem models; 440 minerals; bounded sourced-cell growth. Evidence and authored correspondences stay distinct.",
+      "sha256": "9cc5dcf05695640e13391bc51aedac01ab5b56dd86ce094c420e583df1863c8d",
+      "bytes": 20225,
+      "status": "48 automated HeartStone checks, 4 reversible-installer fixtures, production build and tested live Edge study paths passed; native Windows installation awaits Boda acceptance.",
+      "sources": [
+        "Installed0.32 Edge lab",
+        "PubChem PUG REST",
+        "IMA September2026",
+        "Handbook/original mineral papers",
+        "Named aromatherapy authors and primary clinical papers",
+        "OpenStax",
+        "IUCr"
+      ]
+    },
+    {
+      "id": "body-axis-032",
+      "title": "Source-bound elbow axis study · 0.32.0",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "movement",
+        "source-axis",
+        "four-skills"
+      ],
+      "filename": "HeartStone_Elbow_Axis_Study_0.32.0.md",
+      "path": "audit-reports/HeartStone_Elbow_Axis_Study_0.32.0.md",
+      "summary": "Two candidate humerus source samples, explicit axis comparison/apply/reset and retained40-point attachments on both sides. Experimental geometry, not validated joint kinematics.",
+      "sha256": "d8280874a07eba293a2213f4102771b669d6492232f3069370f6ab94b9db373f",
+      "bytes": 12118,
+      "status": "41 automated tests and actual Edge source-face/45–70° trials passed; laptop acceptance follows installation.",
+      "sources": [
+        "Pinned Brightfield source v20",
+        "OpenStax §9.6",
+        "OpenSim coordinate systems",
+        "Installed0.31 and private hosted0.32 Edge trials"
+      ]
+    },
+    {
+      "id": "field-study-031",
+      "title": "Family Field & Regional Study · 0.31.0",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "reflexology",
+        "classrooms",
+        "mineral",
+        "svobodex",
+        "four-skills"
+      ],
+      "filename": "Svobodaverse_Family_Field_and_Regional_Study_0.31.0.md",
+      "path": "audit-reports/Svobodaverse_Family_Field_and_Regional_Study_0.31.0.md",
+      "summary": "Whole-globe family dashboard, bilateral source forearms, dedicated regional anatomy, labeled correspondence rooms, all23 classroom foundations and430 minerals.",
+      "sha256": "beb5596fb8d00e8496ff3e86a6805d98a12a188b358b826e00a69bbf919506d1",
+      "bytes": 15892,
+      "status": "Hosted Edge/GPU checks and automated contracts recorded; local Windows acceptance follows installation.",
+      "sources": [
+        "Pinned Brightfield version20",
+        "SWIHA and historical primary sources",
+        "IMA-CNMNC and Handbook",
+        "23-room source review"
+      ]
+    },
+    {
+      "id": "body-motion-030",
+      "title": "Source-bound Body motion & spinel ledger · 0.30.0",
+      "date": "2026-11-01",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "movement",
+        "mineral",
+        "four-skills"
+      ],
+      "filename": "Svobodaverse_Body_Motion_0.30.0.md",
+      "path": "audit-reports/Svobodaverse_Body_Motion_0.30.0.md",
+      "summary": "Real source forearm lab with forty verified attachments; second ten mineral identities; 420-record projections. Prototype axis and deformation limits remain explicit.",
+      "sha256": "3618069edd1f8bd887bcc001a8657ec1d71f657c1801fee11e0118b450525a8f",
+      "bytes": 10937,
+      "status": "34 automated HeartStone checks and live Edge regional attachment checks passed; Windows installation awaits Boda acceptance.",
+      "sources": [
+        "Pinned Brightfield source version 20",
+        "Live Edge installed 0.29 and source-bound forearm 0.30",
+        "IMA-CNMNC September 2026, Handbook and Bosi 2019"
+      ]
+    },
+    {
+      "id": "continuity-028",
+      "title": "Continuity, Memory & Mineral Light · 0.28.0",
+      "date": "2026-10-31",
+      "path": "audit-reports/Svobodaverse_Continuity_0.28.0.md",
+      "file": "Svobodaverse_Continuity_0.28.0.md",
+      "summary": "Rainbow repair, permanent gallery, public no-email family participation, private memory retrieval, typed research doors, ten minerals and Heart Observatory.",
+      "kind": "audit",
+      "tags": [
+        "continuity",
+        "memory",
+        "mineral",
+        "gallery",
+        "four-skills"
+      ],
+      "filename": "Svobodaverse_Continuity_0.28.0.md",
+      "sha256": "49a999a9c345cd13f1446caf7c6620a5cb7166720cf5cef41dc1c60b926e6898",
+      "bytes": 19088,
+      "sources": [
+        "Original SvoNexus film and snapshot",
+        "IMA-CNMNC and Handbook",
+        "Master Correlations and Phase5A dictionary",
+        "Current runtime sources and private-contract fixtures"
+      ]
+    },
+    {
+      "id": "report-1027f31cc1a0a471",
+      "title": "Image Resonance, SvoNexus home & movement foundation · 0.27.0",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "image-resonance",
+        "svonexus",
+        "video",
+        "body",
+        "movement",
+        "four-skills"
+      ],
+      "filename": "Svobodaverse_Image_Resonance_and_Heart_Home_0.27.0.md",
+      "path": "audit-reports/Svobodaverse_Image_Resonance_and_Heart_Home_0.27.0.md",
+      "sha256": "1027f31cc1a0a4717c623687d85e78711da1b9dc2e9b80adb8519698a069c7ca",
+      "bytes": 18325,
+      "sources": [
+        "Boda supplied guides and films; SvoNexus OneDrive handoff; current native capabilities; OpenSim/Open Anatomy/Allen/DigiMorph; isolated checks"
+      ]
+    },
+    {
+      "id": "report-ee35199e48f8bb09",
+      "title": "Eight Hearths and Body study continuity · 0.26.0",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "suite",
+        "live-review",
+        "brightfield",
+        "study",
+        "synchronization"
+      ],
+      "filename": "Svobodaverse_Eight_Hearths_and_Body_Review_2026-10-31.md",
+      "path": "audit-reports/Svobodaverse_Eight_Hearths_and_Body_Review_2026-10-31.md",
+      "sha256": "ee35199e48f8bb09aacef4f6bc31b8afbab498c079441939b82e124220f8e3e2",
+      "bytes": 11640,
+      "sources": [
+        "Eight live Edge tabs; current hosted version 4 source; delivered Suite 0.25.0 and repair 0.25.1; isolated tests"
+      ]
+    },
+    {
+      "id": "report-2d670fc0178cd359",
+      "title": "Svobodaverse · Journals, Memory and AI Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "memory",
+        "first-breath",
+        "ai",
+        "researcher",
+        "synchronization"
+      ],
+      "filename": "Svobodaverse_Journals_Memory_and_AI_Audit_2026-10-31.md",
+      "path": "audit-reports/Svobodaverse_Journals_Memory_and_AI_Audit_2026-10-31.md",
+      "sha256": "2d670fc0178cd359eeaab643fa99b35a2eaa87f8f42cf1c588e666daf097802b",
+      "bytes": 32054,
+      "sources": [
+        "Live Edge observations, current hosted source, recovered ledger SHA-256, supplied research packet and primary web documentation"
+      ]
+    },
+    {
+      "id": "report-bbbbec85c1008c34",
+      "title": "Svobodaverse · Linked Editions and Saved Body Study Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "synchronization",
+        "hosting",
+        "first-breath"
+      ],
+      "filename": "Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+      "path": "audit-reports/Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+      "sha256": "bbbbec85c1008c34808a9b73553b92f31f09ab21fd2c9763b0238fa524f556b8",
+      "bytes": 10257,
+      "sources": [
+        "Current source, live installed-app observations and bounded automated checks"
+      ]
+    },
+    {
+      "id": "report-ca20723572f74112",
+      "title": "HeartStone Hosted Companion and Source-Gap Notebook Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "hosting",
+        "source-review"
+      ],
+      "filename": "HeartStone_Hosted_and_Gap_Review_Audit_2026-10-31.md",
+      "path": "audit-reports/HeartStone_Hosted_and_Gap_Review_Audit_2026-10-31.md",
+      "sha256": "ca20723572f74112d8e5a0b5d3ff1c315419a5e2d9e9d44fd1f729d325b3100b",
+      "bytes": 6935,
+      "sources": [
+        "Current Svobuilder source, Edge checks and internal hosted preview"
+      ]
+    },
+    {
+      "id": "report-209a1542c562ec12",
+      "title": "HeartStone Body Roadmap after 0.22.0",
+      "date": "2026-10-31",
+      "kind": "roadmap",
+      "tags": [
+        "body",
+        "navigation",
+        "index",
+        "rainbow-bridge"
+      ],
+      "filename": "HeartStone_Body_Roadmap_0.22.0_2026-10-31.md",
+      "path": "audit-reports/HeartStone_Body_Roadmap_0.22.0_2026-10-31.md",
+      "sha256": "209a1542c562ec12165e3ccc63f79bdd5026096d5687b82bbae773be5f0c7755",
+      "bytes": 3082,
+      "sources": [
+        "Current Svobuilder build and live inspection"
+      ]
+    },
+    {
+      "id": "report-ac58516fde136bfe",
+      "title": "HeartStone Connected Body, Index and Rainbow Globes Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "navigation",
+        "index",
+        "rainbow-bridge"
+      ],
+      "filename": "HeartStone_Connected_Study_Audit_2026-10-31.md",
+      "path": "audit-reports/HeartStone_Connected_Study_Audit_2026-10-31.md",
+      "sha256": "ac58516fde136bfea36124fb27abe0f54aa658a73d73615709fe558b36c04657",
+      "bytes": 10549,
+      "sources": [
+        "Current Svobuilder build and live inspection"
+      ]
+    },
+    {
+      "id": "report-abc7a79d02723545",
+      "title": "HeartStone Realm Library Health and Build Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "realms",
+        "mineral-sky",
+        "journey",
+        "health"
+      ],
+      "filename": "HeartStone_Realm_Library_Audit_2026-10-31.md",
+      "path": "audit-reports/HeartStone_Realm_Library_Audit_2026-10-31.md",
+      "sha256": "abc7a79d02723545b065e4ebeca1384fff0983c405f452dd75b488d3c5bc5440",
+      "bytes": 3495,
+      "sources": [
+        "Current Svobuilder build and live inspection record"
+      ]
+    },
+    {
+      "id": "report-faddc5add5568fcd",
+      "title": "First Breath Realm Sky Build and Live Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "realms",
+        "mineral-sky",
+        "journey",
+        "health"
+      ],
+      "filename": "First_Breath_Realm_Sky_Audit_2026-10-31.md",
+      "path": "audit-reports/First_Breath_Realm_Sky_Audit_2026-10-31.md",
+      "sha256": "faddc5add5568fcd8ac84efbbb3575bec0f5d5be165c62160edbf747a1f68558",
+      "bytes": 7965,
+      "sources": [
+        "Current Svobuilder build and live inspection record"
+      ]
+    },
+    {
+      "id": "report-e35fc29b681983fd",
+      "title": "HeartStone Realm Observatory Build Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "realms",
+        "researcher",
+        "journey",
+        "sources"
+      ],
+      "filename": "HeartStone_Realm_Observatory_Audit_2026-10-31.md",
+      "path": "audit-reports/HeartStone_Realm_Observatory_Audit_2026-10-31.md",
+      "sha256": "e35fc29b681983fd0585418de3d5f3c6ce891a15cb896157ef6af8d74cf936f1",
+      "bytes": 4704,
+      "sources": [
+        "Current Svobuilder build and review record"
+      ]
+    },
+    {
+      "id": "report-3d665dfce83ea1c1",
+      "title": "Svobodaverse Realm Journey and Researcher Integration Review",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "realms",
+        "researcher",
+        "journey",
+        "sources"
+      ],
+      "filename": "Realm_Research_Integration_Review_2026-10-31.md",
+      "path": "audit-reports/Realm_Research_Integration_Review_2026-10-31.md",
+      "sha256": "3d665dfce83ea1c1f717c53dcd882ba921df07aaa5dc82a4bda6d39513fb2480",
+      "bytes": 26421,
+      "sources": [
+        "Current Svobuilder build and review record"
+      ]
+    },
+    {
+      "id": "report-56c4b5fc14313ef9",
+      "title": "First Breath Realm Journey Build Audit",
+      "date": "2026-10-31",
+      "kind": "audit",
+      "tags": [
+        "realms",
+        "researcher",
+        "journey",
+        "sources"
+      ],
+      "filename": "First_Breath_Realm_Journey_Audit_2026-10-31.md",
+      "path": "audit-reports/First_Breath_Realm_Journey_Audit_2026-10-31.md",
+      "sha256": "56c4b5fc14313ef9043907754309ab2a3df1ce93beff8f377bbb8d6378e049c7",
+      "bytes": 6690,
+      "sources": [
+        "Current Svobuilder build and review record"
+      ]
+    },
+    {
+      "id": "report-db66d82f462eb1e6",
+      "title": "HeartStone · Workspace Comfort and Crystal Rhythm",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "crystal",
+        "fonts",
+        "layout"
+      ],
+      "filename": "HeartStone_Layout_Fonts_Crystal_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Layout_Fonts_Crystal_Audit_2026-10-30.md",
+      "sha256": "db66d82f462eb1e638aed3a3a158ddbf913e5559789e582af30b5ae3079c495b",
+      "bytes": 9327,
+      "sources": [
+        "Current delivered build audit · Svobuilder"
+      ]
+    },
+    {
+      "id": "report-898f41587371c56e",
+      "title": "First Breath · Mineral Sky, Crystal Rhythm and Orb Home",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "first-breath",
+        "mineral-sky",
+        "appearance"
+      ],
+      "filename": "First_Breath_Mineral_Sky_Crystal_Audit_2026-10-30.md",
+      "path": "audit-reports/First_Breath_Mineral_Sky_Crystal_Audit_2026-10-30.md",
+      "sha256": "898f41587371c56e022cdc1f8ce478905370f7f39c497231348239cb63829264",
+      "bytes": 12383,
+      "sources": [
+        "Current delivered build audit · Svobuilder"
+      ]
+    },
+    {
+      "id": "report-2233e3461ce1d136",
+      "title": "HeartStone · Compact Dock & Movable Page Outline",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "navigation",
+        "outline",
+        "layout",
+        "zoom"
+      ],
+      "filename": "HeartStone_Compact_Navigation_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Compact_Navigation_Audit_2026-10-30.md",
+      "sha256": "2233e3461ce1d1362a6e3d6666bfc333d045c6cec5c9afaea625dabe13a94199",
+      "bytes": 7121,
+      "sources": [
+        "Current delivered build audit · Svobuilder"
+      ]
+    },
+    {
+      "id": "report-249da47f7ff20351",
+      "title": "First Breath · Verify the Running Build & Launch the Updated Folder",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "first-breath",
+        "launcher",
+        "running build"
+      ],
+      "filename": "First_Breath_Running_Build_Audit_2026-10-30.md",
+      "path": "audit-reports/First_Breath_Running_Build_Audit_2026-10-30.md",
+      "sha256": "249da47f7ff20351ba2ff8884fa3692b8e6983193a45211f96d82f8b289ce27b",
+      "bytes": 6018,
+      "sources": [
+        "Current delivered build audit · Svobuilder"
+      ]
+    },
+    {
+      "id": "report-83a611cd6c24ba4b",
+      "title": "HeartStone · Zoom Review & Native Bone Relationships",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "zoom",
+        "native anatomy"
+      ],
+      "filename": "HeartStone_Zoom_and_Bone_Groups_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Zoom_and_Bone_Groups_Audit_2026-10-30.md",
+      "sha256": "83a611cd6c24ba4b670bd9468be421a0f90c3a224b39a75c2423a074a6994af4",
+      "bytes": 8485,
+      "sources": [
+        "Current delivered build audit · Svobuilder"
+      ]
+    },
+    {
+      "id": "report-3547223625ab3f9c",
+      "title": "First Breath · Seven Realms, Natural 100% Layout & Radiance",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "first-breath",
+        "realms",
+        "radiance",
+        "zoom"
+      ],
+      "filename": "First_Breath_Realms_Radiance_Audit_2026-10-30.md",
+      "path": "audit-reports/First_Breath_Realms_Radiance_Audit_2026-10-30.md",
+      "sha256": "3547223625ab3f9cca70b29246259ad0657445dc648131ae98fcb45de40b3a8a",
+      "bytes": 9491,
+      "sources": [
+        "Current delivered build audit · Svobuilder"
+      ]
+    },
+    {
+      "id": "report-380233ef16bb10aa",
+      "title": "Svobodäverse: Phase 5 review and integration recommendations",
+      "date": "Historical · see report",
+      "kind": "review",
+      "tags": [],
+      "filename": "Svobodaverse_Phase5_Integration_Review.md",
+      "path": "audit-reports/Svobodaverse_Phase5_Integration_Review.md",
+      "sha256": "380233ef16bb10aa3439d6231b4518d1be971f6fd4ca692919719a0900f087e0",
+      "bytes": 28842,
+      "sources": [
+        "Recovered delivered report: Svobodaverse_Phase5_Integration_Review.md"
+      ]
+    },
+    {
+      "id": "report-b3ee964d4bc191e7",
+      "title": "Researcher Integration Review and Decision Record",
+      "date": "Historical · see report",
+      "kind": "review",
+      "tags": [
+        "researcher"
+      ],
+      "filename": "Researcher_Integration_Review_and_Decision_Record(2).md",
+      "path": "audit-reports/Researcher_Integration_Review_and_Decision_Record_2_.md",
+      "sha256": "b3ee964d4bc191e75ed050e6725c50b210f619083ee14dd99754f6e17f1534cd",
+      "bytes": 30310,
+      "sources": [
+        "Recovered delivered report: Researcher_Integration_Review_and_Decision_Record(2).md",
+        "Recovered delivered report: Researcher_Integration_Review_and_Decision_Record.md"
+      ]
+    },
+    {
+      "id": "report-d2e16d0bef8a3a35",
+      "title": "HeartStone, Brightfield and Svobodäsearch",
+      "date": "Historical · see report",
+      "kind": "review",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "HeartStone_Brightfield_Svobodasearch_Review.md",
+      "path": "audit-reports/HeartStone_Brightfield_Svobodasearch_Review.md",
+      "sha256": "d2e16d0bef8a3a353901fc5bed9ab8031410ca671b0dd7c40b2cb8fc7b8bcf07",
+      "bytes": 20153,
+      "sources": [
+        "Recovered delivered report: HeartStone_Brightfield_Svobodasearch_Review.md"
+      ]
+    },
+    {
+      "id": "report-e6d167bbdac1992a",
+      "title": "HeartStone Packet 01C-R1 Execution Audit",
+      "date": "Historical · see report",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStoneAtlas-Classroom-Foundation-v0.1(1)__HEARTSTONE_EXECUTION_AUDIT_2026-06-24.md",
+      "path": "audit-reports/HeartStoneAtlas-Classroom-Foundation-v0.1_1___HEARTSTONE_EXECUTION_AUDIT_2026-06-24.md",
+      "sha256": "e6d167bbdac1992aae3a856796e8b4d0b912b21a10bd9a15d6e933c6e349a5ff",
+      "bytes": 1330,
+      "sources": [
+        "Delivered ZIP HeartStoneAtlas-Classroom-Foundation-v0.1(1).zip / HeartStoneAtlas-Classroom-Foundation-v0.1/docs/HEARTSTONE_EXECUTION_AUDIT_2026-06-24.md"
+      ]
+    },
+    {
+      "id": "report-f725f0b2579c78fe",
+      "title": "HeartStone Browser Network Audit Procedure 01C",
+      "date": "Historical · see report",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStoneAtlas-Classroom-Foundation-v0.1(1)__HEARTSTONE_BROWSER_NETWORK_AUDIT_PROCEDURE_01C.md",
+      "path": "audit-reports/HeartStoneAtlas-Classroom-Foundation-v0.1_1___HEARTSTONE_BROWSER_NETWORK_AUDIT_PROCEDURE_01C.md",
+      "sha256": "f725f0b2579c78fe97f15db1ca38e5abea330c6f57a62bd2c50d6d06d6f576f9",
+      "bytes": 1289,
+      "sources": [
+        "Delivered ZIP HeartStoneAtlas-Classroom-Foundation-v0.1(1).zip / HeartStoneAtlas-Classroom-Foundation-v0.1/docs/pre-git/HEARTSTONE_BROWSER_NETWORK_AUDIT_PROCEDURE_01C.md"
+      ]
+    },
+    {
+      "id": "report-d458aac704c40a85",
+      "title": "HeartStone Earth, Optics & Study Continuity",
+      "date": "Historical · see report",
+      "kind": "audit",
+      "tags": [],
+      "filename": "AUDIT_AND_BUILD_RECORD.md",
+      "path": "audit-reports/AUDIT_AND_BUILD_RECORD.md",
+      "sha256": "d458aac704c40a85ca7d29f6cd25282d752c120d3d1ceb13fffe677df1bfff28",
+      "bytes": 20266,
+      "sources": [
+        "Existing delivered build record: outputs/heartstone-earth-optics-20261028/HeartStone_Earth_Optics_Study_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-9643d7d78c0c66db",
+      "title": "HeartStone tube visibility and companion document",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Tube_Light_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Tube_Light_Audit_2026-10-30.md",
+      "sha256": "9643d7d78c0c66db238dc96a32b62953095e1983ab001240c2751096bf2372a3",
+      "bytes": 5119,
+      "sources": [
+        "Recovered delivered report: HeartStone_Tube_Light_Audit_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-e4e9463644c30261",
+      "title": "HeartStone standing Body · continuation audit 0.14.1",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Standing_Body_Audit_0.14.1_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Standing_Body_Audit_0.14.1_2026-10-30.md",
+      "sha256": "e4e9463644c30261f7d41139bb26f6fca69e09fba6e16ca7a4aabd2598390c88",
+      "bytes": 10318,
+      "sources": [
+        "Recovered delivered report: HeartStone_Standing_Body_Audit_0.14.1_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-3d92388edd76bfd5",
+      "title": "HeartStone continuation and first source checkpoints",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Source_Review_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Source_Review_Audit_2026-10-30.md",
+      "sha256": "3d92388edd76bfd5fce910de98544f44883aa6afa06d24b0e44c3de84d3df062",
+      "bytes": 7257,
+      "sources": [
+        "Recovered delivered report: HeartStone_Source_Review_Audit_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-bfeadc8a726d3538",
+      "title": "HeartStone Phone Layout · build audit · 0.15.0",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "phone"
+      ],
+      "filename": "HeartStone_Phone_Layout_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Phone_Layout_Audit_2026-10-30.md",
+      "sha256": "bfeadc8a726d3538ecd8d0e9cad1c2888891d3aad1194a67b177b75add0ce3a2",
+      "bytes": 10465,
+      "sources": [
+        "Recovered delivered report: HeartStone_Phone_Layout_Audit_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-cc8b6d34816109f0",
+      "title": "HeartStone · Native Regional Atlas & Audit Trail",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Native_Regions_and_Audit_Trail_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Native_Regions_and_Audit_Trail_Audit_2026-10-30.md",
+      "sha256": "cc8b6d34816109f0c7b021b9d2eee7320314f465f56f68fceae54b738571dc85",
+      "bytes": 11209,
+      "sources": [
+        "Current release report: HeartStone_Native_Regions_and_Audit_Trail_Audit_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-e89ecdaf24805958",
+      "title": "HeartStone Body · standing completion roadmap after 0.14.1",
+      "date": "2026-10-30",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Roadmap_0.14.1_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Body_Roadmap_0.14.1_2026-10-30.md",
+      "sha256": "e89ecdaf24805958d9ac3e7ba14a236b812db4e8640d5763f38599d3f2245f9f",
+      "bytes": 5141,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Roadmap_0.14.1_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-127443bee9023750",
+      "title": "HeartStone Body · aura diameter and accepted placements · 0.14.4",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Aura_Diameter_Audit_2026-10-30.md",
+      "path": "audit-reports/HeartStone_Aura_Diameter_Audit_2026-10-30.md",
+      "sha256": "127443bee9023750a637277bd39886008b0e58a4aeb5c85428afe44faeb1e7d6",
+      "bytes": 10163,
+      "sources": [
+        "Recovered delivered report: HeartStone_Aura_Diameter_Audit_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-c036c9909340166d",
+      "title": "Standalone First Breath · Live Inspection & Ray-Day Home Audit",
+      "date": "2026-10-30",
+      "kind": "audit",
+      "tags": [
+        "first-breath"
+      ],
+      "filename": "First_Breath_Standalone_Audit_2026-10-30.md",
+      "path": "audit-reports/First_Breath_Standalone_Audit_2026-10-30.md",
+      "sha256": "c036c9909340166de2a732b8737e2df366a7054e34ff6efc7bb257af7078fb0a",
+      "bytes": 12166,
+      "sources": [
+        "Current release report: First_Breath_Standalone_Audit_2026-10-30.md"
+      ]
+    },
+    {
+      "id": "report-3935580704c15bb8",
+      "title": "Svobodasearch · Source Review and Integration Synthesis",
+      "date": "2026-10-29",
+      "kind": "review",
+      "tags": [],
+      "filename": "Svobodasearch_Source_Review_and_Integration_2026-10-29.md",
+      "path": "audit-reports/Svobodasearch_Source_Review_and_Integration_2026-10-29.md",
+      "sha256": "3935580704c15bb8a9ee8212591d44b6ea9d483068cea3602530771ec151c711",
+      "bytes": 18931,
+      "sources": [
+        "Recovered delivered report: Svobodasearch_Source_Review_and_Integration_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-9eed8a02ca6b38b2",
+      "title": "HeartStone Body · Surface Review 0.10.0",
+      "date": "2026-10-29",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Surface_Review_Audit_20261029.md",
+      "path": "audit-reports/HeartStone_Surface_Review_Audit_20261029.md",
+      "sha256": "9eed8a02ca6b38b259e4ccbda365017a799fa847af1a948e85308c0818fa9049",
+      "bytes": 14517,
+      "sources": [
+        "Recovered delivered report: HeartStone_Surface_Review_Audit_20261029.md"
+      ]
+    },
+    {
+      "id": "report-c4dd8a2bbd8c4b96",
+      "title": "HeartStone Standing Body · 0.14.0 audit",
+      "date": "2026-10-29",
+      "kind": "audit",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Standing_Body_Audit_0.14.0_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Standing_Body_Audit_0.14.0_2026-10-29.md",
+      "sha256": "c4dd8a2bbd8c4b9638da55c7003aeae9a04b86624a32c5ddceb6ab5d929fc81c",
+      "bytes": 17812,
+      "sources": [
+        "Recovered delivered report: HeartStone_Standing_Body_Audit_0.14.0_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-92b8d4541e6941be",
+      "title": "HeartStone Body · Point Clarity 0.9.0",
+      "date": "2026-10-29",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Point_Clarity_Audit_20261029.md",
+      "path": "audit-reports/HeartStone_Point_Clarity_Audit_20261029.md",
+      "sha256": "92b8d4541e6941beb8a8679ddb4a2995c88d95098c30c1c39f94c28847bc7752",
+      "bytes": 10338,
+      "sources": [
+        "Recovered delivered report: HeartStone_Point_Clarity_Audit_20261029.md"
+      ]
+    },
+    {
+      "id": "report-f912ee059bcfdbc9",
+      "title": "HeartStone0.12 · finding your instruments",
+      "date": "2026-10-29",
+      "kind": "roadmap",
+      "tags": [],
+      "filename": "HeartStone_Navigation_and_Viewer_Guide_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Navigation_and_Viewer_Guide_2026-10-29.md",
+      "sha256": "f912ee059bcfdbc9a4c7c78155256de7556cc14dcd5354200c5457198b2d5f20",
+      "bytes": 2603,
+      "sources": [
+        "Recovered delivered report: HeartStone_Navigation_and_Viewer_Guide_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-8f5249705cf2578a",
+      "title": "HeartStone mineral-star visual recipe ·2026-10-29",
+      "date": "2026-10-29",
+      "kind": "roadmap",
+      "tags": [
+        "minerals"
+      ],
+      "filename": "HeartStone_Mineral_Star_Recipe_Guide_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Mineral_Star_Recipe_Guide_2026-10-29.md",
+      "sha256": "8f5249705cf2578a44cc44eaa8327e347c9639bc1ad2eb1393a18ed0eba7ee1b",
+      "bytes": 2998,
+      "sources": [
+        "Recovered delivered report: HeartStone_Mineral_Star_Recipe_Guide_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-68bcdbbc0f2ee3b8",
+      "title": "HeartStone Mineral Star Laboratory · audit and handoff",
+      "date": "2026-10-29",
+      "kind": "audit",
+      "tags": [
+        "minerals"
+      ],
+      "filename": "HeartStone_Mineral_Star_Lab_Audit_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Mineral_Star_Lab_Audit_2026-10-29.md",
+      "sha256": "68bcdbbc0f2ee3b8fb9c3f620ea080dc32764b33aa021baf155d2773c95c7061",
+      "bytes": 15138,
+      "sources": [
+        "Recovered delivered report: HeartStone_Mineral_Star_Lab_Audit_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-f5b4bcfcabc67b81",
+      "title": "HeartStone live review and Svobodaverse master mapping",
+      "date": "2026-10-29",
+      "kind": "review",
+      "tags": [],
+      "filename": "HeartStone_Live_Review_and_Master_Mapping_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Live_Review_and_Master_Mapping_2026-10-29.md",
+      "sha256": "f5b4bcfcabc67b8156ce86cf6c1947ccfdc9139fcfecf9f79fc8f12f53b73e0b",
+      "bytes": 33036,
+      "sources": [
+        "Recovered delivered report: HeartStone_Live_Review_and_Master_Mapping_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-b02d378a930eae83",
+      "title": "HeartStone · health,activity and navigation audit",
+      "date": "2026-10-29",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Health_and_Navigation_Audit_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Health_and_Navigation_Audit_2026-10-29.md",
+      "sha256": "b02d378a930eae839dd1350c365699a62e614730d6050c050bbc2f9a3b2df558",
+      "bytes": 16813,
+      "sources": [
+        "Recovered delivered report: HeartStone_Health_and_Navigation_Audit_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-8dcd82561ffb547c",
+      "title": "HeartStone Field Lens · Audit and Handoff",
+      "date": "2026-10-29",
+      "kind": "audit",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "HeartStone_Field_Lens_Audit_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Field_Lens_Audit_2026-10-29.md",
+      "sha256": "8dcd82561ffb547c06d80ce431b4cb5bf4e1e8ee59960c921b00654e565e253c",
+      "bytes": 9434,
+      "sources": [
+        "Recovered delivered report: HeartStone_Field_Lens_Audit_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-486aae45f94b5d4f",
+      "title": "HeartStone Body · next breaths after 0.9.0",
+      "date": "2026-10-29",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Roadmap_20261029.md",
+      "path": "audit-reports/HeartStone_Body_Roadmap_20261029.md",
+      "sha256": "486aae45f94b5d4f840f80a3b087ac31216d1805e03c06d4571a9440f90dff49",
+      "bytes": 3308,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Roadmap_20261029.md"
+      ]
+    },
+    {
+      "id": "report-86354b646e948ad4",
+      "title": "HeartStone Body · standing completion roadmap after 0.14.0",
+      "date": "2026-10-29",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Roadmap_0.14.0_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Body_Roadmap_0.14.0_2026-10-29.md",
+      "sha256": "86354b646e948ad4c974167f2d90ae6a3fb163663fd5298ca205906b2a8e2366",
+      "bytes": 4509,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Roadmap_0.14.0_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-116ed807852f07d0",
+      "title": "HeartStone Body · Standing Parity Roadmap after 0.13.0",
+      "date": "2026-10-29",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Roadmap_0.13.0_2026-10-29.md",
+      "path": "audit-reports/HeartStone_Body_Roadmap_0.13.0_2026-10-29.md",
+      "sha256": "116ed807852f07d06312c4550f4f60878a1112125a84be77c66a4d2c5ffbe03c",
+      "bytes": 4769,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Roadmap_0.13.0_2026-10-29.md"
+      ]
+    },
+    {
+      "id": "report-aac6acd13f5eebe8",
+      "title": "HeartStone Body · next breaths after Surface Review 0.10.0",
+      "date": "2026-10-29",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Roadmap_0.10.0_20261029.md",
+      "path": "audit-reports/HeartStone_Body_Roadmap_0.10.0_20261029.md",
+      "sha256": "aac6acd13f5eebe82d24d6e6d3525993d14609aedc0543417798fb499ed3ff8c",
+      "bytes": 3659,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Roadmap_0.10.0_20261029.md"
+      ]
+    },
+    {
+      "id": "report-6d0cc1b3027fc142",
+      "title": "HeartStone / Brightfield · parity update 0.9.0",
+      "date": "2026-10-29",
+      "kind": "review",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Parity_20261029.md",
+      "path": "audit-reports/HeartStone_Body_Parity_20261029.md",
+      "sha256": "6d0cc1b3027fc1428791ee91f8f89ad1c3d60522de4ed514b5a96387979480ad",
+      "bytes": 7470,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Parity_20261029.md"
+      ]
+    },
+    {
+      "id": "report-e7d51fe6385d2b1e",
+      "title": "HeartStone / Brightfield · standing parity 0.10.0",
+      "date": "2026-10-29",
+      "kind": "review",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Parity_0.10.0_20261029.md",
+      "path": "audit-reports/HeartStone_Body_Parity_0.10.0_20261029.md",
+      "sha256": "e7d51fe6385d2b1e812a63e5833938589ce1b858e49561ff56ca871ffeb84a4e",
+      "bytes": 9768,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Parity_0.10.0_20261029.md"
+      ]
+    },
+    {
+      "id": "report-91121a5af6dc4970",
+      "title": "Svobodasearch · fit review for the Study Workbench",
+      "date": "2026-10-28",
+      "kind": "review",
+      "tags": [],
+      "filename": "Svobodasearch_Fit_Review_2026-10-28.md",
+      "path": "audit-reports/Svobodasearch_Fit_Review_2026-10-28.md",
+      "sha256": "91121a5af6dc4970dde794e58e44f4b200f54e2e26ceb469303abd3164cb51b7",
+      "bytes": 5886,
+      "sources": [
+        "Recovered delivered report: Svobodasearch_Fit_Review_2026-10-28.md"
+      ]
+    },
+    {
+      "id": "report-c6d87fc2f053db32",
+      "title": "HeartStone · Whole-field radiance and expanded anatomy",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "HeartStone_Whole_Field_Anatomy_Audit_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Whole_Field_Anatomy_Audit_2026-10-28.md",
+      "sha256": "c6d87fc2f053db325882e5103e17cd16b29947e74ec40768ee213058709c5601",
+      "bytes": 14119,
+      "sources": [
+        "Recovered delivered report: HeartStone_Whole_Field_Anatomy_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-layers-20261028/HeartStone_Whole_Field_Anatomy_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-layers-20261028/HeartStone_Whole_Field_Anatomy_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-ad75dbbd8425f7bb",
+      "title": "HeartStone · Svobodavibrancy & Connected Anatomy Audit",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "visual"
+      ],
+      "filename": "HeartStone_Vibrancy_Anatomy_Audit_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Vibrancy_Anatomy_Audit_2026-10-28.md",
+      "sha256": "ad75dbbd8425f7bb4c327a2b6af58275879521e67ffa14fdb2e89fcf363d9d02",
+      "bytes": 20441,
+      "sources": [
+        "Recovered delivered report: HeartStone_Vibrancy_Anatomy_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-vibrancy-20261028/HeartStone_AUDIT_AND_BUILD_RECORD.md",
+        "Existing delivered build record: outputs/heartstone-vibrancy-20261028/HeartStone_Vibrancy_Anatomy_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-vibrancy-20261028/HeartStone_Vibrancy_Connected_Anatomy_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-ba497710265177dd",
+      "title": "HeartStone3D · completion roadmap after 0.6.0",
+      "date": "2026-10-28",
+      "kind": "roadmap",
+      "tags": [],
+      "filename": "HeartStone_Study_Workbench_Roadmap_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Study_Workbench_Roadmap_2026-10-28.md",
+      "sha256": "ba497710265177dd76e241c78eab3cf723a2fa15715d26db71b7d2b0da4b97b3",
+      "bytes": 5753,
+      "sources": [
+        "Recovered delivered report: HeartStone_Study_Workbench_Roadmap_2026-10-28.md"
+      ]
+    },
+    {
+      "id": "report-7a3606d3339d5b8f",
+      "title": "HeartStone Study Workbench · audit and build record",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Study_Workbench_Audit_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Study_Workbench_Audit_2026-10-28.md",
+      "sha256": "7a3606d3339d5b8f13cb99d44da5f8a8387b76e2b1073f4a525bcb92f6aff7e0",
+      "bytes": 17124,
+      "sources": [
+        "Recovered delivered report: HeartStone_Study_Workbench_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-study-20261028/HeartStone_Study_Workbench_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-study-20261028/HeartStone_Study_Workbench_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-d259b50df6b168cc",
+      "title": "HeartStone Body · next breaths after0.8.0",
+      "date": "2026-10-28",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Standing_Body_Roadmap_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Standing_Body_Roadmap_2026-10-28.md",
+      "sha256": "d259b50df6b168cc565b481faaa92e09f213c676c8ec42db7609074aab14e064",
+      "bytes": 3429,
+      "sources": [
+        "Recovered delivered report: HeartStone_Standing_Body_Roadmap_2026-10-28.md"
+      ]
+    },
+    {
+      "id": "report-94aacbdb6971376e",
+      "title": "HeartStone Body · standing-study parity update0.8.0",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Standing_Body_Audit_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Standing_Body_Audit_2026-10-28.md",
+      "sha256": "94aacbdb6971376ef814be0cc795e7f05d1a2812ec4dda04b898d9f78aa5ca02",
+      "bytes": 11073,
+      "sources": [
+        "Recovered delivered report: HeartStone_Standing_Body_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-body-parity-20261028/HeartStone_Standing_Body_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-body-parity-20261028/HeartStone_Standing_Body_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-96c22ca404e2ae6b",
+      "title": "HeartStone: mineral structures, color science and Rainbow Bridge",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "minerals"
+      ],
+      "filename": "HeartStone_Rainbow_Mineral_Update_2026-10-28__AUDIT_AND_BUILD_RECORD.md",
+      "path": "audit-reports/HeartStone_Rainbow_Mineral_Update_2026-10-28__AUDIT_AND_BUILD_RECORD.md",
+      "sha256": "96c22ca404e2ae6bd493ee935bc2684196ef4bf2ded6d656805c505e6b9c388b",
+      "bytes": 18610,
+      "sources": [
+        "Delivered ZIP HeartStone_Rainbow_Mineral_Update_2026-10-28.zip / HeartStone_Rainbow_Mineral_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-ace4bf5023228708",
+      "title": "HeartStone · Radiant Body / Qi / Mineral Progress Audit",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Radiant_Body_and_Phenomenal_Gems_2026-10-28__AUDIT_AND_BUILD_RECORD.md",
+      "path": "audit-reports/HeartStone_Radiant_Body_and_Phenomenal_Gems_2026-10-28__AUDIT_AND_BUILD_RECORD.md",
+      "sha256": "ace4bf50232287082e0d7325176d212856a8373bb1ce3d3b4072fcbd8250d5f9",
+      "bytes": 15701,
+      "sources": [
+        "Delivered ZIP HeartStone_Radiant_Body_and_Phenomenal_Gems_2026-10-28.zip / HeartStone_Radiant_Body_and_Phenomenal_Gems/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-7d8bde394b2db760",
+      "title": "HeartStone health review and performance update",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Performance_Update_and_Body_Plan_2026-10-28__AUDIT_AND_PERFORMANCE_RECORD.md",
+      "path": "audit-reports/HeartStone_Performance_Update_and_Body_Plan_2026-10-28__AUDIT_AND_PERFORMANCE_RECORD.md",
+      "sha256": "7d8bde394b2db7608a78fd52eda692d20145fa62a15ebdf9edd22d93840d602b",
+      "bytes": 12188,
+      "sources": [
+        "Delivered ZIP HeartStone_Performance_Update_and_Body_Plan_2026-10-28.zip / HeartStone_Performance_and_Body_Readiness/AUDIT_AND_PERFORMANCE_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-6b53a552982926d5",
+      "title": "HeartStone native anatomical foundation · audit and build record",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Native_3D_Body_Phase1_2026-10-28__AUDIT_AND_BUILD_RECORD.md",
+      "path": "audit-reports/HeartStone_Native_3D_Body_Phase1_2026-10-28__AUDIT_AND_BUILD_RECORD.md",
+      "sha256": "6b53a552982926d5d98c479a81ba1d90c56f12c4911a63d6a911cf23ee5d921d",
+      "bytes": 10600,
+      "sources": [
+        "Delivered ZIP HeartStone_Native_3D_Body_Phase1_2026-10-28.zip / HeartStone_Native_3D_Body_Phase1/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-b5c4b1ff1b7ec57e",
+      "title": "HeartStone · Living Kingdoms, Image Studio and standing-body inspection",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Living_Kingdoms_Audit_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Living_Kingdoms_Audit_2026-10-28.md",
+      "sha256": "b5c4b1ff1b7ec57e0371cbbb683ed20e38590d10fa97834ad639a207f5c301f4",
+      "bytes": 17107,
+      "sources": [
+        "Recovered delivered report: HeartStone_Living_Kingdoms_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-kingdoms-20261028/HeartStone_Living_Kingdoms_Audit_2026-10-28.md",
+        "Existing delivered build record: outputs/heartstone-kingdoms-20261028/HeartStone_Living_Kingdoms_Update/AUDIT_AND_BUILD_RECORD.md"
+      ]
+    },
+    {
+      "id": "report-06551dec7b2eea1f",
+      "title": "Classroom Study · Completion and Interruption Audit",
+      "date": "2026-10-28",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Classroom_Study_Update_2026-10-28__AUDIT_AND_REVIEW.md",
+      "path": "audit-reports/HeartStone_Classroom_Study_Update_2026-10-28__AUDIT_AND_REVIEW.md",
+      "sha256": "06551dec7b2eea1f20ca24461f934000c83680b7cc9bc66d9c836cba61e313a2",
+      "bytes": 12920,
+      "sources": [
+        "Delivered ZIP HeartStone_Classroom_Study_Update_2026-10-28.zip / HeartStone_Classroom_Study_Update/AUDIT_AND_REVIEW.md"
+      ]
+    },
+    {
+      "id": "report-dfc42a1b610fb9cd",
+      "title": "HeartStone / Brightfield · standing-body parity ledger",
+      "date": "2026-10-28",
+      "kind": "roadmap",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "HeartStone_Brightfield_Parity_Ledger_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Brightfield_Parity_Ledger_2026-10-28.md",
+      "sha256": "dfc42a1b610fb9cd54d8ede303a9efd6c20541bb1f38a0d0be17e93a2fe7e9a3",
+      "bytes": 5187,
+      "sources": [
+        "Recovered delivered report: HeartStone_Brightfield_Parity_Ledger_2026-10-28.md"
+      ]
+    },
+    {
+      "id": "report-83ab180264cc0ad2",
+      "title": "HeartStone body → Brightfield parity · completion gates",
+      "date": "2026-10-28",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Completion_Roadmap_2026-10-28.md",
+      "path": "audit-reports/HeartStone_Body_Completion_Roadmap_2026-10-28.md",
+      "sha256": "83ab180264cc0ad20f1706b4add9c8bc649a936f3b7d22189bba51041e83395b",
+      "bytes": 5547,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Completion_Roadmap_2026-10-28.md"
+      ]
+    },
+    {
+      "id": "report-2bb4c8bfb0d24e5a",
+      "title": "HeartStone Body · completion roadmap",
+      "date": "2026-10-28",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Completion_Roadmap_2026-10-28(2).md",
+      "path": "audit-reports/HeartStone_Body_Completion_Roadmap_2026-10-28_2_.md",
+      "sha256": "2bb4c8bfb0d24e5a0d5a1c4ed6a253c59c1229b99ceec55e2013e71b9ee5316c",
+      "bytes": 5841,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Completion_Roadmap_2026-10-28(2).md"
+      ]
+    },
+    {
+      "id": "report-18f5438f13481747",
+      "title": "HeartStone body · staged completion roadmap",
+      "date": "2026-10-28",
+      "kind": "roadmap",
+      "tags": [
+        "body"
+      ],
+      "filename": "HeartStone_Body_Completion_Roadmap_2026-10-28(1).md",
+      "path": "audit-reports/HeartStone_Body_Completion_Roadmap_2026-10-28_1_.md",
+      "sha256": "18f5438f13481747f179d513fab5646480a1d4404d23d8fe2cf65008c8188c52",
+      "bytes": 3081,
+      "sources": [
+        "Recovered delivered report: HeartStone_Body_Completion_Roadmap_2026-10-28(1).md"
+      ]
+    },
+    {
+      "id": "report-f550359513129801",
+      "title": "Mineral Temple and 144 Heart-Field — completion and review record",
+      "date": "2026-10-27",
+      "kind": "audit",
+      "tags": [
+        "minerals",
+        "field-lens"
+      ],
+      "filename": "HeartStone_Mineral_Temple_and_144_HeartField_Study_2026-10-27__AUDIT_AND_REVIEW.md",
+      "path": "audit-reports/HeartStone_Mineral_Temple_and_144_HeartField_Study_2026-10-27__AUDIT_AND_REVIEW.md",
+      "sha256": "f5503595131298019335367fb1b2489568b5b2d44a3c056ff15123e77ea6de22",
+      "bytes": 13977,
+      "sources": [
+        "Delivered ZIP HeartStone_Mineral_Temple_and_144_HeartField_Study_2026-10-27.zip / HeartStone_Mineral_and_HeartField_Update/AUDIT_AND_REVIEW.md"
+      ]
+    },
+    {
+      "id": "report-0fe5bc00bf6d22d7",
+      "title": "HeartStone Mineral Temple · Build and Review Record",
+      "date": "2026-10-26",
+      "kind": "audit",
+      "tags": [
+        "minerals"
+      ],
+      "filename": "HeartStone_Mineral_Temple_Botany_Geology_and_Waves_2026-10-26__AUDIT_AND_REVIEW.md",
+      "path": "audit-reports/HeartStone_Mineral_Temple_Botany_Geology_and_Waves_2026-10-26__AUDIT_AND_REVIEW.md",
+      "sha256": "0fe5bc00bf6d22d782b8ef34ab4baf93a23e1c86af5824ba8328d23a5352078d",
+      "bytes": 17084,
+      "sources": [
+        "Delivered ZIP HeartStone_Mineral_Temple_Botany_Geology_and_Waves_2026-10-26.zip / HeartStone_Mineral_Temple_Update/AUDIT_AND_REVIEW.md",
+        "Delivered ZIP HeartStone_Mineral_Temple_and_Cosmic_Time_Complete_2026-10-25.zip / HeartStone_Mineral_Temple_and_Cosmic_Time_Update/records/PRIOR_MINERAL_TEMPLE_AUDIT.md"
+      ]
+    },
+    {
+      "id": "report-f1f41f096ddc1f9f",
+      "title": "HeartStone Mineral Temple and Cosmic Time completion record",
+      "date": "2026-10-25",
+      "kind": "audit",
+      "tags": [
+        "minerals"
+      ],
+      "filename": "HeartStone_Mineral_Temple_and_Cosmic_Time_Complete_2026-10-25__AUDIT_AND_REVIEW.md",
+      "path": "audit-reports/HeartStone_Mineral_Temple_and_Cosmic_Time_Complete_2026-10-25__AUDIT_AND_REVIEW.md",
+      "sha256": "f1f41f096ddc1f9f66c43f5625908a809dfb059d0981a3572fad5dbdf8eaca0a",
+      "bytes": 13434,
+      "sources": [
+        "Delivered ZIP HeartStone_Mineral_Temple_and_Cosmic_Time_Complete_2026-10-25.zip / HeartStone_Mineral_Temple_and_Cosmic_Time_Update/AUDIT_AND_REVIEW.md"
+      ]
+    },
+    {
+      "id": "report-c12a3acbf178a527",
+      "title": "HeartStone Cosmic Clock / Ascension Spiral — Build and Alignment Record",
+      "date": "2026-10-25",
+      "kind": "audit",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "HeartStone_Cosmic_Clock_Ascension_Spiral_and_Color_Field_2026-10-25__AUDIT_AND_BUILD_RECORD_2026-10-25.md",
+      "path": "audit-reports/HeartStone_Cosmic_Clock_Ascension_Spiral_and_Color_Field_2026-10-25__AUDIT_AND_BUILD_RECORD_2026-10-25.md",
+      "sha256": "c12a3acbf178a527e40f309aaa5c60ddccb82e56f079440e570d804ad4ad60f3",
+      "bytes": 12096,
+      "sources": [
+        "Delivered ZIP HeartStone_Cosmic_Clock_Ascension_Spiral_and_Color_Field_2026-10-25.zip / HeartStone_Cosmic_Clock_Update/AUDIT_AND_BUILD_RECORD_2026-10-25.md"
+      ]
+    },
+    {
+      "id": "report-03ac1e4bd15a16cc",
+      "title": "HeartStone contrast, Matrix overview and astronomy setup audit",
+      "date": "2026-10-25",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Contrast_Governance_OpenSpace_2026-10-25__AUDIT_2026-10-25.md",
+      "path": "audit-reports/HeartStone_Contrast_Governance_OpenSpace_2026-10-25__AUDIT_2026-10-25.md",
+      "sha256": "03ac1e4bd15a16cc24c32394d7b195730c8990beced3470c9e72d7c5324000d8",
+      "bytes": 8804,
+      "sources": [
+        "Delivered ZIP HeartStone_Contrast_Governance_OpenSpace_2026-10-25.zip / HeartStone_Update/AUDIT_2026-10-25.md"
+      ]
+    },
+    {
+      "id": "report-626fa2e50f1a37dc",
+      "title": "HeartStone Ascension Spiral and Svobodex Sky Review",
+      "date": "2026-10-25",
+      "kind": "review",
+      "tags": [],
+      "filename": "HeartStone_Ascension_Spiral_and_Clock_Review_2026-10-25.md",
+      "path": "audit-reports/HeartStone_Ascension_Spiral_and_Clock_Review_2026-10-25.md",
+      "sha256": "626fa2e50f1a37dcbd8fb2a42066566c85df6649373e81a306e6e4f2a1831f91",
+      "bytes": 14739,
+      "sources": [
+        "Recovered delivered report: HeartStone_Ascension_Spiral_and_Clock_Review_2026-10-25.md"
+      ]
+    },
+    {
+      "id": "report-cf125d8106d34892",
+      "title": "Svobodex Astronomy and Researcher Integration Review",
+      "date": "2026-10-24",
+      "kind": "review",
+      "tags": [
+        "astronomy",
+        "researcher"
+      ],
+      "filename": "Svobodex_Astronomy_and_Researcher_Review_2026-10-24(1).md",
+      "path": "audit-reports/Svobodex_Astronomy_and_Researcher_Review_2026-10-24_1_.md",
+      "sha256": "cf125d8106d34892b180da09dc2b3ba420a8caff8addd253a738451684d031ad",
+      "bytes": 27581,
+      "sources": [
+        "Recovered delivered report: Svobodex_Astronomy_and_Researcher_Review_2026-10-24(1).md",
+        "Recovered delivered report: Svobodex_Astronomy_and_Researcher_Review_2026-10-24.md"
+      ]
+    },
+    {
+      "id": "report-3a57936c1b6e32db",
+      "title": "Svobodaverse live review and Brightfield integration assessment",
+      "date": "2026-10-24",
+      "kind": "audit",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "Svobodaverse_Live_Review_and_Brightfield_Audit_2026-10-24(1).md",
+      "path": "audit-reports/Svobodaverse_Live_Review_and_Brightfield_Audit_2026-10-24_1_.md",
+      "sha256": "3a57936c1b6e32db60c1601a773ba9ec506f3f673a11a9ef8e7405cd4a33177b",
+      "bytes": 51219,
+      "sources": [
+        "Recovered delivered report: Svobodaverse_Live_Review_and_Brightfield_Audit_2026-10-24(1).md",
+        "Recovered delivered report: Svobodaverse_Live_Review_and_Brightfield_Audit_2026-10-24.md"
+      ]
+    },
+    {
+      "id": "report-18cfdc409af56c97",
+      "title": "Svobodaverse · Readability, Weather Studio & Reusable Skills",
+      "date": "2026-10-24",
+      "kind": "audit",
+      "tags": [],
+      "filename": "HeartStone_Readability_Weather_Studio_Update_2026-10-24__AUDIT_AND_SKILL_RECOMMENDATIONS.md",
+      "path": "audit-reports/HeartStone_Readability_Weather_Studio_Update_2026-10-24__AUDIT_AND_SKILL_RECOMMENDATIONS.md",
+      "sha256": "18cfdc409af56c97187aa1e12bc6a2e46af2f8ca6ccff33b6ca553806d358269",
+      "bytes": 16332,
+      "sources": [
+        "Delivered ZIP HeartStone_Readability_Weather_Studio_Update_2026-10-24.zip / HeartStone_Weather_Readability_Update/AUDIT_AND_SKILL_RECOMMENDATIONS.md"
+      ]
+    },
+    {
+      "id": "report-b6acafbab1c2606e",
+      "title": "HeartStone Primary App and Multi-Viewer Astronomy Review",
+      "date": "2026-10-24",
+      "kind": "review",
+      "tags": [
+        "astronomy"
+      ],
+      "filename": "HeartStone_Primary_App_and_Multi_Viewer_Astronomy_Review_2026-10-24(1).md",
+      "path": "audit-reports/HeartStone_Primary_App_and_Multi_Viewer_Astronomy_Review_2026-10-24_1_.md",
+      "sha256": "b6acafbab1c2606ef02b4fd8d25f557ac862bfc414e045be15923dcfbb9f4228",
+      "bytes": 15661,
+      "sources": [
+        "Recovered delivered report: HeartStone_Primary_App_and_Multi_Viewer_Astronomy_Review_2026-10-24(1).md",
+        "Recovered delivered report: HeartStone_Primary_App_and_Multi_Viewer_Astronomy_Review_2026-10-24.md"
+      ]
+    },
+    {
+      "id": "report-51a05de9067fa223",
+      "title": "Brightfield Meridian Explorer — systems and movement audit",
+      "date": "2026-10-23",
+      "kind": "audit",
+      "tags": [
+        "field-lens"
+      ],
+      "filename": "Brightfield-Systems-Audit-2026-10-23.md",
+      "path": "audit-reports/Brightfield-Systems-Audit-2026-10-23.md",
+      "sha256": "51a05de9067fa223e817a02ab85169f4f022c450ad20e52dd7fec6849c1ea0e8",
+      "bytes": 14378,
+      "sources": [
+        "Recovered delivered report: Brightfield-Systems-Audit-2026-10-23.md"
+      ]
+    },
+    {
+      "id": "report-3915fae9fbc2e3f9",
+      "title": "First Breath and Svobodaverse Integration Review",
+      "date": "2026-10-22",
+      "kind": "review",
+      "tags": [
+        "first-breath"
+      ],
+      "filename": "First_Breath_Integration_Review_2026-10-22.md",
+      "path": "audit-reports/First_Breath_Integration_Review_2026-10-22.md",
+      "sha256": "3915fae9fbc2e3f942e46b579b84416b0aeb4aaffe2236c68924d618901823b3",
+      "bytes": 31853,
+      "sources": [
+        "Recovered delivered report: First_Breath_Integration_Review_2026-10-22.md"
+      ]
+    }
+  ]
+}

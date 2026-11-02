@@ -1,0 +1,21 @@
+{
+  "schema": "svobodaverse-family-hearths-release/1",
+  "version": "0.29.0",
+  "siteSavedVersion": 30,
+  "sourceCommit": "4433cbe19cd2bc598c2884c40b6b8d2d7df09eda",
+  "hostedUrl": "https://svobodex-family-world.bodalove7.chatgpt.site",
+  "hostedAudience": "public (unchanged)",
+  "tests": {
+    "hosted": 27,
+    "localSuite": 31,
+    "installer": 3
+  },
+  "realQwenTrialExecuted": false,
+  "nativeGaiaLaunchVerified": false,
+  "windowsInstallVerified": false,
+  "protectedBodyFilesChanged": 0,
+  "mobileViewport": [
+    390,
+    844
+  ]
+}

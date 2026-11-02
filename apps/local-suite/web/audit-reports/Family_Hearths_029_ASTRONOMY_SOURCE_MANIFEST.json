@@ -1,0 +1,104 @@
+{
+  "schema": "svobodex-astronomy-research-manifest/1",
+  "researchDate": "2026-11-01",
+  "scope": "Read-only source review, public primary research and derived catalog preparation. No app edits, native launch, live browser verification or deployment.",
+  "upstreamCommits": {
+    "HYG": "c7f7f883fe678cc7680169a50ccd7dcc49b060ce",
+    "OpenNGC": "be3cd6c5498806a2fbb2f7e0452ef802dbb02be0"
+  },
+  "sources": [
+    {
+      "filename": "hygdata_v41.csv",
+      "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT/hygdata_v41.csv",
+      "bytes": 33932548,
+      "sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd"
+    },
+    {
+      "filename": "hyg-README.md",
+      "url": "https://github.com/astronexus/HYG-Database/blob/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/README.md",
+      "bytes": 6416,
+      "sha256": "81f765951e60131e49ccc91376815791e130ad1db46047eb1384d3ba6bcb5af4"
+    },
+    {
+      "filename": "hyg-LICENSE",
+      "url": "https://github.com/astronexus/HYG-Database/blob/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/LICENSE",
+      "bytes": 422,
+      "sha256": "f404190403d31e0ce7223f4cb7af954485ad88077358330754dc5c892a856627"
+    },
+    {
+      "filename": "openngc-NGC.csv",
+      "url": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/NGC.csv",
+      "bytes": 3942946,
+      "sha256": "54abea0b57b0a103831bfc7a8e3a99a23acfbf4bb581fcf3d8af539cbb826c84"
+    },
+    {
+      "filename": "openngc-addendum.csv",
+      "url": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/database_files/addendum.csv",
+      "bytes": 17496,
+      "sha256": "c93f983dda6780b76b7b2e9271a856a892627710148a982ee98101a54c642fdd"
+    },
+    {
+      "filename": "openngc-README.md",
+      "url": "https://github.com/mattiaverga/OpenNGC/blob/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/README.md",
+      "bytes": 4572,
+      "sha256": "30222bfdea3df904f5de464663e81141eea4bd53c94c87d4fcce6f7b039e3f00"
+    },
+    {
+      "filename": "openngc-AUTHORS",
+      "url": "https://github.com/mattiaverga/OpenNGC/blob/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/AUTHORS",
+      "bytes": 86,
+      "sha256": "57ad4fb09da7d94e90c66aea92af23f6493b29c9953ba0e85d3360b16531c011"
+    },
+    {
+      "filename": "NGC_guide.txt",
+      "url": "https://github.com/mattiaverga/OpenNGC/blob/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/NGC_guide.txt",
+      "bytes": 2935,
+      "sha256": "b7fca022985daa0f41a8bc8dd7028513e4db9ca96a2cfc380b68ff4c2e812810"
+    },
+    {
+      "filename": "CC-BY-SA-4.0.txt",
+      "url": "https://github.com/mattiaverga/OpenNGC/blob/be3cd6c5498806a2fbb2f7e0452ef802dbb02be0/LICENSES/CC-BY-SA-4.0.txt",
+      "bytes": 18375,
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966"
+    }
+  ],
+  "outputs": [
+    {
+      "filename": "svobodex-bright-stars-hyg-v41.json",
+      "bytes": 69207,
+      "sha256": "46ff3581467d15cc9644e6761cfd33a2fe369777a88ea7dfd45fcb637da46447"
+    },
+    {
+      "filename": "svobodex-visible-stars-hyg-v41.json",
+      "bytes": 676600,
+      "sha256": "49d66ef0fdc3b4ab423bf1714857a1fb6ab35df54845ba83b8b1b7c56eced6f7"
+    },
+    {
+      "filename": "svobodex-astronomy-study-catalog.json",
+      "bytes": 17784,
+      "sha256": "acf4b2f7fa09fee15a74c5d7ab3462387ac196e374b2a15b04811b30d9489a18"
+    },
+    {
+      "filename": "ASTRONOMY_RESEARCH_0.29.md",
+      "bytes": 14718,
+      "sha256": "3c391440acee358c7b9344a5bb41eb1d4bbcb2d0a992b51a9d8e691de03c7ed6"
+    }
+  ],
+  "derivation": [
+    "Python csv.DictReader parsed official CSV downloads.",
+    "HYG selection excludes Sun/zero distance and selects visual magnitude <=6, sorted ascending magnitude then HYG ID.",
+    "Default render catalog is first 512 rows; expanded catalog is all 5070.",
+    "HYG RA hours multiplied by 15 to decimal degrees; Dec kept in degrees.",
+    "OpenNGC hh:mm:ss and signed dd:mm:ss converted to decimal degrees; original text and source fields retained.",
+    "Manual named-star selection was resolved against real HYG proper-name rows; no coordinate guessing.",
+    "Source catalogs not modified; full raw CSVs are research material, not necessary application bundle files."
+  ],
+  "validation": [
+    "All exported star IDs unique.",
+    "All RA values in [0,360), declinations in [-90,90].",
+    "All 12 selected OpenNGC identifiers resolved exactly to source rows.",
+    "All 14 named stars resolved exactly to source rows.",
+    "No data-derived astrometric accuracy or JPL cross-validation claim."
+  ],
+  "license": "Derived HYG and OpenNGC data CC BY-SA 4.0; keep attribution, source, license and change indication with derivatives."
+}

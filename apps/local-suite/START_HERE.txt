@@ -1,0 +1,43 @@
+SVOBODAVERSE LOCAL SUITE 0.25.0
+HeartStone + First Breath + SvobodeX + your existing image studio
+
+INSTALL ONCE
+1. Extract the entire zip to a new folder, such as Downloads. Do not run it inside the zip.
+2. Close the old HeartStone, First Breath and connector SERVER windows. Leave the image generator window open if it is running. You can leave this chat open.
+3. Double-click INSTALL_SUITE.cmd in the extracted folder.
+4. The installer creates C:\Users\YOUR_NAME\Svobodaverse_Local_Suite and Desktop shortcuts. It backs up original ledgers and known old launch commands first.
+5. On the new Suite page, use the old First Breath history copy button once. Use the localhost copy too if you saved entries at that other spelling. Read the receipt. Originals remain available.
+
+EVERYDAY USE
+START_LOCAL_SUITE.cmd: starts ONE app server and opens the Suite, HeartStone, First Breath and SvobodeX tabs. Keep the new server window open. Running it again reuses that server.
+OPEN_BROWSER_SUITE.cmd: opens the three existing hosted/browser editions. An internet connection and the normal sign-in are still needed.
+CHECK_SUITE.cmd: read-only health check for this new suite. Use this instead of the old connector checker.
+
+IMAGE STUDIO
+The generator keeps its models and its working service on 1234. Open it from the Image Studio tile at the main suite address.
+The installer uses an unambiguous existing Stable Diffusion Desktop shortcut when found. If it cannot find yours, double-click CHOOSE_IMAGE_LAUNCHER.cmd and select your usual image generator .cmd, .bat, .exe or shortcut ONCE. Do not select a model file. Later local launches will start it when needed.
+
+MAIN ADDRESSES
+http://127.0.0.1:4173/suite/          Current apps and ledger health
+http://127.0.0.1:4173/               HeartStone
+http://127.0.0.1:4173/first-breath/   First Breath
+http://127.0.0.1:4173/svobodex/       SvobodeX local owner edition
+http://127.0.0.1:4173/image-studio/   Your existing image studio
+5173 is temporarily used by the SAME process for old-address migration/redirects. It is no longer an independent First Breath app.
+
+DATA AND CONNECTIONS
+The active database is data\svobodaverse.sqlite in the installed Suite folder. Personal journals and local family notes are separate sections of that one database. Revision history and import snapshots deliberately preserve originals.
+Hosted HeartStone and First Breath reuse your existing private connection. If it is missing or expired, open hosted HeartStone > Connections > Download private laptop connection, then run CONNECT_HOSTED.cmd and select that JSON file. Restart the suite server. No credential is printed.
+Hosted SvobodeX retains its own family account and cloud history. Local family notes are not automatically copied to or from its hosted family database.
+The existing First Breath online Guide can reuse its private environment file. Local SvobodeX starts with AI off. An optional already-installed Ollama model can be selected by its exact name in config\suite.json as ollamaModel. This package installs no models and makes no paid AI call on startup.
+
+RECOVERY
+Backups are under C:\Users\YOUR_NAME\Svobodaverse_Backups\Local-Suite-DATE-TIME.
+Do not delete the original app folders yet. Known old .cmd launchers redirect to the Suite, but original sources and journals remain preserved.
+If the installer says port 4173 belongs to another window, close the old HeartStone server and try again. It will not stop an unidentified process.
+If old First Breath still shows an old page, close its old browser tab. Use the new 4173/first-breath/ address. The copy screen retires the old service worker after a successful copy and leaves its saved entries intact.
+
+VERIFICATION STATUS
+15 isolated integration tests passed. Real Windows installation, your real journal migration, live cross-device synchronization, image generation and the new suite's visual acceptance still need confirmation on your laptop. The development preview browser blocked its reload. This is an installer package, not a claim that your computer has already been changed.
+
+Harmony is never broken, only understood more deeply.

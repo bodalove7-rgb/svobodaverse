@@ -1,0 +1,66 @@
+{
+  "schema": "svobodaverse-generator-choice-labels/1",
+  "createdAt": "2026-11-01",
+  "source": "https://github.com/leejet/stable-diffusion.cpp/blob/c6dfa9def12fd0cb36ac7149ba30a75792bedbf0/src/runtime/denoiser.hpp",
+  "renderLabelRule": "Keep each runtime option value unchanged. Append the explanatory phrase in parentheses to its visible label.",
+  "capabilityRule": "Decorate only options advertised by the running native server; do not add options solely from this dictionary. Fall back to the original name for an unknown value.",
+  "compatibilityNotice": "Options describe different numerical methods. Availability does not guarantee suitability for every loaded model, step count or pairing. Retain known-working settings unless deliberately testing.",
+  "samplers": {
+    "euler": "euler (simple one-step update)",
+    "euler_a": "euler_a (Euler with added noise)",
+    "heun": "heun (prediction plus correction)",
+    "dpm2": "dpm2 (two-stage denoising)",
+    "dpm++2s_a": "dpm++2s_a (two-stage with added noise)",
+    "dpm++2m": "dpm++2m (reuses previous denoising)",
+    "dpm++2mv2": "dpm++2mv2 (modified previous-step reuse)",
+    "ipndm": "ipndm (uses several previous steps)",
+    "ipndm_v": "ipndm_v (step-size-aware previous-step reuse)",
+    "lcm": "lcm (for consistency-trained models)",
+    "ddim_trailing": "ddim_trailing (DDIM with end-aligned steps)",
+    "tcd": "tcd (for trajectory-consistency models)",
+    "res_multistep": "res_multistep (exponential updates with history)",
+    "res_2s": "res_2s (two-stage exponential updates)",
+    "er_sde": "er_sde (noise-aware exponential updates)",
+    "euler_cfg_pp": "euler_cfg_pp (Euler with revised prompt guidance)",
+    "euler_a_cfg_pp": "euler_a_cfg_pp (revised guidance plus noise)",
+    "euler_ge": "euler_ge (Euler with gradient estimation)",
+    "dpm++2m_sde": "dpm++2m_sde (previous-step reuse plus noise)",
+    "dpm++2m_sde_bt": "dpm++2m_sde_bt (previous-step reuse with linked noise)"
+  },
+  "schedulers": {
+    "discrete": "discrete (evenly spaced model times)",
+    "normal": "normal (same as discrete)",
+    "karras": "karras (more closely spaced low-noise steps)",
+    "exponential": "exponential (constant-ratio noise reduction)",
+    "ays": "ays (Align Your Steps reference schedule)",
+    "gits": "gits (precomputed reference noise levels)",
+    "sgm_uniform": "sgm_uniform (uniform model-time spacing)",
+    "simple": "simple (regular model-time sampling)",
+    "smoothstep": "smoothstep (S-shaped time spacing)",
+    "kl_optimal": "kl_optimal (angle-based noise spacing)",
+    "lcm": "lcm (consistency-model training-time spacing)",
+    "bong_tangent": "bong_tangent (arctangent-shaped noise spacing)",
+    "ltx2": "ltx2 (LTX video-model timing)",
+    "logit_normal": "logit_normal (normal curve mapped into time)",
+    "flux2": "flux2 (FLUX.2 model timing)",
+    "flux": "flux (FLUX-style shifted timing)",
+    "beta": "beta (Beta-distribution time spacing)"
+  },
+  "excludeUnlessAdvertised": [
+    "lms",
+    "llada_image"
+  ],
+  "specialistNotes": {
+    "lcm": "Use with an appropriate consistency-trained model or adaptation; selecting LCM alone does not turn an ordinary checkpoint into a few-step model.",
+    "tcd": "Use a compatible trajectory-consistency model or adaptation.",
+    "ltx2": "A video-model schedule is not evidence that this app has video-model weights or a video-generation adapter.",
+    "flux/flux2": "These model-oriented schedules do not make an SD1.x checkpoint a FLUX model."
+  },
+  "sourceScope": {
+    "pngGeneratorCommit": "b5d8120",
+    "pngSourceSamplerCount": 18,
+    "upstreamReviewedCommit": "c6dfa9def12fd0cb36ac7149ba30a75792bedbf0",
+    "requestedDictionarySamplerCount": 20,
+    "requestedDictionarySchedulerCount": 17
+  }
+}

@@ -1,0 +1,1 @@
+import {defineConfig} from "vite";import react from "@vitejs/plugin-react"; import path from "node:path"; export default defineConfig({base:"/svobodex/", plugins:[react()],resolve:{alias:{"@":path.resolve(__dirname),"next/link":path.resolve(__dirname,"next-link.tsx")}},build:{outDir:"../../web/svobodex",emptyOutDir:true,chunkSizeWarningLimit:1800}});

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Ray 06 Purple Convergence Preview V0.1</title>
+  <desc id="desc">Brightfield preview averaging Boda's five purple picks and expanding the center seed into seven roles.</desc>
+  <defs>
+    <radialGradient id="field" cx="50%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#27105f"/>
+      <stop offset="48%" stop-color="#10051f"/>
+      <stop offset="100%" stop-color="#05030a"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="42%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#f5f0ff"/>
+      <stop offset="14%" stop-color="#b99cff"/>
+      <stop offset="34%" stop-color="#8a5cff"/>
+      <stop offset="56%" stop-color="#4f1aff"/>
+      <stop offset="78%" stop-color="#3a0fc0"/>
+      <stop offset="100%" stop-color="#12002f"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#12002f"/>
+      <stop offset="16%" stop-color="#250071"/>
+      <stop offset="32%" stop-color="#3a0fc0"/>
+      <stop offset="50%" stop-color="#4f1aff"/>
+      <stop offset="66%" stop-color="#8a5cff"/>
+      <stop offset="84%" stop-color="#b99cff"/>
+      <stop offset="100%" stop-color="#f5f0ff"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="19" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 .48  0 0 0 0 .16  0 0 0 0 1  0 0 0 .95 0" result="purpleGlow"/>
+      <feMerge><feMergeNode in="purpleGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font:800 48px Arial,sans-serif;fill:#f5f0ff}.sub{font:500 22px Arial,sans-serif;fill:#cdbbff}.panel{fill:rgba(255,255,255,.07);stroke:rgba(138,92,255,.46);stroke-width:1.5}.label{font:800 22px Arial,sans-serif;fill:#fff}.note{font:500 17px Arial,sans-serif;fill:#d5c8ff}.role{font:500 15px Arial,sans-serif;fill:#ddd1ff}.chip{font:700 15px Arial,sans-serif;fill:#fff}.hex{font:700 18px Consolas,monospace;fill:#e6dcff}.small{font:500 18px Arial,sans-serif;fill:#d5c8ff}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#field)"/>
+  <text x="90" y="92" class="title">Ray 06 Purple - Five Pick Convergence</text>
+  <text x="92" y="128" class="sub">Five picks: #4013FF, #3D17FF, #5618FF, #5A28FF, #5D1AFF. Mean RGB center: #4F1AFF.</text>
+  <rect x="78" y="168" width="1444" height="720" rx="28" class="panel"/>
+  <g transform="translate(180 246)">
+    <circle cx="300" cy="314" r="220" fill="#4f1aff" opacity=".46" filter="url(#glow)"/>
+    <circle cx="300" cy="314" r="180" fill="url(#sphere)" filter="url(#glow)"/>
+    <circle cx="246" cy="242" r="40" fill="#f5f0ff" opacity=".95" filter="url(#glow)"/>
+    <circle cx="386" cy="395" r="62" fill="none" stroke="#8a5cff" stroke-width="5" opacity=".82"/>
+    <circle cx="300" cy="314" r="206" fill="none" stroke="#b99cff" stroke-width="2" opacity=".58"/>
+    <circle cx="300" cy="314" r="236" fill="none" stroke="#f5f0ff" stroke-width="1.5" opacity=".36"/>
+    <text x="72" y="600" class="label">Preview sphere: purple convergence + violet glow + white-fire core</text>
+  </g>
+  <g transform="translate(790 214)">
+    <text x="0" y="0" class="label">Purple pick audit</text>
+    <text x="0" y="34" class="note">Purple has inherent depth. This card keeps all five picks visible, then uses a center seed.</text>
+    <g transform="translate(0 62)">
+      <rect x="0" y="0" width="86" height="48" rx="12" fill="#4013ff"/><text x="104" y="31" class="hex">#4013FF</text>
+      <rect x="210" y="0" width="86" height="48" rx="12" fill="#3d17ff"/><text x="314" y="31" class="hex">#3D17FF</text>
+      <rect x="420" y="0" width="86" height="48" rx="12" fill="#5618ff"/><text x="524" y="31" class="hex">#5618FF</text>
+    </g>
+    <g transform="translate(0 122)">
+      <rect x="0" y="0" width="86" height="48" rx="12" fill="#5a28ff"/><text x="104" y="31" class="hex">#5A28FF</text>
+      <rect x="210" y="0" width="86" height="48" rx="12" fill="#5d1aff"/><text x="314" y="31" class="hex">#5D1AFF</text>
+      <rect x="420" y="0" width="86" height="48" rx="12" fill="#4f1aff" stroke="#f5f0ff"/><text x="524" y="31" class="hex">Mean #4F1AFF</text>
+    </g>
+    <text x="0" y="214" class="label">Seven role expansion from mean center</text>
+    <g transform="translate(0 244)"><rect width="78" height="48" rx="12" fill="#12002f" stroke="#250071"/><text x="102" y="21" class="chip">Cosmic depth</text><text x="300" y="21" class="hex">#12002F</text></g>
+    <g transform="translate(0 300)"><rect width="78" height="48" rx="12" fill="#250071" stroke="#3a0fc0"/><text x="102" y="21" class="chip">Deep field</text><text x="300" y="21" class="hex">#250071</text></g>
+    <g transform="translate(0 356)"><rect width="78" height="48" rx="12" fill="#3a0fc0" stroke="#8a5cff"/><text x="102" y="21" class="chip">Purple pillar</text><text x="300" y="21" class="hex">#3A0FC0</text></g>
+    <g transform="translate(0 412)"><rect width="78" height="48" rx="12" fill="#4f1aff" stroke="#f5f0ff"/><text x="102" y="21" class="chip">Main convergence</text><text x="300" y="21" class="hex">#4F1AFF</text></g>
+    <g transform="translate(0 468)"><rect width="78" height="48" rx="12" fill="#8a5cff" stroke="#f5f0ff"/><text x="102" y="21" class="chip">Violet-fire edge</text><text x="300" y="21" class="hex">#8A5CFF</text></g>
+    <g transform="translate(0 524)"><rect width="78" height="48" rx="12" fill="#b99cff" stroke="#fff"/><text x="102" y="21" class="chip">Mystic glow</text><text x="300" y="21" class="hex">#B99CFF</text></g>
+    <g transform="translate(0 580)"><rect width="78" height="48" rx="12" fill="#f5f0ff" stroke="#8a5cff"/><text x="102" y="21" class="chip">White-fire core</text><text x="300" y="21" class="hex">#F5F0FF</text></g>
+  </g>
+  <rect x="150" y="828" width="1300" height="22" rx="11" fill="url(#bar)" opacity=".96"/>
+  <text x="150" y="884" class="small">Builder note: the five purple picks are close. Mean RGB gives a stable center; Boda can later choose a felt-preferred purple if the mean feels too balanced.</text>
+</svg>

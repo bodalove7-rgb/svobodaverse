@@ -1,0 +1,40 @@
+/* Workspace comfort: typography changes text, never anatomy or canonical colors. */
+html{font-size:calc(16px * var(--svo-text-factor,.9))}body{font-size:calc(15px * var(--svo-text-factor,.9))}
+.view :is(h1,h2,h3,h4,p,li,dt,dd,label,summary,button,input,select,textarea,small,span,strong,em){font-family:var(--svo-page-font,Inter,system-ui,sans-serif)!important}
+.view :is(code,pre),.view :is(code,pre) *{font-family:ui-monospace,Consolas,monospace!important}
+#heartfield .heartfield-layout{container-type:inline-size;grid-template-columns:minmax(0,1fr) minmax(240px,min(var(--hf-sidebar,340px),36%));min-width:0}
+#heartfield .heartfield-map-stack,#heartfield .heartfield-map-stack>.heart-panel,#heartfield .heartfield-sidebar,#heartfield .hf-sidebar-box{min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+#heartfield .heartfield-map-stack>.heart-panel{overflow-wrap:anywhere}
+#heartfield .heart-spiral{width:min(700px,92%);max-width:92%;transform:none!important;margin:18px auto 30px}
+#heartfield .heartfield-sidebar{top:calc(var(--svo-dock-height,90px) + 10px);max-width:100%;overflow-wrap:anywhere}
+#heartfield .hf-resizable{min-width:0!important;width:100%;max-width:100%!important}
+#heartfield .heart-panel :is(h2,h3){overflow-wrap:anywhere}
+@container (max-width:800px){#heartfield .heartfield-map-stack,#heartfield .heartfield-sidebar{grid-column:1/-1}#heartfield .heartfield-sidebar{position:static}#heartfield .heartfield-map-stack>.heart-panel{width:100%}}
+@media(max-width:1050px){#heartfield .heartfield-layout{grid-template-columns:minmax(0,1fr)}#heartfield .heartfield-sidebar{position:static}}
+#field-lightning-control.svo-movable{width:var(--svo-control-width,320px)!important;min-width:min(250px,calc(100vw - 16px));max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px);resize:none;box-sizing:border-box;padding:10px;overflow:auto;touch-action:auto}
+#field-lightning-control .field-lightning-control-head{gap:5px;font-size:11px;letter-spacing:0;position:relative;display:flex;flex-wrap:wrap}
+.svo-move-grip{cursor:grab!important;touch-action:none;min-width:32px;min-height:32px;font-size:18px!important}.svo-move-grip:active{cursor:grabbing!important}
+#field-lightning-control .svo-typography,#field-lightning-control .svo-zoom-menu{font-size:12px;flex:1 1 auto;min-width:0;max-width:100%}
+.svo-typography summary{padding:5px;cursor:pointer;border:1px solid #9ab8df;border-radius:6px;min-height:30px}
+.svo-typography[open]{flex:1 1 100%!important}.svo-font-fields{display:grid;gap:8px;padding:8px 2px;text-transform:none;letter-spacing:0;font-size:12px}
+.svo-font-fields label{display:grid;gap:4px}.svo-font-fields select{width:100%;font-size:12px!important}.svo-font-fields p{margin:3px 0;font-size:11px;color:#e2edff}.svo-font-fields button{font-size:12px!important}
+.svo-resize-handle{position:absolute;z-index:5;padding:0!important;border:0!important;background:transparent!important;min-height:0!important;min-width:0!important;touch-action:none}
+.svo-resize-handle[data-edge=n],.svo-resize-handle[data-edge=s]{left:14px;right:14px;height:6px;cursor:ns-resize}.svo-resize-handle[data-edge=n]{top:0}.svo-resize-handle[data-edge=s]{bottom:0}
+.svo-resize-handle[data-edge=e],.svo-resize-handle[data-edge=w]{top:14px;bottom:14px;width:6px;cursor:ew-resize}.svo-resize-handle[data-edge=e]{right:0}.svo-resize-handle[data-edge=w]{left:0}
+.svo-resize-handle:is([data-edge=ne],[data-edge=nw],[data-edge=se],[data-edge=sw]){width:15px;height:15px}.svo-resize-handle:is([data-edge=ne],[data-edge=nw]){top:0}.svo-resize-handle:is([data-edge=se],[data-edge=sw]){bottom:0}.svo-resize-handle:is([data-edge=ne],[data-edge=se]){right:0}.svo-resize-handle:is([data-edge=nw],[data-edge=sw]){left:0}.svo-resize-handle:is([data-edge=ne],[data-edge=sw]){cursor:nesw-resize}.svo-resize-handle:is([data-edge=nw],[data-edge=se]){cursor:nwse-resize}
+#field-lightning-control .svo-resize-handle:focus-visible{background:#22d3ee!important;outline:2px solid white}
+#field-lightning-control.is-collapsed>.svo-resize-handle{display:block!important}
+#heartfield .heartfield-map-stack>#heart-matrix-panel{overflow-x:auto}
+/* Double beat from Boda's 1.8 s v17 rhythm; first pulse stronger, second smaller. */
+html[data-svo-crystal-rhythm=double] #firstbreath .ray-day-crystal .white-fire-core,html[data-svo-crystal-rhythm=double] #firstbreath .tribodas-crystal .white-fire-core{animation:svo-lub-dub 1.8s ease-in-out infinite;transform-origin:40px 40px}
+html[data-svo-crystal-rhythm=double] #firstbreath .ray-day-crystal .white-fire-inner,html[data-svo-crystal-rhythm=double] #firstbreath .tribodas-crystal .white-fire-inner{animation:svo-lub-dub 1.8s .035s ease-in-out infinite;transform-origin:40px 40px}
+html[data-svo-crystal-rhythm=double] #firstbreath :is(.ray-day-crystal,.tribodas-crystal) .white-fire-mid{animation:svo-ring-beat 1.8s .075s ease-out infinite;transform-origin:40px 40px}
+html[data-svo-crystal-rhythm=double] #firstbreath :is(.ray-day-crystal,.tribodas-crystal) .white-fire-bloom{animation:svo-ring-beat 1.8s .14s ease-out infinite;transform-origin:40px 40px}
+@keyframes svo-lub-dub{0%,36%,100%{opacity:.55;transform:scale(.88)}10%{opacity:1;transform:scale(1.2)}18%{opacity:.65;transform:scale(.96)}26%{opacity:.94;transform:scale(1.1)}}
+@keyframes svo-ring-beat{0%,40%,100%{opacity:.25;transform:scale(.88)}10%{opacity:.95;transform:scale(1.19)}18%{opacity:.35;transform:scale(.98)}26%{opacity:.8;transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){#firstbreath :is(.ray-day-crystal,.tribodas-crystal) circle{animation:none!important}}
+
+html[data-svo-crystal-rhythm=double] #firstbreath .tribodas-crystal circle{transform-origin:60px 60px}
+
+.view{font-family:var(--svo-page-font,Inter,system-ui,sans-serif)!important}
+html[data-svo-phone=true] .svo-move-grip{min-width:44px;min-height:44px}

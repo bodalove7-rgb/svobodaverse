@@ -1,0 +1,40 @@
+.field-lightning-layer,.field-rain-layer{position:fixed;inset:0;z-index:9990;overflow:hidden;pointer-events: none;}
+.field-lightning-bolt,.field-lightning-bolt svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.field-lightning-bolt{animation:field-lightning-release var(--bolt-duration,700ms) ease-out forwards;filter:drop-shadow(0 0 var(--bolt-glow,8px) var(--field-lightning-shadow,#8a67ff))}
+.field-lightning-bolt svg{animation:field-lightning-grow var(--bolt-duration,700ms) ease-out forwards}
+.field-lightning-bolt path{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.field-lightning-edge{stroke:var(--field-lightning-edge,#39dff5);stroke-width:calc(var(--bolt-width,2.2)*3);opacity:.85}
+.field-lightning-core{stroke:#fff;stroke-width:var(--bolt-width,2.2)}
+.bolt-branch .field-lightning-core{stroke-width:calc(var(--bolt-width,2.2)*.52)}
+.bolt-branch .field-lightning-edge{stroke-width:calc(var(--bolt-width,2.2)*1.65)}
+@keyframes field-lightning-grow{0%{clip-path:inset(0 0 100% 0)}38%,100%{clip-path:inset(0)}}
+@keyframes field-lightning-release{0%{opacity:0}18%,75%{opacity:var(--bolt-opacity,.8)}100%{opacity:0}}
+.field-lightning-control{position:fixed;left:1rem;bottom:1rem;z-index:9991;width:min(350px,calc(100vw - 2rem));display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.55rem;align-items:center;padding:.7rem;border:1px solid #6786a9;border-radius:16px;color:#f1f7ff;background:#0b1830;box-shadow:0 14px 45px #0007;min-width:210px;max-width:min(540px,calc(100vw - 2rem));max-height:80vh;resize: both;overflow:auto;color-scheme:dark}
+.field-lightning-control :is(button,select,input){font:inherit;max-width:100%}
+.field-lightning-control button,.field-lightning-control select{min-height:34px;padding:.35rem .5rem;border:1px solid #738aab;border-radius:8px;background:#172d4c;color:#f5f8ff;font-size:.76rem;cursor:pointer}
+.field-lightning-control button[aria-pressed="true"]{background:#273e6b;border-color:#bfeaff;box-shadow:inset 0 0 0 1px #bfeaff}
+.field-lightning-control :is(button,select,input,summary):focus-visible{outline:3px solid #7cf2ff;outline-offset:3px}
+.field-lightning-control-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:.6rem;color:#d0e3fb;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase}
+.field-lightning-control.is-collapsed{width:auto;min-width:170px;height:auto!important;resize:none}
+.field-lightning-control.is-collapsed>:not(.field-lightning-control-head){display:none!important}
+.field-lightning-intensity{display:grid;gap:.2rem;font-size:.75rem;color:#d4e1f5}
+.field-lightning-status{grid-column:1/-1;color:#c4d5ed;font-size:.75rem;line-height:1.5}
+.lightning-shaper,.lightning-colors{grid-column:1/-1;border-top:1px solid #465d7c;padding-top:.6rem;font-size:.8rem}
+.lightning-shaper summary,.lightning-colors summary{cursor:pointer;font-weight:700;color:#f1f5ff;padding:.25rem 0}
+.lightning-shaper label{display:grid;grid-template-columns:1fr auto;gap:.3rem;margin:.6rem 0;color:#d4e1f5}
+.lightning-shaper input,.lightning-shaper select{grid-column:1/-1;width:100%;accent-color:#75e4ff}
+.lightning-shaper output{color:#f5f8ff;font-variant-numeric:tabular-nums}
+.lightning-presets{display:flex;flex-wrap:wrap;gap:.3rem;margin:.45rem 0}
+.lightning-colors p{color:#c4d5ed;line-height:1.5;font-size:.75rem}
+.lightning-color-grid{display:grid;grid-template-columns:1fr 1fr;gap:.3rem}
+.lightning-color-grid button{display:flex;align-items:center;gap:.35rem;text-align:left}
+.lightning-color-grid i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--chip);box-shadow:0 0 0 1px #fff6}
+.field-rain-layer{z-index:9988}.field-rain-layer canvas{width:100%;height:100%;display:block}
+.weather-controls{grid-column:1/-1;border-top:1px solid #465d7c;padding-top:.6rem;display:grid;gap:.5rem;color:#d4e1f5;font-size:.8rem}
+.weather-controls summary{cursor:pointer;font-weight:bold;color:#f5f8ff}
+.weather-controls label{display:grid;grid-template-columns:1fr auto;gap:.3rem;margin:.5rem 0}
+.weather-controls input,.weather-controls select{grid-column:1/-1;width:100%;accent-color:#75e4ff}
+.weather-control-actions{display:flex;flex-wrap:wrap;gap:.4rem}
+.weather-controls output,.weather-status{font-size:.75rem;color:#d4e1f5;line-height:1.45}
+@media(max-width:620px){.field-lightning-control{left:.6rem;bottom:.6rem;max-height:72vh;width:min(330px,calc(100vw - 1.2rem));min-width:170px}.lightning-color-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion: reduce){.field-lightning-layer,.field-rain-layer{display:none!important}.field-lightning-bolt{animation:none!important}}

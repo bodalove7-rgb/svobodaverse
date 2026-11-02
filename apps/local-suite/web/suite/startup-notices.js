@@ -1,0 +1,1 @@
+fetch('/api/suite/health').then(r=>r.json()).then(s=>{const e=document.getElementById('startup-notices');if(!e)return;for(const issue of s.startup?.issues||[]){const p=document.createElement('p');p.textContent=issue.code+' · '+(issue.source?issue.source+' · ':'')+issue.message;e.append(p);}}).catch(()=>{});

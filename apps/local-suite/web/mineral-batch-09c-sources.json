@@ -1,0 +1,1448 @@
+{
+  "schema": "svobodaverse-mineral-candidates/1",
+  "createdAt": "2026-11-01",
+  "purpose": "Research-only third ten-record increment for Batch09. No app records changed by this research artifact.",
+  "batchProposal": {
+    "id": "pending:lapidis:cohort-09-spinel-architecture",
+    "existingBatchId": "batch-09",
+    "name": "Inside the Spinel Architecture — Across Sulfur and Selenium",
+    "candidateCount": 10,
+    "status": "proposed-third-10-record-increment",
+    "existingPublishedCount": 20,
+    "plannedParentCount": 50,
+    "proposedCountIfAllTenAdopted": 30,
+    "inspiration": [
+      {
+        "existingLedger": "batch-03",
+        "reason": "Continue family comparisons rather than random additions."
+      },
+      {
+        "existingLedger": "batch-07",
+        "reason": "Carry mineral chemistry and geological context into a deeper structural-family study."
+      },
+      {
+        "existingLedger": "batch-09",
+        "reason": "Extend anion-family comparison beyond the existing oxyspinels; preserve all420 prior profiles."
+      }
+    ],
+    "sequence": "Begin with Co/Ni/Fe linnaeite-subgroup sulfides, compare Cu–Co and Cu–Ni thiospinels, add In and Zn–Cr branches, then close with a selenium comparison.",
+    "notACompletedFiftyRecordLedger": true
+  },
+  "catalogBaseline": {
+    "count": 420,
+    "idCount": 420,
+    "sourceFiles": [
+      "public/data.js",
+      "public/mineral_batch_06.js",
+      "public/mineral_batch_07.js",
+      "public/mineral_batch_08.js",
+      "public/mineral_batch_09.js",
+      "public/mineral_batch_09b.js"
+    ],
+    "existingLedgerCount": 9,
+    "inventoryArtifact": "catalog-420.json",
+    "inventorySha256": "6a3210ae03402b980bee90be39632c91c39e78245bc545b124d6263f8ef3841b"
+  },
+  "recommendation": {
+    "releaseBatchSize": 10,
+    "projectedCatalogCountAfterAdoption": 430,
+    "readiness": "Ready for integration of sourced identity/physical fields with explicitly labeled authored proposals; all10 passed normalized420-record collision checks.",
+    "fiftyRecordCohortStrategy": "After successful projection checks report30/50; do not mark the50-record parent complete.",
+    "doNotClaim": "430 catalog entries do not equal430 accepted species; no natural atomic model, color mechanism or clinical action follows from identity alone."
+  },
+  "candidates": [
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:linnaeite",
+      "proposedCatalogId": "linnaeite",
+      "name": "Linnaeite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1845",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 126
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "Co2+Co3+2S4",
+        "idealFormulaPlainAscii": "Co3S4",
+        "formulaNote": "The current IMA ideal formula is Co2+Co3+2S4. A and B formula constituents do not by themselves determine tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": "4.5–5.5",
+        "hardnessMethodNote": "The Handbook reports Mohs hardness separately from its Vickers measurements.",
+        "luster": "Metallic; readily tarnishes",
+        "streak": null,
+        "cleavageOrParting": "Imperfect on {001}",
+        "habitSummary": "Octahedra, often with granular or compact masses.",
+        "reportedColors": [
+          "pale gray",
+          "steel-gray"
+        ],
+        "occurrenceSummary": "Hydrothermal veins containing cobalt and nickel sulfides.",
+        "studyLocalities": [
+          "Bastnäs mine, Västmanland, Sweden",
+          "Gladhammar, Kalmar, Sweden",
+          "Müsen, North Rhine-Westphalia, Germany"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Establishes the cobalt thiospinel reference for the sulfur branch of the existing spinel architecture theme.",
+      "relatedExistingCatalogIds": [
+        "spinel"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Metal",
+        "channelIdsIfAdopted": [
+          "LU",
+          "LI"
+        ],
+        "rationale": "An optional reflection on recognizing a shared family: Metal is an authored metaphor for clear naming and comparison.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 126,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-linnaeite",
+          "title": "Handbook of Mineralogy: Linnaeite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/linnaeite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "carrollite",
+        "polydymite",
+        "siegenite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:polydymite",
+      "proposedCatalogId": "polydymite",
+      "name": "Polydymite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1876",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 175
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "Ni2+Ni3+2S4",
+        "idealFormulaPlainAscii": "Ni3S4",
+        "formulaNote": "The current IMA ideal formula is Ni2+Ni3+2S4. A and B formula constituents do not by themselves determine tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": "4.5–5.5",
+        "hardnessMethodNote": "The Handbook reports Mohs hardness separately from its Vickers measurements.",
+        "luster": "Metallic; fresh surfaces can be bright",
+        "streak": null,
+        "cleavageOrParting": "Imperfect on {001}; also reported on {111}",
+        "habitSummary": "Octahedra and granular to compact masses.",
+        "reportedColors": [
+          "pale gray",
+          "steel-gray",
+          "copper-red tarnish"
+        ],
+        "occurrenceSummary": "Reported from hydrothermal vein settings.",
+        "studyLocalities": [
+          "Grünau mine, Daaden near Siegen, Germany",
+          "Madziwa mine, Zimbabwe",
+          "Kalgoorlie, Western Australia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Pairs the nickel thiospinel with Linnaeite to study composition within one structural family.",
+      "relatedExistingCatalogIds": [],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional contemplation of continuity across substitution; Earth names steady form, not a physiological influence.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 175,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-polydymite",
+          "title": "Handbook of Mineralogy: Polydymite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/polydymite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "linnaeite",
+        "violarite",
+        "siegenite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:siegenite",
+      "proposedCatalogId": "siegenite",
+      "name": "Siegenite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1850",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 200
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "CoNi2S4",
+        "idealFormulaPlainAscii": "CoNi2S4",
+        "formulaNote": "The current IMA ideal formula is CoNi2S4; the older Handbook headline uses the broader composition (Ni,Co)3S4. A specimen analysis and an ideal end-member formula are different records.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": "4.5–5.5",
+        "hardnessMethodNote": "The Handbook reports Mohs hardness separately from its Vickers measurements.",
+        "luster": "Metallic, bright on fresh surfaces",
+        "streak": null,
+        "cleavageOrParting": "Imperfect on {001}",
+        "habitSummary": "Octahedral crystals or compact/granular masses; twinning reported.",
+        "reportedColors": [
+          "pale gray",
+          "steel-gray",
+          "copper-red tarnish",
+          "violet-gray tarnish"
+        ],
+        "occurrenceSummary": "Hydrothermal veins with copper, nickel and iron sulfides.",
+        "studyLocalities": [
+          "Siegen district, North Rhine-Westphalia, Germany",
+          "Mine La Motte, Missouri, USA",
+          "Kalgoorlie, Western Australia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Introduces a cobalt–nickel comparison between the Linnaeite and Polydymite references.",
+      "relatedExistingCatalogIds": [],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Metal",
+        "channelIdsIfAdopted": [
+          "LU",
+          "LI"
+        ],
+        "rationale": "A proposed study of distinguishing a named end-member from mixed specimens; Metal is a metaphor for discernment.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 200,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-siegenite",
+          "title": "Handbook of Mineralogy: Siegenite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/siegenite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "linnaeite",
+        "polydymite",
+        "carrollite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:violarite",
+      "proposedCatalogId": "violarite",
+      "name": "Violarite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1924",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 229
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "FeNi2S4",
+        "idealFormulaPlainAscii": "FeNi2S4",
+        "formulaNote": "The IMA list gives FeNi2S4. The Handbook displays Fe2+Ni3+2S4; formal ionic notation is not a measured electronic or optical model.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": "4.5–5.5",
+        "hardnessMethodNote": "The Handbook reports Mohs hardness separately from its Vickers measurements.",
+        "luster": "Metallic",
+        "streak": null,
+        "cleavageOrParting": "Perfect on {001}",
+        "habitSummary": "Nodules and massive aggregates.",
+        "reportedColors": [
+          "violet-gray",
+          "violet in reflected light"
+        ],
+        "occurrenceSummary": "Hydrothermal sulfide occurrences described with other iron and nickel minerals.",
+        "studyLocalities": [
+          "Vermilion mine, Sudbury, Ontario, Canada",
+          "Friday mine, Julian, California, USA",
+          "Kambalda, Western Australia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Adds iron–nickel to the cobalt/nickel sulfide comparison without changing the spinel family theme.",
+      "relatedExistingCatalogIds": [
+        "magnetite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Fire",
+        "channelIdsIfAdopted": [
+          "HT",
+          "SI",
+          "PC",
+          "TE"
+        ],
+        "rationale": "An optional reflection on change within a recognizable family; Fire is the author’s transformation metaphor and is unrelated to body action.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 229,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-violarite",
+          "title": "Handbook of Mineralogy: Violarite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/violarite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "polydymite",
+        "linnaeite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:greigite",
+      "proposedCatalogId": "greigite",
+      "name": "Greigite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "A",
+        "imaYearOrProcedure": "1963-007",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 86
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "Fe2+Fe3+2S4",
+        "idealFormulaPlainAscii": "Fe3S4",
+        "formulaNote": "The current IMA ideal formula is Fe2+Fe3+2S4. A and B formula constituents do not by themselves determine tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": "4–4.5",
+        "hardnessMethodNote": "The Handbook reports Mohs hardness separately from its Vickers measurements.",
+        "luster": "Metallic",
+        "streak": null,
+        "cleavageOrParting": null,
+        "habitSummary": "Very small grains and aggregates of curved octahedra; cubes are less common.",
+        "reportedColors": [
+          "pale pink",
+          "metallic blue tarnish",
+          "sooty black when fine grained"
+        ],
+        "occurrenceSummary": "Lake sediments, hydrothermal deposits and some microbial settings are reported.",
+        "studyLocalities": [
+          "Kramer-Four Corners area, California, USA",
+          "Zacatecas, Mexico",
+          "Treore mine, Cornwall, England"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        },
+        "magnetismReported": "Strongly magnetic, as reported by the Handbook."
+      },
+      "selectionRationale": "Direct sulfur-family comparison with existing Magnetite and Maghemite records; magnetism does not establish a body correspondence.",
+      "relatedExistingCatalogIds": [
+        "magnetite",
+        "maghemite",
+        "pyrite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Water",
+        "channelIdsIfAdopted": [
+          "KI",
+          "BL"
+        ],
+        "rationale": "An optional reflection inspired by sedimentary settings and hidden formation; Water names the authored contemplative theme, not a mineral effect.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 86,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-greigite",
+          "title": "Handbook of Mineralogy: Greigite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/greigite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": []
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:carrollite",
+      "proposedCatalogId": "carrollite",
+      "name": "Carrollite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1852",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 38
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Carrollite subgroup (1–3.5)",
+        "idealFormulaValenceAscii": "CuCo2S4",
+        "idealFormulaPlainAscii": "CuCo2S4",
+        "formulaNote": "The current IMA ideal formula is CuCo2S4. The older Handbook describes Cu(Co,Ni)2S4. The 1–3.5 subgroup is a formal classification convention; it must not be presented as a direct measurement of site charges.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": "4.5–5.5",
+        "hardnessMethodNote": "The Handbook reports Mohs hardness separately from its Vickers measurements.",
+        "luster": "Metallic",
+        "streak": null,
+        "cleavageOrParting": "Imperfect on {001}",
+        "habitSummary": "Octahedral crystals and granular or compact material.",
+        "reportedColors": [
+          "pale gray",
+          "steel-gray",
+          "copper-red tarnish",
+          "violet-gray tarnish"
+        ],
+        "occurrenceSummary": "Hydrothermal vein deposits.",
+        "studyLocalities": [
+          "Patapsco mine, Finksburg, Maryland, USA",
+          "Kambove, Democratic Republic of the Congo",
+          "Rokana mine, Kitwe, Zambia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Copper-bearing cobalt thiospinel comparison with Linnaeite and the existing Cuprospinel oxide.",
+      "relatedExistingCatalogIds": [
+        "cuprospinel"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "A proposed contemplation of a framework admitting a different constituent; Earth is an author-defined steady-form metaphor.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 38,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-carrollite",
+          "title": "Handbook of Mineralogy: Carrollite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/carrollite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "linnaeite",
+        "fletcherite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:fletcherite",
+      "proposedCatalogId": "fletcherite",
+      "name": "Fletcherite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "A",
+        "imaYearOrProcedure": "1976-044",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 74
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Carrollite subgroup (1–3.5)",
+        "idealFormulaValenceAscii": "CuNi2S4",
+        "idealFormulaPlainAscii": "CuNi2S4",
+        "formulaNote": "The current IMA ideal formula is CuNi2S4. The older Handbook headline Cu(Ni,Co)2S4 records broader specimen composition. Formal subgroup charges are classification conventions rather than a measured electronic model.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic is reported by the Handbook; its space-group assignment is explicitly by analogy to other thiospinels. No individually sourced atomic model is adopted here.",
+        "hardnessMohs": null,
+        "hardnessMethodNote": "Mohs hardness is not determined in the Handbook. Its Vickers indentation value is not a Mohs measurement.",
+        "luster": "Metallic",
+        "streak": null,
+        "cleavageOrParting": null,
+        "habitSummary": "Small anhedral grains generally enclosed by other sulfides.",
+        "reportedColors": [
+          "steel-gray",
+          "creamy white in polished section"
+        ],
+        "occurrenceSummary": "Copper-sulfide pods replacing dolostone and some black-slate occurrences.",
+        "studyLocalities": [
+          "Fletcher mine, Reynolds County, Missouri, USA",
+          "Kalgoorlie, Western Australia",
+          "Rum Jungle, Northern Territory, Australia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Nickel counterpart to Carrollite’s copper–cobalt branch; protects current ideal formula versus older mixed analyses.",
+      "relatedExistingCatalogIds": [
+        "cuprospinel"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Metal",
+        "channelIdsIfAdopted": [
+          "LU",
+          "LI"
+        ],
+        "rationale": "An optional comparison of related but distinct named compositions; Metal is the author’s discernment theme.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 74,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-fletcherite",
+          "title": "Handbook of Mineralogy: Fletcherite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/fletcherite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "carrollite",
+        "polydymite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:indite",
+      "proposedCatalogId": "indite",
+      "name": "Indite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "A",
+        "imaYearOrProcedure": "1967 s.p.",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 101
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "FeIn2S4",
+        "idealFormulaPlainAscii": "FeIn2S4",
+        "formulaNote": "The current IMA ideal formula is FeIn2S4. The Handbook uses Fe2+In2S4. Formula alone does not identify the measured cation distribution.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": null,
+        "hardnessMethodNote": "Mohs hardness is not determined in the Handbook. Its Vickers indentation value is not a Mohs measurement.",
+        "luster": "Metallic",
+        "streak": null,
+        "cleavageOrParting": null,
+        "habitSummary": "Small grains and massive material.",
+        "reportedColors": [
+          "iron-black",
+          "white in polished section"
+        ],
+        "occurrenceSummary": "Primary hydrothermal mineral replacing botryoidal cassiterite.",
+        "studyLocalities": [
+          "Dzhalinda deposit, Little Khingan Ridge, Russia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Brings indium into the thiospinel architecture, contrasting with the existing chromium/vanadium oxide branches.",
+      "relatedExistingCatalogIds": [
+        "cassiterite",
+        "chromite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional reflection on an uncommon constituent held within a familiar framework; Earth names the authored form theme.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 101,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-indite",
+          "title": "Handbook of Mineralogy: Indite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/indite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "linnaeite"
+      ]
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:kalininite",
+      "proposedCatalogId": "kalininite",
+      "name": "Kalininite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "A",
+        "imaYearOrProcedure": "1984-028",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 108
+      },
+      "mineralFacts": {
+        "classGroup": "Sulfide",
+        "supergroup": "Spinel supergroup",
+        "group": "Thiospinel group",
+        "subgroup": "Linnaeite subgroup (2–3)",
+        "idealFormulaValenceAscii": "ZnCr2S4",
+        "idealFormulaPlainAscii": "ZnCr2S4",
+        "formulaNote": "The current IMA ideal formula is ZnCr2S4. A and B formula constituents do not by themselves determine tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic describes the crystal-system family, not an adopted specimen-specific coordinate model.",
+        "hardnessMohs": null,
+        "hardnessMethodNote": "Mohs hardness is not determined in the Handbook. Its Vickers indentation value is not a Mohs measurement.",
+        "luster": "Adamantine",
+        "streak": null,
+        "cleavageOrParting": null,
+        "habitSummary": "Small, irregular slablike aggregates.",
+        "reportedColors": [
+          "black",
+          "tarnish colors may occur",
+          "light cream in reflected light"
+        ],
+        "occurrenceSummary": "Garnet–pyroxene aggregates within diopside–quartz–calcite rocks.",
+        "studyLocalities": [
+          "Pereval marble quarry near Slyudyanka, southern Baikal region, Russia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        },
+        "magnetismReported": "Strongly magnetic, as reported by the Handbook."
+      },
+      "selectionRationale": "Sulfur counterpart to existing Zincochromite, providing a direct anion-family comparison.",
+      "relatedExistingCatalogIds": [
+        "zincochromite",
+        "chromite",
+        "daubreelite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "A proposed study of continuity between oxide and sulfide families; Earth is a contemplative structure metaphor with no physiological inference.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 108,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-kalininite",
+          "title": "Handbook of Mineralogy: Kalininite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/kalininite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": []
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:tyrrellite",
+      "proposedCatalogId": "tyrrellite",
+      "name": "Tyrrellite",
+      "aliases": [],
+      "workflowStatus": "published-facts-with-labeled-authored-association",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1952",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 223
+      },
+      "mineralFacts": {
+        "classGroup": "Selenide",
+        "supergroup": "Spinel supergroup",
+        "group": "Selenospinel group",
+        "subgroup": "Tyrrellite subgroup (1–3.5)",
+        "idealFormulaValenceAscii": "Cu(Co,Ni)2Se4",
+        "idealFormulaPlainAscii": "Cu(Co,Ni)2Se4",
+        "formulaNote": "The current IMA ideal formula is Cu(Co,Ni)2Se4, rather than the older Handbook headline (Cu,Co,Ni)3Se4. Mixed Co/Ni notation remains part of the accepted formula; a unique atomic arrangement is not implied.",
+        "crystalSystem": "Cubic",
+        "crystalSystemNote": "Cubic is the supported system. The older Handbook space-group label is not adopted as an individually verified natural structure model in this increment.",
+        "hardnessMohs": "3.5 (approximate)",
+        "hardnessMethodNote": "The Handbook reports approximate Mohs hardness3.5 separately from Vickers indentation measurements; retain that approximate qualifier.",
+        "luster": "Metallic",
+        "streak": "Black",
+        "cleavageOrParting": "Poor on {001}",
+        "habitSummary": "Rounded grains and partly formed cubes.",
+        "reportedColors": [
+          "pale bronze",
+          "pale brassy bronze in reflected light"
+        ],
+        "occurrenceSummary": "Late hydrothermal replacement and open-space filling with other selenides.",
+        "studyLocalities": [
+          "Ato Bay, Beaverlodge Lake, Goldfields district, Saskatchewan, Canada",
+          "Hope’s Nose, Torquay, Devon, England",
+          "Petrovice deposit, Czech Republic"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified-separately",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Closes the increment with a selenium-bearing comparison to sulfur-rich Carrollite and Fletcherite.",
+      "relatedExistingCatalogIds": [],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "adopted-as-optional-authored-study-not-canon",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01-0.31",
+        "fivePhase": "Water",
+        "channelIdsIfAdopted": [
+          "KI",
+          "BL"
+        ],
+        "rationale": "An optional reflection on crossing into a related anion family; Water is an author-defined transition/depth theme rather than a selenium or body claim.",
+        "authorityNote": "No species-specific traditional TCM source was established. This is an optional authored study proposal, not a mineral fact, canonical mapping, clinical doctrine, meridian location or claim of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 223,
+          "verificationMethod": "Official PDF downloaded directly and extracted locally; web PDF retrieval timed out."
+        },
+        {
+          "id": "HOM-tyrrellite",
+          "title": "Handbook of Mineralogy: Tyrrellite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/tyrrellite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "hardnessMohs",
+            "hardnessMethodNote",
+            "crystalSystemNote"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPagesOneBased": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "publicationGaps": [
+        "Null physical fields remain unknown; Vickers values must not be substituted for Mohs hardness.",
+        "Type locality is not independently reconciled with modern geographic naming; study localities do not unlock expeditions.",
+        "Specimen-specific safety/care, optical color mechanism and a cited atomic-coordinate model remain research work.",
+        "Five Phase/channel proposals require explicit authorial adoption and must stay labeled non-canonical."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 420,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      },
+      "relatedCandidateCatalogIds": [
+        "carrollite",
+        "fletcherite",
+        "linnaeite"
+      ]
+    }
+  ]
+}

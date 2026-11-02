@@ -1,0 +1,38 @@
+{
+  "version": "0.28.0",
+  "tests": {
+    "heartstone": 31,
+    "suite": 29,
+    "svobodex": 21,
+    "installer": 3
+  },
+  "protectedAnatomyFiles": 14,
+  "heartstone": {
+    "commit": "291b47eee5209df81f2e6904a915737dc81c1db0",
+    "deployment": "appgdep_6ae6da6da4608191836221c861f9bed1",
+    "status": "succeeded",
+    "url": "https://svobodaverse-heartstone.bodalove7.chatgpt.site"
+  },
+  "svobodex": {
+    "commit": "46fb855abff974b12ff86b0191d9113db17b1dca",
+    "deployment": "appgdep_6ae6d959e29c81918c2b121d6de14787",
+    "status": "succeeded",
+    "url": "https://svobodex-family-world.bodalove7.chatgpt.site"
+  },
+  "liveChecks": {
+    "embeddedRainbow": true,
+    "fullscreenRainbow": true,
+    "firstBreathIdentities": 410,
+    "firstBreathMineralCanvases": 1,
+    "firstBreathNestedEffects": true,
+    "svobodexMineralEarthBackdrop": true,
+    "svobodexGuestJoinAsBoda": true,
+    "familyNotePosted": false,
+    "fieldLensPrivateHistoryRead": true,
+    "fieldLensNewMineralQuery": true,
+    "newMineralSourceLinks": 3,
+    "heartObservatoryRightAtriumFocusAndRestore": true,
+    "firstBreathOuterMinimizeClearsMineral": true
+  },
+  "localWindowsInstallation": "Not yet applied; ZIP supplied for Boda to install."
+}

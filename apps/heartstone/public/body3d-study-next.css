@@ -1,0 +1,29 @@
+/* Owned reading pairs for the new standing-body tools; natural anatomy is protected. */
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study){padding:12px;background:#fffdf4;color:#173452;border:1px solid #8fa2ff;border-radius:12px;box-shadow:0 0 7px #fff,0 0 16px #13bce633}
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study) :is(p,summary,label,h4,dt,dd,output){color:#173452!important;text-shadow:none!important}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-next-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;align-items:start}
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study) label{display:grid;gap:5px;margin:5px 0}
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study) :is(input,select,textarea){box-sizing:border-box;max-width:100%;min-width:0;color:#173452!important;background:#fff!important;border:1px solid #7895bf;border-radius:6px;padding:6px}
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study) input[type=checkbox]{width:auto;justify-self:start}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-anchor-review textarea{width:100%}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-anchor-review article{padding:12px;background:#132c49!important;color:#fffdf4!important;border:1px solid #13bce6;border-radius:10px;box-shadow:0 0 8px #7939e844}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-anchor-review article :is(p,strong,h4,dt,dd){color:#fffdf4!important;text-shadow:none!important}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-anchor-review article a{color:#bfe6ff!important;text-decoration:underline}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-anchor-review dl{display:grid;grid-template-columns:minmax(110px,1fr) minmax(100px,1fr);gap:7px 12px}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-anchor-review dd{margin:0;overflow-wrap:anywhere}
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study) button{background:#17395f!important;color:#fffdf4!important;border:1px solid #8fa2ff}
+:is(#body3d-workspace,#body3d-study-workspace) :is(.b3-anchor-review,.b3-aura-study) :is(button,input,select,textarea):focus-visible{outline:3px solid #075ce6;outline-offset:3px}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-aura-study [data-b3-aura-contributions] p{padding:6px 10px;border-left:3px solid #7939e8;background:#eef7ff;color:#173452!important}
+:is(#body3d-workspace,#body3d-study-workspace) .b3-aura-study details{margin:8px 0;padding:8px;border:1px solid #b6c8df;border-radius:8px}
+@media(max-width:650px){:is(#body3d-workspace,#body3d-study-workspace) .b3-next-grid{grid-template-columns:1fr}}
+
+:is(#body3d-workspace,#body3d-study-workspace) .b3-quick-symbols{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;padding-top:5px;border-top:1px solid #b6c8df}
+
+/* An opaque reading surface protects the 2D companion counts on the radiant hero. */
+#body #body-live-summary{background:#132c49;color:#fffdf4;border:1px solid #8fa2ff;backdrop-filter:none;text-shadow:none;box-shadow:0 0 10px #13bce633}
+#body #body-live-summary strong{color:#fff4a8;text-shadow:none}
+#body #body-live-summary span{color:#fffdf4;text-shadow:none}
+
+.b3-gap-notebook{margin-top:12px;padding:12px;border:1px solid #447cb9;border-radius:12px;background:#fffdf4;color:#17385a}.b3-gap-notebook article{padding:8px;margin:8px 0;border-left:3px solid #7939e8;background:#edf5ff}.b3-gap-notebook h4,.b3-gap-notebook strong,.b3-gap-notebook p{color:#17385a}.b3-gap-notebook select,.b3-gap-notebook textarea{color:#17385a;background:#fffdf4}
+.b3-view-comparison{min-width:0;margin:12px 0;padding:12px;border:1px solid #8da9d0;border-radius:10px;background:#eef7ff;color:#173452}.b3-view-comparison legend{font-weight:700;color:#173452}.b3-view-comparison p{color:#173452!important;text-shadow:none!important}.b3-view-comparison button:disabled{opacity:.6;cursor:not-allowed}.b3-study-tools[aria-busy=true] [data-b3-tools-status]{border-left:3px solid #7939e8;padding-left:10px}
+.b3-elbow-dialog{width:min(1100px,94vw);max-height:92vh;overflow:auto;border:1px solid #8fe8ff;border-radius:20px;background:linear-gradient(140deg,#142940,#211b40);color:#f7f4ff;padding:24px}.b3-elbow-dialog::backdrop{background:#040818bd}.b3-elbow-dialog header{display:flex;justify-content:space-between;gap:20px}.b3-elbow-dialog h2{margin:0}.b3-elbow-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px}.b3-elbow-layout [data-stage]{height:460px;min-width:0;border:1px solid #b3ceff77;border-radius:18px;background:radial-gradient(circle,#294e6266,#080e23)}.b3-elbow-layout canvas{display:block;width:100%;height:100%;touch-action:none}.b3-elbow-dialog p{color:#e7ebff}.b3-elbow-dialog a{color:#9eefff}.b3-elbow-dialog button{color:#fff;background:#244a70;border:1px solid #bbd9f5;border-radius:8px;padding:8px 12px}.b3-elbow-dialog input[type=range]{width:100%}.b3-elbow-dialog input[type=checkbox]{width:auto}.b3-elbow-dialog :focus-visible{outline:3px solid #22d3ee;outline-offset:2px}@media(max-width:750px){.b3-elbow-layout{grid-template-columns:1fr}.b3-elbow-layout [data-stage]{height:320px}}

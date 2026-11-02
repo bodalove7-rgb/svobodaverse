@@ -1,0 +1,30 @@
+Svobodaverse Local Suite 0.25.0
+✔ actual legacy writer: 150 sessions versus capped144, complete idempotent import, unchanged original (267.133304ms)
+✔ metadata and ID round-trip; differing imports preserved; complete revisions survive review (19.579717ms)
+✔ transaction rollback and durable compare-and-swap (12.84111ms)
+✔ missing energy excluded; completion idempotency; edits retain atlas context (15.337704ms)
+✔ full transcripts retained once; family records excluded from personal sync (15.130341ms)
+✔ bad imports are counted and preserved in source snapshot (10.951229ms)
+✔ four app entry points and their JS/CSS; anatomy GLB byte-range support; private data not served (101.542833ms)
+✔ same-origin write checks, concurrent stale revision conflict, full journal readback (31.511831ms)
+✔ SvobodeX offline note, profile, plans and card editing persist in family scope; unconfigured AI truthful (29.618097ms)
+✔ untrusted Host and traversal rejected; export includes original words and snapshots (21.535932ms)
+✔ outbound sync normalizes state; divergent local/remote edits preserved as conflict (16.447003ms)
+✔ compatible legacy/browser enrichment preserves one event, but changed words still need review (10.437073ms)
+✔ real migration script waits for both receiver and saved entries before sending; no empty-race import (64.195289ms)
+✔ reviewed image job has durable interruption marker and is never generated twice automatically (15.166066ms)
+✔ old cloud cursor cannot skip the new local ledger; cached/queued/conflicting versions are preserved before reset (1.934449ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 769.092882
+
+Source geometry and registration checks: 14 files unchanged.
+Shell text contrast at card endpoints: 5.55:1 minimum.
+Windows scripts: structural review only; actual Windows execution pending.
+Browser visual verification: blocked; not claimed.
+Live customer migration, cloud synchronization and model inference: pending.

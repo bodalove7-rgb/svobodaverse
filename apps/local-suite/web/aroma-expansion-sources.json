@@ -1,0 +1,1240 @@
+[
+  {
+    "oilId": "oil-oil101",
+    "plantId": "plant-eremophila-mitchellii",
+    "name": "Buddha wood",
+    "botanical": "Eremophila mitchellii",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/buddha-wood-oil.html",
+    "additionalSources": [
+      "https://www.stillpointaromatics.com/buddha-wood-Eremophilla-mitchelli-essential-oil-aromatherapy"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil102",
+    "plantId": "plant-taxandria-fragrans",
+    "name": "Fragonia",
+    "botanical": "Taxandria fragrans",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.aromatics.com/products/fragonia-essential-oil",
+    "additionalSources": [
+      "https://www.abp.com.au/catalogue/australian-natives-A-M/fragonia-oil.html"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil103",
+    "plantId": "plant-cinnamosma-fragrans",
+    "name": "Saro",
+    "botanical": "Cinnamosma fragrans",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.aromatics.com/products/saro-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil104",
+    "plantId": "plant-cedrelopsis-grevei",
+    "name": "Katafray",
+    "botanical": "Cedrelopsis grevei",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.stillpointaromatics.com/new-arrivals/katafray-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil105",
+    "plantId": "plant-psiadia-altissima",
+    "name": "Iary",
+    "botanical": "Psiadia altissima",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.florihana.com/en/essential-oils/1824-iary-organic.html",
+    "additionalSources": [
+      "https://www.florihana.com/us/module/axproductattachments/export?file=FLE021FT.pdf&reference=FLE021&type=Fiche+technique"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil106",
+    "plantId": "plant-eriocephalus-punctulatus",
+    "name": "Cape chamomile",
+    "botanical": "Eriocephalus punctulatus",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://capefynbosoils.com/products/eriocephalus-punctulatus-cape-chamomile",
+    "additionalSources": [
+      "https://research.wur.nl/en/publications/composition-of-commercial-cape-chamomile-oil-eriocephalus-punctua/"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil107",
+    "plantId": "plant-callitris-intratropica",
+    "name": "Blue cypress",
+    "botanical": "Callitris intratropica",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.planttherapy.com/products/blue-cypress-essential-oil",
+    "additionalSources": [
+      "https://www.edenbotanicals.com/cypress-blue.html"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil108",
+    "plantId": "plant-chamaecyparis-obtusa",
+    "name": "Hinoki wood",
+    "botanical": "Chamaecyparis obtusa",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/hinoki-wood.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil109",
+    "plantId": "plant-thujopsis-dolabrata",
+    "name": "Hiba wood",
+    "botanical": "Thujopsis dolabrata",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/hiba-wood-oil.html",
+    "additionalSources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7676336/"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil110",
+    "plantId": "plant-cryptomeria-japonica",
+    "name": "Sugi leaf",
+    "botanical": "Cryptomeria japonica",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://18th.co.jp/en/essentialoils/sugi/",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil111",
+    "plantId": "plant-callitropsis-nootkatensis",
+    "name": "Alaska cedarwood",
+    "botanical": "Callitropsis nootkatensis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.firmenich.com/sites/default/files/uploads/files/ingredients/marketing-sheet/perfumery/CEDARWOOD_ALASKA_EO_967442.pdf",
+    "additionalSources": [
+      "https://pubmed.ncbi.nlm.nih.gov/24530525/",
+      "https://research.fs.usda.gov/treesearch/56404"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil112",
+    "plantId": "plant-abies-grandis",
+    "name": "Giant fir",
+    "botanical": "Abies grandis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.stillpointaromatics.com/fir-giant-Abies-grandis-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil113",
+    "plantId": "plant-abies-alba",
+    "name": "Silver fir",
+    "botanical": "Abies alba",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.lgbotanicals.com/Silver-Fir-Essential-Oil_p_233.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil114",
+    "plantId": "plant-tsuga-canadensis",
+    "name": "Eastern hemlock",
+    "botanical": "Tsuga canadensis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://data.aromatics.com/products/hemlock-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil115",
+    "plantId": "plant-larix-decidua",
+    "name": "Larch needle",
+    "botanical": "Larix decidua",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://oshadhi.co.uk/larch-needles-organic-essential-oil/",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil116",
+    "plantId": "plant-pinus-edulis",
+    "name": "Pinyon pine",
+    "botanical": "Pinus edulis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/pine-pinyon-wild.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil117",
+    "plantId": "plant-pinus-wallichiana",
+    "name": "Himalayan blue pine",
+    "botanical": "Pinus wallichiana",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/pine-himalayan-blue.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil118",
+    "plantId": "plant-pinus-mugo",
+    "name": "Mountain pine",
+    "botanical": "Pinus mugo",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.primaveralife.com/latschenkiefer-bio.html",
+    "additionalSources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4695473/"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil119",
+    "plantId": "plant-picea-glauca",
+    "name": "White spruce",
+    "botanical": "Picea glauca",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://data.aromatics.com/products/white-spruce-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil120",
+    "plantId": "plant-picea-sitchensis",
+    "name": "Sitka spruce",
+    "botanical": "Picea sitchensis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.stillpointaromatics.com/sitka-spruce-essential-oil-aromatherapy",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil121",
+    "plantId": "plant-leptospermum-petersonii",
+    "name": "Lemon tea tree",
+    "botanical": "Leptospermum petersonii",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.lgbotanicals.com/Lemon-Tea-Tree-Essential-Oil-_p_512.html",
+    "additionalSources": [
+      "https://mpns.science.kew.org/mpns-portal/plantDetail?dbs=wcs&filter=publication%3A%22ISO+4720%3A2009+Essential+Oils%3A+Nomenclature+%282009%29%22&fuzzy=false&nameType=all&plantId=111420&query=0L.%E4%BA%AEf"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil122",
+    "plantId": "plant-eucalyptus-staigeriana",
+    "name": "Lemon ironbark",
+    "botanical": "Eucalyptus staigeriana",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.zea.com.au/products/lemon-ironbark-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil123",
+    "plantId": "plant-eucalyptus-dives",
+    "name": "Eucalyptus dives",
+    "botanical": "Eucalyptus dives",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://data.aromatics.com/products/eucalyptus-dives-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil124",
+    "plantId": "plant-eucalyptus-smithii",
+    "name": "Eucalyptus smithii",
+    "botanical": "Eucalyptus smithii",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.lgbotanicals.com/Eucalyptus-smithii-Essential-Oil-_p_720.html",
+    "additionalSources": [
+      "https://mpns.science.kew.org/mpns-portal/plantDetail?dbs=wcs&plantId=73911"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil125",
+    "plantId": "plant-eucalyptus-polybractea",
+    "name": "Blue mallee",
+    "botanical": "Eucalyptus polybractea",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/eucalyptus-blue-mallee.html",
+    "additionalSources": [
+      "https://mpns.science.kew.org/mpns-portal/plantDetail?dbs=wcs&filter=&fuzzy=true&nameType=all&plantId=73676&query="
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil126",
+    "plantId": "plant-jasminum-grandiflorum",
+    "name": "Jasmine grandiflorum absolute",
+    "botanical": "Jasminum grandiflorum",
+    "extractType": "solvent-extracted-absolute",
+    "primarySource": "https://www.edenbotanicals.com/jasmine-absolute-egypt.html",
+    "additionalSources": [
+      "https://powo.science.kew.org/taxon/328130-2",
+      "https://libertynatural.com/bulk/41.htm"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil127",
+    "plantId": "plant-myrtus-communis",
+    "name": "Myrtle",
+    "botanical": "Myrtus communis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edensgarden.com/products/myrtle",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil128",
+    "plantId": "plant-pimenta-dioica",
+    "name": "Allspice berry",
+    "botanical": "Pimenta dioica",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.natureinbottle.com/product/allspice_pimento_berry_oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil129",
+    "plantId": "plant-pimenta-racemosa",
+    "name": "Bay rum leaf",
+    "botanical": "Pimenta racemosa",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/bay-rum-leaf-oil.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil130",
+    "plantId": "plant-gaultheria-procumbens",
+    "name": "Wintergreen",
+    "botanical": "Gaultheria procumbens",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.nowfoods.com/products/essential-oils/wintergreen-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil131",
+    "plantId": "plant-tagetes-minuta",
+    "name": "Tagetes",
+    "botanical": "Tagetes minuta",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://mountainroseherbs.com/tagetes-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil132",
+    "plantId": "plant-nepeta-cataria",
+    "name": "Catnip",
+    "botanical": "Nepeta cataria",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://data.aromatics.com/products/catnip-oil",
+    "additionalSources": [
+      "https://www.planttherapy.com/products/catnip-essential-oil",
+      "https://pubmed.ncbi.nlm.nih.gov/12797753/"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil133",
+    "plantId": "plant-ocimum-tenuiflorum",
+    "name": "Tulsi · holy basil",
+    "botanical": "Ocimum tenuiflorum",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/tulsi-holy-basil.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil134",
+    "plantId": "plant-hyssopus-officinalis",
+    "name": "Hyssop decumbens",
+    "botanical": "Hyssopus officinalis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/hyssop-decumbens.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil135",
+    "plantId": "plant-salvia-officinalis",
+    "name": "Common sage",
+    "botanical": "Salvia officinalis",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/sage-organic.html",
+    "additionalSources": [
+      "https://www.utep.edu/herbal-safety/herbal-facts/herbal%20facts%20sheet/sage.html"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil136",
+    "plantId": "plant-styrax-benzoin",
+    "name": "Benzoin · Sumatra resinoid",
+    "botanical": "Styrax benzoin",
+    "extractType": "solvent-extracted-resinoid",
+    "primarySource": "https://benchmarkformulations.com/materials/resinoids/benzoin-sumatra-resinoid/",
+    "additionalSources": [
+      "https://docs.newdirectionsaromatics.com/msds/MSDS_BenzoinResinoid.pdf",
+      "https://www.edenbotanicals.com/benzoin.html"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil137",
+    "plantId": "plant-artemisia-dracunculus",
+    "name": "Tarragon",
+    "botanical": "Artemisia dracunculus",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://landema.com/en-us/our-extracts/tarragon-essential-oil",
+    "additionalSources": [
+      "https://www.stillpointaromatics.com/essential-oils/tarragon-essential-oil-Artemisia-dracunculus-?aroma%5B%5D=41"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil138",
+    "plantId": "plant-artemisia-herba-alba",
+    "name": "Armoise · white wormwood",
+    "botanical": "Artemisia herba-alba",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/armoise-mugwort.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil139",
+    "plantId": "plant-artemisia-absinthium",
+    "name": "True wormwood",
+    "botanical": "Artemisia absinthium",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.stillpointaromatics.com/artemisia-absinthium-true-wormwood-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil140",
+    "plantId": "plant-aquilaria-crassna",
+    "name": "Agarwood",
+    "botanical": "Aquilaria crassna",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/agarwood-fine.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil141",
+    "plantId": "plant-apium-graveolens",
+    "name": "Celery seed",
+    "botanical": "Apium graveolens",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/celery-seed.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil142",
+    "plantId": "plant-cedrus-deodara",
+    "name": "Himalayan cedarwood",
+    "botanical": "Cedrus deodara",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/cedarwood-himalayan.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil143",
+    "plantId": "plant-juniperus-ashei",
+    "name": "Texas cedarwood",
+    "botanical": "Juniperus ashei",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/cedarwood-texas.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil144",
+    "plantId": "plant-litsea-cubeba",
+    "name": "May chang · litsea",
+    "botanical": "Litsea cubeba",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/litsea-cubeba-organic.html?page=1",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil145",
+    "plantId": "plant-commiphora-guidottii",
+    "name": "Opopanax · sweet myrrh",
+    "botanical": "Commiphora guidottii",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://data.aromatics.com/products/opopanax-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil146",
+    "plantId": "plant-cyperus-scariosus",
+    "name": "Cypriol · nagarmotha",
+    "botanical": "Cyperus scariosus",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.lgbotanicals.com/Cypriol-Nagarmotha-Essential-Oil-_p_574.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil147",
+    "plantId": "plant-cryptocarya-massoy",
+    "name": "Massoia bark",
+    "botanical": "Cryptocarya massoy",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.lgbotanicals.com/Massoia-Bark-Essential-Oil_p_1379.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil148",
+    "plantId": "plant-pistacia-lentiscus",
+    "name": "Mastic leaf",
+    "botanical": "Pistacia lentiscus",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://data.aromatics.com/products/mastic-essential-oil",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil149",
+    "plantId": "plant-citrus-junos",
+    "name": "Yuzu · distilled",
+    "botanical": "Citrus × junos",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://www.edenbotanicals.com/yuzu-distilled.html",
+    "additionalSources": [],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  },
+  {
+    "oilId": "oil-oil150",
+    "plantId": "plant-myrocarpus-fastigiatus",
+    "name": "Cabreuva",
+    "botanical": "Myrocarpus fastigiatus",
+    "extractType": "distilled-essential-oil",
+    "primarySource": "https://libertynatural.com/coa/531.htm",
+    "additionalSources": [
+      "https://www.libertynatural.com/bulk/531.htm"
+    ],
+    "checked": "2026-11-01",
+    "coverage": "Supplier material identity checked; complete botanical, analytical and safety audit pending",
+    "notEstablished": [
+      "complete accepted taxonomy",
+      "all native-range and morphology details",
+      "clinical efficacy",
+      "product-specific use or dose",
+      "specific batch purity"
+    ],
+    "originalEditorialSections": [
+      "Scent literacy",
+      "Plant and product distinction",
+      "Botanical study to complete",
+      "Reading the material"
+    ]
+  }
+]

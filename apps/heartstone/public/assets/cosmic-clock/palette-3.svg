@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Ray 03 Pink Hue Roles Preview V0.1</title>
+  <desc id="desc">Brightfield preview expanding Boda's Ray 03 pink seed into seven practical app roles.</desc>
+  <defs>
+    <radialGradient id="field" cx="50%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#3b0c2a"/>
+      <stop offset="48%" stop-color="#120916"/>
+      <stop offset="100%" stop-color="#060308"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="42%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#fff4fb"/>
+      <stop offset="14%" stop-color="#ffc2e6"/>
+      <stop offset="34%" stop-color="#ff8ad5"/>
+      <stop offset="56%" stop-color="#ff62c1"/>
+      <stop offset="78%" stop-color="#c33a91"/>
+      <stop offset="100%" stop-color="#2a061d"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a061d"/>
+      <stop offset="16%" stop-color="#7a1f56"/>
+      <stop offset="32%" stop-color="#c33a91"/>
+      <stop offset="50%" stop-color="#ff62c1"/>
+      <stop offset="66%" stop-color="#ff8ad5"/>
+      <stop offset="84%" stop-color="#ffc2e6"/>
+      <stop offset="100%" stop-color="#fff4fb"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="19" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 1  0 0 0 0 0.25  0 0 0 0 0.72  0 0 0 0.95 0" result="pinkGlow"/>
+      <feMerge><feMergeNode in="pinkGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font:800 48px Arial,sans-serif;fill:#fff4fb}.sub{font:500 22px Arial,sans-serif;fill:#ffc2e6}.panel{fill:rgba(255,255,255,.07);stroke:rgba(255,98,193,.42);stroke-width:1.5}.label{font:800 22px Arial,sans-serif;fill:#fff}.note{font:500 17px Arial,sans-serif;fill:#f5cbe5}.role{font:500 15px Arial,sans-serif;fill:#f7d8eb}.chip{font:700 15px Arial,sans-serif;fill:#fff}.hex{font:700 18px Consolas,monospace;fill:#ffe2f2}.small{font:500 18px Arial,sans-serif;fill:#ffd8ee}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#field)"/>
+  <text x="90" y="92" class="title">Ray 03 Pink - Seven Role Expansion</text>
+  <text x="92" y="128" class="sub">Screenshot seed: #FF62C1 / rgb(255, 98, 193) / hsl(324, 100%, 69%)</text>
+  <rect x="78" y="168" width="1444" height="720" rx="28" class="panel"/>
+  <g transform="translate(180 260)">
+    <circle cx="300" cy="300" r="220" fill="#ff62c1" opacity=".48" filter="url(#glow)"/>
+    <circle cx="300" cy="300" r="180" fill="url(#sphere)" filter="url(#glow)"/>
+    <circle cx="246" cy="228" r="40" fill="#fff4fb" opacity=".95" filter="url(#glow)"/>
+    <circle cx="386" cy="381" r="62" fill="none" stroke="#ff8ad5" stroke-width="5" opacity=".82"/>
+    <circle cx="300" cy="300" r="206" fill="none" stroke="#ffc2e6" stroke-width="2" opacity=".58"/>
+    <circle cx="300" cy="300" r="236" fill="none" stroke="#fff4fb" stroke-width="1.5" opacity=".36"/>
+    <text x="90" y="585" class="label">Preview sphere: pink seed + rose glow + white-fire core</text>
+  </g>
+  <g transform="translate(790 228)">
+    <text x="0" y="0" class="label">Prudent candidate roles</text>
+    <text x="0" y="34" class="note">Love-field palette roles for UI use, not canon color declaration.</text>
+    <g transform="translate(0 76)"><rect width="78" height="64" rx="14" fill="#2a061d" stroke="#7a1f56"/><text x="102" y="25" class="chip">Cosmic depth</text><text x="102" y="50" class="role">Rose night, background contrast only</text><text x="560" y="40" class="hex">#2A061D</text></g>
+    <g transform="translate(0 156)"><rect width="78" height="64" rx="14" fill="#7a1f56" stroke="#c33a91"/><text x="102" y="25" class="chip">Deep field</text><text x="102" y="50" class="role">Shadowed love-glass, panel depth</text><text x="560" y="40" class="hex">#7A1F56</text></g>
+    <g transform="translate(0 236)"><rect width="78" height="64" rx="14" fill="#c33a91" stroke="#ff62c1"/><text x="102" y="25" class="chip">Heart pillar</text><text x="102" y="50" class="role">Structural rose, safer than full bright pink</text><text x="560" y="40" class="hex">#C33A91</text></g>
+    <g transform="translate(0 316)"><rect width="78" height="64" rx="14" fill="#ff62c1" stroke="#fff4fb"/><text x="102" y="25" class="chip">Main seed</text><text x="102" y="50" class="role">Boda-picked pink screenshot value</text><text x="560" y="40" class="hex">#FF62C1</text></g>
+    <g transform="translate(0 396)"><rect width="78" height="64" rx="14" fill="#ff8ad5" stroke="#fff4fb"/><text x="102" y="25" class="chip">Rose-fire edge</text><text x="102" y="50" class="role">Rim light, hover edge, active highlight</text><text x="560" y="40" class="hex">#FF8AD5</text></g>
+    <g transform="translate(0 476)"><rect width="78" height="64" rx="14" fill="#ffc2e6" stroke="#fff"/><text x="102" y="25" class="chip">Love glow</text><text x="102" y="50" class="role">Soft halo, gentle field, header bloom</text><text x="560" y="40" class="hex">#FFC2E6</text></g>
+    <g transform="translate(0 556)"><rect width="78" height="64" rx="14" fill="#fff4fb" stroke="#ff8ad5"/><text x="102" y="25" class="chip">White-fire core</text><text x="102" y="50" class="role">Inner spark and sacred highlight</text><text x="560" y="40" class="hex">#FFF4FB</text></g>
+  </g>
+  <rect x="150" y="828" width="1300" height="22" rx="11" fill="url(#bar)" opacity=".96"/>
+  <text x="150" y="884" class="small">Builder note: pink can overpower small UI. Use main seed, edge, and glow as accents; use pillar for structure.</text>
+</svg>

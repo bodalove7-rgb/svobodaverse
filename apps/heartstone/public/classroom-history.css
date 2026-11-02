@@ -1,0 +1,213 @@
+.classroom-history-hero,
+.classroom-history-record-hero {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid rgba(200, 171, 255, 0.5);
+  border-radius: 26px;
+  color: #f8fbff;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(201, 164, 77, 0.22), transparent 32%),
+    radial-gradient(circle at 12% 18%, rgba(157, 104, 255, 0.2), transparent 35%),
+    linear-gradient(135deg, rgba(14, 25, 55, 0.98), rgba(39, 20, 58, 0.97));
+}
+
+.classroom-history-hero h1,
+.classroom-history-record-hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 5.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.classroom-history-hero > p:last-of-type,
+.classroom-history-record-hero > p:last-of-type {
+  max-width: 900px;
+  color: #d5dceb;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.classroom-history-hero > span {
+  display: inline-flex;
+  padding: 0.5rem 0.72rem;
+  border: 1px solid rgba(214, 180, 92, 0.46);
+  border-radius: 999px;
+  color: #fff1b7;
+  font-weight: 850;
+  background: rgba(214, 180, 92, 0.08);
+}
+
+.classroom-history-boundary {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  border-left: 4px solid #d6b45c;
+  color: #162344;
+  background: linear-gradient(105deg, rgba(255, 251, 232, 0.96), rgba(243, 235, 255, 0.96));
+}
+
+.classroom-history-boundary strong { color: #2f2458; }
+.classroom-history-boundary p { margin-bottom: 0; line-height: 1.55; }
+
+.classroom-history-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0;
+}
+
+.classroom-history-filters button {
+  padding: 0.58rem 0.76rem;
+  border: 1px solid rgba(200, 171, 255, 0.32);
+  border-radius: 999px;
+  color: #e5ddff;
+  font: inherit;
+  text-transform: capitalize;
+  cursor: pointer;
+  background: rgba(28, 30, 67, 0.86);
+}
+
+.classroom-history-filters button.is-active {
+  border-color: #f4d888;
+  color: #172244;
+  font-weight: 900;
+  background: #f8e7aa;
+}
+
+.classroom-history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.classroom-history-card {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem;
+  border: 1px solid rgba(210, 190, 255, 0.18);
+  border-radius: 19px;
+  color: #f8fbff;
+  text-align: left;
+  cursor: pointer;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(214, 180, 92, 0.13), transparent 27%),
+    linear-gradient(145deg, rgba(17, 33, 66, 0.96), rgba(38, 20, 58, 0.96));
+}
+
+.classroom-history-card:hover,
+.classroom-history-card:focus-visible { transform: translateY(-2px); border-color: #d9c1ff; }
+.classroom-history-card > div { display: flex; justify-content: space-between; color: #d6b45c; text-transform: uppercase; font-weight: 900; letter-spacing: 0.1em; }
+.classroom-history-card h2 { margin: 0.8rem 0; font-size: 1.35rem; }
+.classroom-history-card p { margin: 0; color: #bfc9db; line-height: 1.58; }
+.classroom-history-card footer { display: flex; justify-content: space-between; gap: 0.8rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.1); }
+.classroom-history-card footer span { color: #d9c5ff; text-transform: capitalize; }
+.classroom-history-card footer strong { color: #fff1b7; text-align: right; }
+
+.classroom-history-depth-map,
+.classroom-history-depth-selector,
+.classroom-history-timeline,
+.classroom-history-sources,
+.classroom-history-non-inference,
+.classroom-history-related,
+.classroom-history-context-link {
+  margin-top: 1rem;
+  padding: 1.15rem;
+  border: 1px solid rgba(210, 190, 255, 0.16);
+  border-radius: 18px;
+  background: rgba(12, 25, 53, 0.9);
+}
+
+.classroom-history-depth-map > div,
+.classroom-history-depth-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.classroom-history-depth-map span,
+.classroom-history-depth-selector span,
+.classroom-history-depth-selector button {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.58rem 0.72rem;
+  border: 1px solid rgba(214, 180, 92, 0.35);
+  border-radius: 11px;
+  color: #fff1b7;
+  background: rgba(214, 180, 92, 0.08);
+}
+
+.classroom-history-depth-map span.is-future,
+.classroom-history-depth-selector span { color: #a9b3c6; border-color: rgba(255,255,255,.12); background: rgba(255,255,255,.025); }
+.classroom-history-depth-map small { color: inherit; }
+.classroom-history-depth-selector button { font: inherit; font-weight: 900; cursor: default; }
+
+.classroom-history-record-hero > div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.classroom-history-record-hero > div span { padding: 0.45rem 0.62rem; border: 1px solid rgba(214,180,92,.38); border-radius: 999px; color: #fff1b7; text-transform: capitalize; background: rgba(214,180,92,.07); }
+
+.classroom-history-record-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.7fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.classroom-history-narrative,
+.classroom-history-record-grid > aside section,
+.classroom-history-method-grid > section {
+  padding: 1.2rem;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 18px;
+  background: rgba(7, 20, 45, 0.9);
+}
+
+.classroom-history-record-grid > aside { display: grid; gap: 1rem; }
+.classroom-history-narrative h2,
+.classroom-history-record-grid h2,
+.classroom-history-timeline h2,
+.classroom-history-sources h2,
+.classroom-history-non-inference h2,
+.classroom-history-related h2 { margin-top: 0; color: #f1d88f; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.classroom-history-narrative p,
+.classroom-history-record-grid p,
+.classroom-history-timeline p,
+.classroom-history-sources p,
+.classroom-history-non-inference p,
+.classroom-history-related p { color: #c1cbdd; line-height: 1.65; }
+.classroom-history-empty { color: #9faabe !important; font-style: italic; }
+.classroom-history-list { margin: 0; padding-left: 1.2rem; color: #c4cfe1; }
+
+.classroom-history-sources header { display: flex; justify-content: space-between; gap: 1rem; }
+.classroom-history-sources header span { color: #d9c5ff; }
+.classroom-history-sources > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+.classroom-history-sources article { padding: 0.9rem; border: 1px solid rgba(255,255,255,.1); border-radius: 13px; background: rgba(255,255,255,.025); }
+.classroom-history-sources h3 { margin-top: 0; color: #8eeeff; }
+.classroom-history-non-inference { border-color: rgba(214,180,92,.35); }
+
+.classroom-history-related > div,
+.classroom-history-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+.classroom-history-related button,
+.classroom-history-actions button,
+.classroom-history-context-link button {
+  min-height: 44px;
+  padding: 0.68rem 0.82rem;
+  border: 1px solid rgba(115, 237, 255, 0.42);
+  border-radius: 12px;
+  color: #eafcff;
+  font: inherit;
+  font-weight: 850;
+  cursor: pointer;
+  background: rgba(14, 49, 78, 0.88);
+}
+.classroom-history-actions { margin: 1rem 0 2.5rem; }
+.classroom-history-context-link { display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.classroom-history-context-link div { display: grid; gap: 0.35rem; }
+.classroom-history-context-link strong { color: #fff1b7; }
+.classroom-history-context-link span { color: #aebbd0; }
+
+@media (max-width: 760px) {
+  .classroom-history-grid,
+  .classroom-history-record-grid,
+  .classroom-history-sources > div { grid-template-columns: 1fr; }
+  .classroom-history-sources header,
+  .classroom-history-context-link { display: grid; }
+  .classroom-history-card { min-height: 230px; }
+}

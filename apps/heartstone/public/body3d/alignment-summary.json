@@ -1,0 +1,2430 @@
+{
+  "date": "2026-10-29",
+  "source": {
+    "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+    "version": 20,
+    "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+    "skinVersion": "skin-v1-registration-2",
+    "units": "metres",
+    "clearance": 0.0008,
+    "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+  },
+  "classification": "CPU geometry/reference/projection audit; not GPU rendering or clinical/cun validation",
+  "skinMeshes": 250,
+  "skinTriangles": 128602,
+  "registeredMarkers": 669,
+  "withheld": [
+    "CV1:midline"
+  ],
+  "matchingReferenceMissing": [],
+  "maxTriangleAnchorResidualMM": 0.000020888559977843894,
+  "maxMarkerNearestSkinGapMM": 0.8000072782253472,
+  "maxClearanceResidualMM": 0.00001104175634941686,
+  "minReferenceNormalDot": -1.0000000051969666,
+  "normalInterpretation": "232 authored outward normals oppose raw triangle winding. The pinned SurfaceReference.project explicitly flips normals toward the authored outward direction; raw winding alone is not an exterior-orientation test. No normals were rewritten.",
+  "negativeNormalComparisons": [
+    {
+      "code": "LU1",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -0.9999999977171401
+    },
+    {
+      "code": "LU1",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -1.0000000008728633
+    },
+    {
+      "code": "LU2",
+      "side": "right",
+      "skin": "Infraclavicular fossa.r",
+      "determinant": 1,
+      "dot": -0.9999999996388196
+    },
+    {
+      "code": "LU2",
+      "side": "left",
+      "skin": "Infraclavicular fossa.l",
+      "determinant": 1,
+      "dot": -0.9999999996388196
+    },
+    {
+      "code": "LU5",
+      "side": "right",
+      "skin": "Anterior region of elbow.r",
+      "determinant": 1,
+      "dot": -1.000000004010085
+    },
+    {
+      "code": "LU5",
+      "side": "left",
+      "skin": "Anterior region of elbow.l",
+      "determinant": 1,
+      "dot": -1.000000004010085
+    },
+    {
+      "code": "LU8",
+      "side": "right",
+      "skin": "Anterior region of wrist.r",
+      "determinant": 1,
+      "dot": -0.9999999994316948
+    },
+    {
+      "code": "LU9",
+      "side": "right",
+      "skin": "Anterior region of wrist.r",
+      "determinant": 1,
+      "dot": -1.0000000033575493
+    },
+    {
+      "code": "LI6",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.9999999973040004
+    },
+    {
+      "code": "LI6",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -0.9999999975408558
+    },
+    {
+      "code": "LI7",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.9999999987667012
+    },
+    {
+      "code": "LI7",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -0.9999999987667012
+    },
+    {
+      "code": "LI11",
+      "side": "right",
+      "skin": "Anterior region of elbow.r",
+      "determinant": 1,
+      "dot": -1.0000000000270726
+    },
+    {
+      "code": "LI11",
+      "side": "left",
+      "skin": "Anterior region of elbow.l",
+      "determinant": 1,
+      "dot": -1.0000000000270726
+    },
+    {
+      "code": "LI12",
+      "side": "right",
+      "skin": "Anterior region of elbow.r",
+      "determinant": 1,
+      "dot": -0.9999999983210444
+    },
+    {
+      "code": "LI12",
+      "side": "left",
+      "skin": "Anterior region of elbow.l",
+      "determinant": 1,
+      "dot": -0.9999999983210444
+    },
+    {
+      "code": "LI15",
+      "side": "right",
+      "skin": "Deltoid region.r",
+      "determinant": 1,
+      "dot": -0.9999999944585256
+    },
+    {
+      "code": "LI15",
+      "side": "left",
+      "skin": "Deltoid region.l",
+      "determinant": 1,
+      "dot": -0.9999999986308875
+    },
+    {
+      "code": "LI16",
+      "side": "right",
+      "skin": "Deltoid region.r",
+      "determinant": 1,
+      "dot": -0.9999999995465374
+    },
+    {
+      "code": "LI16",
+      "side": "left",
+      "skin": "Deltoid region.l",
+      "determinant": 1,
+      "dot": -0.9999999995465374
+    },
+    {
+      "code": "LI17",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.0000000025797573
+    },
+    {
+      "code": "LI18",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.000000001253902
+    },
+    {
+      "code": "ST7",
+      "side": "right",
+      "skin": "Lobule of auricle.r",
+      "determinant": 1,
+      "dot": -1.0000000038134953
+    },
+    {
+      "code": "ST7",
+      "side": "left",
+      "skin": "Lobule of auricle.l",
+      "determinant": 1,
+      "dot": -1.0000000038134953
+    },
+    {
+      "code": "ST9",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.0000000024727578
+    },
+    {
+      "code": "ST10",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.0000000035784382
+    },
+    {
+      "code": "ST11",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.0000000028868063
+    },
+    {
+      "code": "ST12",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.00000000119217
+    },
+    {
+      "code": "ST13",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -1.000000001130029
+    },
+    {
+      "code": "ST13",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -1.000000000664225
+    },
+    {
+      "code": "ST14",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -0.999999998181424
+    },
+    {
+      "code": "ST14",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -1.0000000010533383
+    },
+    {
+      "code": "ST15",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -1.0000000002187193
+    },
+    {
+      "code": "ST15",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -0.9999999975738383
+    },
+    {
+      "code": "ST18",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -1.0000000007405845
+    },
+    {
+      "code": "ST18",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -0.9999999990206674
+    },
+    {
+      "code": "ST19",
+      "side": "right",
+      "skin": "Inframammary region.r",
+      "determinant": 1,
+      "dot": -1.00000000140722
+    },
+    {
+      "code": "ST19",
+      "side": "left",
+      "skin": "Inframammary region.l",
+      "determinant": 1,
+      "dot": -0.9999999952984824
+    },
+    {
+      "code": "ST20",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -0.9999999988654868
+    },
+    {
+      "code": "ST21",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -1.0000000006563958
+    },
+    {
+      "code": "ST22",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -0.9999999997454454
+    },
+    {
+      "code": "ST23",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -0.9999999975036526
+    },
+    {
+      "code": "ST24",
+      "side": "right",
+      "skin": "Umbilical region.r",
+      "determinant": 1,
+      "dot": -1.0000000046896567
+    },
+    {
+      "code": "ST25",
+      "side": "right",
+      "skin": "Umbilical region.r",
+      "determinant": 1,
+      "dot": -1.0000000009833525
+    },
+    {
+      "code": "ST26",
+      "side": "right",
+      "skin": "Umbilical region.r",
+      "determinant": 1,
+      "dot": -1.0000000047702609
+    },
+    {
+      "code": "ST27",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -1.0000000013700192
+    },
+    {
+      "code": "ST28",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -0.999999998573089
+    },
+    {
+      "code": "ST29",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -1.0000000011827528
+    },
+    {
+      "code": "ST30",
+      "side": "right",
+      "skin": "Inguinal region.r",
+      "determinant": 1,
+      "dot": -1.0000000006749166
+    },
+    {
+      "code": "ST30",
+      "side": "left",
+      "skin": "Inguinal region.l",
+      "determinant": 1,
+      "dot": -1.000000000750952
+    },
+    {
+      "code": "ST32",
+      "side": "left",
+      "skin": "Anterior region of thigh.l",
+      "determinant": 1,
+      "dot": -1.0000000033387715
+    },
+    {
+      "code": "ST33",
+      "side": "left",
+      "skin": "Anterior region of thigh.l",
+      "determinant": 1,
+      "dot": -0.9999999995321199
+    },
+    {
+      "code": "SP5",
+      "side": "right",
+      "skin": "Anterior region of ankle.r",
+      "determinant": 1,
+      "dot": -0.9999999974242325
+    },
+    {
+      "code": "SP5",
+      "side": "left",
+      "skin": "Anterior region of ankle.l",
+      "determinant": 1,
+      "dot": -1.0000000035850456
+    },
+    {
+      "code": "SP6",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -0.9999999973921617
+    },
+    {
+      "code": "SP6",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -1.0000000004277212
+    },
+    {
+      "code": "SP7",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000014628807
+    },
+    {
+      "code": "SP7",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.9999999988697643
+    },
+    {
+      "code": "SP8",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000027763105
+    },
+    {
+      "code": "SP8",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.9999999978646056
+    },
+    {
+      "code": "SP9",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -0.99999999545984
+    },
+    {
+      "code": "SP9",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -0.99999999545984
+    },
+    {
+      "code": "SP10",
+      "side": "left",
+      "skin": "Anterior region of thigh.l",
+      "determinant": 1,
+      "dot": -0.9999999974828844
+    },
+    {
+      "code": "SP11",
+      "side": "left",
+      "skin": "Anterior region of thigh.l",
+      "determinant": 1,
+      "dot": -1.0000000051969666
+    },
+    {
+      "code": "SP14",
+      "side": "right",
+      "skin": "Inguinal region.r",
+      "determinant": 1,
+      "dot": -1.0000000034610435
+    },
+    {
+      "code": "SP14",
+      "side": "left",
+      "skin": "Inguinal region.l",
+      "determinant": 1,
+      "dot": -1.000000000115003
+    },
+    {
+      "code": "SP15",
+      "side": "right",
+      "skin": "Lateral region of abdomen.r",
+      "determinant": 1,
+      "dot": -0.999999997424902
+    },
+    {
+      "code": "SP15",
+      "side": "left",
+      "skin": "Lateral region of abdomen.l",
+      "determinant": 1,
+      "dot": -0.9999999961947617
+    },
+    {
+      "code": "SP20",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -1.0000000017332937
+    },
+    {
+      "code": "SP20",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -1.0000000017320376
+    },
+    {
+      "code": "HT3",
+      "side": "right",
+      "skin": "Anterior region of elbow.r",
+      "determinant": 1,
+      "dot": -1.0000000018478468
+    },
+    {
+      "code": "HT3",
+      "side": "left",
+      "skin": "Anterior region of elbow.l",
+      "determinant": 1,
+      "dot": -1.0000000018478468
+    },
+    {
+      "code": "HT7",
+      "side": "right",
+      "skin": "Anterior region of wrist.r",
+      "determinant": 1,
+      "dot": -0.9999999986511252
+    },
+    {
+      "code": "HT9",
+      "side": "right",
+      "skin": "Palmar surfaces of digits of hand.r",
+      "determinant": 1,
+      "dot": -1.0000000020899436
+    },
+    {
+      "code": "SI6",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.999999997890638
+    },
+    {
+      "code": "SI6",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -1.0000000033423508
+    },
+    {
+      "code": "SI7",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.9999999973401639
+    },
+    {
+      "code": "SI7",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -1.0000000014491686
+    },
+    {
+      "code": "SI14",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -1.0000000001717915
+    },
+    {
+      "code": "SI14",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -0.9999999965914794
+    },
+    {
+      "code": "SI15",
+      "side": "left",
+      "skin": "Posterior region of neck.l",
+      "determinant": 1,
+      "dot": -0.9999999971604625
+    },
+    {
+      "code": "SI16",
+      "side": "right",
+      "skin": "Sternocleidomastoid region.r",
+      "determinant": 1,
+      "dot": -1.000000001002931
+    },
+    {
+      "code": "SI19",
+      "side": "right",
+      "skin": "Parotideomasseteric region.r",
+      "determinant": 1,
+      "dot": -0.9999999990573335
+    },
+    {
+      "code": "SI19",
+      "side": "left",
+      "skin": "Parotideomasseteric region.l",
+      "determinant": 1,
+      "dot": -1.0000000030387
+    },
+    {
+      "code": "BL9",
+      "side": "right",
+      "skin": "Occipital region.r",
+      "determinant": 1,
+      "dot": -0.9999999988754624
+    },
+    {
+      "code": "BL10",
+      "side": "left",
+      "skin": "Posterior region of neck.l",
+      "determinant": 1,
+      "dot": -1.0000000018663147
+    },
+    {
+      "code": "BL11",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -1.000000001111993
+    },
+    {
+      "code": "BL11",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -0.9999999979754475
+    },
+    {
+      "code": "BL12",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -0.9999999971226794
+    },
+    {
+      "code": "BL12",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -0.9999999957954305
+    },
+    {
+      "code": "BL13",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -1.0000000003374192
+    },
+    {
+      "code": "BL13",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -1.0000000026710976
+    },
+    {
+      "code": "BL14",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -0.9999999994295786
+    },
+    {
+      "code": "BL14",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -0.9999999988375096
+    },
+    {
+      "code": "BL15",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -1.0000000008840926
+    },
+    {
+      "code": "BL15",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -1.00000000227014
+    },
+    {
+      "code": "BL16",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -0.9999999985210535
+    },
+    {
+      "code": "BL16",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -0.9999999980872569
+    },
+    {
+      "code": "BL17",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -0.9999999962961446
+    },
+    {
+      "code": "BL17",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -0.9999999997529382
+    },
+    {
+      "code": "BL22",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -1.000000003369169
+    },
+    {
+      "code": "BL23",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -0.9999999988011692
+    },
+    {
+      "code": "BL24",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -1.0000000026756415
+    },
+    {
+      "code": "BL25",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -1.0000000004910692
+    },
+    {
+      "code": "BL26",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -0.9999999986348118
+    },
+    {
+      "code": "BL27",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -0.9999999990658651
+    },
+    {
+      "code": "BL28",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -0.9999999972662897
+    },
+    {
+      "code": "BL29",
+      "side": "right",
+      "skin": "Sacral region.r",
+      "determinant": 1,
+      "dot": -1.0000000022051727
+    },
+    {
+      "code": "BL29",
+      "side": "left",
+      "skin": "Sacral region.l",
+      "determinant": 1,
+      "dot": -1.0000000022051727
+    },
+    {
+      "code": "BL30",
+      "side": "right",
+      "skin": "Sacral region.r",
+      "determinant": 1,
+      "dot": -1.0000000023602782
+    },
+    {
+      "code": "BL30",
+      "side": "left",
+      "skin": "Sacral region.l",
+      "determinant": 1,
+      "dot": -1.0000000023602782
+    },
+    {
+      "code": "BL33",
+      "side": "right",
+      "skin": "Sacral region.r",
+      "determinant": 1,
+      "dot": -0.9999999996286942
+    },
+    {
+      "code": "BL33",
+      "side": "left",
+      "skin": "Sacral region.l",
+      "determinant": 1,
+      "dot": -0.9999999996286942
+    },
+    {
+      "code": "BL34",
+      "side": "right",
+      "skin": "Sacral region.r",
+      "determinant": 1,
+      "dot": -1.0000000003973462
+    },
+    {
+      "code": "BL34",
+      "side": "left",
+      "skin": "Sacral region.l",
+      "determinant": 1,
+      "dot": -0.9999999982681822
+    },
+    {
+      "code": "BL38",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -0.9999999972319001
+    },
+    {
+      "code": "BL38",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -0.9999999990366659
+    },
+    {
+      "code": "BL39",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -1.000000004913699
+    },
+    {
+      "code": "BL39",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -1.000000004913699
+    },
+    {
+      "code": "BL40",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -1.000000002903844
+    },
+    {
+      "code": "BL40",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -1.0000000034259038
+    },
+    {
+      "code": "BL46",
+      "side": "right",
+      "skin": "Interscapular region.r",
+      "determinant": 1,
+      "dot": -1.0000000006077516
+    },
+    {
+      "code": "BL46",
+      "side": "left",
+      "skin": "Interscapular region.l",
+      "determinant": 1,
+      "dot": -1.000000004535071
+    },
+    {
+      "code": "BL52",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -1.0000000009684895
+    },
+    {
+      "code": "BL53",
+      "side": "left",
+      "skin": "Lumbar region.l",
+      "determinant": 1,
+      "dot": -0.9999999959394346
+    },
+    {
+      "code": "BL55",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000045343975
+    },
+    {
+      "code": "BL55",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.999999999972538
+    },
+    {
+      "code": "BL56",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000005182115
+    },
+    {
+      "code": "BL56",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -1.0000000033346408
+    },
+    {
+      "code": "BL57",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000032053469
+    },
+    {
+      "code": "BL57",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.9999999959736015
+    },
+    {
+      "code": "BL58",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -0.9999999962956242
+    },
+    {
+      "code": "BL58",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.9999999986170662
+    },
+    {
+      "code": "BL59",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000002363056
+    },
+    {
+      "code": "BL59",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -1.0000000002363056
+    },
+    {
+      "code": "KI4",
+      "side": "right",
+      "skin": "Medial retromalleolar region.r",
+      "determinant": 1,
+      "dot": -0.9999999962513216
+    },
+    {
+      "code": "KI4",
+      "side": "left",
+      "skin": "Medial retromalleolar region.l",
+      "determinant": 1,
+      "dot": -0.9999999982222653
+    },
+    {
+      "code": "KI7",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.0000000035159835
+    },
+    {
+      "code": "KI7",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -1.0000000046170918
+    },
+    {
+      "code": "KI9",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -1.000000000003399
+    },
+    {
+      "code": "KI9",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -1.0000000026491405
+    },
+    {
+      "code": "KI10",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -1.0000000047882913
+    },
+    {
+      "code": "KI10",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -1.0000000047882913
+    },
+    {
+      "code": "KI11",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -0.9999999991090451
+    },
+    {
+      "code": "KI12",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -1.0000000014957855
+    },
+    {
+      "code": "KI13",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -0.9999999982397791
+    },
+    {
+      "code": "KI14",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -1.0000000040737203
+    },
+    {
+      "code": "KI15",
+      "side": "right",
+      "skin": "Umbilical region.r",
+      "determinant": 1,
+      "dot": -0.9999999971871802
+    },
+    {
+      "code": "KI17",
+      "side": "right",
+      "skin": "Umbilical region.r",
+      "determinant": 1,
+      "dot": -1.0000000005846703
+    },
+    {
+      "code": "KI18",
+      "side": "right",
+      "skin": "Umbilical region.r",
+      "determinant": 1,
+      "dot": -0.999999998306816
+    },
+    {
+      "code": "KI19",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -1.0000000047733018
+    },
+    {
+      "code": "KI20",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -1.0000000040799144
+    },
+    {
+      "code": "KI21",
+      "side": "right",
+      "skin": "Epigastric region.r",
+      "determinant": 1,
+      "dot": -1.0000000006593925
+    },
+    {
+      "code": "KI22",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -0.9999999993955934
+    },
+    {
+      "code": "KI22",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -0.9999999993955933
+    },
+    {
+      "code": "KI23",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -1.000000002758049
+    },
+    {
+      "code": "KI23",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -0.9999999990431695
+    },
+    {
+      "code": "KI24",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -1.0000000001018376
+    },
+    {
+      "code": "KI24",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -0.9999999975073192
+    },
+    {
+      "code": "KI25",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -0.9999999988993113
+    },
+    {
+      "code": "KI25",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -0.9999999981609178
+    },
+    {
+      "code": "KI26",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "determinant": 1,
+      "dot": -0.9999999996518287
+    },
+    {
+      "code": "KI26",
+      "side": "left",
+      "skin": "Pectoral region.l",
+      "determinant": 1,
+      "dot": -1.0000000034886822
+    },
+    {
+      "code": "KI27",
+      "side": "right",
+      "skin": "Infraclavicular fossa.r",
+      "determinant": 1,
+      "dot": -0.9999999960798924
+    },
+    {
+      "code": "KI27",
+      "side": "left",
+      "skin": "Infraclavicular fossa.l",
+      "determinant": 1,
+      "dot": -0.999999999801121
+    },
+    {
+      "code": "PC3",
+      "side": "right",
+      "skin": "Anterior region of elbow.r",
+      "determinant": 1,
+      "dot": -1.0000000032553615
+    },
+    {
+      "code": "PC3",
+      "side": "left",
+      "skin": "Anterior region of elbow.l",
+      "determinant": 1,
+      "dot": -1.0000000032553615
+    },
+    {
+      "code": "PC7",
+      "side": "right",
+      "skin": "Anterior region of wrist.r",
+      "determinant": 1,
+      "dot": -1.0000000034305023
+    },
+    {
+      "code": "PC9",
+      "side": "right",
+      "skin": "Dorsal surfaces of digits of hand.r",
+      "determinant": 1,
+      "dot": -1.0000000003492433
+    },
+    {
+      "code": "TE5",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -1.0000000018954245
+    },
+    {
+      "code": "TE5",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -1.0000000017861579
+    },
+    {
+      "code": "TE6",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.9999999969661277
+    },
+    {
+      "code": "TE6",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -0.9999999968125107
+    },
+    {
+      "code": "TE7",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.9999999963645949
+    },
+    {
+      "code": "TE7",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -1.000000000020271
+    },
+    {
+      "code": "TE8",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -1.0000000041668415
+    },
+    {
+      "code": "TE8",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -1.0000000041668415
+    },
+    {
+      "code": "TE9",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "determinant": 1,
+      "dot": -0.9999999974090763
+    },
+    {
+      "code": "TE9",
+      "side": "left",
+      "skin": "Posterior region of forearm.l",
+      "determinant": 1,
+      "dot": -0.9999999968476583
+    },
+    {
+      "code": "TE14",
+      "side": "right",
+      "skin": "Deltoid region.r",
+      "determinant": 1,
+      "dot": -0.9999999975447393
+    },
+    {
+      "code": "TE14",
+      "side": "left",
+      "skin": "Deltoid region.l",
+      "determinant": 1,
+      "dot": -0.9999999985668893
+    },
+    {
+      "code": "TE15",
+      "side": "right",
+      "skin": "Deltoid region.r",
+      "determinant": 1,
+      "dot": -0.9999999975096889
+    },
+    {
+      "code": "TE15",
+      "side": "left",
+      "skin": "Deltoid region.l",
+      "determinant": 1,
+      "dot": -0.999999997732249
+    },
+    {
+      "code": "TE17",
+      "side": "left",
+      "skin": "Sternocleidomastoid region.l",
+      "determinant": 1,
+      "dot": -0.9999999958153283
+    },
+    {
+      "code": "TE21",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.0000000018410313
+    },
+    {
+      "code": "TE21",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.9999999958153472
+    },
+    {
+      "code": "TE22",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -0.9999999993223554
+    },
+    {
+      "code": "TE22",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.9999999993223554
+    },
+    {
+      "code": "GB2",
+      "side": "right",
+      "skin": "Parotideomasseteric region.r",
+      "determinant": 1,
+      "dot": -0.9999999997629059
+    },
+    {
+      "code": "GB2",
+      "side": "left",
+      "skin": "Parotideomasseteric region.l",
+      "determinant": 1,
+      "dot": -0.9999999983562847
+    },
+    {
+      "code": "GB3",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.000000000644161
+    },
+    {
+      "code": "GB3",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -1.0000000023711462
+    },
+    {
+      "code": "GB4",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.0000000027540292
+    },
+    {
+      "code": "GB4",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.9999999969691568
+    },
+    {
+      "code": "GB5",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.0000000046370738
+    },
+    {
+      "code": "GB5",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.9999999966174207
+    },
+    {
+      "code": "GB6",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.0000000030548999
+    },
+    {
+      "code": "GB6",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.999999997477342
+    },
+    {
+      "code": "GB8",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -0.9999999997855757
+    },
+    {
+      "code": "GB8",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -1.0000000021599826
+    },
+    {
+      "code": "GB9",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.0000000035732999
+    },
+    {
+      "code": "GB9",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.9999999974736096
+    },
+    {
+      "code": "GB10",
+      "side": "right",
+      "skin": "Temporal region.r",
+      "determinant": 1,
+      "dot": -1.000000002490513
+    },
+    {
+      "code": "GB10",
+      "side": "left",
+      "skin": "Temporal region.l",
+      "determinant": 1,
+      "dot": -0.9999999967606613
+    },
+    {
+      "code": "GB11",
+      "side": "right",
+      "skin": "Occipital region.r",
+      "determinant": 1,
+      "dot": -1.000000003819092
+    },
+    {
+      "code": "GB12",
+      "side": "right",
+      "skin": "Lateral region of neck.r",
+      "determinant": 1,
+      "dot": -0.9999999956880795
+    },
+    {
+      "code": "GB12",
+      "side": "left",
+      "skin": "Lateral region of neck.l",
+      "determinant": 1,
+      "dot": -0.9999999956880795
+    },
+    {
+      "code": "GB20",
+      "side": "left",
+      "skin": "Posterior region of neck.l",
+      "determinant": 1,
+      "dot": -0.9999999933237111
+    },
+    {
+      "code": "GB21",
+      "side": "left",
+      "skin": "Posterior region of neck.l",
+      "determinant": 1,
+      "dot": -0.9999999992207945
+    },
+    {
+      "code": "GB26",
+      "side": "right",
+      "skin": "Lateral region of abdomen.r",
+      "determinant": 1,
+      "dot": -0.9999999957121724
+    },
+    {
+      "code": "GB26",
+      "side": "left",
+      "skin": "Lateral region of abdomen.l",
+      "determinant": 1,
+      "dot": -0.9999999967931872
+    },
+    {
+      "code": "GB27",
+      "side": "right",
+      "skin": "Inguinal region.r",
+      "determinant": 1,
+      "dot": -1.000000002151757
+    },
+    {
+      "code": "GB27",
+      "side": "left",
+      "skin": "Inguinal region.l",
+      "determinant": 1,
+      "dot": -0.9999999945162755
+    },
+    {
+      "code": "GB33",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -0.9999999988758473
+    },
+    {
+      "code": "GB33",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -1.0000000010122883
+    },
+    {
+      "code": "GB35",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -0.9999999988031792
+    },
+    {
+      "code": "GB35",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.9999999988031792
+    },
+    {
+      "code": "GB36",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "determinant": 1,
+      "dot": -0.9999999956161469
+    },
+    {
+      "code": "GB36",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "determinant": 1,
+      "dot": -0.9999999956161469
+    },
+    {
+      "code": "GB40",
+      "side": "right",
+      "skin": "Anterior region of ankle.r",
+      "determinant": 1,
+      "dot": -1.000000003647607
+    },
+    {
+      "code": "GB40",
+      "side": "left",
+      "skin": "Anterior region of ankle.l",
+      "determinant": 1,
+      "dot": -0.9999999977404981
+    },
+    {
+      "code": "LR4",
+      "side": "right",
+      "skin": "Anterior region of ankle.r",
+      "determinant": 1,
+      "dot": -0.9999999992891236
+    },
+    {
+      "code": "LR4",
+      "side": "left",
+      "skin": "Anterior region of ankle.l",
+      "determinant": 1,
+      "dot": -1.0000000018286852
+    },
+    {
+      "code": "LR8",
+      "side": "right",
+      "skin": "Posterior region of knee.r",
+      "determinant": 1,
+      "dot": -1.000000002401253
+    },
+    {
+      "code": "LR8",
+      "side": "left",
+      "skin": "Posterior region of knee.l",
+      "determinant": 1,
+      "dot": -0.9999999962503352
+    },
+    {
+      "code": "LR9",
+      "side": "left",
+      "skin": "Anterior region of thigh.l",
+      "determinant": 1,
+      "dot": -0.999999999310939
+    },
+    {
+      "code": "LR12",
+      "side": "left",
+      "skin": "Hypogastric region.l",
+      "determinant": 1,
+      "dot": -0.9999999978831111
+    },
+    {
+      "code": "GV2",
+      "side": "midline",
+      "skin": "Sacral region.r",
+      "determinant": 1,
+      "dot": -0.9974664869700409
+    },
+    {
+      "code": "GV15",
+      "side": "midline",
+      "skin": "Posterior region of neck.r",
+      "determinant": 1,
+      "dot": -0.9977613715662204
+    },
+    {
+      "code": "GV16",
+      "side": "midline",
+      "skin": "Posterior region of neck.r",
+      "determinant": 1,
+      "dot": -0.999685790059485
+    },
+    {
+      "code": "GV20",
+      "side": "midline",
+      "skin": "Parietal region.l",
+      "determinant": 1,
+      "dot": -0.9967573220680088
+    },
+    {
+      "code": "CV22",
+      "side": "midline",
+      "skin": "Muscular triangle.l",
+      "determinant": 1,
+      "dot": -0.9825332410563761
+    }
+  ],
+  "maxKeptRouteNearestSkinGapMM": 1.6570881574656893,
+  "worstKeptRoute": "GB:right:1:27",
+  "routeSampleCount": 45823,
+  "unresolvedSpans": 14,
+  "cameraConfigurations": 768,
+  "projectedMarkersChecked": 58684,
+  "maxProjectedClearancePX": 0.7500649335455154,
+  "channels": [
+    "LU",
+    "LI",
+    "ST",
+    "SP",
+    "HT",
+    "SI",
+    "BL",
+    "KI",
+    "PC",
+    "TE",
+    "GB",
+    "LR",
+    "CV",
+    "GV"
+  ],
+  "routes": [
+    {
+      "id": "LU:right:0",
+      "channel": "LU",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.3398831563589895,
+      "worstSegment": 231,
+      "samples": 806,
+      "withheld": []
+    },
+    {
+      "id": "LU:right:1",
+      "channel": "LU",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.4865122680868572,
+      "worstSegment": 33,
+      "samples": 205,
+      "withheld": []
+    },
+    {
+      "id": "LU:left:0",
+      "channel": "LU",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.3399223671269302,
+      "worstSegment": 231,
+      "samples": 806,
+      "withheld": []
+    },
+    {
+      "id": "LU:left:1",
+      "channel": "LU",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.4014731610118873,
+      "worstSegment": 33,
+      "samples": 205,
+      "withheld": []
+    },
+    {
+      "id": "LI:right:0",
+      "channel": "LI",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.2091230197829885,
+      "worstSegment": 15,
+      "samples": 1190,
+      "withheld": []
+    },
+    {
+      "id": "LI:right:1",
+      "channel": "LI",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 0.878488953535297,
+      "worstSegment": 15,
+      "samples": 62,
+      "withheld": [
+        {
+          "segment": 8,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "LI:left:0",
+      "channel": "LI",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.2105851190006265,
+      "worstSegment": 15,
+      "samples": 1189,
+      "withheld": []
+    },
+    {
+      "id": "LI:left:1",
+      "channel": "LI",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 0.8784905235821785,
+      "worstSegment": 15,
+      "samples": 62,
+      "withheld": [
+        {
+          "segment": 8,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "ST:right:0",
+      "channel": "ST",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.3850308608418906,
+      "worstSegment": 307,
+      "samples": 2046,
+      "withheld": []
+    },
+    {
+      "id": "ST:right:1",
+      "channel": "ST",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.275612773935194,
+      "worstSegment": 14,
+      "samples": 351,
+      "withheld": []
+    },
+    {
+      "id": "ST:right:2",
+      "channel": "ST",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.394296050205817,
+      "worstSegment": 27,
+      "samples": 148,
+      "withheld": []
+    },
+    {
+      "id": "ST:right:3",
+      "channel": "ST",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.0458995103304045,
+      "worstSegment": 48,
+      "samples": 353,
+      "withheld": []
+    },
+    {
+      "id": "ST:left:0",
+      "channel": "ST",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.384970487615726,
+      "worstSegment": 306,
+      "samples": 2041,
+      "withheld": []
+    },
+    {
+      "id": "ST:left:1",
+      "channel": "ST",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.2758873224135159,
+      "worstSegment": 14,
+      "samples": 350,
+      "withheld": []
+    },
+    {
+      "id": "ST:left:2",
+      "channel": "ST",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.391661744764452,
+      "worstSegment": 27,
+      "samples": 148,
+      "withheld": []
+    },
+    {
+      "id": "ST:left:3",
+      "channel": "ST",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.0509100983472046,
+      "worstSegment": 48,
+      "samples": 353,
+      "withheld": []
+    },
+    {
+      "id": "SP:right:0",
+      "channel": "SP",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.2143362483606432,
+      "worstSegment": 428,
+      "samples": 1681,
+      "withheld": []
+    },
+    {
+      "id": "SP:left:0",
+      "channel": "SP",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.214462599763169,
+      "worstSegment": 428,
+      "samples": 1682,
+      "withheld": []
+    },
+    {
+      "id": "HT:right:0",
+      "channel": "HT",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.3274786367479556,
+      "worstSegment": 217,
+      "samples": 713,
+      "withheld": []
+    },
+    {
+      "id": "HT:right:1",
+      "channel": "HT",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 0.8000015345784613,
+      "worstSegment": 0,
+      "samples": 16,
+      "withheld": []
+    },
+    {
+      "id": "HT:left:0",
+      "channel": "HT",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.3264706302876454,
+      "worstSegment": 217,
+      "samples": 713,
+      "withheld": []
+    },
+    {
+      "id": "HT:left:1",
+      "channel": "HT",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 0.7999981593669496,
+      "worstSegment": 0,
+      "samples": 16,
+      "withheld": []
+    },
+    {
+      "id": "SI:right:0",
+      "channel": "SI",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.221023553465513,
+      "worstSegment": 301,
+      "samples": 1217,
+      "withheld": [
+        {
+          "segment": 175,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "SI:right:1",
+      "channel": "SI",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.4121633624820318,
+      "worstSegment": 17,
+      "samples": 62,
+      "withheld": []
+    },
+    {
+      "id": "SI:left:0",
+      "channel": "SI",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.2210252139530697,
+      "worstSegment": 301,
+      "samples": 1217,
+      "withheld": [
+        {
+          "segment": 175,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "SI:left:1",
+      "channel": "SI",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.4121633624820236,
+      "worstSegment": 17,
+      "samples": 62,
+      "withheld": []
+    },
+    {
+      "id": "BL:right:0",
+      "channel": "BL",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.407592809643006,
+      "worstSegment": 820,
+      "samples": 2532,
+      "withheld": []
+    },
+    {
+      "id": "BL:right:1",
+      "channel": "BL",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.3520308499858782,
+      "worstSegment": 13,
+      "samples": 1230,
+      "withheld": []
+    },
+    {
+      "id": "BL:right:2",
+      "channel": "BL",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.1929481589591278,
+      "worstSegment": 18,
+      "samples": 66,
+      "withheld": []
+    },
+    {
+      "id": "BL:left:0",
+      "channel": "BL",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.4086773882985153,
+      "worstSegment": 820,
+      "samples": 2531,
+      "withheld": []
+    },
+    {
+      "id": "BL:left:1",
+      "channel": "BL",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.342937196468809,
+      "worstSegment": 13,
+      "samples": 1227,
+      "withheld": []
+    },
+    {
+      "id": "BL:left:2",
+      "channel": "BL",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.1929417196228655,
+      "worstSegment": 18,
+      "samples": 66,
+      "withheld": []
+    },
+    {
+      "id": "KI:right:0",
+      "channel": "KI",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.2091384837087213,
+      "worstSegment": 29,
+      "samples": 1844,
+      "withheld": [
+        {
+          "segment": 293,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "KI:left:0",
+      "channel": "KI",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.2091428736300978,
+      "worstSegment": 29,
+      "samples": 1862,
+      "withheld": [
+        {
+          "segment": 293,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "PC:right:0",
+      "channel": "PC",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.241110401969852,
+      "worstSegment": 212,
+      "samples": 778,
+      "withheld": []
+    },
+    {
+      "id": "PC:right:1",
+      "channel": "PC",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.2106202323467252,
+      "worstSegment": 34,
+      "samples": 117,
+      "withheld": []
+    },
+    {
+      "id": "PC:left:0",
+      "channel": "PC",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.197485288731356,
+      "worstSegment": 98,
+      "samples": 779,
+      "withheld": []
+    },
+    {
+      "id": "PC:left:1",
+      "channel": "PC",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.2134050799291793,
+      "worstSegment": 34,
+      "samples": 117,
+      "withheld": []
+    },
+    {
+      "id": "TE:right:0",
+      "channel": "TE",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.328064373041189,
+      "worstSegment": 367,
+      "samples": 1422,
+      "withheld": []
+    },
+    {
+      "id": "TE:left:0",
+      "channel": "TE",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.3273069305066172,
+      "worstSegment": 367,
+      "samples": 1421,
+      "withheld": []
+    },
+    {
+      "id": "GB:right:0",
+      "channel": "GB",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.238745296356451,
+      "worstSegment": 730,
+      "samples": 3502,
+      "withheld": [
+        {
+          "segment": 798,
+          "reason": "discontinuous reference surface"
+        },
+        {
+          "segment": 799,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "GB:right:1",
+      "channel": "GB",
+      "side": "right",
+      "branch": true,
+      "maxGapMM": 1.6570881574656893,
+      "worstSegment": 27,
+      "samples": 107,
+      "withheld": []
+    },
+    {
+      "id": "GB:left:0",
+      "channel": "GB",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.4390805236480588,
+      "worstSegment": 749,
+      "samples": 3492,
+      "withheld": [
+        {
+          "segment": 798,
+          "reason": "discontinuous reference surface"
+        },
+        {
+          "segment": 799,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "GB:left:1",
+      "channel": "GB",
+      "side": "left",
+      "branch": true,
+      "maxGapMM": 1.6547600715942388,
+      "worstSegment": 27,
+      "samples": 107,
+      "withheld": []
+    },
+    {
+      "id": "LR:right:0",
+      "channel": "LR",
+      "side": "right",
+      "branch": false,
+      "maxGapMM": 1.320241024486751,
+      "worstSegment": 153,
+      "samples": 1433,
+      "withheld": []
+    },
+    {
+      "id": "LR:left:0",
+      "channel": "LR",
+      "side": "left",
+      "branch": false,
+      "maxGapMM": 1.3168879020996387,
+      "worstSegment": 153,
+      "samples": 1433,
+      "withheld": []
+    },
+    {
+      "id": "CV:midline:0",
+      "channel": "CV",
+      "side": "midline",
+      "branch": false,
+      "maxGapMM": 1.5169030490331998,
+      "worstSegment": 61,
+      "samples": 762,
+      "withheld": [
+        {
+          "segment": 0,
+          "reason": "unregistered endpoint"
+        },
+        {
+          "segment": 60,
+          "reason": "discontinuous reference surface"
+        },
+        {
+          "segment": 225,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    },
+    {
+      "id": "GV:midline:0",
+      "channel": "GV",
+      "side": "midline",
+      "branch": false,
+      "maxGapMM": 1.4205629704259655,
+      "worstSegment": 10,
+      "samples": 1301,
+      "withheld": [
+        {
+          "segment": 323,
+          "reason": "discontinuous reference surface"
+        }
+      ]
+    }
+  ],
+  "largestMarkerGaps": [
+    {
+      "code": "ST7",
+      "side": "left",
+      "skin": "Lobule of auricle.l",
+      "gapMM": 0.8000072782253472,
+      "anchorResidualMM": 0.000002628070056729046,
+      "clearanceResidualMM": 0.000009182278654307378,
+      "normalDot": -1.0000000038134953,
+      "determinant": 1
+    },
+    {
+      "code": "SI6",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "gapMM": 0.8000065362004709,
+      "anchorResidualMM": 0.000001795323395695473,
+      "clearanceResidualMM": 0.000008372381253245385,
+      "normalDot": -0.999999997890638,
+      "determinant": 1
+    },
+    {
+      "code": "ST7",
+      "side": "right",
+      "skin": "Lobule of auricle.r",
+      "gapMM": 0.8000062476917814,
+      "anchorResidualMM": 0.000004495516765378404,
+      "clearanceResidualMM": 0.000009182278654307378,
+      "normalDot": -1.0000000038134953,
+      "determinant": 1
+    },
+    {
+      "code": "LI15",
+      "side": "left",
+      "skin": "Deltoid region.l",
+      "gapMM": 0.8000057379517738,
+      "anchorResidualMM": 0.0000021871971264356802,
+      "clearanceResidualMM": 0.000006223845756717224,
+      "normalDot": -0.9999999986308875,
+      "determinant": 1
+    },
+    {
+      "code": "LI6",
+      "side": "right",
+      "skin": "Posterior region of forearm.r",
+      "gapMM": 0.8000055526636026,
+      "anchorResidualMM": 0.000007076891567022835,
+      "clearanceResidualMM": 0.00001104175634941686,
+      "normalDot": -0.9999999973040004,
+      "determinant": 1
+    },
+    {
+      "code": "GB16",
+      "side": "left",
+      "skin": "Parietal region.l",
+      "gapMM": 0.8000054225469355,
+      "anchorResidualMM": 0.000003917586901594681,
+      "clearanceResidualMM": 0.000004609235941250174,
+      "normalDot": 0.9999999961859728,
+      "determinant": 1
+    },
+    {
+      "code": "LU4",
+      "side": "left",
+      "skin": "Anterior region of arm.l",
+      "gapMM": 0.8000054058164112,
+      "anchorResidualMM": 0.0000034609707104768574,
+      "clearanceResidualMM": 0.000003765850859768219,
+      "normalDot": 0.9999999974562044,
+      "determinant": 1
+    },
+    {
+      "code": "LI2",
+      "side": "left",
+      "skin": "Dorsal surfaces of digits of hand.l",
+      "gapMM": 0.8000053994113959,
+      "anchorResidualMM": 0.0000014588722154696101,
+      "clearanceResidualMM": 0.0000057517718846743464,
+      "normalDot": 1.0000000051767208,
+      "determinant": 1
+    },
+    {
+      "code": "KI7",
+      "side": "left",
+      "skin": "Posterior region of leg.l",
+      "gapMM": 0.8000053112894611,
+      "anchorResidualMM": 0.000003464404781302453,
+      "clearanceResidualMM": 0.000009705526667501593,
+      "normalDot": -1.0000000046170918,
+      "determinant": 1
+    },
+    {
+      "code": "BL41",
+      "side": "left",
+      "skin": "Scapular region.l",
+      "gapMM": 0.8000052879857968,
+      "anchorResidualMM": 0.000014842398607304226,
+      "clearanceResidualMM": 0.000009346266812583444,
+      "normalDot": 1.0000000003034943,
+      "determinant": 1
+    },
+    {
+      "code": "KI3",
+      "side": "left",
+      "skin": "Medial malleolus.l",
+      "gapMM": 0.8000052852965724,
+      "anchorResidualMM": 0.0000021679385938666313,
+      "clearanceResidualMM": 0.000004231553850513499,
+      "normalDot": 1.0000000018367388,
+      "determinant": 1
+    },
+    {
+      "code": "SI10",
+      "side": "right",
+      "skin": "Scapular region.r",
+      "gapMM": 0.8000052464886253,
+      "anchorResidualMM": 0.000001594595334479152,
+      "clearanceResidualMM": 0.000007651693668108436,
+      "normalDot": 1.000000005191741,
+      "determinant": 1
+    },
+    {
+      "code": "BL66",
+      "side": "right",
+      "skin": "Dorsal surfaces of digits of foot.r",
+      "gapMM": 0.8000052093594168,
+      "anchorResidualMM": 0.000004979771286247435,
+      "clearanceResidualMM": 0.000005355849136503656,
+      "normalDot": 1.0000000029384104,
+      "determinant": 1
+    },
+    {
+      "code": "ST11",
+      "side": "left",
+      "skin": "Sternocleidomastoid region.l",
+      "gapMM": 0.8000050065701837,
+      "anchorResidualMM": 0.0000031504721023096257,
+      "clearanceResidualMM": 0.000008211702943193472,
+      "normalDot": 1.0000000028868063,
+      "determinant": 1
+    },
+    {
+      "code": "SP20",
+      "side": "right",
+      "skin": "Pectoral region.r",
+      "gapMM": 0.8000049102414536,
+      "anchorResidualMM": 0.000003163342846094056,
+      "clearanceResidualMM": 0.00000932395111038678,
+      "normalDot": -1.0000000017332937,
+      "determinant": 1
+    },
+    {
+      "code": "ST8",
+      "side": "left",
+      "skin": "Frontal region.l",
+      "gapMM": 0.8000049070679227,
+      "anchorResidualMM": 5.232444270104247e-7,
+      "clearanceResidualMM": 0.0000070382907439385345,
+      "normalDot": 1.0000000011718262,
+      "determinant": 1
+    },
+    {
+      "code": "KI9",
+      "side": "right",
+      "skin": "Posterior region of leg.r",
+      "gapMM": 0.800004889513791,
+      "anchorResidualMM": 0.0000038947859991054845,
+      "clearanceResidualMM": 0.0000026889760201868722,
+      "normalDot": -1.000000000003399,
+      "determinant": 1
+    },
+    {
+      "code": "HT5",
+      "side": "left",
+      "skin": "Anterior region of forearm.l",
+      "gapMM": 0.8000048839854357,
+      "anchorResidualMM": 0.000002755020577577285,
+      "clearanceResidualMM": 0.000008818431648478722,
+      "normalDot": 1.0000000002387537,
+      "determinant": 1
+    },
+    {
+      "code": "KI15",
+      "side": "left",
+      "skin": "Umbilical region.l",
+      "gapMM": 0.8000048560128112,
+      "anchorResidualMM": 0.000009901412412735366,
+      "clearanceResidualMM": 0.000007141683821038117,
+      "normalDot": 1.0000000048053466,
+      "determinant": 1
+    },
+    {
+      "code": "TE13",
+      "side": "right",
+      "skin": "Posterior region of arm.r",
+      "gapMM": 0.8000048170106774,
+      "anchorResidualMM": 0.000004176259929573132,
+      "clearanceResidualMM": 0.000009134644392172063,
+      "normalDot": 1.0000000038591887,
+      "determinant": 1
+    }
+  ],
+  "limits": [
+    "Kept-route distances use the complete reference skin,not exposed deep tissue.",
+    "Marker bindings checked against named source mesh/face/barycentric anchors.",
+    "Projection matrix is not a rendered visibility test; halo,depth and screenshot appearance require Edge review.",
+    "Internal dashed traditional connections are assessed separately and are not physical surface routes."
+  ]
+}

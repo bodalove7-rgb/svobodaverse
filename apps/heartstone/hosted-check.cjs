@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.join(__dirname,'public'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+for(const [relative,sha]of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname,'tests/fixtures/protected-assets.json')))))assert.equal(hash(fs.readFileSync(path.join(root,relative))),sha,relative+' must remain unchanged');
+const registration=JSON.parse(fs.readFileSync(path.join(root,'body3d/registration.json')));assert.equal(registration.points.length,670);assert.equal(registration.points.filter(p=>p.registration.valid).length,669);
+let count=0;for(const entry of ['index.html','first-breath/index.html','connect.html']){const html=fs.readFileSync(path.join(root,entry),'utf8');for(const match of html.matchAll(/(?:src|href)="([^"]+)"/g)){const url=new URL(match[1],'https://fixture.test/'+entry);if(url.origin!=='https://fixture.test'||url.hash)continue;const file=path.join(root,decodeURIComponent(url.pathname));assert.ok(fs.existsSync(file),entry+' asset: '+url.pathname);count++;}}
+const hosting=JSON.parse(fs.readFileSync(path.join(__dirname,'.openai/hosting.json')));assert.equal(hosting.project_id,'appgprj_6ae5ed04eabc8191b726e59c22f7f50b');assert.equal(hosting.d1,'DB');assert.equal(hosting.r2,'BUCKET');assert.ok(!hosting.static);
+assert.ok(!fs.existsSync(path.join(root,'.env.local')));assert.ok(!fs.existsSync(path.join(root,'connection.json')));assert.ok(!fs.readFileSync(path.join(root,'hosted-companion.js'),'utf8').includes("window.fetch=function"));
+console.log('LINKED HOSTED CHECK PASS: '+count+' entry assets; 10 original GLBs, source/registration/checkpoints unchanged; 669 valid sites; private same-Site storage manifest; no public credential files.');

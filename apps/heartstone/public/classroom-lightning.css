@@ -1,0 +1,200 @@
+.lightning-atlas {
+  --lightning-ink: #effbff;
+  --lightning-muted: #a9c3d8;
+  display: grid;
+  gap: 1.4rem;
+  color: var(--lightning-ink);
+}
+
+.lightning-atlas-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.34fr);
+  gap: 1rem;
+  align-items: end;
+  padding: clamp(1.4rem, 3vw, 2.8rem);
+  overflow: hidden;
+  border: 1px solid rgba(103, 230, 255, 0.42);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 76% 20%, rgba(255, 218, 89, 0.2), transparent 24%),
+    radial-gradient(circle at 18% 84%, rgba(71, 227, 255, 0.18), transparent 29%),
+    linear-gradient(125deg, rgba(4, 21, 49, 0.98), rgba(37, 13, 72, 0.97));
+  box-shadow: inset 0 0 45px rgba(255,255,255,.04), 0 20px 50px rgba(0,0,0,.24);
+}
+
+.lightning-atlas-hero h1 { margin: 0.2rem 0 0.7rem; font-size: clamp(2.6rem, 7vw, 6.4rem); line-height: 0.94; }
+.lightning-atlas-hero p { margin: 0; max-width: 780px; color: #d6e8f5; font-size: 1.08rem; line-height: 1.7; }
+.lightning-atlas-hero aside { display: grid; gap: 0.35rem; padding: 1rem; border-left: 4px solid #ffd45f; background: rgba(6,18,46,.7); }
+.lightning-atlas-hero aside strong { color: #fff0a5; font-size: 1.15rem; }
+.lightning-atlas-hero aside span, .lightning-atlas-hero aside small { color: #bad2e5; }
+
+.lightning-safety-banner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.8rem 1rem;
+  align-items: center;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(255, 104, 112, 0.62);
+  border-radius: 16px;
+  background: linear-gradient(100deg, rgba(88, 19, 38, 0.78), rgba(31, 15, 54, 0.88));
+}
+.lightning-safety-banner strong { color: #ffbec2; text-transform: uppercase; letter-spacing: .08em; }
+.lightning-safety-banner p { margin: 0; color: #ffe9e9; line-height: 1.55; }
+.lightning-safety-banner a { color: #fff3aa; font-weight: 800; }
+
+.lightning-twelvefold {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+.lightning-twelvefold button {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.15rem 0.7rem;
+  min-height: 112px;
+  padding: 0.9rem;
+  text-align: left;
+  color: var(--lightning-ink);
+  border: 1px solid color-mix(in srgb, var(--lightning-accent) 58%, transparent);
+  border-radius: 15px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--lightning-accent) 17%, #07122d), rgba(7,15,37,.92));
+  cursor: pointer;
+}
+.lightning-twelvefold button:hover, .lightning-twelvefold button:focus-visible { transform: translateY(-2px); box-shadow: 0 0 25px color-mix(in srgb, var(--lightning-accent) 24%, transparent); }
+.lightning-twelvefold button > span { grid-row: 1 / 3; color: var(--lightning-accent); font-weight: 950; }
+.lightning-twelvefold strong { font-size: 1rem; }
+.lightning-twelvefold small { color: var(--lightning-muted); line-height: 1.35; }
+
+.lightning-field-stack { display: grid; gap: 1.15rem; }
+.lightning-field {
+  scroll-margin-top: 1rem;
+  padding: clamp(1.1rem, 2.4vw, 2rem);
+  border: 1px solid color-mix(in srgb, var(--lightning-accent) 38%, rgba(255,255,255,.12));
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 92% 8%, color-mix(in srgb, var(--lightning-accent) 16%, transparent), transparent 28%),
+    linear-gradient(135deg, rgba(8, 24, 54, 0.96), rgba(17, 11, 42, 0.96));
+  box-shadow: inset 0 0 32px rgba(255,255,255,.025);
+}
+.lightning-field > header { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: center; }
+.lightning-field > header > span { display: grid; place-items: center; width: 52px; height: 52px; border: 1px solid var(--lightning-accent); border-radius: 50%; color: var(--lightning-accent); font-weight: 950; box-shadow: 0 0 18px color-mix(in srgb, var(--lightning-accent) 32%, transparent); }
+.lightning-field > header p { margin: 0 0 0.2rem; color: var(--lightning-accent); font-size: 0.76rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
+.lightning-field > header h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.7rem); }
+.lightning-field-summary { max-width: 960px; margin: 1rem 0; color: #dcecf5; font-size: 1.04rem; line-height: 1.7; }
+.lightning-facts { display: grid; gap: 0.65rem; margin: 0; padding-left: 1.3rem; color: #bdd3e4; line-height: 1.55; }
+.lightning-facts li::marker { color: var(--lightning-accent); }
+
+.lightning-phenomena, .lightning-records, .lightning-media { margin-top: 1.3rem; }
+.lightning-phenomena h3, .lightning-records h3, .lightning-media h3 { color: #f4fbff; }
+.lightning-phenomena > div, .lightning-records > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.65rem; }
+.lightning-phenomena article, .lightning-records article { padding: 0.9rem; border: 1px solid rgba(255,255,255,.12); border-radius: 13px; background: rgba(3,13,34,.62); }
+.lightning-phenomena article { border-top-color: var(--phenomenon-color); }
+.lightning-phenomena span, .lightning-records span { display: block; margin-bottom: .35rem; color: var(--phenomenon-color, var(--lightning-accent)); font-size: .72rem; font-weight: 850; text-transform: uppercase; }
+.lightning-phenomena strong, .lightning-records strong { font-size: 1.06rem; }
+.lightning-phenomena p, .lightning-records p { margin: .45rem 0 0; color: var(--lightning-muted); line-height: 1.48; }
+.lightning-records strong { color: #fff2a6; font-size: 1.35rem; }
+
+.lightning-media > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.lightning-media figure { margin: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.15); border-radius: 15px; background: rgba(2,10,27,.72); }
+.lightning-media img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #030919; }
+.lightning-media figcaption { display: grid; gap: .35rem; padding: .85rem; }
+.lightning-media figcaption span { color: #c8dce9; line-height: 1.45; }
+.lightning-media figcaption small { color: #90a9bf; }
+
+.lightning-sound-door, .lightning-history-door {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.2rem;
+  padding: 1rem;
+  border: 1px solid rgba(255, 213, 80, .42);
+  border-radius: 15px;
+  background: linear-gradient(105deg, rgba(255,192,54,.12), rgba(84,47,151,.2));
+}
+.lightning-sound-door p, .lightning-history-door p { margin: 0; color: #ffe27c; font-size: .72rem; font-weight: 850; text-transform: uppercase; }
+.lightning-sound-door h3, .lightning-history-door h3 { margin: .15rem 0 .35rem; }
+.lightning-sound-door span, .lightning-history-door span { color: #bdd3e4; }
+.lightning-sound-door button, .lightning-history-door button { flex: 0 0 auto; min-height: 44px; padding: .7rem 1rem; border: 1px solid #ffe278; border-radius: 11px; color: #08162d; font-weight: 900; background: linear-gradient(105deg, #77efff, #fff1a5 55%, #d78cff); cursor: pointer; }
+
+.lightning-field-sources { margin-top: 1.2rem; padding-top: .9rem; border-top: 1px solid rgba(255,255,255,.1); }
+.lightning-field-sources > span { display: block; margin-bottom: .5rem; color: #9eb8cd; font-size: .72rem; font-weight: 850; text-transform: uppercase; }
+.lightning-field-sources > div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lightning-field-sources a { display: grid; gap: .1rem; min-width: min(100%, 240px); padding: .55rem .7rem; border: 1px solid rgba(112,231,255,.22); border-radius: 10px; color: #dffbff; background: rgba(6,24,49,.6); text-decoration: none; }
+.lightning-field-sources a strong { color: var(--lightning-accent); font-size: .7rem; }
+.lightning-field-sources a span { font-size: .77rem; }
+
+.lightning-source-cabinet { padding: 1.2rem; border: 1px solid rgba(86,230,255,.28); border-radius: 20px; background: rgba(5,17,42,.86); }
+.lightning-source-cabinet > header { display: flex; justify-content: space-between; gap: 1rem; align-items: end; margin-bottom: 1rem; }
+.lightning-source-cabinet h2 { margin: .1rem 0 0; }
+.lightning-source-cabinet header p, .lightning-source-cabinet header span { margin: 0; color: #7feeff; }
+.lightning-source-cabinet > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; }
+.lightning-source-cabinet a { display: grid; gap: .28rem; padding: .75rem; border: 1px solid rgba(255,255,255,.1); border-radius: 11px; color: #edfaff; background: rgba(14,27,59,.76); text-decoration: none; }
+.lightning-source-cabinet a span { color: #80eaff; font-size: .67rem; text-transform: uppercase; }
+.lightning-source-cabinet a small { color: #91a9bd; }
+
+.thunder-audio-control { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: .42rem; padding-top: .5rem; border-top: 1px solid rgba(255,255,255,.12); }
+.thunder-audio-toggle, .thunder-audio-test, .thunder-audio-library-open { min-height: 36px; border: 1px solid rgba(118,234,255,.34); border-radius: 9px; color: #e9faff; font-weight: 850; background: #102a50; cursor: pointer; }
+.thunder-audio-toggle[aria-pressed="true"] { color: #06162a; background: linear-gradient(105deg, #75f4ff, #fff09b, #db8cff); }
+.thunder-audio-profile, .thunder-audio-volume { display: grid; gap: .2rem; color: #a9c1d6; font-size: .67rem; font-weight: 850; }
+.thunder-audio-profile select { min-width: 0; height: 34px; border: 1px solid rgba(255,255,255,.16); border-radius: 8px; color: #effaff; background: #091a37; }
+.thunder-audio-volume { grid-column: 1 / -1; grid-template-columns: 1fr auto; }
+.thunder-audio-volume input { grid-column: 1 / -1; width: 100%; }
+.thunder-audio-status { grid-column: 1 / -1; color: #94abc0; line-height: 1.35; }
+
+.thunder-sound-library[hidden] { display: none; }
+.thunder-sound-library { position: fixed; inset: 0; z-index: 10020; display: grid; place-items: center; padding: 1rem; background: rgba(1,6,20,.82); backdrop-filter: blur(10px); }
+.thunder-library-card { width: min(1180px, 100%); max-height: calc(100vh - 2rem); overflow: auto; padding: clamp(1rem, 2.2vw, 1.8rem); border: 1px solid rgba(99,236,255,.42); border-radius: 22px; color: #effbff; background: radial-gradient(circle at 82% 8%, rgba(214,93,255,.18), transparent 26%), linear-gradient(135deg, #061833, #190c35 72%); box-shadow: 0 26px 80px rgba(0,0,0,.6); }
+.thunder-library-card > header { display: flex; justify-content: space-between; gap: 1rem; align-items: start; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,.12); }
+.thunder-library-card > header p, .thunder-generator p, .thunder-library-family > div > p, .resonance-orb-copy > p { margin: 0; color: #73efff; font-size: .72rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+.thunder-library-card h2, .thunder-library-card h3 { margin: .2rem 0 .45rem; }
+.thunder-library-card header span, .thunder-generator span, .thunder-library-family > div > span, .resonance-orb-copy > span { color: #adc6d9; line-height: 1.48; }
+.thunder-library-card [data-thunder-library-close] { min-height: 42px; padding: .6rem .85rem; border: 1px solid rgba(255,255,255,.28); border-radius: 10px; color: #eefaff; background: #12264a; cursor: pointer; }
+
+.thunder-generator { display: grid; grid-template-columns: minmax(210px, 1.2fr) repeat(4, minmax(125px, .65fr)) auto; gap: .65rem; align-items: end; margin: 1rem 0; padding: 1rem; border: 1px solid rgba(255,211,88,.38); border-radius: 15px; background: rgba(255,206,67,.07); }
+.thunder-generator label { display: grid; gap: .28rem; color: #bdd1e1; font-size: .72rem; font-weight: 800; }
+.thunder-generator select { min-width: 0; min-height: 38px; border: 1px solid rgba(255,255,255,.18); border-radius: 8px; color: #effaff; background: #0a1d3d; }
+.thunder-generator button, [data-resonance-orb-toggle] { min-height: 40px; padding: .6rem .8rem; border: 1px solid #ffe47b; border-radius: 9px; color: #07162c; font-weight: 900; background: linear-gradient(105deg, #70f0ff, #fff1a0 56%, #d886ff); cursor: pointer; }
+
+.resonance-orb-panel { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(340px, 1.28fr); gap: 1rem; align-items: center; margin: 1rem 0; padding: 1rem; border: 1px solid rgba(103,225,255,.3); border-radius: 16px; background: linear-gradient(120deg, rgba(8,38,68,.8), rgba(39,13,64,.78)); }
+.resonance-orb-copy { display: grid; gap: .35rem; }
+.resonance-orb-copy button { justify-self: start; margin-top: .45rem; }
+.resonance-orb-copy button[aria-pressed="false"] { color: #dfeefa; border-color: rgba(255,255,255,.22); background: #112444; }
+.resonance-orb-stage { display: grid; place-items: center; min-height: 120px; border-radius: 14px; background: radial-gradient(circle, rgba(55,85,151,.2), rgba(2,7,24,.8)); }
+.resonance-orb-stage canvas { display: block; width: 100%; height: min(340px, 38vh); }
+.resonance-orb-stage canvas[hidden] { display: none; }
+.resonance-orb-stage small { padding: .5rem; color: #9ab7cc; }
+
+.thunder-library-family { margin-top: 1.2rem; }
+.thunder-library-family > div:first-child { margin-bottom: .65rem; }
+.thunder-library-family.is-electrical { padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.12); }
+.thunder-library-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; }
+.thunder-library-grid button { display: grid; gap: .35rem; min-height: 132px; padding: .75rem; text-align: left; border: 1px solid rgba(255,255,255,.13); border-radius: 11px; color: #edfaff; background: rgba(10,27,58,.88); cursor: pointer; }
+.thunder-library-grid button:hover, .thunder-library-grid button:focus-visible, .thunder-library-grid button.is-selected { border-color: #6cecff; box-shadow: inset 0 0 20px rgba(96,225,255,.1); }
+.thunder-library-grid button.is-selected { background: linear-gradient(135deg, rgba(26,91,126,.88), rgba(72,31,105,.82)); }
+.thunder-library-grid button span { color: #a8bfd2; line-height: 1.4; }
+.thunder-library-grid button small { align-self: end; color: #ffe579; font-weight: 800; }
+.thunder-library-card > footer { margin-top: 1rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.12); color: #9eb5c9; }
+
+@media (max-width: 1020px) {
+  .lightning-atlas-hero, .resonance-orb-panel { grid-template-columns: 1fr; }
+  .lightning-twelvefold, .lightning-phenomena > div, .lightning-records > div, .lightning-source-cabinet > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thunder-generator { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thunder-generator > div { grid-column: 1 / -1; }
+  .thunder-library-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 680px) {
+  .lightning-safety-banner { grid-template-columns: 1fr; }
+  .lightning-twelvefold, .lightning-phenomena > div, .lightning-records > div, .lightning-media > div, .lightning-source-cabinet > div, .thunder-library-grid { grid-template-columns: 1fr; }
+  .lightning-sound-door, .lightning-history-door, .lightning-source-cabinet > header, .thunder-library-card > header { align-items: stretch; flex-direction: column; }
+  .thunder-generator { grid-template-columns: 1fr; }
+  .thunder-generator > div { grid-column: auto; }
+  .thunder-sound-library { padding: .35rem; }
+  .thunder-library-card { max-height: calc(100vh - .7rem); border-radius: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightning-twelvefold button { transition: none; }
+  .lightning-twelvefold button:hover { transform: none; }
+}

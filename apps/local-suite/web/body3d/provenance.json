@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "referenceProject": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+  "referenceVersion": 20,
+  "referenceCommit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+  "skinVersion": "skin-v1-registration-2",
+  "runtimeEngine": "Three.js r184, shared with HeartStone globe",
+  "assets": [
+    {
+      "path": "models/skin.glb",
+      "bytes": 770296,
+      "sha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639"
+    },
+    {
+      "path": "models/muscles.glb",
+      "bytes": 1911456,
+      "sha256": "f290a69f84b899f1b9f2dc60c771f4e1cb12194f5bfb2be697d26de2c505ace9"
+    },
+    {
+      "path": "models/skeleton.glb",
+      "bytes": 1195788,
+      "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb"
+    },
+    {
+      "path": "registration.json",
+      "bytes": 1922343,
+      "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff"
+    },
+    {
+      "path": "vendor/anatomy-tools.js",
+      "bytes": 154565,
+      "sha256": "92b4424cb21550c2a1c7bdf0c10f301be21559c53fa3b8321f025fb179067d63"
+    },
+    {
+      "path": "vendor/draco/draco_wasm_wrapper.js",
+      "bytes": 58456,
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+    },
+    {
+      "path": "vendor/draco/draco_decoder.wasm",
+      "bytes": 192420,
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+    },
+    {
+      "path": "models/organs.glb",
+      "bytes": 1416940,
+      "sha256": "c30dc26806cd3a380bc625dd1407c3a08d8cbe3808c6c3d1d79d13c697cfe304"
+    },
+    {
+      "path": "models/arteries.glb",
+      "bytes": 1580300,
+      "sha256": "05360f03f9bf36c2fc7b42d6c112f5b4e70c36f573cc2bc1133773704663df25"
+    },
+    {
+      "path": "models/veins.glb",
+      "bytes": 1039368,
+      "sha256": "9f72980fcaa074fb5d83eb6f9bbbff03216161e7c6afb4890e625a21422614bb"
+    },
+    {
+      "path": "models/nerves.glb",
+      "bytes": 1020216,
+      "sha256": "4c84983f06202c8f0c0f1f362dd9e01bc13d8f6b3394c7f58ba1983890afd483"
+    },
+    {
+      "path": "models/fascia.glb",
+      "bytes": 260608,
+      "sha256": "555c3020f8fec2877c405ba5c11de7000e10c0863838de364169026130e971c2"
+    },
+    {
+      "path": "models/ligaments.glb",
+      "bytes": 1010824,
+      "sha256": "0a534a7dbc1507e2e151b8ff101925a99d8a31414f1b6195e67cceebe667bd82"
+    },
+    {
+      "path": "models/lymphatic.glb",
+      "bytes": 380356,
+      "sha256": "471811df54da8774a31c9d9995f55572f7caa7192a375531d1b5bef2987eb636"
+    }
+  ],
+  "anatomyStudyVersion": "0.10.0",
+  "movementRig": "Parked by Boda October 28,2026; no motion code or pose assets imported.",
+  "workbench": "Compact tool groups; optional independent traveling study; static muscle actions; authored mineral constellation. No new source anatomical geometry or coordinate rewrite.",
+  "inspection": "Repeatable standing camera stations and CPU skin/route/projection audit. Clinical and GPU visibility validation remain separate.",
+  "symbolicStudy": "Chakra Room canonical palette slots retained; eight published petal counts are traditional teaching. Cord/star/meridian-color tours are labeled personal visualization,not physiology.",
+  "standingParity": "Regional channel directory,procedural petal diagrams,crystal cord/light circuits and four lazy floor symbols. Existing source registration/anatomy retained. Arm/leg camera framing and explicit regional filter matching; source-point lists follow Lung-first channel order.",
+  "pointReading": "Enabled-marker camera projection,collision/occlusion labels,English-first hover,screen capture radius and shared click targets. No point coordinates or biological claims added.",
+  "surfaceReview": "Fourteen withheld spans measured independently against the pinned complete skin; lazy report and bounded optional endpoint pins. Original registration and gaps retained. Inspection stops qi,cord and camera-follow."
+}

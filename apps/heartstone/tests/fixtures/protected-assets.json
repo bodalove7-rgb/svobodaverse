@@ -1,0 +1,15 @@
+{
+  "body3d/models/lymphatic.glb": "471811df54da8774a31c9d9995f55572f7caa7192a375531d1b5bef2987eb636",
+  "body3d/models/arteries.glb": "05360f03f9bf36c2fc7b42d6c112f5b4e70c36f573cc2bc1133773704663df25",
+  "body3d/models/ligaments.glb": "0a534a7dbc1507e2e151b8ff101925a99d8a31414f1b6195e67cceebe667bd82",
+  "body3d/models/nerves.glb": "4c84983f06202c8f0c0f1f362dd9e01bc13d8f6b3394c7f58ba1983890afd483",
+  "body3d/models/organs.glb": "c30dc26806cd3a380bc625dd1407c3a08d8cbe3808c6c3d1d79d13c697cfe304",
+  "body3d/models/skin.glb": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639",
+  "body3d/models/muscles.glb": "f290a69f84b899f1b9f2dc60c771f4e1cb12194f5bfb2be697d26de2c505ace9",
+  "body3d/models/veins.glb": "9f72980fcaa074fb5d83eb6f9bbbff03216161e7c6afb4890e625a21422614bb",
+  "body3d/models/fascia.glb": "555c3020f8fec2877c405ba5c11de7000e10c0863838de364169026130e971c2",
+  "body3d/models/skeleton.glb": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+  "body3d/registration.json": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff",
+  "body3d/core.js": "c9ea09bcdcbcd7986b921639970b8a5e12d66a0032e37d4defc4f88c6a862cac",
+  "body3d/source-checkpoints.js": "f70b0263587141c04f2ab3a6b0d57cf1306916ad1896625a2b7a8c4878115cba"
+}

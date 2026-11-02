@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Ray 01 Blue Hue Roles Preview V0.2</title>
+  <desc id="desc">Brightfield preview expanding Boda's Ray 01 blue seed into practical app roles.</desc>
+  <defs>
+    <radialGradient id="cosmicField" cx="50%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#12336f"/>
+      <stop offset="42%" stop-color="#061a48"/>
+      <stop offset="100%" stop-color="#020718"/>
+    </radialGradient>
+    <radialGradient id="blueSphere" cx="42%" cy="34%" r="64%">
+      <stop offset="0%" stop-color="#f4fbff"/>
+      <stop offset="12%" stop-color="#bfe8ff"/>
+      <stop offset="32%" stop-color="#58b7ff"/>
+      <stop offset="54%" stop-color="#0767f8"/>
+      <stop offset="76%" stop-color="#053ba8"/>
+      <stop offset="100%" stop-color="#02133d"/>
+    </radialGradient>
+    <linearGradient id="blueBridge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#02133d"/>
+      <stop offset="18%" stop-color="#032a7a"/>
+      <stop offset="36%" stop-color="#064bc8"/>
+      <stop offset="52%" stop-color="#0767f8"/>
+      <stop offset="68%" stop-color="#11b8ff"/>
+      <stop offset="84%" stop-color="#68b7ff"/>
+      <stop offset="100%" stop-color="#ecf7ff"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.05  0 0 0 0 0.48  0 0 0 0 1  0 0 0 0.9 0" result="blueGlow"/>
+      <feMerge>
+        <feMergeNode in="blueGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="whiteFire" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.8  0 0 0 0 0.95  0 0 0 0 1  0 0 0 1 0" result="fire"/>
+      <feMerge>
+        <feMergeNode in="fire"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font: 800 48px Arial, sans-serif; fill: #f5fbff; letter-spacing: 1px; }
+      .subtitle { font: 500 22px Arial, sans-serif; fill: #bfe8ff; }
+      .small { font: 500 18px Arial, sans-serif; fill: #c9dcff; }
+      .label { font: 800 22px Arial, sans-serif; fill: #ffffff; }
+      .hex { font: 700 18px Consolas, monospace; fill: #d8ecff; }
+      .note { font: 500 17px Arial, sans-serif; fill: #b9c9ee; }
+      .panel { fill: rgba(255,255,255,0.07); stroke: rgba(191,232,255,0.45); stroke-width: 1.5; }
+      .chipText { font: 700 15px Arial, sans-serif; fill: #f9fdff; }
+      .roleText { font: 500 15px Arial, sans-serif; fill: #d6e8ff; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#cosmicField)"/>
+  <g opacity="0.34">
+    <circle cx="120" cy="140" r="2" fill="#ffffff"/>
+    <circle cx="260" cy="70" r="1.5" fill="#68b7ff"/>
+    <circle cx="520" cy="170" r="2" fill="#ffffff"/>
+    <circle cx="1280" cy="110" r="2.5" fill="#bfe8ff"/>
+    <circle cx="1460" cy="220" r="1.5" fill="#ffffff"/>
+    <circle cx="230" cy="820" r="2" fill="#68b7ff"/>
+    <circle cx="1360" cy="780" r="2" fill="#ffffff"/>
+    <circle cx="1020" cy="900" r="1.5" fill="#bfe8ff"/>
+  </g>
+
+  <text x="90" y="92" class="title">Ray 01 Blue - Candidate Role Expansion</text>
+  <text x="92" y="128" class="subtitle">Source pick: #0767F8 / rgb(7, 103, 248) / hsl(216, 95%, 50%)</text>
+
+  <rect x="78" y="168" width="1444" height="720" rx="28" class="panel"/>
+
+  <g transform="translate(180 260)">
+    <circle cx="300" cy="300" r="218" fill="#053ba8" opacity="0.55" filter="url(#softGlow)"/>
+    <circle cx="300" cy="300" r="180" fill="url(#blueSphere)" filter="url(#softGlow)"/>
+    <circle cx="250" cy="228" r="38" fill="#ecf7ff" opacity="0.92" filter="url(#whiteFire)"/>
+    <circle cx="382" cy="380" r="60" fill="none" stroke="#11b8ff" stroke-width="5" opacity="0.75"/>
+    <circle cx="300" cy="300" r="206" fill="none" stroke="#68b7ff" stroke-width="2" opacity="0.55"/>
+    <circle cx="300" cy="300" r="236" fill="none" stroke="#ecf7ff" stroke-width="1.5" opacity="0.35"/>
+    <text x="88" y="585" class="label">Preview sphere: main blue + glow + white-fire core</text>
+  </g>
+
+  <g transform="translate(790 228)">
+    <text x="0" y="0" class="label">Prudent candidate roles</text>
+    <text x="0" y="34" class="note">These are use roles, not final canon declarations.</text>
+
+    <g transform="translate(0 76)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#02133d" stroke="#244a96"/>
+      <text x="102" y="25" class="chipText">Cosmic depth</text>
+      <text x="102" y="50" class="roleText">Atmosphere only, not black, use sparingly</text>
+      <text x="560" y="40" class="hex">#02133D</text>
+    </g>
+    <g transform="translate(0 156)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#032a7a" stroke="#3b78e8"/>
+      <text x="102" y="25" class="chipText">Deep field</text>
+      <text x="102" y="50" class="roleText">Panel depth, shadowed blue glass</text>
+      <text x="560" y="40" class="hex">#032A7A</text>
+    </g>
+    <g transform="translate(0 236)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#064bc8" stroke="#68b7ff"/>
+      <text x="102" y="25" class="chipText">Builder pillar</text>
+      <text x="102" y="50" class="roleText">Buttons, borders, strong navigation accents</text>
+      <text x="560" y="40" class="hex">#064BC8</text>
+    </g>
+    <g transform="translate(0 316)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#0767f8" stroke="#ecf7ff"/>
+      <text x="102" y="25" class="chipText">Main seed</text>
+      <text x="102" y="50" class="roleText">Boda-picked Ray 01 source color</text>
+      <text x="560" y="40" class="hex">#0767F8</text>
+    </g>
+    <g transform="translate(0 396)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#11b8ff" stroke="#ecf7ff"/>
+      <text x="102" y="25" class="chipText">Blue-fire edge</text>
+      <text x="102" y="50" class="roleText">Rim light, hover edge, electric signal</text>
+      <text x="560" y="40" class="hex">#11B8FF</text>
+    </g>
+    <g transform="translate(0 476)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#68b7ff" stroke="#ffffff"/>
+      <text x="102" y="25" class="chipText">Glow bloom</text>
+      <text x="102" y="50" class="roleText">Halo, header glow, broad luminous aura</text>
+      <text x="560" y="40" class="hex">#68B7FF</text>
+    </g>
+    <g transform="translate(0 556)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#ecf7ff" stroke="#68b7ff"/>
+      <text x="102" y="25" class="chipText">White-fire core</text>
+      <text x="102" y="50" class="roleText">Inner dot, sacred highlight, never tiny body text</text>
+      <text x="560" y="40" class="hex">#ECF7FF</text>
+    </g>
+  </g>
+
+  <rect x="150" y="828" width="1300" height="22" rx="11" fill="url(#blueBridge)" opacity="0.96"/>
+  <text x="150" y="884" class="small">Builder note: deep blue is contrast and cosmic depth. The living signal should come from main seed, blue-fire edge, glow bloom, and white-fire core.</text>
+</svg>

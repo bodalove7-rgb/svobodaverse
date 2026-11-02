@@ -1,0 +1,6 @@
+/* Brightfield + Image Resonance: white-fire loading anchor; quiet, readable local glass. */
+.globe-runtime-status{padding:.8rem 1rem;margin:.6rem 0;border:1px solid #a7dcee;border-radius:12px;color:#123454;background:radial-gradient(circle at 1rem 1rem,#fff 0 4px,#bfefff66 6px,transparent 24px),linear-gradient(110deg,#e8faff,#f2eaff 40%,#fff5d7 75%,#ffe9f3);box-shadow:0 0 16px #bfe8ff33;line-height:1.6}
+.globe-runtime-status p{color:#123454;margin:.2rem 0}.globe-runtime-status button{color:#fff;background:#234e83;border:1px solid #123454;border-radius:8px;padding:.55rem .85rem;font:inherit;cursor:pointer}.globe-runtime-status button:focus-visible{outline:3px solid #ffdf65;outline-offset:3px}
+.globe-runtime-status[hidden]{display:none!important}
+.view:not(.is-active) *{animation-play-state:paused!important}
+:is(#lapidis,#sc-lapidis-portal) [data-lapidis-panel][hidden] *{animation-play-state:paused!important}

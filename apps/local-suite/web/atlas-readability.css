@@ -1,0 +1,184 @@
+/* Readable text/surface pairs for the current Brightfield skin. Keep this last. */
+:root{color-scheme:dark;--ink:#f2f6ff;--muted:#c4d2e9;--paper:#101d34;--paper-strong:#14243e;--line:#637895}
+body{color:var(--ink)}
+button,input,select,textarea{color:#f2f6ff;background-color:#14243e}
+select option{color:#f2f6ff;background:#14243e}
+input::placeholder,textarea::placeholder{color:#b8c6dc;opacity:1}
+main a{color:#9ee8ff}main a:visited{color:#d8c4ff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #78ebff;outline-offset:3px}
+.ui-scale-control span,.ui-scale-control button,.atlas-now-clock small{color:#c4d2e9}
+.hero-copy p:not(.eyebrow),.section-heading p:not(.eyebrow),.view-header p{color:#d0dbee}
+/* Residual paper panels had acquired white text from later cosmic-skin rules. */
+.fact-line,.evidence-block,.expedition-hook,.body-channel-controls,.body-focus-panel,
+.body-master-controls,.body-study-index-counts span,.body-index-card,.body-index-row,.body-index-accordion details,
+.first-breath-states,.first-breath-architecture,.first-breath-boundary,.first-breath-ray-chamber,.first-breath-seal-chamber,
+.first-breath-memory-cabinet,.daily-recent-list article,.daily-practice-intro,.daily-blessing-card,
+.reflex-map-shell,.reflex-index-shell,.reflex-detail,.reflex-index-point,.reflex-extended-section,.reflex-concepts article,.reflex-study-grid section,
+.oil-encyclopedia-detail,.oil-source-list article,.oil-encyclopedia-list button,
+.arizona-stats>div,.arizona-pilot,.arizona-pilot-slot,.arizona-pilot-gates article,.arizona-mineral-card,.mineral-batch,
+.heart-category-selector,.heart-trinity-key article,.heart-category-strip,.heart-build-seed,.heart-pulse-section,.heart-pulse-source-card,.heart-pulse-boundary,
+.trilens-shell,.trilens-card,.chakra-detail-panel,.chakra-pending-links,.chakra-boundary-banner,
+.meridian-digital-row,.meridian-now-banner,.image-resonance-boundary,.mineral-field-inspector,
+.periodic-formula-card,.periodic-detail,.periodic-bridge-card,.elemental-correlation-card,.elemental-correlation-grid article{
+  color:#f2f6ff;background:#101d34;border-color:#637895;--ink:#f2f6ff;--muted:#c4d2e9;
+}
+.fact-line span,.fact-line strong,.body-index-card :is(p,span,small),.body-index-row :is(p,span,small),
+.reflex-detail :is(h2,h3,p,strong,small,span),.reflex-index-point :is(strong,small),.reflex-extended-section :is(p,span,small),
+.oil-encyclopedia-detail :is(h2,h3,p,strong,small,span),.oil-source-list article :is(p,span,small),
+.first-breath-architecture :is(p,span,small,strong),.first-breath-states strong,.daily-recent-list article :is(p,span,small,strong),
+.heart-detail p,.heart-detail-header p:not(.eyebrow),.trilens-card :is(p,span,small,strong),
+.elemental-correlation-card :is(p,span,small,strong),.image-resonance-boundary :is(p,span,small,strong){color:#e7eefb}
+.fact-line span{color:#c4d2e9}
+.evidence-pill,.tag,.pulse-chip,.oil-chip-row span,.oil-encyclopedia-list b,.body-index-metrics span,.body-index-tags span{
+  background:#1c3151;color:#f2f6ff;border-color:#7a8fac;
+}
+.segmented-control button,.index-letter-row button,.body-toggle-row button,.body-pair-button,.body-meridian-button,
+.body-index-actions button,.heart-matrix-actions button,.heart-category-selector>button,#heart-matrix-category-controls button,
+.first-breath-architecture button,.first-breath-states button,.image-resonance-filters button,.image-resonance-detail button,
+.globe-controls button,.globe-result-grid button,.mineral-field-controls>button,.journey-station button,.specimen-ladder button,
+.specimen-ladder-detail button,.arizona-pilot-actions button,.arizona-slot-remove,.arizona-pilot-toggle,.batch-mineral-list button{
+  color:#f2f6ff;background:#162a48;border-color:#7b93b3;
+}
+.segmented-control button.is-active,.body-toggle-row button.is-active,.body-pair-button.is-active,.body-meridian-button.is-active,
+.first-breath-states button.is-active,.heart-category-selector>button.is-active{color:#fff;background:#284b78;border-color:#a9e9ff;box-shadow:inset 0 -3px #78ebff}
+.body-pair-button :is(strong,small,span),.body-index-actions button,.first-breath-states button span,.globe-result-grid button strong{color:#f2f6ff}
+/* Text backplates retain the colored scientific/interpretive fields behind them. */
+.element-node strong,.element-node small,.meridian-node strong,.meridian-node small,
+.heart-node strong,.heart-node small,.heart-cell strong,.heart-cell small,.heart-cell-number{
+  color:#f5f8ff;background:#0c1a32;padding:2px 4px;border-radius:4px;text-shadow:none;
+}
+.heart-node strong,.heart-node small,.element-node strong,.element-node small,.meridian-node strong,.meridian-node small{width:fit-content;margin-inline:auto}
+.heart-trinity-key article strong{color:#f2f6ff}
+.body-polarity-seal.preset,.pulse-chip.status{color:#14213b}
+.home-hub-center :is(strong,span,small){color:#14213b;background:#f2f6ff;padding:2px 5px;border-radius:4px;text-shadow:none}
+.first-breath-door{color:#f2f6ff}
+body .view .evidence-block,.triune-blessings article,.first-breath-source-trail>span,.first-breath-intro,
+.heart-pulse-tabs button,.result-card button{color:#f2f6ff;background:#14243e}
+body .view .evidence-block :is(p,small,span,strong),.triune-blessings article :is(p,strong),
+.first-breath-intro :is(strong,span),.heart-pulse-tabs button{color:#e7eefb}
+.triune-blessings article .eyebrow{color:#ff9ed6}
+.first-breath-source-trail>span i,.first-breath-architecture button span,.daily-practice-card .eyebrow{color:#dbc6ff}
+.first-breath-current-ray :is(strong,span){color:#f2f6ff;background:#14243e;padding:3px 6px;border-radius:4px}
+#body .body-control-label,#body .body-toggle-row button,#body .body-control-group button :is(strong,small),
+#body .body-preset-control-group :is(strong,small),#body .body-index-actions button{color:#edf4ff}
+body .view .pulse-chip.status,.body-polarity-seal.preset{color:#14213b;background:#ffe8a0}
+#heartfield .heart-category-selector button span,#heart-matrix-category-controls button span{color:#f2f6ff}
+#oils a,#oils a:visited{color:#b5eaff}
+.oil-safety-banner{color:#edf4ff;background:#14243e}
+.oil-safety-banner :is(strong,span){color:#edf4ff}
+#explorer .explorer-map-node[data-world-map-view="home"] :is(strong,small),
+#explorer .explorer-map-node[data-world-map-view="firstbreath"] :is(strong,small){color:#14213b;background:#f2f6ff;padding:2px 4px;border-radius:4px}
+#body .body-master-controls .body-toggle-row button,#body .body-master-controls .body-toggle-row button :is(strong,small),
+#body .body-master-controls .body-control-label{color:#edf4ff}
+#meridians .meridian-detail p{color:#d7e4f8}
+#firstbreath .eyebrow,#firstbreath .first-breath-memory-cabinet span{color:#e4c8ff}
+#firstbreath .first-breath-architecture span{color:#e4c8ff}
+#firstbreath .first-breath-phases article>span{color:#e4c8ff}
+.lightning-sound-door button{color:#14213b;background:#bcefff}
+.brightfield-resonance-core :is(strong,small,span){color:#14213b;background:#f2f6ff;padding:2px 5px;border-radius:4px}
+.classroom-history-boundary{color:#edf4ff;background:#14243e}
+.classroom-history-boundary :is(p,strong){color:#edf4ff}
+.sri-ray-swatch span{color:#14213b;background:#f2f6ff;padding:2px 4px;border-radius:3px}
+.brightfield-resonance-instruments button{color:#14213b;background:#bcefff}
+.matrix-sheet-order,.matrix-hero-actions .matrix-workbook-link{color:#14213b;background:#bcefff}
+.twelve-principles article,.northstar-grid article,.chakra-doorway-grid section,.chakra-overlay-parking{background:#14243e;color:#edf4ff}
+.twelve-principles article :is(strong,span),.northstar-grid article :is(strong,p),.chakra-doorway-grid section :is(h3,li,span),
+.chakra-overlay-parking span,.image-resonance-detail dt,.chakra-labeled-value strong{color:#dce8fc}
+.twelve-study-wheel>div :is(strong,span,b),.atom-nucleus :is(strong,span),.quartz-metal-equation span{color:#14213b;background:#f2f6ff;padding:2px 4px;border-radius:4px}
+.chakra-gate-button>span{color:#f2f6ff;background:#14243e;border-radius:4px;padding:2px 5px}
+#periodic .periodic-bridge-card,#periodic .periodic-source-list article{color:#edf4ff;background:#14243e}
+#periodic .periodic-bridge-card p,#periodic .periodic-source-list article :is(h4,p,small){color:#dce8fc}
+#periodic .periodic-source-list a{color:#b5eaff}
+.thunder-library-search{display:grid;gap:.4rem;margin:1rem 0;color:#dce8fc}
+.thunder-library-search input{padding:.65rem;border:1px solid #738aab;border-radius:8px;background:#14243e;color:#f2f6ff}
+.thunder-library-grid button[hidden]{display:none!important}
+.atelier-socket,.specimen-ladder-detail,.expedition-card,.suit-socket{color:#edf4ff;background:#14243e}
+.atelier-socket :is(strong,small,label,span),.specimen-ladder-detail :is(h3,p){color:#dce8fc}
+.atelier-socket select{color:#edf4ff;background:#162a48}
+.specimen-stage-visual span{color:#f2f6ff;background:#14243e;padding:3px 5px;border-radius:4px}
+.arizona-stats strong,.arizona-pilot span,.arizona-pilot-gates article :is(span,strong),.arizona-gates summary{color:#e1ebff}
+.mineral-batch-heading>span{color:#edf4ff;background:#172d4c;padding:3px 5px;border-radius:4px}
+.arizona-mineral-card b{color:#b5eaff}
+.field-lightning-control button[aria-pressed="true"]{color:#f5f8ff;background:#273e6b}
+.thunder-library-grid button.is-selected{color:#f5f8ff;background:#203c63}
+/* This legacy action declares both properties important in matrix-overview.css. */
+#matrix .matrix-workbook-link{color:#14213b!important;background:#bcefff!important}
+#periodic .periodic-boundary{color:#dce8fc;background:#14243e}
+.journey-station,.journey-station.is-remembered{color:#edf4ff;background:#14243e}
+.journey-station :is(h3,p,span),.journey-station p:not(.eyebrow){color:#dce8fc}
+.journey-station blockquote{color:#edf4ff;background:#1a3150}
+.journey-station .eyebrow{color:#ffb5de}
+.specimen-ladder button.is-active{color:#f2f6ff;background:#23446b}
+.specimen-ladder button :is(small,strong){color:#dce8fc}
+.specimen-ladder-chamber{color:#edf4ff;background:#14243e}
+.specimen-ladder-chamber .eyebrow{color:#ffb5de}
+.atelier-socket b,.journey-progress>b{color:#e3cbff}
+.lightning-history-door button{color:#14213b;background:#bcefff}
+.weather-controls :is(button,select){min-height:36px;padding:.45rem .6rem;border:1px solid #738aab;border-radius:8px;color:#f2f6ff;background:#172d4c;font:inherit}
+.weather-controls button[aria-pressed="true"]{border-color:#bcefff;background:#284b78}
+.thunder-library-card .weather-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem}
+.thunder-library-card .weather-layout>:is(p,.weather-control-actions,.weather-status,[data-stop-weather]),
+.thunder-library-card .weather-layout>label:has([data-weather-scene], [data-weather-setting="rain"]){grid-column:1/-1}
+.thunder-library-card .weather-layout>label{margin:.2rem 0}
+@media(max-width:680px){.thunder-library-card .weather-layout{grid-template-columns:1fr}}
+/* Controls inside a studio are always paired with their own dark surface. */
+.field-lightning-control :is(label,span,small,p,strong,output){color:#d7e6fa}
+.field-lightning-control :is(button,select){color:#f5f8ff;background:#172d4c}
+.thunder-sound-library :is(select,option){background:#14243e;color:#f2f6ff}
+.weather-controls input[type=checkbox]{grid-column:auto;width:auto;justify-self:start}
+.weather-controls label:has(input[type=checkbox]){display:flex;gap:.5rem;align-items:center}
+@media(forced-colors:active){button,input,select,textarea,a{forced-color-adjust:auto}.field-lightning-layer,.field-rain-layer{display:none}}
+
+/* 25 October follow-up: shared templates cover every mineral, not named IDs. */
+.spectroscopy-cabinet,.quartz-formula-bridge,.globe-mineral-detail,
+.oil-encyclopedia,.first-breath-gateway,.first-breath-current-ray,
+.first-breath-phases article,#heartfield .heart-detail,#heartfield .heart-section-card {
+  background:#101d34;color:#f2f6ff;--ink:#f2f6ff;--muted:#c4d2e9;
+}
+.spectroscopy-cabinet :is(h3,p,strong,small),.quartz-formula-bridge :is(h3,p,strong,small),
+.globe-mineral-reading :is(h2,p,strong,small),.oil-encyclopedia>.section-heading :is(h2,p),
+.first-breath-current-ray :is(p,small),.first-breath-phases article :is(strong,p),
+#heartfield .heart-detail :is(h2,h3,p,small),#heartfield .heart-section-card :is(strong,small){color:#e7eefb}
+.spectroscopy-cabinet .eyebrow,.quartz-formula-bridge .eyebrow,
+.globe-mineral-reading .eyebrow,.oil-encyclopedia .eyebrow{color:#ff9ed6}
+.spectroscopy-cabinet a,.spectroscopy-cabinet a:visited{color:#9ee8ff}
+.spectroscopy-cabinet::before{opacity:.08}
+.spectroscopy-plot-shell{background:#101d34!important}
+.raman-axis-labels text{fill:#f2f6ff;stroke:#101d34;stroke-width:.7px;paint-order:stroke fill}
+#reflexology .reflex-extended-section{background:#14243e!important}
+#reflexology .reflex-extended-section :is(strong,p){color:#e7eefb}
+#reflexology .reflex-extended-section strong{color:#ffc3e5}
+.oil-encyclopedia-search input,.globe-controls input{color:#f2f6ff;background:#14243e}
+.oil-encyclopedia-search span,#oil-encyclopedia-meta{color:#c4d2e9}
+.first-breath-current-ray{border-color:var(--ray-primary,#9ee8ff)}
+.first-breath-phases article>span{color:#dcc4ff}
+#heartfield .heart-detail::before{opacity:.1}
+#heartfield .heart-detail::after{opacity:.04}
+#heartfield .heart-detail-header{background:#101d34;border-radius:6px;padding:10px}
+#heartfield .heart-section-list{grid-auto-rows:minmax(76px,auto);align-content:start}
+#heartfield .heart-section-card{min-height:76px;grid-template-columns:54px minmax(0,1fr)}
+#heartfield .heart-section-card>span{color:#fff;background:#18345a}
+.globe-heading{grid-template-columns:minmax(0,1fr)}
+.globe-heading>div,.globe-controls{min-width:0}
+.globe-controls label{min-width:min(280px,100%)}
+
+/* One presentation palette for Home and Heart-Field. Category data is intact. */
+:root{--svo-twelvefold-wheel:
+ repeating-conic-gradient(from -1deg,rgba(248,251,255,.62) 0 1deg,transparent 1deg 30deg),
+ radial-gradient(circle at 50% 50%,var(--svo-white-fire) 0 3%,rgba(248,251,255,.25) 4% 12%,transparent 23%),
+ conic-gradient(from 0deg,var(--svo-ray-01-seed),var(--svo-ray-02-seed),var(--svo-ray-03-seed),var(--svo-ray-04-seed),var(--svo-ray-05-seed),var(--svo-ray-06-seed),var(--svo-ray-07-seed),var(--svo-ray-08-seed),var(--svo-ray-09-seed),var(--svo-ray-10-seed),var(--svo-ray-11-seed),var(--svo-ray-12-seed),var(--svo-ray-01-seed));}
+#home .home-hub,#heartfield .heart-spiral{background:var(--svo-twelvefold-wheel)}
+#heartfield .heart-spiral{border-color:var(--svo-white-fire);box-shadow:0 0 58px rgba(79,26,255,.22),inset 0 0 120px rgba(1,5,16,.64)}
+#heartfield .heart-spiral-center{
+ background:radial-gradient(circle at 50% 40%,#fff 0 16%,var(--svo-ray-08-seed) 17% 27%,rgba(251,108,171,.72) 42%,rgba(79,26,255,.78) 64%,var(--svo-cosmic-field) 100%);
+ border-color:var(--svo-white-fire);
+}
+#heartfield .heart-spiral-center :is(strong,small){color:#14213b;background:#f2f6ff;border-radius:4px;padding:3px 5px;text-shadow:none}
+.matrix-review-panel{margin:1rem 0;padding:1.2rem;border:1px solid #637895;border-radius:10px;color:#edf4ff;background:#101d34}
+.matrix-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.matrix-review-grid article{padding:12px;background:#14243e;border:1px solid #637895;border-radius:8px}
+.matrix-review-grid :is(p,small){color:#d4e1f6;line-height:1.5}
+.matrix-review-grid h3{font-size:1rem;color:#fff;margin:0 0 6px}
+.matrix-review-grid .review-evidence{display:block;color:#aeeaff;font-size:.8rem}
+@media(max-width:700px){.matrix-review-grid{grid-template-columns:1fr}}
+.classroom-guide-entry button,.classroom-guide-open{color:#14213b;background:#bcefff;text-shadow:none}

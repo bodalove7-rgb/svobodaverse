@@ -1,0 +1,53 @@
+{
+  "version": "0.24.0",
+  "heartstoneBaseline": {
+    "body3d/core.js": "c9ea09bcdcbcd7986b921639970b8a5e12d66a0032e37d4defc4f88c6a862cac",
+    "body3d/study-tools.js": "c12c082675305ff0c4144c6a8af68771346d442d9880438fb1e3c5deb39a871d"
+  },
+  "files": [
+    {
+      "source": "linked-client.js",
+      "target": "linked-client.js",
+      "sha256": "24a9d077cd4d1d46592168e1cb6552876fa434c974da6056a6825af86571552e"
+    },
+    {
+      "source": "linked-client.css",
+      "target": "linked-client.css",
+      "sha256": "53b7ccda6cda929a9cacd0f2e0509f3fa8f0369e22631fb6cb999bbc7659e386"
+    },
+    {
+      "source": "body3d/study-tools.js",
+      "target": "body3d/study-tools.js",
+      "sha256": "e2753a20725e0d0a6427e557c9c91e13db6aadede5cf598b3914e912c82e4177"
+    },
+    {
+      "source": "body3d/study-record.js",
+      "target": "body3d/study-record.js",
+      "sha256": "f314b4cafdde0e741bff7d7eb874709b95f56fc28755b24484b7e945b96a0e13"
+    },
+    {
+      "source": "audit-reports/Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+      "target": "audit-reports/Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+      "sha256": "bbbbec85c1008c34808a9b73553b92f31f09ab21fd2c9763b0238fa524f556b8"
+    }
+  ],
+  "auditEntry": {
+    "id": "report-bbbbec85c1008c34",
+    "title": "Svobodaverse \u00b7 Linked Editions and Saved Body Study Audit",
+    "date": "2026-10-31",
+    "kind": "audit",
+    "tags": [
+      "body",
+      "synchronization",
+      "hosting",
+      "first-breath"
+    ],
+    "filename": "Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+    "path": "audit-reports/Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+    "sha256": "bbbbec85c1008c34808a9b73553b92f31f09ab21fd2c9763b0238fa524f556b8",
+    "bytes": 10257,
+    "sources": [
+      "Current source, live installed-app observations and bounded automated checks"
+    ]
+  }
+}

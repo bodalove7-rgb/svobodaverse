@@ -1,0 +1,63 @@
+/* Shared classroom instruments: radiant edges, quiet reading anchors, no autoplay. */
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions { display:grid; gap:1.15rem; margin:1.2rem 0 1.8rem; min-width:0; }
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab, #matrix .sc-governance-panel {
+ color:var(--svo-text-primary,#f8fbff); border:1px solid #739dc477; border-radius:20px; padding:clamp(.85rem,2vw,1.5rem); min-width:0;
+ background:radial-gradient(ellipse at 10% 0%,#23e4d719,transparent 50%),linear-gradient(145deg,#0b203b,#13152f 60%,#291435);
+ box-shadow:0 0 26px #23e4d714,inset 0 1px 0 #f8fbff33;
+}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab h2,:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab h3,:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab h4,#matrix .sc-governance-panel :is(h2,h3,strong){color:#f8fbff;text-shadow:none;-webkit-text-fill-color:currentColor;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab p,:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab dd,#matrix .sc-governance-panel p {color:#dce8fb;line-height:1.7;max-width:100ch;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab small,:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-source-note { display:block;color:#bcd0e8;line-height:1.6; }
+:is(#classroom,#structures,#chromophores,#viewer-hub) :is(.sc-lab,.sc-card-grid) summary,#matrix .sc-governance-panel summary {cursor:pointer;padding:.65rem .3rem;font-weight:850;color:#f2f8ff;line-height:1.5;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) :is(.sc-lab,.sc-card-grid) details,#matrix .sc-governance-panel details {border:1px solid #92b9de55;border-radius:12px;padding:.6rem .85rem;margin:.65rem 0;background:#0a1830b8;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab > summary { font-size:1.15rem;color:#94fff0; }
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-lab[open] > summary {border-bottom:1px solid #739dc455;margin-bottom:1rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-controls,:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-links {display:flex;gap:.65rem;flex-wrap:wrap;align-items:end;margin:.9rem 0;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-links{padding:.8rem;border-radius:14px;background:linear-gradient(100deg,#0767f833,#fb6cab22,#23e4d722);border:1px solid #7be8d655;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-button,:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-links button {color:#f8fbff;background:linear-gradient(140deg,#1d3556,#261a47);border:1px solid #96c4df88;border-radius:10px;padding:.6rem .85rem;font:inherit;font-weight:750;cursor:pointer;line-height:1.4;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-button[aria-pressed="true"] {background:#7be8d6;color:#06182e;border-color:#fff;box-shadow:0 0 18px #7be8d644;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-button:disabled{opacity:.5;cursor:default;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) :is(.sc-room-additions,.sc-room-links) :is(button,input,select,textarea,summary,a):focus-visible {outline:3px solid #ffe77a;outline-offset:3px;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions a {color:#99edff;text-decoration:underline;text-underline-offset:3px;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions label {display:grid;gap:.4rem;color:#e4efff;font-weight:700;max-width:100%;font-size:.9rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions :is(input:not([type=checkbox]):not([type=range]),select,textarea) {background:#08182e;color:#f8fbff;border:1px solid #91b7d7;border-radius:8px;padding:.6rem .7rem;font:inherit;min-width:0;max-width:100%;color-scheme:dark;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions :is(input,textarea)::placeholder{color:#adc4df;opacity:1;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions select{max-width:min(100%,42rem);}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions input[type=number]{width:9rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions input[type=range]{accent-color:#7be8d6;width:13rem;max-width:100%;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions input[type=checkbox]{accent-color:#7be8d6;width:1.1rem;height:1.1rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions textarea{width:100%;resize:vertical;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-glossary-results{max-height:650px;overflow:auto;resize:vertical;min-height:200px;scrollbar-color:#7be8d6 #102440;padding:0 .6rem .5rem 0;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-glossary dl {margin:0;display:grid;gap:.75rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-glossary dl > div{padding:1rem;border:1px solid #739dc455;border-radius:12px;background:#08182f;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-glossary dt{font-size:1.1rem;font-weight:850;color:#ffe77a;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-glossary dd{margin:.45rem 0 0;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-term-links{display:block;margin-top:.5rem;color:#bcd0e8;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-term-links button{margin:.2rem;padding:.3rem .5rem;font-size:.8rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-card-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.7rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-instrument-layout {display:grid;grid-template-columns:minmax(0,1.7fr) minmax(230px,1fr);gap:1rem;align-items:start;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-instrument-layout aside {padding:1rem;background:#08182e;border:1px solid #739dc477;border-radius:12px;overflow-wrap:anywhere;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-structure-svg,:is(#classroom,#structures,#chromophores,#viewer-hub) [data-math-graph],:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-unit {width:100%;display:block;border:1px solid #95c5de88;border-radius:14px;background:#0b1b35;touch-action:none;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-unit{max-width:520px;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-drag],:is(#classroom,#structures,#chromophores,#viewer-hub) [data-math-graph]{cursor:grab;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-drag]:active,:is(#classroom,#structures,#chromophores,#viewer-hub) [data-math-graph]:active{cursor:grabbing;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-atom],:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-bond],:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-electron],:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-nucleus]{cursor:pointer;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-structure-svg g:focus-visible{outline:3px solid #ffe77a;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-chip-list{display:flex;gap:.5rem;flex-wrap:wrap;max-height:400px;overflow:auto;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-sc-system-list] > details{margin:.5rem 0;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) #sc-lapidis-portal [hidden]{display:none!important;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) #sc-lapidis-portal .lapidis-library-layout{min-width:0;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) #sc-lapidis-portal > section{margin-top:1rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-math-result]{display:block;padding:1rem;background:#102b43;border-radius:10px;color:#fff6ba;font-family:ui-monospace,monospace;overflow-wrap:anywhere;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-curve-list]{display:flex;flex-wrap:wrap;gap:.7rem;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) [data-math-message],:is(#classroom,#structures,#chromophores,#viewer-hub) [data-structure-message]{color:#ffdf80;}
+:is(#classroom,#structures,#chromophores,#viewer-hub) .classroom-guide-article-main .sc-lab{margin-bottom:.75rem;}
+#matrix .sc-governance-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:.8rem;}
+#matrix .sc-governance-panel{margin:1rem 0;}
+#matrix .sc-governance-panel article{padding:1rem;border-radius:12px;background:#08182e;border:1px solid #739dc455;}
+#matrix .sc-governance-panel .sc-seat{border-top:4px solid var(--seat-color,#7be8d6);}
+#matrix .sc-governance-panel a {color:#99edff;}
+#matrix .sc-governance-panel small {color:#bcd0e8;line-height:1.5;}
+@media(max-width:850px){:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-instrument-layout{grid-template-columns:1fr;}:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-controls{align-items:stretch;}:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-controls label{flex:1 1 170px;}:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions select{width:100%;}:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-glossary-results{resize:none;}}
+@media(prefers-reduced-motion:reduce){:is(#classroom,#structures,#chromophores,#viewer-hub) .sc-room-additions *{scroll-behavior:auto!important;transition:none!important;}}
+.sc-foundation-review{margin:1rem 0 1.5rem;padding:clamp(.8rem,2vw,1.5rem);border:1px solid #8cb8e8;border-radius:18px;background:linear-gradient(135deg,#f3f8ff,#e8f5f2);color:#18334e}.sc-foundation-review :is(h2,h3,strong,p,li,small,summary){color:#18334e!important;text-shadow:none!important}.sc-foundation-review a{color:#164c82!important}.sc-foundation-review>header h2{margin:.3em 0}.sc-foundation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.sc-foundation-grid article{padding:1rem;border:1px solid #7395b7;border-radius:12px;background:#fffdf8;overflow-wrap:anywhere;box-shadow:inset 3px 0 #4b8ccb}.sc-foundation-grid article h3{margin-top:0;font-size:1.1rem}.sc-foundation-review details{margin-top:1rem;background:#edf5ff;padding:.9rem;border:1px solid #7c9dbd;border-radius:12px}.sc-foundation-review summary{cursor:pointer;min-height:36px;font-weight:700}.sc-foundation-review .sc-foundation-grid{margin-top:.8rem}.sc-foundation-review :focus-visible{outline:3px solid #194e90;outline-offset:4px}@media(max-width:700px){.sc-foundation-grid{grid-template-columns:1fr}}

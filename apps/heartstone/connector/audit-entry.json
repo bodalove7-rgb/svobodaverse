@@ -1,0 +1,19 @@
+{
+  "id": "report-bbbbec85c1008c34",
+  "title": "Svobodaverse \u00b7 Linked Editions and Saved Body Study Audit",
+  "date": "2026-10-31",
+  "kind": "audit",
+  "tags": [
+    "body",
+    "synchronization",
+    "hosting",
+    "first-breath"
+  ],
+  "filename": "Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+  "path": "audit-reports/Svobodaverse_Linked_Editions_Audit_2026-10-31.md",
+  "sha256": "bbbbec85c1008c34808a9b73553b92f31f09ab21fd2c9763b0238fa524f556b8",
+  "bytes": 10257,
+  "sources": [
+    "Current source, live installed-app observations and bounded automated checks"
+  ]
+}

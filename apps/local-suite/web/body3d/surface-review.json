@@ -1,0 +1,1060 @@
+{
+  "schema": "heartstone-surface-review/1",
+  "date": "2026-10-29",
+  "source": {
+    "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+    "version": 20,
+    "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+    "skinVersion": "skin-v1-registration-2",
+    "units": "metres",
+    "clearance": 0.0008,
+    "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+  },
+  "skinSha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639",
+  "registrationSha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff",
+  "classification": "Offline reference geometry measurements, not a rendered visibility or clinical/cun pass.",
+  "skinMeshes": 250,
+  "skinTriangles": 128602,
+  "spacingLimitMM": 0.25,
+  "referenceClearanceMM": 0.8,
+  "sourceChordReviewThresholds": {
+    "maxLengthMM": 25,
+    "maxNearestSkinMM": 1.8
+  },
+  "withheldPoint": {
+    "code": "CV1",
+    "side": "midline",
+    "channel": "CV",
+    "name": "Huiyin",
+    "englishName": "Meeting of Yin",
+    "chinese": "會(会)陰(阴)",
+    "location": "Reference landmarks: scrotum; labium majoris; perineal region; anus; genital organ.",
+    "locationKind": "Structured anatomical reference",
+    "reference": "https://www.who.int/publications/i/item/9290611057",
+    "nameReference": "https://www.americandragon.com/Points/REN-1.html",
+    "landmarks": [
+      "scrotum",
+      "labium majoris",
+      "perineal region",
+      "anus",
+      "scrotum",
+      "labium majoris",
+      "genital organ"
+    ],
+    "plotNote": "This site is partly hidden or internal on the exterior model. The marker identifies its general region only.",
+    "region": "torso",
+    "source": false,
+    "polarity": "Midline",
+    "element": "Extraordinary vessel",
+    "color": "#c695ff",
+    "registration": {
+      "position": [
+        0,
+        0.823,
+        -0.023
+      ],
+      "anchor": [
+        0,
+        0.823,
+        -0.023
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "valid": false,
+      "status": "schematic",
+      "reason": "No suitable exterior reference for CV1; its general region is described in the notes.",
+      "clearance": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "LI:right:1:8",
+      "route": "LI:right:1",
+      "channel": "LI",
+      "side": "right",
+      "segment": 8,
+      "adjacentAuthoredLabels": [
+        "LI20",
+        "ST1"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0.01029059,
+        1.57381508,
+        0.08733627
+      ],
+      "b": [
+        -0.00998482,
+        1.57579104,
+        0.08675037
+      ],
+      "normalA": [
+        -0.48141182,
+        0.06531758,
+        0.87405736
+      ],
+      "normalB": [
+        0.45957608,
+        0.28002052,
+        0.84283945
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 20.37989076024943,
+        "maxChordSkinDistanceMM": 9.128068157859795,
+        "worstT": 0.5121951219512195,
+        "worstSkin": "Nasal region.r",
+        "samples": 83,
+        "sampleSpacingMM": 0.24853525317377356,
+        "endpointA": {
+          "distanceMM": 0.03751545936986853,
+          "skin": "Nasal region.l",
+          "mesh": "Nasal region.l.001",
+          "face": 257,
+          "position": [
+            0.010323408799665328,
+            1.5738248376025896,
+            0.08735160379509321
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.0843962122903751,
+          "skin": "Nasal region.r",
+          "mesh": "Nasal region.r.001",
+          "face": 303,
+          "position": [
+            -0.010058170124713398,
+            1.575808314500775,
+            0.0867883709404681
+          ]
+        },
+        "normalDot": 0.5337349301863281,
+        "chordOver25MM": false,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Straight chord leaves the retained skin tolerance. Endpoint reference patches: Nasal region.l → Nasal region.r.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "LI:left:1:8",
+      "route": "LI:left:1",
+      "channel": "LI",
+      "side": "left",
+      "segment": 8,
+      "adjacentAuthoredLabels": [
+        "LI20",
+        "ST1"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        -0.0102942,
+        1.57381153,
+        0.08733719
+      ],
+      "b": [
+        0.0099824,
+        1.5757908,
+        0.08675071
+      ],
+      "normalA": [
+        0.48093734,
+        0.06572175,
+        0.87428824
+      ],
+      "normalB": [
+        -0.45906204,
+        0.28019371,
+        0.843062
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 20.381412514428444,
+        "maxChordSkinDistanceMM": 9.1287000123597,
+        "worstT": 0.5121951219512195,
+        "worstSkin": "Nasal region.l",
+        "samples": 83,
+        "sampleSpacingMM": 0.24855381115156638,
+        "endpointA": {
+          "distanceMM": 0.03681123117375163,
+          "skin": "Nasal region.r",
+          "mesh": "Nasal region.r.001",
+          "face": 304,
+          "position": [
+            -0.010326401722596216,
+            1.573821088998051,
+            0.08735224793341141
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.08447216089704665,
+          "skin": "Nasal region.l",
+          "mesh": "Nasal region.l.001",
+          "face": 258,
+          "position": [
+            0.010055808565440943,
+            1.5758080358926265,
+            0.08678878430225083
+          ]
+        },
+        "normalDot": 0.534713936738499,
+        "chordOver25MM": false,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Straight chord leaves the retained skin tolerance. Endpoint reference patches: Nasal region.r → Nasal region.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "SI:right:0:175",
+      "route": "SI:right:0",
+      "channel": "SI",
+      "side": "right",
+      "segment": 175,
+      "adjacentAuthoredLabels": [
+        "SI8",
+        "SI9"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        -0.18680023,
+        1.20326055,
+        -0.08832711
+      ],
+      "b": [
+        -0.15532649,
+        1.21470823,
+        -0.08239531
+      ],
+      "normalA": [
+        0.40213293,
+        -0.15161699,
+        -0.90294042
+      ],
+      "normalB": [
+        -0.87940091,
+        -0.29519789,
+        -0.37351339
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 34.01223218505368,
+        "maxChordSkinDistanceMM": 9.786132271758397,
+        "worstT": 0.7299270072992701,
+        "worstSkin": "Lateral region of thorax.r",
+        "samples": 138,
+        "sampleSpacingMM": 0.2482644685040415,
+        "endpointA": {
+          "distanceMM": 0.7999966745498975,
+          "skin": "Posterior region of arm.r",
+          "mesh": "Posterior region of arm.r.001",
+          "face": 534,
+          "position": [
+            -0.18712193500791496,
+            1.2033818430895393,
+            -0.08760476067065627
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.80000083567059,
+          "skin": "Lateral region of thorax.r",
+          "mesh": "Lateral region of thorax.r.001",
+          "face": 598,
+          "position": [
+            -0.15462296854083019,
+            1.2149443885574034,
+            -0.08209649897388754
+          ]
+        },
+        "normalDot": 0.028381288195408583,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Long jump and unsupported straight chord. Endpoint reference patches: Posterior region of arm.r → Lateral region of thorax.r.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "SI:left:0:175",
+      "route": "SI:left:0",
+      "channel": "SI",
+      "side": "left",
+      "segment": 175,
+      "adjacentAuthoredLabels": [
+        "SI8",
+        "SI9"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0.18679898,
+        1.20325626,
+        -0.08832636
+      ],
+      "b": [
+        0.15534057,
+        1.21472329,
+        -0.08237881
+      ],
+      "normalA": [
+        -0.40216486,
+        -0.15120705,
+        -0.90299494
+      ],
+      "normalB": [
+        0.87900888,
+        -0.29573847,
+        -0.37400822
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 34.00731814994381,
+        "maxChordSkinDistanceMM": 9.78476175996775,
+        "worstT": 0.7299270072992701,
+        "worstSkin": "Lateral region of thorax.l",
+        "samples": 138,
+        "sampleSpacingMM": 0.24822859963462637,
+        "endpointA": {
+          "distanceMM": 0.7999998398017422,
+          "skin": "Posterior region of arm.l",
+          "mesh": "Posterior region of arm.l.001",
+          "face": 524,
+          "position": [
+            0.1871207118224211,
+            1.2033772256128588,
+            -0.08760396419531248
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.8000014715703172,
+          "skin": "Lateral region of thorax.l",
+          "mesh": "Lateral region of thorax.l.001",
+          "face": 611,
+          "position": [
+            0.15463736160255823,
+            1.214959881209608,
+            -0.08207960287472016
+          ]
+        },
+        "normalDot": 0.028938788634663426,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Long jump and unsupported straight chord. Endpoint reference patches: Posterior region of arm.l → Lateral region of thorax.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "KI:right:0:293",
+      "route": "KI:right:0",
+      "channel": "KI",
+      "side": "right",
+      "segment": 293,
+      "adjacentAuthoredLabels": [
+        "KI10",
+        "KI11"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        -0.02190274,
+        0.64676077,
+        0.00993446
+      ],
+      "b": [
+        -0.01229163,
+        0.66669373,
+        -0.00231944
+      ],
+      "normalA": [
+        0.85532311,
+        -0.13097393,
+        0.5012666
+      ],
+      "normalB": [
+        0.85775743,
+        -0.10410143,
+        0.50340351
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 25.295343346230744,
+        "maxChordSkinDistanceMM": 0.8000004567433053,
+        "worstT": 0,
+        "worstSkin": "Anterior region of thigh.r",
+        "samples": 103,
+        "sampleSpacingMM": 0.24799356221794847,
+        "endpointA": {
+          "distanceMM": 0.8000004567433053,
+          "skin": "Anterior region of thigh.r",
+          "mesh": "Anterior region of thigh.r.001",
+          "face": 828,
+          "position": [
+            -0.022586999127994948,
+            0.6468655468003492,
+            0.009533446286202502
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.799888638945236,
+          "skin": "Anterior region of thigh.r",
+          "mesh": "Anterior region of thigh.r.001",
+          "face": 830,
+          "position": [
+            -0.012984489587841517,
+            0.6667768270012682,
+            -0.0027104161049347902
+          ]
+        },
+        "normalDot": 0.9996336919446933,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": false
+      },
+      "diagnosis": "Long jump exceeds the retained generator’s 25 mm limit. Endpoint reference patches: Anterior region of thigh.r → Anterior region of thigh.r.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "KI:left:0:293",
+      "route": "KI:left:0",
+      "channel": "KI",
+      "side": "left",
+      "segment": 293,
+      "adjacentAuthoredLabels": [
+        "KI10",
+        "KI11"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0.02188066,
+        0.64676077,
+        0.00993326
+      ],
+      "b": [
+        0.01230105,
+        0.66669373,
+        -0.00232065
+      ],
+      "normalA": [
+        -0.85620613,
+        -0.13096537,
+        0.49975908
+      ],
+      "normalB": [
+        -0.85864307,
+        -0.10410062,
+        0.50189156
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 25.283396377895908,
+        "maxChordSkinDistanceMM": 0.7999993552588522,
+        "worstT": 0,
+        "worstSkin": "Anterior region of thigh.l",
+        "samples": 103,
+        "sampleSpacingMM": 0.24787643507741086,
+        "endpointA": {
+          "distanceMM": 0.7999993552588522,
+          "skin": "Anterior region of thigh.l",
+          "mesh": "Anterior region of thigh.l.001",
+          "face": 657,
+          "position": [
+            0.022565622381307104,
+            0.6468655422301203,
+            0.009533449689472243
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.799890983092372,
+          "skin": "Anterior region of thigh.l",
+          "mesh": "Anterior region of thigh.l.001",
+          "face": 830,
+          "position": [
+            0.012994587768251447,
+            0.6667768271692306,
+            -0.0027104266146232257
+          ]
+        },
+        "normalDot": 0.9996339005169133,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": false
+      },
+      "diagnosis": "Long jump exceeds the retained generator’s 25 mm limit. Endpoint reference patches: Anterior region of thigh.l → Anterior region of thigh.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "GB:right:0:798",
+      "route": "GB:right:0",
+      "channel": "GB",
+      "side": "right",
+      "segment": 798,
+      "adjacentAuthoredLabels": [
+        "GB30",
+        "GB29"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        -0.14624039,
+        0.79087964,
+        -0.08222408
+      ],
+      "b": [
+        -0.15357592,
+        0.76936836,
+        -0.06659692
+      ],
+      "normalA": [
+        -0.75688408,
+        -0.10815112,
+        -0.64453846
+      ],
+      "normalB": [
+        -0.76887647,
+        -0.18320093,
+        -0.6125899
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 27.58175660259696,
+        "maxChordSkinDistanceMM": 0.7999251808050728,
+        "worstT": 0.990990990990991,
+        "worstSkin": "Posterior region of thigh.r",
+        "samples": 112,
+        "sampleSpacingMM": 0.24848429371708974,
+        "endpointA": {
+          "distanceMM": 0.014383188938006112,
+          "skin": "Gluteal region.r",
+          "mesh": "Gluteal region.r.001",
+          "face": 110,
+          "position": [
+            -0.14624275753334434,
+            0.7908665143145092,
+            -0.08221869601538956
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.798155334451226,
+          "skin": "Posterior region of thigh.r",
+          "mesh": "Posterior region of thigh.r.001",
+          "face": 347,
+          "position": [
+            -0.15295642523216302,
+            0.7694610412157662,
+            -0.06610226015447013
+          ]
+        },
+        "normalDot": 0.9966014961516934,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": false
+      },
+      "diagnosis": "Long jump exceeds the retained generator’s 25 mm limit. Endpoint reference patches: Gluteal region.r → Posterior region of thigh.r.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "GB:right:0:799",
+      "route": "GB:right:0",
+      "channel": "GB",
+      "side": "right",
+      "segment": 799,
+      "adjacentAuthoredLabels": [
+        "GB30",
+        "GB31"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        -0.15357592,
+        0.76936836,
+        -0.06659692
+      ],
+      "b": [
+        -0.15267419,
+        0.7432865,
+        -0.06283719
+      ],
+      "normalA": [
+        -0.76887647,
+        -0.18320093,
+        -0.6125899
+      ],
+      "normalB": [
+        -0.82957234,
+        -0.10786669,
+        -0.54788184
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 26.366875198350687,
+        "maxChordSkinDistanceMM": 0.799953289391752,
+        "worstT": 0.9905660377358491,
+        "worstSkin": "Posterior region of thigh.r",
+        "samples": 107,
+        "sampleSpacingMM": 0.2487441056448178,
+        "endpointA": {
+          "distanceMM": 0.798155334451226,
+          "skin": "Posterior region of thigh.r",
+          "mesh": "Posterior region of thigh.r.001",
+          "face": 347,
+          "position": [
+            -0.15295642523216302,
+            0.7694610412157662,
+            -0.06610226015447013
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.799942244192608,
+          "skin": "Posterior region of thigh.r",
+          "mesh": "Posterior region of thigh.r.001",
+          "face": 345,
+          "position": [
+            -0.15201618155427626,
+            0.7433738354189294,
+            -0.06239075410986507
+          ]
+        },
+        "normalDot": 0.9932268118902776,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": false
+      },
+      "diagnosis": "Long jump exceeds the retained generator’s 25 mm limit. Endpoint reference patches: Posterior region of thigh.r → Posterior region of thigh.r.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "GB:left:0:798",
+      "route": "GB:left:0",
+      "channel": "GB",
+      "side": "left",
+      "segment": 798,
+      "adjacentAuthoredLabels": [
+        "GB30",
+        "GB29"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0.13989967,
+        0.78694642,
+        -0.08899122
+      ],
+      "b": [
+        0.15360362,
+        0.76940328,
+        -0.06658156
+      ],
+      "normalA": [
+        0.66541065,
+        -0.17434375,
+        -0.72583257
+      ],
+      "normalB": [
+        0.79272898,
+        -0.13954556,
+        -0.59338673
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 31.587226341951908,
+        "maxChordSkinDistanceMM": 0.799391987742732,
+        "worstT": 1,
+        "worstSkin": "Posterior region of thigh.l",
+        "samples": 128,
+        "sampleSpacingMM": 0.24871831765316463,
+        "endpointA": {
+          "distanceMM": 0.0063742596679956,
+          "skin": "Gluteal region.l",
+          "mesh": "Gluteal region.l.001",
+          "face": 107,
+          "position": [
+            0.13990040272160062,
+            0.786940488040701,
+            -0.08898900501371422
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.799391987742732,
+          "skin": "Posterior region of thigh.l",
+          "mesh": "Posterior region of thigh.l.001",
+          "face": 484,
+          "position": [
+            0.15297117032913918,
+            0.7695453621143629,
+            -0.06611374846030318
+          ]
+        },
+        "normalDot": 0.9825186173216831,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": false
+      },
+      "diagnosis": "Long jump exceeds the retained generator’s 25 mm limit. Endpoint reference patches: Gluteal region.l → Posterior region of thigh.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "GB:left:0:799",
+      "route": "GB:left:0",
+      "channel": "GB",
+      "side": "left",
+      "segment": 799,
+      "adjacentAuthoredLabels": [
+        "GB30",
+        "GB31"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0.15360362,
+        0.76940328,
+        -0.06658156
+      ],
+      "b": [
+        0.15262145,
+        0.74327947,
+        -0.0628946
+      ],
+      "normalA": [
+        0.79272898,
+        -0.13954556,
+        -0.59338673
+      ],
+      "normalB": [
+        0.77616345,
+        -0.11665721,
+        -0.61964618
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 26.400980680016385,
+        "maxChordSkinDistanceMM": 0.8000037093697823,
+        "worstT": 1,
+        "worstSkin": "Posterior region of thigh.l",
+        "samples": 107,
+        "sampleSpacingMM": 0.2490658554718527,
+        "endpointA": {
+          "distanceMM": 0.799391987742732,
+          "skin": "Posterior region of thigh.l",
+          "mesh": "Posterior region of thigh.l.001",
+          "face": 484,
+          "position": [
+            0.15297117032913918,
+            0.7695453621143629,
+            -0.06611374846030318
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.8000037093697823,
+          "skin": "Posterior region of thigh.l",
+          "mesh": "Posterior region of thigh.l.001",
+          "face": 270,
+          "position": [
+            0.1520005163440693,
+            0.7433727978884143,
+            -0.062398881092571495
+          ]
+        },
+        "normalDot": 0.99925607623646,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": false
+      },
+      "diagnosis": "Long jump exceeds the retained generator’s 25 mm limit. Endpoint reference patches: Posterior region of thigh.l → Posterior region of thigh.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "CV:midline:0:0",
+      "route": "CV:midline:0",
+      "channel": "CV",
+      "side": "midline",
+      "segment": 0,
+      "adjacentAuthoredLabels": [
+        "CV1",
+        "CV2"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "unregistered endpoint",
+      "a": [
+        0,
+        0.823,
+        -0.023
+      ],
+      "b": [
+        0,
+        0.8616544,
+        0.08433811
+      ],
+      "normalA": [
+        0,
+        0,
+        1
+      ],
+      "normalB": [
+        0,
+        -0.43200015,
+        0.90187353
+      ],
+      "validA": false,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 114.08607495103031,
+        "maxChordSkinDistanceMM": 54.06814353480731,
+        "worstT": 0.05032822757111598,
+        "worstSkin": "Anterior region of thigh.r",
+        "samples": 458,
+        "sampleSpacingMM": 0.24964130186221076,
+        "endpointA": {
+          "distanceMM": 51.796246228782536,
+          "skin": "Anal region.r",
+          "mesh": "Anal region.r.001",
+          "face": 22,
+          "position": [
+            -0.0029267595135651584,
+            0.7713966387442863,
+            -0.026373174951694407
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.7999947483327707,
+          "skin": "Hypogastric region.r",
+          "mesh": "Hypogastric region.r.001",
+          "face": 265,
+          "position": [
+            7.82310962677002e-7,
+            0.8619999976875152,
+            0.08361661625523589
+          ]
+        },
+        "normalDot": 0.90187353,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "CV1 has no valid exterior anchor; keep the endpoint and solid connection withheld.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "CV:midline:0:60",
+      "route": "CV:midline:0",
+      "channel": "CV",
+      "side": "midline",
+      "segment": 60,
+      "adjacentAuthoredLabels": [
+        "CV8",
+        "CV7"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0,
+        1.01841787,
+        0.11149627
+      ],
+      "b": [
+        0,
+        1.02509637,
+        0.11275495
+      ],
+      "normalA": [
+        0,
+        0.64145415,
+        0.76716137
+      ],
+      "normalB": [
+        0,
+        -0.65668444,
+        0.75416547
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 6.796075160885175,
+        "maxChordSkinDistanceMM": 1.9223789786951844,
+        "worstT": 0.8571428571428571,
+        "worstSkin": "Umbilicus.r",
+        "samples": 29,
+        "sampleSpacingMM": 0.24271697003161338,
+        "endpointA": {
+          "distanceMM": 1.1930900075980586,
+          "skin": "Umbilicus.r",
+          "mesh": "Umbilicus.r.001",
+          "face": 32,
+          "position": [
+            -0.0005044490150082732,
+            1.0177243293225655,
+            0.11066681458454278
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 1.5169030490331998,
+          "skin": "Umbilicus.r",
+          "mesh": "Umbilicus.r.001",
+          "face": 28,
+          "position": [
+            -0.0008135806499265834,
+            1.025937100848622,
+            0.11178941749075624
+          ]
+        },
+        "normalDot": 0.15733365589346793,
+        "chordOver25MM": false,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Straight chord leaves the retained skin tolerance. Endpoint reference patches: Umbilicus.r → Umbilicus.r.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "CV:midline:0:225",
+      "route": "CV:midline:0",
+      "channel": "CV",
+      "side": "midline",
+      "segment": 225,
+      "adjacentAuthoredLabels": [
+        "CV22",
+        "CV23"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0,
+        1.46900989,
+        0.04571084
+      ],
+      "b": [
+        0,
+        1.48510719,
+        0.06563957
+      ],
+      "normalA": [
+        0,
+        -0.21888072,
+        0.97575162
+      ],
+      "normalB": [
+        0,
+        0.99963001,
+        0.02720001
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 25.617910662325666,
+        "maxChordSkinDistanceMM": 7.413693722437008,
+        "worstT": 0.5048543689320388,
+        "worstSkin": "Muscular triangle.r",
+        "samples": 104,
+        "sampleSpacingMM": 0.24871757924588025,
+        "endpointA": {
+          "distanceMM": 0.8000024374937765,
+          "skin": "Muscular triangle.r",
+          "mesh": "Muscular triangle.r.001",
+          "face": 15,
+          "position": [
+            0.0000018756836652755737,
+            1.469184994627266,
+            0.04493023846828436
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.0454654833948142,
+          "skin": "Submental triangle.l",
+          "mesh": "Submental triangle.l.001",
+          "face": 15,
+          "position": [
+            -0.00004539345315054412,
+            1.4851046318843917,
+            0.06563954478237904
+          ]
+        },
+        "normalDot": -0.19225928250089097,
+        "chordOver25MM": true,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Long jump and unsupported straight chord. Endpoint reference patches: Muscular triangle.r → Submental triangle.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    },
+    {
+      "id": "GV:midline:0:323",
+      "route": "GV:midline:0",
+      "channel": "GV",
+      "side": "midline",
+      "segment": 323,
+      "adjacentAuthoredLabels": [
+        "GV20",
+        "GV19"
+      ],
+      "adjacentLabelProvenance": "Pinned Brightfield ALIGNMENT_REPAIR.md; labels bracket the authored route interval, not necessarily these sampled endpoints.",
+      "reason": "discontinuous reference surface",
+      "a": [
+        0,
+        1.70680951,
+        -0.01684731
+      ],
+      "b": [
+        0,
+        1.70658669,
+        -0.00708605
+      ],
+      "normalA": [
+        0,
+        0.99824475,
+        -0.05922342
+      ],
+      "normalB": [
+        0,
+        0.99937655,
+        0.03530593
+      ],
+      "validA": true,
+      "validB": true,
+      "measurements": {
+        "endpointDistanceMM": 9.763802821646903,
+        "maxChordSkinDistanceMM": 4.3835246636546845,
+        "worstT": 0.525,
+        "worstSkin": "Parietal region.l",
+        "samples": 41,
+        "sampleSpacingMM": 0.24409507054117258,
+        "endpointA": {
+          "distanceMM": 0.20472391032048481,
+          "skin": "Parietal region.l",
+          "mesh": "Parietal region.l.001",
+          "face": 59,
+          "position": [
+            0.00004688358070317972,
+            1.706794184892733,
+            -0.017046003106082255
+          ]
+        },
+        "endpointB": {
+          "distanceMM": 0.11529956525811351,
+          "skin": "Parietal region.l",
+          "mesh": "Parietal region.l.001",
+          "face": 48,
+          "position": [
+            0.000015372075778993298,
+            1.7065772534427224,
+            -0.0069721700613729455
+          ]
+        },
+        "normalDot": 0.995531456389732,
+        "chordOver25MM": false,
+        "chordOver1_8MMSkin": true
+      },
+      "diagnosis": "Straight chord leaves the retained skin tolerance. Endpoint reference patches: Parietal region.l → Parietal region.l.",
+      "decision": "Retain source break. No replacement path or anatomical/cun validation is established by nearest-skin distance."
+    }
+  ],
+  "limits": [
+    "Distances along hypothetical straight chords diagnose why spans remain withheld; those chords are not drawn as meridians.",
+    "Nearest skin does not prove a continuous anatomically correct route, matching compartment, correct normal orientation or clinical point placement.",
+    "Sampled endpoint references can differ from the bracketing authored point labels.",
+    "No source coordinates, normals, breaks or GLBs were changed."
+  ]
+}

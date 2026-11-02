@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Ray 04 White Hue Roles Preview V0.1</title>
+  <desc id="desc">Brightfield preview expanding Boda's Ray 04 white seed into seven practical app roles.</desc>
+  <defs>
+    <radialGradient id="field" cx="50%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#1b2433"/>
+      <stop offset="48%" stop-color="#090c14"/>
+      <stop offset="100%" stop-color="#030409"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="42%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#fffdf6"/>
+      <stop offset="36%" stop-color="#f8fbff"/>
+      <stop offset="58%" stop-color="#ffffff"/>
+      <stop offset="78%" stop-color="#b8c2cc"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090c14"/>
+      <stop offset="16%" stop-color="#b8c2cc"/>
+      <stop offset="32%" stop-color="#e7eef7"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="66%" stop-color="#dff8ff"/>
+      <stop offset="84%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#fffdf6"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 .88  0 0 0 0 .96  0 0 0 0 1  0 0 0 .95 0" result="whiteGlow"/>
+      <feMerge><feMergeNode in="whiteGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font:800 48px Arial,sans-serif;fill:#fff}.sub{font:500 22px Arial,sans-serif;fill:#dff8ff}.panel{fill:rgba(255,255,255,.07);stroke:rgba(223,248,255,.48);stroke-width:1.5}.label{font:800 22px Arial,sans-serif;fill:#fff}.note{font:500 17px Arial,sans-serif;fill:#d8e5f2}.role{font:500 15px Arial,sans-serif;fill:#dfeaf4}.chip{font:700 15px Arial,sans-serif;fill:#fff}.hex{font:700 18px Consolas,monospace;fill:#f5fbff}.small{font:500 18px Arial,sans-serif;fill:#e5f3ff}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#field)"/>
+  <text x="90" y="92" class="title">Ray 04 White - Seven Role Expansion</text>
+  <text x="92" y="128" class="sub">Screenshot seed: #FFFFFF / rgb(255, 255, 255) / hsl(0, 0%, 100%)</text>
+  <rect x="78" y="168" width="1444" height="720" rx="28" class="panel"/>
+  <g transform="translate(180 260)">
+    <circle cx="300" cy="300" r="220" fill="#dff8ff" opacity=".38" filter="url(#glow)"/>
+    <circle cx="300" cy="300" r="180" fill="url(#sphere)" filter="url(#glow)"/>
+    <circle cx="246" cy="228" r="40" fill="#fffdf6" opacity=".98" filter="url(#glow)"/>
+    <circle cx="386" cy="381" r="62" fill="none" stroke="#dff8ff" stroke-width="5" opacity=".75"/>
+    <circle cx="300" cy="300" r="206" fill="none" stroke="#ffffff" stroke-width="2" opacity=".58"/>
+    <circle cx="300" cy="300" r="236" fill="none" stroke="#fffdf6" stroke-width="1.5" opacity=".38"/>
+    <text x="94" y="585" class="label">Preview sphere: diamond field + white-fire core</text>
+  </g>
+  <g transform="translate(790 228)">
+    <text x="0" y="0" class="label">Prudent candidate roles</text>
+    <text x="0" y="34" class="note">White needs contrast guardrails. It is powerful, but easy to wash out.</text>
+    <g transform="translate(0 76)"><rect width="78" height="64" rx="14" fill="#090c14" stroke="#566376"/><text x="102" y="25" class="chip">Cosmic depth</text><text x="102" y="50" class="role">Night contrast, not the white ray itself</text><text x="560" y="40" class="hex">#090C14</text></g>
+    <g transform="translate(0 156)"><rect width="78" height="64" rx="14" fill="#b8c2cc" stroke="#e7eef7"/><text x="102" y="25" class="chip">Pearl shadow</text><text x="102" y="50" class="role">Soft form edge, disabled surfaces, quiet panels</text><text x="560" y="40" class="hex">#B8C2CC</text></g>
+    <g transform="translate(0 236)"><rect width="78" height="64" rx="14" fill="#e7eef7" stroke="#ffffff"/><text x="102" y="25" class="chip">Diamond pillar</text><text x="102" y="50" class="role">Readable light structure on dark fields</text><text x="560" y="40" class="hex">#E7EEF7</text></g>
+    <g transform="translate(0 316)"><rect width="78" height="64" rx="14" fill="#ffffff" stroke="#dff8ff"/><text x="102" y="25" class="chip">Main seed</text><text x="102" y="50" class="role">Pure white screenshot value</text><text x="560" y="40" class="hex">#FFFFFF</text></g>
+    <g transform="translate(0 396)"><rect width="78" height="64" rx="14" fill="#dff8ff" stroke="#ffffff"/><text x="102" y="25" class="chip">Diamond-fire edge</text><text x="102" y="50" class="role">Cool rim light, clean hover edge</text><text x="560" y="40" class="hex">#DFF8FF</text></g>
+    <g transform="translate(0 476)"><rect width="78" height="64" rx="14" fill="#f8fbff" stroke="#ffffff"/><text x="102" y="25" class="chip">Pearl glow</text><text x="102" y="50" class="role">Soft aura, container bloom, gentle field</text><text x="560" y="40" class="hex">#F8FBFF</text></g>
+    <g transform="translate(0 556)"><rect width="78" height="64" rx="14" fill="#fffdf6" stroke="#dff8ff"/><text x="102" y="25" class="chip">White-fire core</text><text x="102" y="50" class="role">Inner spark with slight living warmth</text><text x="560" y="40" class="hex">#FFFDF6</text></g>
+  </g>
+  <rect x="150" y="828" width="1300" height="22" rx="11" fill="url(#bar)" opacity=".96"/>
+  <text x="150" y="884" class="small">Builder note: pure white is a seed and a core. Most UI usage should use diamond pillar, edge, or pearl glow for readability.</text>
+</svg>

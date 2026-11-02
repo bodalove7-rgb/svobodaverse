@@ -1,0 +1,138 @@
+{
+  "schema": "svobodaverse-source-preservation/1",
+  "files": [
+    {
+      "file": "body3d/models/lymphatic.glb",
+      "sha256": "471811df54da8774a31c9d9995f55572f7caa7192a375531d1b5bef2987eb636",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/arteries.glb",
+      "sha256": "05360f03f9bf36c2fc7b42d6c112f5b4e70c36f573cc2bc1133773704663df25",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/ligaments.glb",
+      "sha256": "0a534a7dbc1507e2e151b8ff101925a99d8a31414f1b6195e67cceebe667bd82",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/nerves.glb",
+      "sha256": "4c84983f06202c8f0c0f1f362dd9e01bc13d8f6b3394c7f58ba1983890afd483",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/organs.glb",
+      "sha256": "c30dc26806cd3a380bc625dd1407c3a08d8cbe3808c6c3d1d79d13c697cfe304",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/skin.glb",
+      "sha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/muscles.glb",
+      "sha256": "f290a69f84b899f1b9f2dc60c771f4e1cb12194f5bfb2be697d26de2c505ace9",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/veins.glb",
+      "sha256": "9f72980fcaa074fb5d83eb6f9bbbff03216161e7c6afb4890e625a21422614bb",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/fascia.glb",
+      "sha256": "555c3020f8fec2877c405ba5c11de7000e10c0863838de364169026130e971c2",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/models/skeleton.glb",
+      "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/registration.json",
+      "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/source-checkpoints.js",
+      "sha256": "f70b0263587141c04f2ab3a6b0d57cf1306916ad1896625a2b7a8c4878115cba",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/surface-review.json",
+      "sha256": "7b0eed6b982b142e56c466475e70c1bff8076bcd1ffada39a07a01ae5fa4babd",
+      "unchanged": true
+    },
+    {
+      "file": "body3d/surface-review.js",
+      "sha256": "ea6b6270c37c42470ff8614f945e010e326cdf8b1d50fc8b1ef76b96f66eb65d",
+      "unchanged": true
+    }
+  ],
+  "shellContrast": [
+    {
+      "ink": "#f7f9ff",
+      "background": "#006846",
+      "ratio": 6.5
+    },
+    {
+      "ink": "#f5e8ad",
+      "background": "#006846",
+      "ratio": 5.55
+    },
+    {
+      "ink": "#f7f9ff",
+      "background": "#8c205b",
+      "ratio": 8.07
+    },
+    {
+      "ink": "#f5e8ad",
+      "background": "#8c205b",
+      "ratio": 6.89
+    },
+    {
+      "ink": "#f7f9ff",
+      "background": "#075a74",
+      "ratio": 7.32
+    },
+    {
+      "ink": "#f5e8ad",
+      "background": "#075a74",
+      "ratio": 6.25
+    },
+    {
+      "ink": "#f7f9ff",
+      "background": "#635307",
+      "ratio": 7.2
+    },
+    {
+      "ink": "#f5e8ad",
+      "background": "#635307",
+      "ratio": 6.15
+    },
+    {
+      "ink": "#f7f9ff",
+      "background": "#0d1737",
+      "ratio": 16.7
+    },
+    {
+      "ink": "#f5e8ad",
+      "background": "#0d1737",
+      "ratio": 14.25
+    }
+  ],
+  "windowsStructuralReview": [
+    "Install-Suite.ps1",
+    "Connect-Hosted.ps1",
+    "Restore-Launchers.ps1",
+    "Common.ps1",
+    "Check-Suite.ps1",
+    "Choose-Image-Launcher.ps1",
+    "Start-Suite.ps1"
+  ],
+  "windowsExecuted": false,
+  "visualAcceptance": false
+}

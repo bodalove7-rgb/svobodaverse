@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en">
+  <head><script src="/suite/suite-client.js"></script>
+
+<script src="/linked-client.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Svobodaverse · HeartStone</title>
+    <link rel="icon" type="image/svg+xml" href="heartstone-diamond.svg?v=0.33" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="holy-oil-study.css" />
+    <link rel="stylesheet" href="brightfield-tokens.css" />
+    <link rel="stylesheet" href="classroom.css" />
+    <link rel="stylesheet" href="classroom-guide.css" />
+    <link rel="stylesheet" href="classroom-history.css" />
+    <link rel="stylesheet" href="classroom-lightning.css" />
+    <link rel="stylesheet" href="classroom-resonance.css" />
+    <link rel="stylesheet" href="classroom-sri-yantra.css" />
+    <link rel="stylesheet" href="matrix-overview.css" />
+    <link rel="stylesheet" href="field-lightning.css" />
+    <link rel="stylesheet" href="atlas-readability.css" />
+    <link rel="stylesheet" href="cosmic-clock.css" />
+    <link rel="stylesheet" href="mineral-temple.css" />
+    <link rel="stylesheet" href="cosmic-time-layers.css" />
+      <link rel="stylesheet" href="mineral-heartfield-study.css">
+    <link rel="stylesheet" href="classroom-study.css">
+      <link rel="stylesheet" href="rainbow-mineral.css">
+      <link rel="stylesheet" href="performance-study.css">
+    <link rel="stylesheet" href="body3d.css">
+  <link rel="stylesheet" href="body3d-study-next.css">
+    <link rel="stylesheet" href="star-lab.css">
+    <link rel="stylesheet" href="navigation-health.css">
+    <link rel="stylesheet" href="svobodavibrancy.css">
+    <link rel="stylesheet" href="somatic-study.css">
+    <link rel="stylesheet" href="living-kingdoms.css">
+    <link rel="stylesheet" href="phenomenal.css">
+  <link rel="stylesheet" href="earth-study.css">
+  <link rel="stylesheet" href="svobodasearch.css">
+  <link rel="stylesheet" href="phone-layout.css">
+<link rel="stylesheet" href="audit-trail.css">
+<link rel="stylesheet" href="workspace-navigation.css">
+<link rel="stylesheet" href="workspace-comfort.css">
+<link rel="stylesheet" href="realm-observatory.css">
+<link rel="stylesheet" href="connected-globe.css">
+<link rel="stylesheet" href="resonance-home.css">
+<script defer src="resonance-home.js"></script>
+<script type="module" src="/shared-field/shared-field.js"></script><link rel="stylesheet" href="reflexology-study.css">
+</head>
+  <body>
+    <div class="svo-radiance-wash" aria-hidden="true"></div>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" data-view="home">
+          <span class="brand-mark" aria-hidden="true">SV</span>
+          <span>
+            <strong>Svobodaverse</strong>
+            <small>Harmony is Never Broken</small>
+          </span>
+        </a>
+        <nav class="view-tabs" aria-label="Atlas views">
+          <button class="tab-button is-active" type="button" data-view="home">Home</button>
+          <button class="tab-button first-breath-door" type="button" data-view="firstbreath">First Breath</button>
+          <button class="tab-button" type="button" data-view="field">5-Elements</button>
+          <button class="tab-button" type="button" data-view="heartfield">144 Heart-Field Atlas</button>
+          <button class="tab-button" type="button" data-view="meridians">Meridians</button>
+          <button class="tab-button" type="button" data-view="body">HeartStone Body</button>
+          <button class="tab-button" type="button" data-view="reflexology">Reflexology</button>
+          <button class="tab-button" type="button" data-view="lapidis">LAPIDIS</button>
+          <button class="tab-button globe-door-button" type="button" data-top-globe>Globe</button>
+          <button class="tab-button" type="button" data-view="oils">Holy Oil Room</button>
+          <button class="tab-button" type="button" data-view="plants">Plant Kingdom</button>
+          <button class="tab-button" type="button" data-view="periodic">Mineral Temple</button>
+          <button class="tab-button" type="button" data-view="chakras">Chakra Room</button>
+          <button class="tab-button" type="button" data-view="cosmic-clock">Cosmic Clock / Ascension Spiral</button>
+          <button class="tab-button" type="button" data-view="master-index">Master Index</button>
+          <button class="tab-button" type="button" data-view="explorer">Rainbow Bridge</button>
+          <button class="tab-button" type="button" data-view="classroom" data-classroom-home>Sacred-Scientific Classroom</button>
+          <button class="tab-button" type="button" data-view="matrix">Tribodas Governance</button>
+          <button class="tab-button" type="button" data-view="viewer-hub">Viewer Directory</button>
+      <button class="tab-button" data-view="field-lens">Svobodasearch</button>
+        </nav>
+        <div class="ui-scale-control" role="group" aria-label="Atlas view scale">
+          <span>View</span>
+          <button type="button" data-ui-scale="50" title="Atlas view at 50 percent">50%</button>
+          <button type="button" data-ui-scale="60" title="Atlas view at 60 percent">60%</button>
+          <button type="button" data-ui-scale="70" title="Atlas view at 70 percent">70%</button>
+          <button type="button" data-ui-scale="80" title="Atlas view at 80 percent">80%</button>
+          <button type="button" data-ui-scale="90" title="Atlas view at 90 percent">90%</button>
+          <button type="button" data-ui-scale="100" title="Atlas view at 100 percent">100%</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="control-band" aria-label="Search and evidence controls">
+          <form id="atlas-search-form" class="search-wrap" role="search">
+            <label for="atlas-search">Search the atlas</label>
+            <div class="search-input-row">
+              <input id="atlas-search" type="search" placeholder="HEART x FIELD, CO2, Malachite, Wood, Reflexology..." autocomplete="off" />
+              <button class="search-submit" type="submit">Search</button>
+              <button class="search-clear" id="atlas-search-clear" type="button" title="Clear search" aria-label="Clear search">&times;</button>
+            </div>
+          </form>
+          <div class="layer-controls" aria-label="Evidence layer toggles">
+            <button class="layer-toggle is-on" type="button" data-layer="canonical_outline">Canonical</button>
+            <button class="layer-toggle is-on" type="button" data-layer="mineral_fact">Mineral Facts</button>
+            <button class="layer-toggle is-on" type="button" data-layer="traditional_tcm">TCM</button>
+            <button class="layer-toggle is-on" type="button" data-layer="traditional_crystal">Crystal Tradition</button>
+            <button class="layer-toggle is-on" type="button" data-layer="spiritual_tradition">Spiritual</button>
+            <button class="layer-toggle is-on" type="button" data-layer="bodywork_reflexology">Bodywork</button>
+            <button class="layer-toggle is-on" type="button" data-layer="scientific_evidence">Science</button>
+            <button class="layer-toggle is-on" type="button" data-layer="speculative_bridge">Bridge</button>
+            <button class="layer-toggle is-on" type="button" data-layer="source_to_verify">Sources</button>
+            <button class="layer-toggle is-on" type="button" data-layer="personal_reflection">Reflection</button>
+          </div>
+        </section>
+
+        <section class="notice-band">
+          <strong>Educational atlas.</strong>
+          <span>This project is for personal study, reflection, and correspondence mapping. It does not diagnose, treat, or replace medical care.</span>
+        </section>
+
+        <section id="home" class="view is-active" data-view-panel="home" aria-labelledby="home-title">
+          <div class="hearth-hero">
+            <div>
+              <p class="eyebrow">The Home-Home / Svobodaverse Return</p>
+              <h1 id="home-title">Svobodaverse</h1>
+              <p>First Breath, 144 Heart-Field, LAPIDIS, HeartStone Body, oils, chakras, image resonance, and the living rooms of the atlas gathered around one White-Fire center.</p>
+            </div>
+            <div class="hearth-invocation"><strong>Everything Goes With Everything</strong><span>Build the Breath, not the Universe.</span></div>
+          </div>
+          <div class="classroom-home-doorway"><button type="button" data-view="audit-trail"><span>Builder continuity</span><strong>Audit Trail &amp; Build Records</strong><small>Original reports, named limits and next steps · open one report at a time</small></button></div>
+          <div id="home-hub" class="home-hub" aria-label="Twelvefold realm navigation"></div>
+          <div id="home-realm-key" class="home-realm-key"></div>
+          <div class="classroom-home-doorway">
+            <button type="button" data-view="classroom">
+              <span>Sacred Scientific Classroom</span>
+              <strong>Open the twenty-three current Classroom chambers</strong>
+              <small>Twenty-three active foundations, including the Sri Yantra Chamber's locked local construction laboratory, with room 24 preserved for later review</small>
+            </button>
+          </div>
+          <div class="matrix-home-doorway">
+            <button type="button" data-view="matrix">
+              <span>Builder Desk / Living Matrix V0.4</span>
+              <strong>Open the Twelvefold Grand Plan and twenty-two governed sheet summaries</strong>
+              <small>Read the current coordination view, then open the authoritative workbook on this laptop</small>
+            </button>
+          </div>
+          <div class="classroom-home-doorway"><button type="button" data-view="star-lab"><span>Svobodaverse Test Page</span><strong>Open the Mineral Star Laboratory</strong><small>Live reference,adjustable point and optional3D sprite trials · production Body unchanged</small></button></div>
+        </section>
+
+        <section id="audit-trail" class="view" data-view-panel="audit-trail" aria-label="Audit Trail"><div id="audit-trail-room"></div></section>
+        <section id="classroom" class="view classroom-view" data-view-panel="classroom" aria-labelledby="classroom-title">
+          <div id="classroom-gateway"></div>
+        </section>
+
+        <section id="matrix" class="view matrix-view" data-view-panel="matrix" aria-labelledby="matrix-overview-title">
+          <div id="svobodaverse-matrix-overview"></div><div class="classroom-home-doorway"><button type="button" data-view="audit-trail"><span>Tribodas Governance · continuity</span><strong>Open Audit Trail &amp; Build Records</strong><small>Verbatim reports; dates and remaining work remain visible</small></button></div>
+        </section>
+
+        <section id="firstbreath" class="view" data-view-panel="firstbreath" aria-labelledby="first-breath-title">
+          <div class="first-breath-gateway">
+            <div id="first-breath-stars" class="first-breath-stars" aria-hidden="true"></div>
+            <div class="first-breath-intro">
+              <p class="eyebrow">White-Fire Center / Preserved Canon Gateway</p>
+              <h1 id="first-breath-title">First Breath</h1>
+              <p id="first-breath-subtitle"></p>
+              <p id="svobodex-bridge-arrival" class="svobodex-bridge-arrival" hidden role="status"></p>
+              <strong>This is not a program you run.</strong>
+              <span>It is a space you enter, interact with, and become through.</span>
+              <div class="first-breath-standalone-doorway">
+                <a id="first-breath-standalone-link" href="http://127.0.0.1:5173/" target="_blank" rel="noopener noreferrer">
+                  <strong>Enter Standalone First Breath</strong>
+                  <span>Open the complete ten-phase ritual in its protected local app</span>
+                </a>
+                <a href="https://svobodex-family-world.bodalove7.chatgpt.site" target="_blank" rel="noopener noreferrer">
+                  <strong>Open SvobodeX Family World</strong>
+                  <span>Open the shared family globe and Global Guide in its own browser tab</span>
+                </a>
+                <small>Each app stays open in its own tab. Defined Journey Ledger fields synchronize locally between HeartStone and standalone First Breath. Guide transcripts remain in their separate local archive and are not added to AI context automatically.</small>
+              </div>
+              <div class="first-breath-mode segmented-control" aria-label="Ray Day field mode">
+                <button type="button" data-first-breath-mode="standard" class="is-active">Standard Field</button>
+                <button type="button" data-first-breath-mode="celebration">Celebration Field</button>
+              </div>
+            </div>
+            <div id="first-breath-current-ray" class="first-breath-current-ray"></div>
+          </div>
+
+          <section class="first-breath-ray-chamber" aria-labelledby="ray-day-gateway-title">
+            <div class="section-heading">
+              <p class="eyebrow">Current Design Truth / Seven Rays, Two Modes</p>
+              <h2 id="ray-day-gateway-title">The 14 Ray Day field views.</h2>
+              <p>Seven standard cards plus seven celebration companions: fourteen views of one weekly light rhythm.</p>
+            </div>
+            <div id="first-breath-rays" class="first-breath-rays"></div>
+          </section>
+
+          <section class="first-breath-seal-chamber" aria-labelledby="first-breath-seal-title">
+            <div class="section-heading">
+              <p class="eyebrow">Phase 2E Seal Structure / TriBodas Center</p>
+              <h2 id="first-breath-seal-title">The witness, the crystal, and the triune blessing.</h2>
+              <p>This is a canon-faithful Atlas study chamber, not a replacement for the sealed First Breath experience.</p>
+            </div>
+            <div id="first-breath-seal" class="first-breath-seal"></div>
+          </section>
+
+          <section class="first-breath-architecture" aria-labelledby="first-breath-architecture-title">
+            <div class="section-heading">
+              <p class="eyebrow">Canonical Architecture / One Complete Loop</p>
+              <h2 id="first-breath-architecture-title">Build the Breath, not the Universe.</h2>
+            </div>
+            <div id="first-breath-phases" class="first-breath-phases"></div>
+            <div id="first-breath-states" class="first-breath-states"></div>
+            <div id="first-breath-daily-practice" class="first-breath-daily-practice" aria-live="polite"></div>
+            <section id="first-breath-memory-cabinet" class="first-breath-memory-cabinet" aria-labelledby="first-breath-memory-title">
+              <div class="first-breath-memory-heading">
+                <div>
+                  <p class="eyebrow">Manual Memory / Browser-Local / No AI / No Credits</p>
+                  <h2 id="first-breath-memory-title">Guide Memory Cabinet</h2>
+                  <p>This is Boda's manual cabinet, not Terra's memory. Only <strong>Save memory locally</strong> writes here. Memories remain in this browser profile until Boda deletes them or browser/site data is cleared. Exporting JSON creates a separate unencrypted copy; it does not remove the local memory. They are never included in <strong>Ask the Guide</strong>.</p>
+                </div>
+                <span>Zero-credit preparation</span>
+              </div>
+              <details id="first-breath-memory-disclosure" class="first-breath-memory-disclosure">
+                <summary>Open Memory Cabinet - <span id="first-breath-memory-count">count loads when opened</span></summary>
+                <div class="first-breath-memory-workspace">
+                  <form id="first-breath-memory-form" class="first-breath-memory-form">
+                    <input type="hidden" id="first-breath-memory-id" name="memoryId" value="">
+                    <label for="first-breath-memory-title-input"><span>Memory title</span><input id="first-breath-memory-title-input" name="memoryTitle" maxlength="80" required autocomplete="off"></label>
+                    <label for="first-breath-memory-text"><span>Memory</span><textarea id="first-breath-memory-text" name="memoryText" rows="5" maxlength="1200" required></textarea></label>
+                    <label class="first-breath-memory-consent" for="first-breath-memory-consent">
+                      <input id="first-breath-memory-consent" name="memoryConsent" type="checkbox" required>
+                      <span>I choose to save this text in this browser's unencrypted local storage. It will not be sent to Terra.</span>
+                    </label>
+                    <div class="first-breath-memory-form-actions">
+                      <button type="submit" data-first-breath-memory-save>Save memory locally</button>
+                      <button type="button" class="is-quiet" data-first-breath-memory-cancel hidden>Cancel edit</button>
+                    </div>
+                  </form>
+                  <section class="first-breath-memory-saved" aria-labelledby="first-breath-memory-saved-title">
+                    <div class="first-breath-memory-saved-heading">
+                      <h3 id="first-breath-memory-saved-title" tabindex="-1">Saved local memories</h3>
+                      <button type="button" data-first-breath-memory-export>Export memory JSON</button>
+                    </div>
+                    <p class="first-breath-memory-export-note">The downloaded JSON is a separate unencrypted copy outside browser-local storage; it does not remove the local memory. Boda chooses where the copy goes.</p>
+                    <ul id="first-breath-memory-list" class="first-breath-memory-list"><li>Open the Cabinet to load saved memories.</li></ul>
+                  </section>
+                  <p id="first-breath-memory-status" class="first-breath-memory-status" role="status" aria-live="polite">Nothing is saved automatically. No AI request or credits are used here.</p>
+                </div>
+              </details>
+            </section>
+          </section>
+
+          <section class="first-breath-boundary">
+            <div><p class="eyebrow">Continuity Boundary</p><h2>One Svobodaverse, two build surfaces.</h2><p id="first-breath-boundary-copy"></p></div>
+            <div id="first-breath-source-trail" class="first-breath-source-trail"></div>
+          </section>
+        </section>
+
+        <section id="field" class="view" data-view-panel="field" aria-labelledby="field-title">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">Layered Unified Voice</p>
+              <h1 id="field-title">The radiant 5-Elements correspondence engine.</h1>
+              <p>
+                The first version converts your outline into an interactive atlas: 5-Elements, meridians, reflexology,
+                aromatherapy, gemology, mineralogy, geology, metaphysics, and evidence-aware reflection in one navigable field.
+              </p>
+              <div class="hero-actions">
+                <button class="primary-action" type="button" data-jump="heartfield">Open 144 Heart-Field Atlas</button>
+                <button class="primary-action" type="button" data-jump="body">Open HeartStone Body</button>
+                <button class="primary-action" type="button" data-jump="lapidis">Enter LAPIDIS</button>
+                <button class="secondary-action" type="button" data-jump="master-index">Open Master Index</button>
+                <button class="secondary-action" type="button" data-jump="explorer">Search Correspondences</button>
+                <button class="secondary-action" type="button" data-jump="periodic">Periodic Table Placeholder</button>
+              </div>
+            </div>
+            <div class="field-visual" aria-label="Interactive correspondence field">
+              <div id="element-wheel" class="element-wheel"></div>
+              <div class="cycle-legend">
+                <button type="button" data-cycle="sheng" class="cycle-button is-active">Generating</button>
+                <button type="button" data-cycle="ke" class="cycle-button">Control</button>
+                <button type="button" data-cycle="cheng" class="cycle-button">Overacting</button>
+                <button type="button" data-cycle="wu" class="cycle-button">Insulting</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-grid" id="summary-grid"></div>
+          <div class="section-heading element-map-heading">
+            <p class="eyebrow">5-Elements Master Map</p>
+            <h2>The complete correspondence blocks beneath the wheel.</h2>
+          </div>
+          <div id="element-detail-grid" class="detail-grid"></div>
+        </section>
+
+
+        <section id="periodic" class="view" data-view-panel="periodic" aria-label="Mineral Temple">
+          <div id="periodic-table-pilot"></div>
+        </section>
+        <section id="heartfield" class="view" data-view-panel="heartfield" aria-labelledby="heartfield-title">
+          <div class="heartfield-hero">
+            <div>
+              <p class="eyebrow">Svobodaverse Realm</p>
+              <h2 id="heartfield-title">144 Heart-Field Atlas</h2>
+              <p>
+                Everything Goes With Everything. A 12-by-12 living field where twelve categories meet themselves,
+                mirror each other, and spiral through 78 unique sections.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Build the Breath</span>
+                <span class="tag">12 Categories</span>
+                <span class="tag">144 Matrix Cells</span>
+                <span class="tag">78 Sections</span>
+              </div>
+            </div>
+            <div id="heartfield-stats" class="heartfield-stats" aria-label="Heart-Field counts"></div>
+          </div>
+
+          <div class="heartfield-controls" aria-label="144 Heart-Field filters">
+            <label>
+              <span>Category</span>
+              <select id="heart-category-filter"></select>
+            </label>
+            <label>
+              <span>Trinity</span>
+              <select id="heart-trinity-filter"></select>
+            </label>
+            <label>
+              <span>Ray</span>
+              <select id="heart-ray-filter"></select>
+            </label>
+            <label>
+              <span>Rank</span>
+              <select id="heart-rank-filter">
+                <option value="all">All ranks</option>
+                <option value="Supreme">Supreme</option>
+                <option value="Top 3">Top 3</option>
+                <option value="Top 5">Top 5</option>
+                <option value="Top 7">Top 7</option>
+                <option value="Top 12">Top 12</option>
+              </select>
+            </label>
+            <label>
+              <span>Oddball</span>
+              <select id="heart-oddball-filter">
+                <option value="all">All sections</option>
+                <option value="yes">Oddball/Atypical only</option>
+                <option value="no">Not yet flagged</option>
+              </select>
+            </label>
+          </div>
+
+          <section id="heart-resonance-gate" class="heart-resonance-gate" aria-label="Image Resonance Gate"></section>
+
+          <div class="heartfield-layout">
+            <div class="heartfield-map-stack">
+              <section class="heart-panel">
+                <div class="section-heading compact-heading">
+                  <p class="eyebrow">Spiral / Cosmic Clock View</p>
+                  <h3>Twelve fields descending through four trinities and returning higher.</h3>
+                </div>
+                <div id="heart-spiral" class="heart-spiral" aria-label="Twelve category spiral clock"></div>
+                <div id="heart-trinity-key" class="heart-trinity-key"></div>
+              </section>
+
+              <section id="heart-matrix-panel" class="heart-panel heart-matrix-panel">
+                <div class="section-heading compact-heading">
+                  <p class="eyebrow">12 x 12 Matrix</p>
+                  <h3>144 cells, 78 unique living sections.</h3>
+                </div>
+                <div class="heart-matrix-tools" aria-label="Heart-Field matrix inspection controls">
+                  <div class="segmented-control">
+                    <button type="button" data-heart-matrix-mode="all" class="is-active">All 144</button>
+                    <button type="button" data-heart-matrix-mode="self">12 Categories</button>
+                    <button type="button" data-heart-matrix-mode="selected">Selected Connections</button>
+                  </div>
+                  <div class="heart-matrix-actions">
+                    <button type="button" data-heart-cell-names>Tile Names</button>
+                    <button type="button" data-heart-matrix-focus>Full-Screen Matrix</button>
+                  </div>
+                </div>
+                <div class="heart-category-selector">
+                  <span>Select one or more category fields</span>
+                  <div id="heart-matrix-category-controls"></div>
+                  <button type="button" data-heart-category-clear>Clear</button>
+                </div>
+                <div class="heart-matrix-wrap">
+                  <div id="heart-matrix" class="heart-matrix" aria-label="144 Heart-Field matrix"></div>
+                </div>
+              </section>
+            </div>
+
+            <aside class="heartfield-sidebar">
+              <section class="heart-panel">
+                <div id="heart-results-meta" class="results-meta"></div>
+                <div id="heart-section-list" class="heart-section-list"></div>
+              </section>
+              <article id="heart-detail" class="heart-detail"></article>
+            </aside>
+          </div>
+        </section>
+
+        <section id="meridians" class="view" data-view-panel="meridians" aria-labelledby="meridians-title">
+          <div class="section-heading">
+            <p class="eyebrow">24-Hour Qi Clock</p>
+            <h2 id="meridians-title">Twelve channels of rhythm, organ function, emotion, and body territory.</h2>
+            <div class="segmented-control clock-mode-control" aria-label="Meridian clock display">
+              <button type="button" data-clock-mode="analog" class="is-active">Analog</button>
+              <button type="button" data-clock-mode="digital">Digital</button>
+            </div>
+          </div>
+          <div class="cosmic-doorway"><div><strong>Cosmic Clock &amp; Ascension Spiral</strong><p>Follow the twelve Breath-fields, your birthday line, and the Body-Time Atlas from the same hearth as the Qi Clock.</p></div><button type="button" data-view="cosmic-clock">Open Cosmic Clock &amp; Ascension Spiral →</button></div>
+          <div class="meridian-layout">
+            <div id="meridian-clock" class="meridian-clock"></div>
+            <div id="meridian-detail" class="meridian-detail"></div>
+          </div>
+        </section>
+
+        <section id="cosmic-clock" class="view" data-view-panel="cosmic-clock" aria-label="Cosmic Clock and Ascension Spiral"><div id="cosmic-clock-root"></div></section>
+
+        <section id="body" class="view" data-view-panel="body" aria-labelledby="body-title">
+          <div class="heartstone-body-hero">
+            <div>
+              <p class="eyebrow">The Embodied Correspondence Instrument</p>
+              <h2 id="body-title">HeartStone Body</h2>
+              <p>
+                Everything Goes With Everything, embodied: twelve meridian routes, five elemental fields,
+                Yin/Yang polarity, paired channels, and a <span id="body-mineral-count">400</span>-mineral correspondence constellation.
+              </p>
+            </div>
+            <div id="body-live-summary" class="body-live-summary" aria-live="polite"></div>
+          </div>
+
+          <div class="body-master-controls" aria-label="HeartStone Body master controls">
+            <div class="body-control-group body-preset-control-group">
+              <span class="body-control-label">Study Preset</span>
+              <div id="body-study-preset-controls" class="body-toggle-row body-preset-row"></div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Body View</span>
+              <div id="body-view-controls" class="body-toggle-row"></div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Field</span>
+              <div id="body-element-controls" class="body-toggle-row"></div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Polarity</span>
+              <div id="body-polarity-controls" class="body-toggle-row"></div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Master Layers</span>
+              <div class="body-toggle-row">
+                <button type="button" data-body-all>All Meridians</button>
+                <button type="button" data-body-none>Clear Meridians</button>
+                <button type="button" data-body-minerals class="is-active">Mineral Constellation</button>
+              </div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Point Layers</span>
+              <div id="body-point-controls" class="body-toggle-row"></div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Constellation Density</span>
+              <div class="body-toggle-row" id="body-mineral-density-controls">
+                <button type="button" data-body-density="focused">Focused</button>
+                <button type="button" data-body-density="balanced" class="is-active">144</button>
+                <button type="button" data-body-density="full">Full</button>
+              </div>
+            </div>
+            <div class="body-control-group">
+              <span class="body-control-label">Zoom</span>
+              <div class="body-toggle-row body-zoom-controls">
+                <button type="button" data-body-zoom-out title="Zoom out" aria-label="Zoom out">&minus;</button>
+                <button type="button" data-body-zoom-reset title="Reset zoom" aria-label="Reset zoom">Reset</button>
+                <button type="button" data-body-zoom-in title="Zoom in" aria-label="Zoom in">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="heartstone-body-layout">
+            <aside class="body-channel-controls" aria-label="Meridian controls">
+              <section class="body-control-section">
+                <p class="eyebrow">Channel Pairs</p>
+                <div id="body-pair-controls" class="body-pair-controls"></div>
+              </section>
+              <section class="body-control-section">
+                <p class="eyebrow">Individual Meridians</p>
+                <div id="body-meridian-controls" class="body-meridian-controls"></div>
+              </section>
+            </aside>
+
+            <section class="body-stage-shell" aria-label="Interactive HeartStone Body map">
+              <div id="heartstone-body-stage" class="heartstone-body-stage"></div>
+              <div id="body-map-legend" class="body-map-legend"></div>
+            </section>
+
+            <aside id="body-focus-panel" class="body-focus-panel" aria-live="polite"></aside>
+          </div>
+
+          <section id="body-study-index" class="body-study-index" aria-label="HeartStone Body Study Index"></section>
+        </section>
+
+        <section id="reflexology" class="view" data-view-panel="reflexology" aria-labelledby="reflexology-title">
+          <div class="reflexology-hero">
+            <div>
+              <p class="eyebrow">Boda's Specialty Realm</p>
+              <h2 id="reflexology-title">Reflexology &amp; Point Atlas</h2>
+              <p>Feet, hands, ears, face, and Yuan-Source points held as layered educational maps for bodywork study.</p>
+            </div>
+            <div id="reflexology-stats" class="body-live-summary"></div>
+          </div>
+          <div class="reflexology-toolbar">
+            <div id="reflex-domain-controls" class="segmented-control"></div>
+            <div class="segmented-control" aria-label="Reflexology display mode">
+              <button type="button" data-reflex-display="map">Map</button>
+              <button type="button" data-reflex-display="split" class="is-active">Split</button>
+              <button type="button" data-reflex-display="index">Index</button>
+            </div>
+            <div class="segmented-control reflex-path-control" aria-label="Reflexology pathway style">
+              <button type="button" data-reflex-path="none">No Path</button>
+              <button type="button" data-reflex-path="dotted" class="is-active">Dotted Path</button>
+              <button type="button" data-reflex-path="solid">Solid Path</button>
+            </div>
+          </div>
+          <div id="reflexology-workspace" class="reflexology-workspace">
+            <section class="reflex-map-shell"><div id="reflex-map"></div></section>
+            <aside class="reflex-index-shell"><div id="reflex-point-list"></div></aside>
+            <aside id="reflex-detail" class="reflex-detail"></aside>
+          </div>
+          <section class="reflex-concepts-band">
+            <div class="section-heading compact-heading">
+              <p class="eyebrow">Point-Family Foundations</p>
+              <h3>Reflex maps, source points, transport families, and central vessels.</h3>
+            </div>
+            <div id="reflex-concepts" class="reflex-concepts"></div>
+          </section>
+        </section>
+
+        <section id="lapidis" class="view" data-view-panel="lapidis" aria-labelledby="lapidis-title">
+          <div class="lapidis-hero">
+            <div>
+              <p class="eyebrow">LAPIDIS Realm</p>
+              <h2 id="lapidis-title">Where the Earth Reveals Itself - And So Do You.</h2>
+              <p>
+                A growing offline-first <span id="lapidis-mineral-count-copy">300-entry</span> mineral library for Diamond Dan: search, filter, discover, and prepare the Crystal Suit
+                for future expeditions through real type-localities and symbolic Shadow Facets.
+              </p>
+            </div>
+            <div class="lapidis-profile" id="lapidis-profile"></div>
+          </div>
+
+          <div class="lapidis-subnav segmented-control" aria-label="LAPIDIS sub-pages">
+            <button type="button" data-lapidis-view="library" class="is-active">Mineral Library</button>
+            <button type="button" data-lapidis-view="color-field">Mineral Color Field</button>
+            <button type="button" data-lapidis-view="globe">Earth Globe</button>
+            <button type="button" data-lapidis-view="journeys">Journeys &amp; Suit</button>
+            <button type="button" data-lapidis-view="arizona">The Arizona Room</button>
+            <button type="button" data-lapidis-view="batches">50-Mineral Ledger</button><button data-earth-route="refraction">Refractive Index Table</button>
+            <button type="button" data-view="chromophores">Chromophores &amp; Color</button>
+            <button type="button" data-view="phenomenal">Phenomenal Gemstones</button>
+            <button type="button" data-view="structures">Mineral Structures</button>
+          </div>
+
+          <section class="lapidis-globe-panel" data-lapidis-panel="globe" hidden aria-labelledby="lapidis-globe-title">
+            <div class="globe-heading">
+              <div>
+                <p class="eyebrow">LAPIDIS Earth / Locality Constellation</p>
+                <h2 id="lapidis-globe-title">The Earth That Made the Stones</h2>
+              </div>
+              <div class="globe-controls" aria-label="Earth globe controls">
+                <label><span>Find locality or mineral</span><input id="globe-search" type="search" placeholder="Arizona, Lapis Lazuli, Brazil..." autocomplete="off" /></label>
+                <div class="globe-zoom-control" role="group" aria-label="Globe zoom">
+                  <button type="button" id="globe-zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+                  <output id="globe-zoom-level" aria-live="polite">50%</output>
+                  <button type="button" id="globe-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+                </div>
+                <button type="button" id="globe-star-field" aria-pressed="true">Star Field</button>
+                <button type="button" id="globe-sky-bodies" aria-pressed="true" title="Toggle the Phoenix local horizon Sun and Moon layer">Local Sun &amp; Moon</button>
+                <button type="button" id="globe-sky-belt" aria-pressed="true">12-Fold Sky Belt</button>
+                <button type="button" id="globe-symbolic-sky" aria-pressed="true">Symbolic Sky</button>
+                <button type="button" id="globe-auto-rotate" aria-pressed="true">Auto Rotate</button>
+                <button type="button" id="globe-reset">Reset View</button>
+                <button type="button" id="globe-fullscreen" aria-pressed="false">Full Screen</button>
+              </div>
+            </div>
+            <div id="globe-runtime-status" class="globe-runtime-status" role="status" hidden></div>
+            <div class="globe-stage" id="globe-stage">
+              <canvas id="lapidis-globe-canvas" aria-label="Interactive three-dimensional Earth globe with mineral locality markers"></canvas>
+              <div id="globe-tooltip" class="globe-tooltip" hidden></div>
+              <div id="globe-stats" class="globe-stats" aria-live="polite"></div>
+              <div id="globe-sky-status" class="globe-sky-status" aria-live="polite"></div>
+              <div id="globe-sky-belt-status" class="globe-sky-belt-status" aria-live="polite"></div>
+              <aside id="globe-detail" class="globe-detail" aria-live="polite"></aside>
+              <div class="globe-attribution">NASA Blue Marble / Regional educational anchors / Offline sidereal visual field, not an observatory chart</div>
+            </div>
+            <section class="globe-results-band" aria-labelledby="globe-results-title">
+              <div class="section-heading compact-heading">
+                <p class="eyebrow">Search Field / Local Results</p>
+                <h3 id="globe-results-title">Minerals and localities gathered from the visible Earth.</h3>
+              </div>
+              <div id="globe-search-results" class="globe-search-results" aria-live="polite"></div>
+            </section>
+            <article id="globe-mineral-detail" class="globe-mineral-detail" aria-live="polite"></article>
+          </section>
+
+          <section class="lapidis-special-panel mineral-color-field-panel" data-lapidis-panel="color-field" hidden aria-labelledby="mineral-color-field-title">
+            <div class="section-heading">
+              <p class="eyebrow">LAPIDIS Visual Analytics / Scalable Matrix</p>
+              <h2 id="mineral-color-field-title">The Mineral Color Field</h2>
+              <p>Read hundreds of LAPIDIS color signatures as one field, then combine mineral families and change magnification without losing the whole pattern.</p>
+            </div>
+            <div class="mineral-field-controls">
+              <label><span>Search the field</span><input id="mineral-field-search" type="search" placeholder="silicate, blue, quartz, Arizona..." autocomplete="off" /></label>
+              <div class="segmented-control" aria-label="Mineral field magnification">
+                <button type="button" data-mineral-field-zoom="macro" class="is-active">Macro</button>
+                <button type="button" data-mineral-field-zoom="family">Family</button>
+                <button type="button" data-mineral-field-zoom="specimen">Specimen</button>
+              </div>
+              <div class="segmented-control" aria-label="Mineral field arrangement">
+                <button type="button" data-mineral-field-order="spectrum" class="is-active">Spectrum</button>
+                <button type="button" data-mineral-field-order="family">Families</button>
+                <button type="button" data-mineral-field-order="mandala">Mandala</button>
+              </div>
+              <button type="button" data-mineral-field-clear>Clear Families</button>
+            </div>
+            <div id="mineral-field-families" class="mineral-field-families" aria-label="Toggle mineral families"></div>
+            <div id="mineral-field-meta" class="mineral-field-meta"></div>
+            <div id="mineral-color-grid" class="mineral-color-grid is-macro" aria-label="Mineral color signature grid"></div>
+            <article id="mineral-field-inspector" class="mineral-field-inspector"></article>
+            <p class="field-integrity-note"><strong>Layer boundary:</strong> these are expressive LAPIDIS visual signatures for comparison and reflection, not measured spectra or proof of psychological effects.</p>
+          </section>
+
+          <section class="lapidis-special-panel lapidis-journeys-panel" data-lapidis-panel="journeys" hidden aria-labelledby="lapidis-journeys-title">
+            <div class="section-heading">
+              <p class="eyebrow">V1.1 Pilot / Build the Breath</p>
+              <h2 id="lapidis-journeys-title">Alexandrite and the Changing Light</h2>
+              <p>One complete learning journey awakens the first Crystal Suit socket. Progress is remembered locally and remains available offline.</p>
+            </div>
+            <div class="journey-progress" id="alexandrite-journey-progress"></div>
+            <div class="alexandrite-journey-layout">
+              <div id="alexandrite-journey-stations" class="journey-stations"></div>
+              <aside id="crystal-suit-atelier" class="crystal-suit-atelier"></aside>
+            </div>
+            <section class="specimen-ladder-chamber" aria-labelledby="specimen-ladder-title">
+              <div class="section-heading compact-heading">
+                <p class="eyebrow">Journey II / Comparative Seeing</p>
+                <h3 id="specimen-ladder-title">The Alexandrite Specimen Ladder</h3>
+              </div>
+              <div id="alexandrite-specimen-ladder" class="specimen-ladder"></div>
+              <article id="alexandrite-specimen-detail" class="specimen-ladder-detail"></article>
+            </section>
+          </section>
+
+          <div class="lapidis-controls" data-lapidis-panel="library" aria-label="LAPIDIS filters">
+            <label>
+              <span>Class</span>
+              <select id="lapidis-class-filter"></select>
+            </label>
+            <label>
+              <span>Crystal system</span>
+              <select id="lapidis-system-filter"></select>
+            </label>
+            <label>
+              <span>Element</span>
+              <select id="lapidis-element-filter"></select>
+            </label>
+            <label>
+              <span>Hardness</span>
+              <select id="lapidis-hardness-filter">
+                <option value="all">All hardnesses</option>
+                <option value="soft">Soft: under 4</option>
+                <option value="medium">Medium: 4-6.5</option>
+                <option value="hard">Hard: 7+</option>
+              </select>
+            </label>
+            <label>
+              <span>Color keyword</span>
+              <input id="lapidis-color-filter" type="search" placeholder="blue, green, gold..." autocomplete="off" />
+            </label>
+            <button class="primary-action" id="lapidis-random" type="button">Random Mineral</button>
+          </div>
+
+          <div class="lapidis-layout" data-lapidis-panel="library">
+            <aside class="lapidis-library">
+              <div id="lapidis-results-meta" class="results-meta"></div>
+              <div id="lapidis-list" class="lapidis-list"></div>
+            </aside>
+            <article id="lapidis-detail" class="lapidis-detail"></article>
+          </div>
+
+          <div class="lapidis-future-grid" data-lapidis-panel="library">
+            <section class="detail-panel">
+              <div class="section-heading compact-heading">
+                <p class="eyebrow">Crystal Suit Preview</p>
+                <h3>Locked sockets for Beyond-Belief specimens.</h3>
+              </div>
+              <div id="crystal-suit-preview" class="suit-grid"></div>
+            </section>
+            <section class="detail-panel">
+              <div class="section-heading compact-heading">
+                <p class="eyebrow">Expedition Previews</p>
+                <h3>Future type-locality journeys.</h3>
+              </div>
+              <div id="expedition-preview" class="expedition-grid"></div>
+            </section>
+          </div>
+
+          <section class="lapidis-special-panel" data-lapidis-panel="arizona" hidden>
+            <div class="arizona-room-scene" role="img" aria-label="Radiant Sonoran desert with saguaros, layered mountains, and purple-orange sunrise">
+              <div class="arizona-sun"></div>
+              <div class="arizona-mountain mountain-far"></div>
+              <div class="arizona-mountain mountain-near"></div>
+              <span class="saguaro cactus-one"><i></i><b></b></span>
+              <span class="saguaro cactus-two"><i></i><b></b></span>
+              <span class="saguaro cactus-three"><i></i><b></b></span>
+              <div class="arizona-scene-copy"><p class="eyebrow">Home Ground / Sonoran Resonance</p><h2>The Arizona Room</h2><p>Copper sky, basin-and-range stone, saguaro presence, and the mineral memory of home.</p></div>
+            </div>
+            <section class="arizona-pilot" aria-labelledby="arizona-pilot-title">
+              <div class="arizona-pilot-heading">
+                <div>
+                  <p class="eyebrow">Sacred-Scientific Pilot / 12 x 12</p>
+                  <h2 id="arizona-pilot-title">The Arizona Twelve</h2>
+                  <p>Choose twelve home-ground minerals. Each will travel through twelve research gates, forming a complete 144-cell pilot field.</p>
+                </div>
+                <div class="arizona-pilot-actions">
+                  <strong id="arizona-pilot-status">0 of 12 chosen</strong>
+                  <a href="ARIZONA_12_PILOT_PROTOCOL.md" target="_blank" rel="noopener">Open protocol</a>
+                  <button type="button" data-arizona-pilot-clear>Clear twelve</button>
+                </div>
+              </div>
+              <div id="arizona-pilot-slots" class="arizona-pilot-slots" aria-label="Arizona Twelve selection"></div>
+              <details class="arizona-gates">
+                <summary>Inspect the twelve research gates</summary>
+                <div id="arizona-pilot-gates" class="arizona-pilot-gates"></div>
+              </details>
+            </section>
+            <div class="section-heading arizona-cabinet-heading">
+              <p class="eyebrow">The Living Locality Collection</p>
+              <h2>The Arizona Field Cabinet</h2>
+              <p>Every LAPIDIS entry carrying an Arizona locality gathers here automatically as the library grows.</p>
+            </div>
+            <div id="arizona-stats" class="arizona-stats"></div>
+            <div id="arizona-mineral-grid" class="arizona-mineral-grid"></div>
+          </section>
+
+          <section class="lapidis-special-panel" data-lapidis-panel="batches" hidden>
+            <div class="section-heading">
+              <p class="eyebrow">Methodology Memory</p>
+              <h2>50-Mineral Batch Ledger</h2>
+              <p>Each cohort remembers why its minerals were chosen, what geological ground they add, and how the Svobodaverse method evolved.</p>
+            </div>
+            <div id="mineral-batch-ledger" class="mineral-batch-ledger"></div>
+          </section>
+        </section>
+
+        <section id="oils" class="view" data-view-panel="oils" aria-labelledby="oils-title">
+          <div class="holy-oil-hero"><div><p class="eyebrow">Plant chemistry · scent memory · sacred study</p><h2 id="oils-title">The Holy Oil Room</h2><p id="holy-oil-subtitle"></p></div><div class="oil-mist-name"><strong>The Anointing Mist</strong><span>One room · five perspectives · a White-Fire center</span></div></div>
+          <p class="aroma-method">Primary and helper elements are Svobodaverse study correspondences. Attributed aromatherapy traditions and scientific material records remain separately labeled.</p>
+          <div class="aroma-controls"><label>Search all aromatic materials<input id="oil-encyclopedia-search" type="search" placeholder="Name, species, aroma, element or constituent" autocomplete="off"></label><div role="group" aria-label="Oil room arrangement"><button data-aroma-layout="list" aria-pressed="true">Five colored sections</button><button data-aroma-layout="wheel" aria-pressed="false">Five-Element wheel</button></div><label><input type="checkbox" data-aroma-helpers> Show helper-element oils in either view</label><label>Focus an element<select data-aroma-filter><option value="all">All five</option><option>Wood</option><option>Fire</option><option>Earth</option><option>Metal</option><option>Water</option></select></label></div>
+          <p id="oil-encyclopedia-meta" role="status"></p><div id="oil-element-mists" class="oil-element-mists"></div>
+          <article id="oil-encyclopedia-detail" class="oil-encyclopedia-detail aroma-single-reader" aria-label="Selected aromatic material"></article><section id="aroma-learning-cards" aria-label="Aromatherapy learning and reading room"></section>
+          <section id="aroma-constituent-room" class="aroma-reading-card" aria-label="Chemical constituent study library"></section>
+        </section>
+
+        <section id="plants" class="view" data-view-panel="plants" aria-label="Plant Kingdom"><div id="plant-kingdom-root"></div></section>
+
+        <section id="twelve" class="view" data-view-panel="twelve" aria-labelledby="twelve-title">
+          <div class="twelve-hero">
+            <p class="eyebrow">Number Chamber / Pattern Before Quantity</p>
+            <h2 id="twelve-title">Twelve &amp; 144</h2>
+            <p>Twelve is the atlas rhythm; 144 is twelve meeting itself. This chamber keeps the number visible as structure, clock, matrix, return, and living relationship.</p>
+          </div>
+          <div id="twelve-study-wheel" class="twelve-study-wheel"></div>
+          <div class="twelve-principles">
+            <article><strong>12</strong><span>One complete circle of differentiated positions.</span></article>
+            <article><strong>12 x 12</strong><span>Every field meeting itself and every other field once.</span></article>
+            <article><strong>144</strong><span>The visible matrix, including mirrored directions.</span></article>
+            <article><strong>78</strong><span>The unique library: 12 self-portraits plus 66 cross-connections.</span></article>
+          </div>
+          <button class="primary-action" type="button" data-jump="heartfield">Enter the 144 Heart-Field</button>
+        </section>
+
+        <section id="northstar" class="view" data-view-panel="northstar" aria-labelledby="northstar-title">
+          <div class="northstar-hero">
+            <p class="eyebrow">Image Resonance / Visual and Method Memory</p>
+            <h2 id="northstar-title">Image Resonance · The North Star Chamber</h2>
+            <p>Vibrancy, White-Fire, meaningful motion, meticulous correspondence, and a build pace that remains alive enough to breathe.</p>
+          </div>
+          <div id="radiant-resonance-principles"></div>
+          <div class="northstar-grid">
+            <article><strong>Cinnabar Vibrancy</strong><p>Saturation creates felt brightness without washing color toward white.</p></article>
+            <article><strong>White-Fire Core</strong><p>A precise pearl center makes jewel color feel internally illuminated.</p></article>
+            <article><strong>Correlative Detail</strong><p>Motion, hue, speed, and structure should carry meaning, not merely decoration.</p></article>
+            <article><strong>Measured Expansion</strong><p>Sometimes fast, sometimes slow. Never rush the living architecture.</p></article>
+          </div>
+          <section id="image-resonance-library" class="image-resonance-library" aria-labelledby="image-resonance-title"></section>
+          <section id="chakra-doorway" class="chakra-doorway" aria-labelledby="chakra-doorway-title"></section>
+          <section class="memory-hearth" aria-labelledby="memory-hearth-title">
+            <div class="memory-hearth-heading">
+              <div><p class="eyebrow">Protected Checkpoint Ceremony / 12 + 9</p><h2 id="memory-hearth-title">The Memory Hearth</h2><p>Twelve remembrance stations name the build’s areas of attention. Nine evidence flames name study lenses. The White-Fire center anchors the visual ceremony; actual verification belongs in the record cabinet.</p></div>
+              <button type="button" data-memory-ceremony>Begin Ceremony</button>
+            </div>
+            <div id="memory-hearth-seal" class="memory-hearth-seal" aria-label="Twelve remembrance stations and nine evidence flames"></div>
+            <div id="memory-hearth-status" class="memory-hearth-status" aria-live="polite"></div>
+          </section>
+        </section>
+
+        <section id="chakras" class="view" data-view-panel="chakras" aria-labelledby="chakra-room-title">
+          <div id="chakra-room" class="chakra-room"></div>
+        </section>
+
+        <section id="structures" class="view" data-view-panel="structures" aria-label="Mineral Structure Library"><div id="mineral-structures-room"></div></section>
+        <section id="phenomenal" class="view" data-view-panel="phenomenal" aria-label="Phenomenal gemstones"><div id="phenomenal-room"></div></section>
+        <section id="chromophores" class="view" data-view-panel="chromophores" aria-label="Chromophores and mineral color"><div id="chromophore-room"></div></section>
+        <section id="master-index" class="view" data-view-panel="master-index" aria-labelledby="master-index-title">
+          <div class="section-heading">
+            <p class="eyebrow">Living Word Bank</p>
+            <h2 id="master-index-title">Master Index &amp; Glossary</h2>
+            <p>Search the atlas vocabulary, read its working definitions, or open any word directly in the Grand Correspondence Explorer.</p>
+          </div>
+          <div class="master-index-controls">
+            <label for="master-index-search">
+              <span>Search the word bank</span>
+              <input id="master-index-search" type="search" placeholder="build, life, blue, wisdom, breath..." autocomplete="off" />
+            </label>
+            <div id="master-index-categories" class="index-category-row" aria-label="Filter glossary by category"></div>
+            <div id="master-index-letters" class="index-letter-row" aria-label="Filter glossary by first letter"></div>
+          </div>
+          <div id="master-index-meta" class="results-meta"></div>
+          <div id="master-index-list" class="master-index-list"></div>
+        </section>
+
+        <section id="explorer" class="view" data-view-panel="explorer" aria-labelledby="explorer-title">
+          <div class="section-heading">
+            <p class="eyebrow">Grand Correspondence Explorer</p>
+            <h2 id="explorer-title">Filter the living map by stone, element, organ, emotion, season, oil, or reflex zone.</h2>
+          </div>
+          <div id="explorer-world-map" class="explorer-world-map" aria-label="Svobodaverse World Map"></div>
+          <p class="explorer-search-transition">Detailed correspondence search below</p>
+          <div id="results-meta" class="results-meta"></div>
+          <div id="explorer-results" class="explorer-results"></div>
+        </section>
+      <section id="field-lens" class="view" data-view-panel="field-lens" aria-label="Svobodasearch Field Lens"><div id="field-lens-room"></div></section>
+    <section class="view" id="viewer-hub" data-view-panel="viewer-hub" aria-label="Viewer Directory"><div id="viewer-hub-room"></div></section><section class="view" id="realm-observatory" data-view-panel="realm-observatory" aria-label="Realm Observatory"><div id="realm-observatory-room"></div></section><section class="view" id="star-lab" data-view-panel="star-lab" aria-label="Svobodaverse Test Page"><div id="star-lab-room"></div></section><section class="view" id="totems" data-view-panel="totems" aria-label="Totems · Animal and Plant Allies"><div id="totems-room"></div></section><section class="view" id="animal-kingdom" data-view-panel="animal-kingdom" aria-label="Animal Kingdom"><div id="animal-kingdom-room"></div></section><section class="view" id="image-studio" data-view-panel="image-studio" aria-label="Image Resonance Studio"><div id="image-studio-room"></div></section><section class="view" id="refraction" data-view-panel="refraction"><div id="refraction-room"></div></section><section class="view" id="gem-cuts" data-view-panel="gem-cuts"><div id="gem-cuts-room"></div></section><section class="view" id="remote-sensing" data-view-panel="remote-sensing"><div id="remote-sensing-room"></div></section><section class="view" id="earth-processes" data-view-panel="earth-processes"><div id="earth-processes-room"></div></section>
+</main>
+    </div>
+
+    <div class="atlas-now-clock" data-corner="bottom-right" aria-label="Current Phoenix time">
+      <div class="atlas-clock-face" aria-hidden="true">
+        <i class="atlas-hour-hand" id="atlas-hour-hand"></i>
+        <i class="atlas-minute-hand" id="atlas-minute-hand"></i>
+        <i class="atlas-second-hand" id="atlas-second-hand"></i>
+        <b></b>
+      </div>
+      <div><strong id="atlas-current-time">--:--:--</strong><small id="atlas-current-date">Phoenix / MST</small></div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="heartfield_pulses.js"></script>
+    <script src="heartfield_wave_import.js"></script>
+    <script src="heartfield_phase_a.js"></script>
+    <script src="mineral_batch_06.js"></script>
+    <script src="mineral_batch_07.js"></script>
+    <script src="mineral_batch_08.js"></script>
+
+    <script src="globe_data.js"></script>
+    <script src="arizona_pilot.js"></script>
+    <script src="lapidis_v11.js"></script>
+    <script src="oil_profiles.js"></script>
+    <script src="spectroscopy_cabinet.js"></script>
+    <script src="periodic_table_pilot.js"></script>
+    <script src="first_breath_gateway.js"></script>
+    <script src="first_breath_daily.js"></script>
+    <script src="first_breath_memory.js"></script>
+    <script src="first_breath_ai.js"></script>
+    <script src="chakra_room.js"></script>
+    <script src="image_resonance_registry.js?v=0.1"></script>
+    <script src="vendor/suncalc.js"></script>
+    <script src="classroom_registry.js"></script>
+    <script src="classroom_source_registry.js"></script>
+    <script src="classroom_lightning_registry.js"></script>
+    <script src="classroom_guide_registry.js"></script>
+    <script src="classroom_history_registry.js"></script>
+    <script src="classroom-foundations-data.js"></script>
+<script src="classroom-foundations.js"></script>
+<script src="classroom_orientation_registry.js"></script>
+    <script src="classroom_brightfield_resonance_registry.js"></script>
+    <script src="classroom_audio_bus.js"></script>
+    <script src="classroom_resonance_audio_registry.js"></script>
+    <script src="classroom_resonance_audio.js"></script>
+    <script src="classroom_sri_yantra_registry.js"></script>
+    <script src="classroom_brightfield_color_registry.js"></script>
+    <script src="classroom_sri_yantra.js"></script>
+    <script src="classroom.js"></script>
+    <script src="svobodaverse_matrix_registry.js"></script>
+    <script src="classroom-governance.js"></script>
+    <script src="matrix-overview.js"></script>
+    <script src="field_lightning.js"></script>
+    <script src="thunder_audio.js"></script>
+    <script src="cosmic_clock_data.js"></script>
+    <script src="cosmic_clock_palette.js"></script>
+    <script src="body_time_chakras.js"></script>
+    <script src="color_field_lab.js"></script>
+    <script src="cosmic_time_layers_data.js"></script>
+    <script src="cosmic_time_layers.js"></script>
+    <script src="cosmic_clock.js"></script>
+    <script src="temple_catalog_data.js"></script>
+    <script src="botanical_catalog_data.js"></script>
+    <script src="aroma-expansion-data.js"></script>
+    <script src="aroma-source-associations.js"></script>
+    <script src="oil-study-data.js"></script>
+    <script src="holy-oil-study.js"></script>
+    <script src="aroma-constituents-index.js"></script>
+    <script src="aroma-constituents.js"></script>
+    <script src="mineral-temple.js"></script>
+    <script src="crystal-growth.js"></script>
+    <script src="geology-lab.js"></script>
+    <script src="chakra-radiance.js"></script>
+    <script src="chemistry-type.js"></script>
+    <script src="heartfield-study-data.js"></script>
+    <script src="heartfield-study.js"></script>
+    <script src="classroom-glossaries.js"></script>
+    <script src="classroom-molecules.js"></script>
+    <script src="classroom-crystals.js"></script>
+    <script src="classroom-math.js"></script>
+    <script src="classroom-structure.js"></script>
+    <script src="living-kingdom-data.js"></script>
+    <script src="study-image-cabinet.js"></script>
+    <script src="living-kingdoms.js"></script>
+    <script src="image-embed.js"></script>
+    <script src="image-resonance-studio.js"></script>
+    <script src="somatic-study-data.js"></script>
+    <script src="somatic-study.js"></script>
+    <script src="classroom-expansion.js"></script>
+    <script src="mineral-structure-catalog.js"></script>
+    <script src="mineral-structure-library.js"></script>
+    <script src="chromophore-data.js"></script>
+    <script src="chromophores.js"></script>
+    <script src="phenomenal-data.js"></script>
+    <script src="phenomenal.js"></script>
+    <script src="rainbow-bridge.js"></script>
+    <script src="globe-runtime.js"></script>
+    <script src="muscle-action-data.js"></script>
+    <script src="body3d-runtime.js"></script>
+<script defer src="reflexology-study-index.js"></script>
+<script defer src="reflexology-study.js"></script>
+    <script src="portable-study.js"></script>
+    <script src="body-study-index-data.js"></script>
+    <script src="native-tissue-data.js"></script>
+    <script src="body-study-links.js"></script>
+    <script src="earth-study.js"></script>
+<script src="spectral-study.js"></script>
+<script src="gem-cut-studio.js"></script>
+<script src="phenomenal-media.js"></script>
+<script src="color-depth.js"></script>
+<script src="build-records.js"></script>
+    <script src="hearth-records.js"></script>
+    <script src="activity-audit.js"></script>
+    <script src="navigation-catalog.js"></script>
+    <script src="viewer-directory.js"></script>
+    <script src="audit-trail.js"></script>
+    <script src="home-navigation.js"></script>
+    <script src="star-look.js"></script>
+    <script src="star-lab.js"></script>
+    <script src="svobodasearch-engine.js"></script>
+  <script src="svobodasearch-adapter.js"></script>
+  <script src="private-memory-lens.js"></script><script src="research-search.js"></script><script src="svobodasearch.js"></script>
+  <script src="realm-journey-data.js"></script>
+<script src="realm-observatory.js"></script>
+    <script src="first-breath-index-data.js"></script>
+    <script src="realm-connections.js"></script>
+    <script src="connected-globe.js"></script>
+<script src="mineral_batch_09.js"></script>
+<script src="mineral_batch_09b.js"></script>
+<script src="mineral_batch_09c.js"></script>
+<script src="mineral_batch_09d.js"></script>
+<script src="app.js"></script>
+    <script src="study-navigation.js"></script>
+    <script src="svobodavibrancy.js"></script>
+    <script src="phone-layout.js"></script>
+<script src="workspace-navigation.js"></script>
+    <script src="workspace-comfort.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,133 @@
+.brightfield-resonance-instruments article.is-active {
+  border-color: rgba(75, 238, 255, .72);
+  background: linear-gradient(145deg, rgba(12, 90, 116, .66), rgba(73, 23, 112, .68));
+  box-shadow: 0 0 34px rgba(52, 217, 255, .2), inset 0 0 28px rgba(255, 255, 255, .05);
+}
+
+.brightfield-resonance-instruments article.is-active > span { color: #81f8ff; }
+.brightfield-resonance-instruments article.is-parked { opacity: .82; }
+.brightfield-resonance-instruments button {
+  width: 100%; margin-top: auto; border: 1px solid rgba(117, 247, 255, .75); border-radius: 14px;
+  padding: .85rem 1rem; color: #031126; background: linear-gradient(90deg, #7bf8ff, #f9ecaa, #ff7fd5);
+  font: inherit; font-weight: 900; cursor: pointer;
+}
+.brightfield-resonance-instruments button:hover,
+.brightfield-resonance-instruments button:focus-visible { filter: brightness(1.1); outline: 3px solid rgba(255,255,255,.84); outline-offset: 3px; }
+
+html.tone-lab-open, body.tone-lab-open { overflow: hidden; }
+.tone-lab-shell [hidden] { display: none !important; }
+.tone-resonance-lab[hidden] { display: none !important; }
+.tone-resonance-lab {
+  position: fixed; inset: 0; z-index: 10020; overflow: auto; padding: clamp(.5rem, 2vw, 1.5rem);
+  background: rgba(1, 4, 19, .9); backdrop-filter: blur(14px);
+  color: #f8f7ff;
+}
+.tone-lab-shell {
+  width: min(1540px, 100%); min-height: calc(100vh - 2rem); margin: 0 auto;
+  border: 1px solid rgba(91, 235, 255, .55); border-radius: 28px; overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 5%, rgba(255, 82, 202, .2), transparent 28%),
+    radial-gradient(circle at 10% 35%, rgba(48, 229, 255, .14), transparent 26%),
+    linear-gradient(145deg, #061128 0%, #0b0f31 42%, #270b39 100%);
+  box-shadow: 0 28px 90px rgba(0,0,0,.55), inset 0 0 80px rgba(65,225,255,.04);
+}
+.tone-lab-header, .tone-lab-shell > footer {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.2rem 1.35rem;
+  background: rgba(3, 9, 31, .84); border-bottom: 1px solid rgba(128, 225, 255, .18);
+}
+.tone-lab-header p, .tone-panel header p { margin: 0 0 .32rem; color: #65f4ff; font-size: .74rem; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+.tone-lab-header h2 { margin: 0; font-size: clamp(1.5rem, 3vw, 2.55rem); }
+.tone-lab-header span { display: block; max-width: 760px; margin-top: .35rem; color: #c8d1ec; line-height: 1.5; }
+.tone-lab-header-actions, .tone-lab-play, .tone-project-panel > div { display: flex; flex-wrap: wrap; gap: .65rem; }
+.tone-lab-shell button, .tone-import-button {
+  border: 1px solid rgba(116, 223, 255, .44); border-radius: 12px; padding: .68rem .88rem;
+  color: #f7fbff; background: rgba(16, 28, 67, .88); font: inherit; font-weight: 800; cursor: pointer;
+}
+.tone-lab-shell button:hover, .tone-lab-shell button:focus-visible, .tone-import-button:focus-within {
+  border-color: #8df7ff; outline: 3px solid rgba(115, 239, 255, .24); outline-offset: 2px;
+}
+.tone-lab-header-actions [data-tone-stop-all], .tone-top-transport [data-tone-stop-all], .tone-lab-play [data-tone-stop-all], .tone-lab-shell > footer button {
+  border-color: rgba(255, 112, 168, .72); background: linear-gradient(145deg, rgba(112, 20, 76, .92), rgba(68, 20, 89, .92));
+}
+.tone-lab-safety {
+  display: grid; grid-template-columns: auto minmax(220px, 1fr) auto minmax(180px, 280px); align-items: center; gap: 1rem;
+  padding: .9rem 1.35rem; border-bottom: 1px solid rgba(255, 219, 103, .22); background: rgba(83, 54, 8, .28);
+}
+.tone-lab-safety strong { color: #ffe78d; }
+.tone-lab-safety p { margin: 0; color: #f0e7c7; line-height: 1.45; }
+.tone-lab-safety [data-tone-sound-toggle][aria-pressed="true"] { color: #041a1f; background: linear-gradient(90deg, #72f8dc, #7feaff); }
+.tone-top-transport {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .7rem;
+  padding-top: .8rem; border-top: 1px solid rgba(255, 231, 141, .18);
+}
+.tone-continuous-control {
+  grid-template-columns: auto 1fr; align-items: center; column-gap: .6rem !important; min-width: min(100%, 330px);
+  margin-left: .25rem; padding: .55rem .75rem; border: 1px solid rgba(116, 223, 255, .28); border-radius: 12px;
+  background: rgba(9, 20, 53, .72);
+}
+.tone-continuous-control input { width: 1.2rem; height: 1.2rem; accent-color: #65f4ff; }
+.tone-continuous-control span { color: #f8fbff; }
+.tone-continuous-control small { grid-column: 2; color: #b8c6df; font-weight: 550; }
+.tone-lab-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(330px, .75fr); gap: 1rem; padding: 1rem; }
+.tone-lab-layout > main, .tone-lab-layout > aside { display: grid; align-content: start; gap: 1rem; min-width: 0; }
+.tone-panel {
+  min-width: 0; padding: 1rem; border: 1px solid rgba(123, 211, 255, .2); border-radius: 20px;
+  background: linear-gradient(145deg, rgba(10, 23, 57, .92), rgba(32, 15, 62, .86));
+  box-shadow: inset 0 0 30px rgba(91, 231, 255, .03);
+}
+.tone-panel header { margin-bottom: .8rem; }
+.tone-panel header h3 { margin: 0; font-size: 1.25rem; }
+.tone-panel header span, .tone-panel small { display: block; color: #aebbd7; line-height: 1.4; }
+.tone-visual-header { display: flex; align-items: flex-start; justify-content: space-between; gap: .8rem; }
+.tone-visual-header > div:first-child { min-width: 0; }
+.tone-panel-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .42rem; }
+.tone-panel-actions button { padding: .46rem .62rem; font-size: .75rem; }
+.tone-panel.is-minimized { padding-bottom: .45rem; }
+.tone-panel.is-minimized .tone-panel-content { display: none; }
+.tone-panel.is-maximized {
+  position: fixed; inset: clamp(.5rem, 3vw, 2rem); z-index: 10040; overflow: auto;
+  border-color: rgba(128, 242, 255, .82); background: linear-gradient(145deg, rgba(4, 13, 39, .99), rgba(43, 9, 61, .99));
+  box-shadow: 0 0 0 100vmax rgba(1, 4, 19, .88), 0 26px 90px rgba(0,0,0,.7), inset 0 0 60px rgba(89, 233, 255, .08);
+}
+.tone-panel.is-maximized .tone-panel-content canvas { height: min(70vh, 760px); }
+.tone-control-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.tone-lab-shell label { display: grid; gap: .36rem; color: #dce8ff; font-size: .88rem; font-weight: 760; }
+.tone-lab-shell input:not([type="range"]):not([type="file"]):not([type="checkbox"]), .tone-lab-shell select {
+  width: 100%; min-height: 44px; border: 1px solid rgba(125, 209, 255, .3); border-radius: 10px; padding: .65rem;
+  color: #f5fbff; background: #0a1432; font: inherit;
+}
+.tone-lab-shell input[type="range"] { width: 100%; accent-color: #58eaff; }
+.tone-frequency-center { display: flex; justify-content: space-between; gap: 1rem; margin-top: .85rem; padding: .75rem .9rem; border-radius: 12px; background: rgba(85, 226, 255, .08); }
+.tone-frequency-center span { color: #aebbd7; }.tone-frequency-center strong { color: #fbf4b5; font-size: 1.1rem; }
+.tone-harmonic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; }
+.tone-harmonic-grid label { grid-template-columns: auto 1fr auto; align-items: center; gap: .5rem; padding: .55rem; border-radius: 10px; background: rgba(77, 218, 255, .06); }
+.tone-harmonic-grid label > span { color: #63efff; font-size: .7rem; }.tone-harmonic-grid label > strong { font-size: .75rem; }.tone-harmonic-grid label > output { color: #ffc8ee; font-size: .72rem; }
+.tone-harmonic-grid input { grid-column: 1 / -1; }
+.tone-lab-play { align-items: end; padding: 1rem; border: 1px solid rgba(255, 211, 97, .28); border-radius: 18px; background: rgba(74, 46, 8, .22); }
+.tone-lab-play > div { display: flex; align-items: end; gap: .5rem; margin-right: auto; }.tone-lab-play label { min-width: 220px; }
+.tone-play-primary { color: #071325 !important; border-color: transparent !important; background: linear-gradient(90deg, #73f8ff, #fff0a6, #ff76d1) !important; }
+.tone-visual-panel canvas, .tone-orb-panel canvas { display: block; width: 100%; height: 185px; border: 1px solid rgba(123,225,255,.2); border-radius: 14px; background: #03071b; }
+.tone-orb-panel canvas { height: 260px; }
+.tone-import-button { position: relative; display: inline-flex !important; place-items: center; }.tone-import-button input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.tone-lab-boundaries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: 0 1rem 1rem; }
+.tone-lab-boundaries article { padding: 1rem; border: 1px solid rgba(145,196,255,.18); border-radius: 16px; background: rgba(7,14,39,.74); }.tone-lab-boundaries p { margin: .4rem 0 0; color: #b9c5dc; line-height: 1.5; }
+.tone-lab-shell > footer { border-top: 1px solid rgba(128,225,255,.18); border-bottom: 0; }.tone-lab-shell > footer p { margin: 0; color: #dce9ff; }
+
+@media (max-width: 980px) {
+  .tone-lab-layout { grid-template-columns: 1fr; }
+  .tone-lab-safety { grid-template-columns: 1fr auto; }.tone-lab-safety p { grid-column: 1 / -1; grid-row: 2; }.tone-lab-safety label { grid-column: 1 / -1; }
+  .tone-top-transport { grid-column: 1 / -1; }
+}
+@media (max-width: 620px) {
+  .tone-resonance-lab { padding: 0; }.tone-lab-shell { min-height: 100vh; border: 0; border-radius: 0; }
+  .tone-lab-header, .tone-lab-shell > footer { align-items: stretch; flex-direction: column; }.tone-lab-header-actions > button { flex: 1; }
+  .tone-lab-safety, .tone-control-grid, .tone-harmonic-grid, .tone-lab-boundaries { grid-template-columns: 1fr; }
+  .tone-lab-safety p, .tone-lab-safety label { grid-column: 1; grid-row: auto; }.tone-harmonic-grid label { grid-template-columns: auto 1fr auto; }
+  .tone-top-transport { align-items: stretch; flex-direction: column; }.tone-continuous-control { margin-left: 0; min-width: 0; }
+  .tone-visual-header { align-items: stretch; flex-direction: column; }.tone-panel-actions { justify-content: flex-start; }.tone-panel-actions button { flex: 1; }
+  .tone-panel.is-maximized { inset: 0; border-radius: 0; }
+  .tone-lab-play > div, .tone-lab-play { align-items: stretch; flex-direction: column; }.tone-lab-play label { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tone-resonance-lab *, .brightfield-resonance-instruments * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}

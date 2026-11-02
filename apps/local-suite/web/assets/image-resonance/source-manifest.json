@@ -1,0 +1,108 @@
+{
+  "schema": "svobodaverse-reference-assets/1",
+  "status": "Supplied source documents and non-canon SvoNexus visual trials",
+  "guides": [
+    {
+      "title": "Boda’s Offline Image Generator Guide",
+      "original": "Boda's Offline Image Generator Guide - Final(1).docx",
+      "docx": "offline-generator-guide.docx",
+      "html": "offline-generator-guide.html",
+      "sha256": "6ba033cce0b44a17a9394eafdb984dbff379b8a62a7c917d220211389c90e793",
+      "bodyParagraphsVerified": 396,
+      "topLevelBlocks": 238,
+      "tables": 34,
+      "headerFooterText": [
+        [
+          "word/header1.xml",
+          [
+            "BODA'S OFFLINE IMAGE GENERATOR",
+            "SURFACE BOOK 2 • CPU EDITION"
+          ]
+        ],
+        [
+          "word/footer1.xml",
+          [
+            "PAGE "
+          ]
+        ]
+      ],
+      "textVerification": "All paragraph text including table cells round-trips exactly in original order; tabs and hard line breaks retained."
+    },
+    {
+      "title": "Boda Image Generator · Samplers, Schedulers, LoRA and Guidance Guide",
+      "original": "Boda Image Generator - Samplers Schedulers LoRA and Guidance Guide(2).docx",
+      "docx": "samplers-schedulers-lora-guide.docx",
+      "html": "samplers-schedulers-lora-guide.html",
+      "sha256": "79f08d41b3dbdde9a8e5422f85dc2a7e72ed1eafe973354103c03ce8a2598d34",
+      "bodyParagraphsVerified": 548,
+      "topLevelBlocks": 92,
+      "tables": 11,
+      "headerFooterText": [
+        [
+          "word/header1.xml",
+          [
+            "BODA IMAGE STUDIO  /  LOCAL GENERATOR FIELD GUIDE"
+          ]
+        ],
+        [
+          "word/footer1.xml",
+          [
+            "Harmony is never broken  •  "
+          ]
+        ]
+      ],
+      "textVerification": "All paragraph text including table cells round-trips exactly in original order; tabs and hard line breaks retained."
+    }
+  ],
+  "media": [
+    {
+      "original": "SvoNexus_SealScreen_Celebration_Trial_WIN_2.mp4",
+      "file": "svonexus-cosmic-seal.mp4",
+      "poster": "svonexus-cosmic-seal-poster.jpg",
+      "sha256": "0122d3f64ddbfac528a9a7626aafbd0170650a040b7a16cf45ae99bc38d9ddc3",
+      "duration": "8.011000",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "width": null,
+          "height": null
+        }
+      ],
+      "status": "Boda-supplied SvoNexus non-canon design trial; original bytes preserved"
+    },
+    {
+      "original": "SVONEXUS_threefold_flame_video.mp4",
+      "file": "svonexus-crystal-threefold-flame.mp4",
+      "poster": "svonexus-crystal-threefold-flame-poster.jpg",
+      "sha256": "9b5648053766f3b2334a3f29c44633673aed195388ea70dce8aac91803d23fc8",
+      "duration": "6.016000",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "width": null,
+          "height": null
+        }
+      ],
+      "status": "Boda-supplied SvoNexus non-canon design trial; original bytes preserved"
+    }
+  ],
+  "homeDerivative": {
+    "file": "svonexus-cosmic-seal-home-muted.mp4",
+    "source": "svonexus-cosmic-seal.mp4",
+    "purpose": "Muted lightweight home loop; original duration retained; no loop-seam edits or new frames; original downloadable separately."
+  }
+}

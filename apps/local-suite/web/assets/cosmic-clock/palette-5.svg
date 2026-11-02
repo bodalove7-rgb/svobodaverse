@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Ray 05 Green Hue Roles Preview V0.1</title>
+  <desc id="desc">Brightfield preview expanding Boda's Ray 05 green seed into seven practical app roles.</desc>
+  <defs>
+    <radialGradient id="field" cx="50%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#0d3a1a"/>
+      <stop offset="48%" stop-color="#07140c"/>
+      <stop offset="100%" stop-color="#030704"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="42%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#f0fff5"/>
+      <stop offset="14%" stop-color="#9cffbd"/>
+      <stop offset="34%" stop-color="#36ff75"/>
+      <stop offset="56%" stop-color="#0cce2f"/>
+      <stop offset="78%" stop-color="#0a9630"/>
+      <stop offset="100%" stop-color="#031b0a"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#031b0a"/>
+      <stop offset="16%" stop-color="#075a1d"/>
+      <stop offset="32%" stop-color="#0a9630"/>
+      <stop offset="50%" stop-color="#0cce2f"/>
+      <stop offset="66%" stop-color="#36ff75"/>
+      <stop offset="84%" stop-color="#9cffbd"/>
+      <stop offset="100%" stop-color="#f0fff5"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="19" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 .05  0 0 0 0 1  0 0 0 0 .35  0 0 0 .95 0" result="greenGlow"/>
+      <feMerge><feMergeNode in="greenGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font:800 48px Arial,sans-serif;fill:#f0fff5}.sub{font:500 22px Arial,sans-serif;fill:#9cffbd}.panel{fill:rgba(255,255,255,.07);stroke:rgba(54,255,117,.42);stroke-width:1.5}.label{font:800 22px Arial,sans-serif;fill:#fff}.note{font:500 17px Arial,sans-serif;fill:#bfffd1}.role{font:500 15px Arial,sans-serif;fill:#d7ffe1}.chip{font:700 15px Arial,sans-serif;fill:#fff}.hex{font:700 18px Consolas,monospace;fill:#dbffe5}.small{font:500 18px Arial,sans-serif;fill:#caffd8}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#field)"/>
+  <text x="90" y="92" class="title">Ray 05 Green - Seven Role Expansion</text>
+  <text x="92" y="128" class="sub">Screenshot seed: #0CCE2F / rgb(12, 206, 47) / hsl(131, 89%, 43%)</text>
+  <rect x="78" y="168" width="1444" height="720" rx="28" class="panel"/>
+  <g transform="translate(180 260)">
+    <circle cx="300" cy="300" r="220" fill="#0cce2f" opacity=".44" filter="url(#glow)"/>
+    <circle cx="300" cy="300" r="180" fill="url(#sphere)" filter="url(#glow)"/>
+    <circle cx="246" cy="228" r="40" fill="#f0fff5" opacity=".95" filter="url(#glow)"/>
+    <circle cx="386" cy="381" r="62" fill="none" stroke="#36ff75" stroke-width="5" opacity=".82"/>
+    <circle cx="300" cy="300" r="206" fill="none" stroke="#9cffbd" stroke-width="2" opacity=".58"/>
+    <circle cx="300" cy="300" r="236" fill="none" stroke="#f0fff5" stroke-width="1.5" opacity=".36"/>
+    <text x="84" y="585" class="label">Preview sphere: green seed + living glow + white-fire core</text>
+  </g>
+  <g transform="translate(790 228)">
+    <text x="0" y="0" class="label">Prudent candidate roles</text>
+    <text x="0" y="34" class="note">Green can be very clear and navigable when the deep roles stay restrained.</text>
+    <g transform="translate(0 76)"><rect width="78" height="64" rx="14" fill="#031b0a" stroke="#075a1d"/><text x="102" y="25" class="chip">Cosmic depth</text><text x="102" y="50" class="role">Rooted green night, background contrast only</text><text x="560" y="40" class="hex">#031B0A</text></g>
+    <g transform="translate(0 156)"><rect width="78" height="64" rx="14" fill="#075a1d" stroke="#0a9630"/><text x="102" y="25" class="chip">Deep field</text><text x="102" y="50" class="role">Wood-glass depth and grounded panels</text><text x="560" y="40" class="hex">#075A1D</text></g>
+    <g transform="translate(0 236)"><rect width="78" height="64" rx="14" fill="#0a9630" stroke="#36ff75"/><text x="102" y="25" class="chip">Wood pillar</text><text x="102" y="50" class="role">Structural green, buttons, borders</text><text x="560" y="40" class="hex">#0A9630</text></g>
+    <g transform="translate(0 316)"><rect width="78" height="64" rx="14" fill="#0cce2f" stroke="#f0fff5"/><text x="102" y="25" class="chip">Main seed</text><text x="102" y="50" class="role">Boda-picked green screenshot value</text><text x="560" y="40" class="hex">#0CCE2F</text></g>
+    <g transform="translate(0 396)"><rect width="78" height="64" rx="14" fill="#36ff75" stroke="#f0fff5"/><text x="102" y="25" class="chip">Green-fire edge</text><text x="102" y="50" class="role">Rim light, active state, living signal</text><text x="560" y="40" class="hex">#36FF75</text></g>
+    <g transform="translate(0 476)"><rect width="78" height="64" rx="14" fill="#9cffbd" stroke="#fff"/><text x="102" y="25" class="chip">Living glow</text><text x="102" y="50" class="role">Halo, soft field, natural bloom</text><text x="560" y="40" class="hex">#9CFFBD</text></g>
+    <g transform="translate(0 556)"><rect width="78" height="64" rx="14" fill="#f0fff5" stroke="#36ff75"/><text x="102" y="25" class="chip">White-fire core</text><text x="102" y="50" class="role">Inner spark and sacred highlight</text><text x="560" y="40" class="hex">#F0FFF5</text></g>
+  </g>
+  <rect x="150" y="828" width="1300" height="22" rx="11" fill="url(#bar)" opacity=".96"/>
+  <text x="150" y="884" class="small">Builder note: green is strong for navigational clarity. Keep bright green mostly as accent, not large body-text color.</text>
+</svg>

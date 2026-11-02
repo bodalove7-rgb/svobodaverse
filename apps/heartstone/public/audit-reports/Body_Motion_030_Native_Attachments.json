@@ -1,0 +1,298 @@
+{
+  "schema": "svobodaverse-native-attachment-check/1",
+  "source": {
+    "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+    "version": 20,
+    "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+    "skinVersion": "skin-v1-registration-2",
+    "units": "metres",
+    "clearance": 0.0008,
+    "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+  },
+  "decodedSkinMeshes": 10,
+  "points": 40,
+  "passed": 40,
+  "maximumResidualMetres": 1.0657179280469574e-8,
+  "checks": [
+    {
+      "code": "LU6",
+      "mesh": "Anterior region of forearm.r",
+      "face": 805,
+      "residualMetres": 1.0507577156635531e-8,
+      "passed": true
+    },
+    {
+      "code": "LU7",
+      "mesh": "Anterior region of forearm.r",
+      "face": 986,
+      "residualMetres": 2.810323392189072e-9,
+      "passed": true
+    },
+    {
+      "code": "LU8",
+      "mesh": "Anterior region of wrist.r",
+      "face": 146,
+      "residualMetres": 3.651070334893038e-9,
+      "passed": true
+    },
+    {
+      "code": "LU9",
+      "mesh": "Anterior region of wrist.r",
+      "face": 164,
+      "residualMetres": 4.60193968190431e-9,
+      "passed": true
+    },
+    {
+      "code": "LU10",
+      "mesh": "Palmar surfaces of digits of hand.r",
+      "face": 2259,
+      "residualMetres": 2.327168055353264e-9,
+      "passed": true
+    },
+    {
+      "code": "LU11",
+      "mesh": "Dorsal surfaces of digits of hand.r",
+      "face": 835,
+      "residualMetres": 4.504855901384524e-9,
+      "passed": true
+    },
+    {
+      "code": "LI2",
+      "mesh": "Dorsal surfaces of digits of hand.r",
+      "face": 1669,
+      "residualMetres": 4.319143570948016e-9,
+      "passed": true
+    },
+    {
+      "code": "LI3",
+      "mesh": "Dorsal surfaces of digits of hand.r",
+      "face": 4240,
+      "residualMetres": 3.0416372247385913e-9,
+      "passed": true
+    },
+    {
+      "code": "LI4",
+      "mesh": "Dorsum of hand.r",
+      "face": 530,
+      "residualMetres": 3.0891300602660775e-9,
+      "passed": true
+    },
+    {
+      "code": "LI6",
+      "mesh": "Posterior region of forearm.r",
+      "face": 1322,
+      "residualMetres": 7.076891567022835e-9,
+      "passed": true
+    },
+    {
+      "code": "LI7",
+      "mesh": "Posterior region of forearm.r",
+      "face": 1188,
+      "residualMetres": 3.0441414734101e-9,
+      "passed": true
+    },
+    {
+      "code": "LI8",
+      "mesh": "Anterior region of forearm.r",
+      "face": 1005,
+      "residualMetres": 3.4390443592336376e-9,
+      "passed": true
+    },
+    {
+      "code": "LI9",
+      "mesh": "Anterior region of forearm.r",
+      "face": 905,
+      "residualMetres": 1.0657179280469574e-8,
+      "passed": true
+    },
+    {
+      "code": "LI10",
+      "mesh": "Anterior region of forearm.r",
+      "face": 911,
+      "residualMetres": 4.9219288844112485e-9,
+      "passed": true
+    },
+    {
+      "code": "HT4",
+      "mesh": "Anterior region of forearm.r",
+      "face": 874,
+      "residualMetres": 4.935652431098664e-9,
+      "passed": true
+    },
+    {
+      "code": "HT5",
+      "mesh": "Anterior region of forearm.r",
+      "face": 975,
+      "residualMetres": 4.534778690985398e-9,
+      "passed": true
+    },
+    {
+      "code": "HT6",
+      "mesh": "Anterior region of forearm.r",
+      "face": 1093,
+      "residualMetres": 1.5333700288807702e-9,
+      "passed": true
+    },
+    {
+      "code": "HT7",
+      "mesh": "Anterior region of wrist.r",
+      "face": 198,
+      "residualMetres": 1.3422784557247151e-9,
+      "passed": true
+    },
+    {
+      "code": "HT8",
+      "mesh": "Palm.r",
+      "face": 560,
+      "residualMetres": 4.045847975273964e-9,
+      "passed": true
+    },
+    {
+      "code": "HT9",
+      "mesh": "Palmar surfaces of digits of hand.r",
+      "face": 315,
+      "residualMetres": 4.768604014747414e-9,
+      "passed": true
+    },
+    {
+      "code": "SI2",
+      "mesh": "Dorsal surfaces of digits of hand.r",
+      "face": 1601,
+      "residualMetres": 1.421910934245539e-9,
+      "passed": true
+    },
+    {
+      "code": "SI3",
+      "mesh": "Dorsum of hand.r",
+      "face": 585,
+      "residualMetres": 2.892682237089563e-9,
+      "passed": true
+    },
+    {
+      "code": "SI4",
+      "mesh": "Dorsum of hand.r",
+      "face": 710,
+      "residualMetres": 2.6906314045651505e-9,
+      "passed": true
+    },
+    {
+      "code": "SI5",
+      "mesh": "Posterior region of wrist.r",
+      "face": 173,
+      "residualMetres": 1.7617744146341204e-10,
+      "passed": true
+    },
+    {
+      "code": "SI6",
+      "mesh": "Posterior region of forearm.r",
+      "face": 1159,
+      "residualMetres": 1.7953233956954729e-9,
+      "passed": true
+    },
+    {
+      "code": "SI7",
+      "mesh": "Posterior region of forearm.r",
+      "face": 875,
+      "residualMetres": 3.9841638595074655e-9,
+      "passed": true
+    },
+    {
+      "code": "PC4",
+      "mesh": "Anterior region of forearm.r",
+      "face": 737,
+      "residualMetres": 1.0171673286043217e-8,
+      "passed": true
+    },
+    {
+      "code": "PC5",
+      "mesh": "Anterior region of forearm.r",
+      "face": 727,
+      "residualMetres": 1.2535437943048316e-10,
+      "passed": true
+    },
+    {
+      "code": "PC6",
+      "mesh": "Anterior region of forearm.r",
+      "face": 879,
+      "residualMetres": 1.0778396335359393e-9,
+      "passed": true
+    },
+    {
+      "code": "PC7",
+      "mesh": "Anterior region of wrist.r",
+      "face": 202,
+      "residualMetres": 1.0005038851694985e-8,
+      "passed": true
+    },
+    {
+      "code": "PC8",
+      "mesh": "Palm.r",
+      "face": 388,
+      "residualMetres": 1.6071643774610327e-9,
+      "passed": true
+    },
+    {
+      "code": "PC9",
+      "mesh": "Dorsal surfaces of digits of hand.r",
+      "face": 1203,
+      "residualMetres": 4.0785227766666094e-9,
+      "passed": true
+    },
+    {
+      "code": "TE2",
+      "mesh": "Dorsal surfaces of digits of hand.r",
+      "face": 1629,
+      "residualMetres": 4.107082406134845e-9,
+      "passed": true
+    },
+    {
+      "code": "TE3",
+      "mesh": "Dorsum of hand.r",
+      "face": 562,
+      "residualMetres": 9.675881967658673e-9,
+      "passed": true
+    },
+    {
+      "code": "TE4",
+      "mesh": "Posterior region of wrist.r",
+      "face": 188,
+      "residualMetres": 3.4978219973057177e-9,
+      "passed": true
+    },
+    {
+      "code": "TE5",
+      "mesh": "Posterior region of forearm.r",
+      "face": 968,
+      "residualMetres": 4.662561700726347e-9,
+      "passed": true
+    },
+    {
+      "code": "TE6",
+      "mesh": "Posterior region of forearm.r",
+      "face": 825,
+      "residualMetres": 1.6012339104909825e-9,
+      "passed": true
+    },
+    {
+      "code": "TE7",
+      "mesh": "Posterior region of forearm.r",
+      "face": 822,
+      "residualMetres": 4.789076375042885e-9,
+      "passed": true
+    },
+    {
+      "code": "TE8",
+      "mesh": "Posterior region of forearm.r",
+      "face": 744,
+      "residualMetres": 4.9123442459612924e-9,
+      "passed": true
+    },
+    {
+      "code": "TE9",
+      "mesh": "Posterior region of forearm.r",
+      "face": 1007,
+      "residualMetres": 1.8187913417202749e-10,
+      "passed": true
+    }
+  ]
+}

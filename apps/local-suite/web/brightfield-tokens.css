@@ -1,0 +1,179 @@
+:root {
+  --svo-cosmic-field: #071225;
+  --svo-deep-indigo-field: #0b1024;
+  --svo-white-fire: #f8fbff;
+  --svo-text-primary: #f8fbff;
+  --svo-text-secondary: #d9e3ff;
+  --svo-glass-panel: rgba(10, 16, 36, 0.76);
+  --svo-glass-border: rgba(231, 238, 245, 0.28);
+  --svo-gold-flame: #fdd515;
+  --svo-cinnabar-rose: #c81645;
+  --svo-cyan-flame: #23e4d7;
+  --svo-seafoam-bridge: #7be8d6;
+  --svo-focus-ring: #23e4d7;
+  --svo-hover-glass: rgba(255, 255, 255, 0.12);
+  --svo-rainbow-bridge: linear-gradient(90deg, #0767f8, #fdd515, #fb6cab, #4f1aff, #d50dff, #23e4d7);
+
+  --svo-ray-01-seed: #0767f8;
+  --svo-ray-02-seed: #fdd515;
+  --svo-ray-03-seed: #fb6cab;
+  --svo-ray-04-seed: #f8fbff;
+  --svo-ray-05-seed: #0a9538;
+  --svo-ray-06-seed: #4f1aff;
+  --svo-ray-07-seed: #d50dff;
+  --svo-ray-08-seed: #ffffff;
+  --svo-ray-08-gradient: linear-gradient(135deg, #ffffff, #fff7e1 42%, #d8ecfc 72%, #f7fdff);
+  --svo-ray-09-seed: #fc8974;
+  --svo-ray-10-seed: #c81645;
+  --svo-ray-11-seed: #7be8d6;
+  --svo-ray-12-seed: #23e4d7;
+}
+
+/* Brightfield Skin Pilot V0.1: Home / Explorer / Master Index only. */
+#home .hearth-hero {
+  border-color: var(--svo-glass-border);
+  background:
+    radial-gradient(circle at 50% 8%, rgba(248, 251, 255, 0.2), transparent 32%),
+    linear-gradient(135deg, var(--svo-cosmic-field), var(--svo-deep-indigo-field) 56%, #15103b);
+  box-shadow: 0 24px 64px rgba(1, 5, 16, 0.42), 0 0 54px rgba(79, 26, 255, 0.18);
+}
+
+#home .hearth-invocation {
+  border-left-color: var(--svo-white-fire);
+  background: var(--svo-glass-panel);
+}
+
+#home .hearth-invocation strong { color: var(--svo-gold-flame); }
+
+#home .home-hub {
+  border-color: rgba(248, 251, 255, 0.86);
+  background:
+    repeating-conic-gradient(from -1deg, rgba(248, 251, 255, 0.62) 0 1deg, transparent 1deg 30deg),
+    radial-gradient(circle at 50% 50%, var(--svo-white-fire) 0 3%, rgba(248, 251, 255, 0.25) 4% 12%, transparent 23%),
+    conic-gradient(from 0deg, var(--svo-ray-01-seed), var(--svo-ray-02-seed), var(--svo-ray-03-seed), var(--svo-ray-04-seed), var(--svo-ray-05-seed), var(--svo-ray-06-seed), var(--svo-ray-07-seed), var(--svo-ray-08-seed), var(--svo-ray-09-seed), var(--svo-ray-10-seed), var(--svo-ray-11-seed), var(--svo-ray-12-seed), var(--svo-ray-01-seed));
+  box-shadow: 0 0 0 1px rgba(248, 251, 255, 0.54), 0 0 58px rgba(79, 26, 255, 0.22), 0 0 94px rgba(35, 228, 215, 0.18), inset 0 0 120px rgba(1, 5, 16, 0.64);
+}
+
+#home .home-realm-node,
+#home .home-realm-key button {
+  border-color: color-mix(in srgb, var(--realm) 68%, var(--svo-white-fire));
+  background:
+    radial-gradient(circle at 25% 10%, rgba(248, 251, 255, 0.62), transparent 34%),
+    linear-gradient(135deg, color-mix(in srgb, var(--realm) 46%, var(--svo-cosmic-field)), var(--svo-glass-panel));
+  box-shadow: 0 10px 24px rgba(1, 5, 16, 0.42), 0 0 24px color-mix(in srgb, var(--realm) 48%, transparent), inset 0 0 18px rgba(248, 251, 255, 0.14);
+}
+
+#home .home-realm-node:hover,
+#home .home-realm-node:focus-visible,
+#home .home-realm-key button:hover,
+#home .home-realm-key button:focus-visible {
+  border-color: var(--svo-white-fire);
+  box-shadow: 0 16px 34px rgba(1, 5, 16, 0.48), 0 0 34px var(--realm), inset 0 0 18px var(--svo-hover-glass);
+}
+
+#home .home-realm-node > span { color: var(--svo-gold-flame); }
+
+#home .home-hub-center {
+  border-color: var(--svo-white-fire);
+  color: #12213f;
+  background:
+    radial-gradient(circle at 50% 40%, #ffffff 0 16%, var(--svo-ray-08-seed) 17% 27%, rgba(251, 108, 171, 0.72) 42%, rgba(79, 26, 255, 0.78) 64%, var(--svo-cosmic-field) 100%);
+  box-shadow: 0 0 15px #ffffff, 0 0 48px var(--svo-ray-03-seed), 0 0 82px var(--svo-ray-12-seed), inset 0 0 30px #ffffff;
+}
+
+#explorer .explorer-world-shell,
+#master-index .master-index-controls,
+#master-index .index-entry,
+#master-index .master-index-detail-panel {
+  color: var(--svo-text-primary);
+  border-color: var(--svo-glass-border);
+  background:
+    radial-gradient(circle at 16% 8%, rgba(248, 251, 255, 0.11), transparent 31%),
+    radial-gradient(circle at 88% 4%, rgba(123, 232, 214, 0.12), transparent 31%),
+    linear-gradient(135deg, rgba(7, 18, 37, 0.94), var(--svo-glass-panel));
+  box-shadow: 0 20px 54px rgba(1, 5, 16, 0.42), inset 0 0 0 1px rgba(248, 251, 255, 0.06);
+}
+
+#explorer .explorer-world-field {
+  border-color: rgba(123, 232, 214, 0.24);
+  background:
+    radial-gradient(circle at 50% 28%, rgba(248, 251, 255, 0.14), transparent 20%),
+    radial-gradient(circle at 50% 54%, rgba(79, 26, 255, 0.18), transparent 34%),
+    linear-gradient(145deg, rgba(7, 18, 37, 0.82), rgba(11, 16, 36, 0.72));
+}
+
+#explorer .explorer-map-lines { filter: drop-shadow(0 0 12px rgba(35, 228, 215, 0.32)); }
+#explorer .explorer-map-lines line { stroke: rgba(248, 251, 255, 0.38); }
+#explorer .explorer-map-lines line.first-path { stroke: var(--svo-gold-flame); }
+
+#explorer .explorer-map-node {
+  border-color: color-mix(in srgb, var(--node-color) 70%, var(--svo-white-fire));
+  background:
+    radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--node-color) 34%, transparent), transparent 54%),
+    linear-gradient(145deg, rgba(7, 18, 37, 0.92), rgba(11, 16, 36, 0.72));
+}
+
+#explorer .explorer-map-node[data-world-map-view="home"],
+#explorer .explorer-map-node[data-world-map-view="firstbreath"] {
+  border-color: var(--svo-white-fire);
+  background: var(--svo-ray-08-gradient);
+  color: #12213f;
+}
+
+#explorer .explorer-map-node[data-world-map-view="home"] strong,
+#explorer .explorer-map-node[data-world-map-view="home"] small,
+#explorer .explorer-map-node[data-world-map-view="firstbreath"] strong,
+#explorer .explorer-map-node[data-world-map-view="firstbreath"] small { color: #12213f; text-shadow: none; }
+
+#explorer .explorer-first-path-label,
+#explorer .explorer-world-note { border-color: rgba(253, 213, 21, 0.38); }
+#explorer .explorer-first-path-label strong,
+#explorer .explorer-world-note strong { color: var(--svo-gold-flame); }
+
+#master-index .index-entry.has-brightfield-field { border-top-color: var(--brightfield-field); }
+
+#master-index .index-entry:hover,
+#master-index .index-entry.is-selected {
+  border-color: var(--svo-gold-flame);
+  box-shadow: 0 22px 54px rgba(1, 5, 16, 0.46), 0 0 30px rgba(123, 232, 214, 0.18), inset 0 0 0 1px rgba(248, 251, 255, 0.08);
+}
+
+#master-index .index-entry.is-selected.has-brightfield-field {
+  border-color: color-mix(in srgb, var(--brightfield-field) 78%, var(--svo-white-fire));
+  box-shadow: 0 22px 54px rgba(1, 5, 16, 0.46), 0 0 30px color-mix(in srgb, var(--brightfield-field) 34%, transparent), inset 0 0 0 1px rgba(248, 251, 255, 0.12);
+}
+
+#master-index .master-index-detail-panel.has-brightfield-field {
+  border-color: color-mix(in srgb, var(--brightfield-field) 64%, var(--svo-white-fire));
+  background:
+    radial-gradient(circle at 18% 0%, color-mix(in srgb, var(--brightfield-field) 26%, transparent), transparent 38%),
+    radial-gradient(circle at 100% 100%, color-mix(in srgb, var(--brightfield-field) 12%, transparent), transparent 42%),
+    linear-gradient(135deg, rgba(7, 18, 37, 0.96), var(--svo-glass-panel));
+  box-shadow: 0 20px 54px rgba(1, 5, 16, 0.42), 0 0 34px color-mix(in srgb, var(--brightfield-field) 24%, transparent), inset 0 0 0 1px rgba(248, 251, 255, 0.08);
+}
+
+#master-index .master-index-detail-panel.has-brightfield-field .eyebrow,
+#master-index .master-index-detail-panel.has-brightfield-field .master-index-family {
+  color: color-mix(in srgb, var(--brightfield-field) 82%, var(--svo-white-fire));
+}
+
+#master-index .index-term-button strong,
+#master-index .master-index-detail-panel strong { color: var(--svo-text-primary); }
+#master-index .index-entry p,
+#master-index .index-entry small,
+#master-index .master-index-detail-panel p { color: var(--svo-text-secondary); }
+
+#home button:focus-visible,
+#explorer button:focus-visible,
+#explorer input:focus-visible,
+#master-index button:focus-visible,
+#master-index input:focus-visible {
+  outline: 3px solid var(--svo-focus-ring);
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  #explorer .explorer-you-are-here { white-space: normal; }
+  #explorer .explorer-map-node { width: min(146px, 38vw); }
+  #master-index .index-entry { min-width: 0; }
+}

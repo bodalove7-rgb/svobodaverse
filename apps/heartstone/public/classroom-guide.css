@@ -1,0 +1,141 @@
+.classroom-guide-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(230px, 0.65fr);
+  gap: 1rem;
+  align-items: center;
+  margin: 1rem 0 1.4rem;
+  padding: clamp(1.1rem, 2.5vw, 1.6rem);
+  border: 1px solid rgba(255, 216, 77, 0.42);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255, 53, 168, 0.15), transparent 34%),
+    linear-gradient(125deg, rgba(12, 37, 65, 0.96), rgba(35, 17, 58, 0.94));
+}
+
+.classroom-guide-entry h2,
+.classroom-guide-hero h1,
+.classroom-guide-article-hero h1 { margin: 0; }
+
+.classroom-guide-entry p,
+.classroom-guide-hero p,
+.classroom-guide-article-hero p { color: #c3cfe2; line-height: 1.65; }
+
+.classroom-guide-entry button,
+.classroom-guide-open,
+.classroom-guide-back {
+  min-height: 48px;
+  padding: 0.78rem 1rem;
+  border: 1px solid rgba(115, 237, 255, 0.55);
+  border-radius: 14px;
+  color: #07152a;
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+  background: linear-gradient(105deg, #78f5ff, #fff3a6 52%, #ff8bd3);
+}
+
+.classroom-guide-entry button:hover,
+.classroom-guide-entry button:focus-visible,
+.classroom-guide-open:hover,
+.classroom-guide-open:focus-visible,
+.classroom-guide-back:hover,
+.classroom-guide-back:focus-visible { filter: brightness(1.08) saturate(1.1); }
+
+.classroom-guide-hero,
+.classroom-guide-article-hero {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid rgba(115, 237, 255, 0.52);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(34, 211, 238, 0.24), transparent 33%),
+    radial-gradient(circle at 86% 24%, rgba(255, 216, 77, 0.17), transparent 31%),
+    linear-gradient(135deg, rgba(3, 19, 45, 0.98), rgba(29, 14, 58, 0.97));
+}
+
+.classroom-guide-hero h1,
+.classroom-guide-article-hero h1 {
+  font-size: clamp(2.2rem, 6vw, 5.3rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.classroom-guide-status {
+  display: inline-flex;
+  margin-top: 0.75rem;
+  padding: 0.48rem 0.68rem;
+  border: 1px solid rgba(255, 216, 77, 0.42);
+  border-radius: 999px;
+  color: #fff2a1;
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255, 216, 77, 0.08);
+}
+
+.classroom-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.classroom-guide-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 19px;
+  color: #f7fbff;
+  text-align: left;
+  cursor: pointer;
+  background: linear-gradient(145deg, rgba(10, 39, 69, 0.94), rgba(32, 17, 59, 0.95));
+}
+
+.classroom-guide-card:hover,
+.classroom-guide-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(115, 237, 255, 0.7);
+}
+
+.classroom-guide-card small { color: #73edff; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; }
+.classroom-guide-card h2 { margin: 0.7rem 0; font-size: 1.35rem; }
+.classroom-guide-card p { margin: 0; color: #afbdd2; line-height: 1.58; }
+.classroom-guide-card span { margin-top: auto; padding-top: 1rem; color: #fff2a1; font-weight: 850; }
+
+.classroom-guide-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.classroom-guide-article-main,
+.classroom-guide-article-side section,
+.classroom-guide-boundary {
+  padding: 1.2rem;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 19px;
+  background: rgba(7, 20, 45, 0.9);
+}
+
+.classroom-guide-article-main section + section,
+.classroom-guide-article-side section + section { margin-top: 1rem; }
+.classroom-guide-article-main h2,
+.classroom-guide-article-side h2,
+.classroom-guide-boundary h2 { margin-top: 0; color: #8ef2ff; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.classroom-guide-article-main p,
+.classroom-guide-article-side li,
+.classroom-guide-boundary p { color: #c2cde0; line-height: 1.65; }
+.classroom-guide-article-side ul { margin: 0; padding-left: 1.15rem; }
+.classroom-guide-boundary { margin-top: 1rem; border-color: rgba(255, 216, 77, 0.3); }
+.classroom-guide-boundary h2 { color: #fff2a1; }
+.classroom-guide-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1rem 0 2.5rem; }
+
+@media (max-width: 760px) {
+  .classroom-guide-entry,
+  .classroom-guide-article-layout,
+  .classroom-guide-grid { grid-template-columns: 1fr; }
+  .classroom-guide-card { min-height: 200px; }
+}

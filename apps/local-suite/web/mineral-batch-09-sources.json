@@ -1,0 +1,1315 @@
+{
+  "schema": "svobodaverse-mineral-candidates/1",
+  "createdAt": "2026-11-01",
+  "purpose": "Research-only candidates for a coherent incremental catalog expansion; no records inserted into the live apps.",
+  "batchProposal": {
+    "id": "pending:lapidis:cohort-09-spinel-architecture",
+    "name": "Inside the Spinel Architecture — Substitution & Symmetry",
+    "candidateCount": 10,
+    "status": "proposed-10-record-increment",
+    "inspiration": [
+      {
+        "existingLedger": "batch-03",
+        "reason": "Family-led comparison makes substitution and geological architecture inspectable."
+      },
+      {
+        "existingLedger": "batch-07",
+        "reason": "Reconnects Franklin zinc minerals, deep Earth, iron oxides and lunar basalt."
+      }
+    ],
+    "sequence": "Start with the iron–zinc–manganese aluminum branch, compare iron/chromium/vanadium substitutions, then close with Ti–Fe subgroup and tetragonal Hausmannite.",
+    "notACompletedFiftyRecordLedger": true
+  },
+  "catalogBaseline": {
+    "count": 400,
+    "idCount": 400,
+    "sourceFiles": [
+      "public/data.js",
+      "public/mineral_batch_06.js",
+      "public/mineral_batch_07.js",
+      "public/mineral_batch_08.js"
+    ],
+    "existingLedgerCount": 8,
+    "inventoryArtifact": "current-mineral-inventory.json",
+    "inventorySha256": "c9c451188680afd4863c2de497b299e123c69dd1dd850fd7225926c9a5a871be"
+  },
+  "recommendation": {
+    "firstReleaseBatchSize": 10,
+    "laterBatchSizeAfterAutomation": 25,
+    "fiftyRecordCohortStrategy": "Accumulate five reviewed ten-record increments under a declared coherent parent theme; display the actual count and planned status until all fifty are published.",
+    "reason": "Field-level sourcing, deliberate correspondences and cross-app data contracts dominate work; adding ten static records is inexpensive but publishing a complete reviewed profile in every consumer is a larger task.",
+    "doNotClaim": "A current exact-name match alone is not a source-complete profile. Catalog records include varieties, groups, rocks and mineraloids; count is not an accepted-species count."
+  },
+  "candidates": [
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:hercynite",
+      "proposedCatalogId": "hercynite",
+      "name": "Hercynite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1839",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 92
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "Fe2+Al2O4",
+        "idealFormulaPlainAscii": "FeAl2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "7.5–8",
+        "luster": "Vitreous",
+        "streak": "Dark grayish green to dark green",
+        "cleavageOrParting": "Probable parting on {111}",
+        "habitSummary": "Granular or massive; may be embedded in other minerals",
+        "reportedColors": [
+          "dark green",
+          "black"
+        ],
+        "occurrenceSummary": "High-grade metamorphosed iron-rich clay sediments and some mafic or ultramafic igneous rocks; also placers.",
+        "studyLocalities": [
+          "Bohemian Forest, Czech Republic",
+          "Lake Lherz, France",
+          "Rice near San Carlos, Arizona, USA"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Completes an Fe–Mg–Zn–Mn aluminum-spinel comparison anchored by the existing Spinel record.",
+      "relatedExistingCatalogIds": [
+        "spinel",
+        "magnetite",
+        "corundum",
+        "ilmenite",
+        "sillimanite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional reflection on a durable structure shaped by metamorphism; Earth names the authored theme of steady form, not a chemical or therapeutic action.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-hercynite",
+          "title": "Handbook of Mineralogy: Hercynite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/hercynite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view0"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:gahnite",
+      "proposedCatalogId": "gahnite",
+      "name": "Gahnite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1807",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 79
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "ZnAl2O4",
+        "idealFormulaPlainAscii": "ZnAl2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "7.5–8",
+        "luster": "Vitreous",
+        "streak": "Gray",
+        "cleavageOrParting": "Indistinct parting on {111}",
+        "habitSummary": "Commonly octahedral; also granular, massive, or exsolution lamellae",
+        "reportedColors": [
+          "dark green",
+          "bluish green",
+          "blue",
+          "indigo",
+          "yellow",
+          "brown"
+        ],
+        "occurrenceSummary": "Accessory in granites and pegmatites, metamorphic rocks and metamorphosed base-metal sulfide deposits; can occur in placers.",
+        "studyLocalities": [
+          "Falun, Sweden",
+          "Franklin and Sterling Hill, New Jersey, USA",
+          "Geco mine, Canada"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Reconnects Batch 07 Franklin minerals to the zinc-bearing aluminum-spinel branch.",
+      "relatedExistingCatalogIds": [
+        "spinel",
+        "franklinite",
+        "willemite",
+        "rhodonite",
+        "calcite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Metal",
+        "channelIdsIfAdopted": [
+          "LU",
+          "LI"
+        ],
+        "rationale": "An optional theme of discriminating related mineral identities within a shared architecture. Metal is a project metaphor for clarity and boundary, not the elemental composition.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-gahnite",
+          "title": "Handbook of Mineralogy: Gahnite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/gahnite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view1"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:galaxite",
+      "proposedCatalogId": "galaxite",
+      "name": "Galaxite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1932",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 79
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "Mn2+Al2O4",
+        "idealFormulaPlainAscii": "MnAl2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "7.5",
+        "luster": "Vitreous",
+        "streak": "Red-brown",
+        "cleavageOrParting": null,
+        "habitSummary": "Small octahedral crystals, rounded grains, or exsolution blebs",
+        "reportedColors": [
+          "black",
+          "red-brown",
+          "red",
+          "yellow"
+        ],
+        "occurrenceSummary": "Forms in silica-poor, carbonate-rich zones of metamorphosed manganese deposits.",
+        "studyLocalities": [
+          "Bald Knob, North Carolina, USA",
+          "Brattfors and Jakobsberg mines, Sweden",
+          "Bonneval-sur-Arc, France"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Adds the manganese–aluminum counterpart and a source-grounded comparison with Jacobsite.",
+      "relatedExistingCatalogIds": [
+        "spinel",
+        "rhodonite",
+        "spessartine",
+        "magnetite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional reflection on relationship to a carbonate-rich host and belonging within a family. The phase proposal is authored and remains separate from mineralogy.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-galaxite",
+          "title": "Handbook of Mineralogy: Galaxite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/galaxite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view2"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:jacobsite",
+      "proposedCatalogId": "jacobsite",
+      "name": "Jacobsite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "A",
+        "imaYearOrProcedure": "1982 s.p.",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 103
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "Mn2+Fe3+2O4",
+        "idealFormulaPlainAscii": "MnFe2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "5.5–6.5",
+        "luster": "Metallic to semimetallic; may be dull",
+        "streak": "Brown",
+        "cleavageOrParting": "Probable parting on {111}",
+        "habitSummary": "Rare octahedral crystals; more often granular or massive",
+        "reportedColors": [
+          "black",
+          "brownish black"
+        ],
+        "occurrenceSummary": "A primary mineral or alteration product in metamorphosed manganese deposits.",
+        "studyLocalities": [
+          "Jakobsberg and Långban, Sweden",
+          "N’Chwaning mine, South Africa",
+          "Bald Knob, North Carolina, USA"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Links the manganese branch to existing Magnetite and Pyrolusite; makes cation replacement visible.",
+      "relatedExistingCatalogIds": [
+        "magnetite",
+        "pyrolusite",
+        "hematite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Metal",
+        "channelIdsIfAdopted": [
+          "LU",
+          "LI"
+        ],
+        "rationale": "An optional theme of discerning changes within a stable family; no association is inferred from its weak magnetism or used as a physiological mechanism.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-jacobsite",
+          "title": "Handbook of Mineralogy: Jacobsite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/jacobsite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view3"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:magnesioferrite",
+      "proposedCatalogId": "magnesioferrite",
+      "name": "Magnesioferrite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1859",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 131
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "MgFe3+2O4",
+        "idealFormulaPlainAscii": "MgFe2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "6–6.5",
+        "luster": "Metallic to semimetallic; may be dull",
+        "streak": "Black",
+        "cleavageOrParting": "Likely parting on {111}",
+        "habitSummary": "Octahedral crystals or granular and massive aggregates",
+        "reportedColors": [
+          "black",
+          "brownish black"
+        ],
+        "occurrenceSummary": "Often fumarolic; also reported from high-temperature metamorphism, metamorphosed dolostone and some igneous settings.",
+        "studyLocalities": [
+          "Långban, Sweden",
+          "Benfontein sill, South Africa"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "A magnesium–ferric-iron bridge between existing Magnetite, volcanic heat, and Batch 07 impact/deep-Earth study.",
+      "relatedExistingCatalogIds": [
+        "magnetite",
+        "hematite",
+        "diopside"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Fire",
+        "channelIdsIfAdopted": [
+          "HT",
+          "SI",
+          "PC",
+          "TE"
+        ],
+        "rationale": "An optional reflection on the documented fumarolic and high-temperature origin. Geological heat inspires a Fire theme without establishing a TCM property.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-magnesioferrite",
+          "title": "Handbook of Mineralogy: Magnesioferrite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/magnesioferrite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view4"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:magnesiochromite",
+      "proposedCatalogId": "magnesiochromite",
+      "name": "Magnesiochromite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1873",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 131
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "MgCr2O4",
+        "idealFormulaPlainAscii": "MgCr2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "5.5–7",
+        "luster": "Metallic",
+        "streak": "Brown",
+        "cleavageOrParting": "Possible parting on {111}",
+        "habitSummary": "Usually granular or massive; poorly formed octahedra are uncommon",
+        "reportedColors": [
+          "black",
+          "deep red"
+        ],
+        "occurrenceSummary": "Accessory in ultramafic rocks including dunite, serpentinite, kimberlite, lamproite and komatiite; may become detrital.",
+        "studyLocalities": [
+          "Sukinda ultramafics, India",
+          "Dun Mountain, New Zealand",
+          "Leucite Hills, Wyoming, USA"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Adds the magnesium counterpart to existing Chromite and connects to the serpentine/ultramafic studies.",
+      "relatedExistingCatalogIds": [
+        "chromite",
+        "spinel",
+        "magnetite",
+        "augite",
+        "serpentine"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional theme of deep geological foundations, based on ultramafic host rocks. No clinical meridian association is claimed.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-magnesiochromite",
+          "title": "Handbook of Mineralogy: Magnesiochromite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/magnesiochromite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view5"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:trevorite",
+      "proposedCatalogId": "trevorite",
+      "name": "Trevorite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1921",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 220
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "NiFe3+2O4",
+        "idealFormulaPlainAscii": "NiFe2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "5",
+        "luster": "Metallic",
+        "streak": "Brown",
+        "cleavageOrParting": null,
+        "habitSummary": "Usually granular or massive; small octahedral crystals are rare",
+        "reportedColors": [
+          "black with a greenish hue"
+        ],
+        "occurrenceSummary": "Reported in nickel-bearing serpentinite/contact settings and beneath a nickel sulfide deposit in an ultramafic-related intrusive sequence.",
+        "studyLocalities": [
+          "Bon Accord, South Africa",
+          "Mt. Clifford, Western Australia"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Adds the nickel–ferric-iron counterpart and a contact-zone connection to existing Serpentine, Talc and Goethite.",
+      "relatedExistingCatalogIds": [
+        "magnetite",
+        "serpentine",
+        "talc",
+        "goethite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional grounding metaphor about contact and support within a rock assemblage; its nickel content is not a medical or spiritual prescription.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-trevorite",
+          "title": "Handbook of Mineralogy: Trevorite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/trevorite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view6"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:coulsonite",
+      "proposedCatalogId": "coulsonite",
+      "name": "Coulsonite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "Rd",
+        "imaYearOrProcedure": "1962 s.p.",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 50
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "Fe2+V3+2O4",
+        "idealFormulaPlainAscii": "FeV2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": "4.5–5",
+        "luster": "Metallic",
+        "streak": "Dark brown to black",
+        "cleavageOrParting": null,
+        "habitSummary": "Small subhedral crystals and exsolution lamellae in magnetite",
+        "reportedColors": [
+          "bluish gray"
+        ],
+        "occurrenceSummary": "Known from magnetite veinlets in metamorphosed andesite and from exsolution in a mantle xenolith.",
+        "studyLocalities": [
+          "Buena Vista Hills, Nevada, USA",
+          "Kalgoorlie, Western Australia",
+          "Panzhihua, China"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "Adds vanadium substitution and a Western-US connection to an existing magnetite-centered branch.",
+      "relatedExistingCatalogIds": [
+        "magnetite",
+        "scapolite",
+        "apatite",
+        "titanite",
+        "chlorite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Metal",
+        "channelIdsIfAdopted": [
+          "LU",
+          "LI"
+        ],
+        "rationale": "An optional reflection on distinguishing a small constituent from its host. Metal denotes the authored clarity theme, not a treatment property.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-coulsonite",
+          "title": "Handbook of Mineralogy: Coulsonite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/coulsonite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view7"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:ulvospinel",
+      "proposedCatalogId": "ulvospinel",
+      "name": "Ulvöspinel",
+      "aliases": [
+        "Ulvospinel"
+      ],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1953",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 224
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Ulvöspinel subgroup (4–2)",
+        "idealFormulaValenceAscii": "TiFe2+2O4",
+        "idealFormulaPlainAscii": "TiFe2O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Cubic",
+        "hardnessMohs": null,
+        "luster": null,
+        "streak": null,
+        "cleavageOrParting": null,
+        "habitSummary": "Often exsolution networks in magnetite or ilmenite; skeletal crystals occur",
+        "reportedColors": [
+          "black"
+        ],
+        "occurrenceSummary": "A component of titaniferous magnetite ores; also in kimberlites and reduced iron-bearing terrestrial and lunar basalt.",
+        "studyLocalities": [
+          "Ulvö Islands, Sweden",
+          "Disko Island, Greenland",
+          "Duluth Gabbro complex, Minnesota, USA"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "An explicit bridge from iron-titanium ores to Batch 07 Moon, cooling and reduction studies; introduces a second oxyspinel subgroup.",
+      "relatedExistingCatalogIds": [
+        "magnetite",
+        "ilmenite",
+        "troilite",
+        "cohenite",
+        "graphite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Fire",
+        "channelIdsIfAdopted": [
+          "HT",
+          "SI",
+          "PC",
+          "TE"
+        ],
+        "rationale": "An optional igneous/cooling reflection tied to documented basalt occurrence. The lunar connection stays geology, not a ray assignment.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-ulvospinel",
+          "title": "Handbook of Mineralogy: Ulvöspinel",
+          "url": "https://www.handbookofmineralogy.org/pdfs/ulvospinel.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view8"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    },
+    {
+      "pendingId": "pending:lapidis:spinel-architecture:hausmannite",
+      "proposedCatalogId": "hausmannite",
+      "name": "Hausmannite",
+      "aliases": [],
+      "workflowStatus": "research-candidate-not-adopted",
+      "identity": {
+        "kind": "mineral-species",
+        "imaMasterList": "September 2026",
+        "imaStatus": "G",
+        "imaYearOrProcedure": "1828",
+        "identityAndIdealFormulaVerified": true,
+        "source": "IMA-2026-09",
+        "pdfPageOneBased": 90
+      },
+      "mineralFacts": {
+        "classGroup": "Oxide",
+        "supergroup": "Spinel supergroup",
+        "group": "Oxyspinel group",
+        "subgroup": "Spinel subgroup (2–3)",
+        "idealFormulaValenceAscii": "Mn2+Mn3+2O4",
+        "idealFormulaPlainAscii": "Mn3O4",
+        "formulaNote": "Ideal end-member formula. Natural samples can contain substitutions. A/B formula constituents do not by themselves fix tetrahedral/octahedral site occupancy.",
+        "crystalSystem": "Tetragonal",
+        "hardnessMohs": "5.5",
+        "luster": "Submetallic",
+        "streak": "Dark reddish brown",
+        "cleavageOrParting": "Perfect on {001}; indistinct on {112} and {011}",
+        "habitSummary": "Pseudo-octahedral crystals, granular or massive aggregates; repeated twinning",
+        "reportedColors": [
+          "dark brown",
+          "black"
+        ],
+        "occurrenceSummary": "Primary in hydrothermal veins and also formed by metamorphism of manganese-rich rocks.",
+        "studyLocalities": [
+          "Ilfeld, Germany",
+          "Långban and Jakobsberg, Sweden",
+          "Batesville district, Arkansas, USA"
+        ],
+        "typeLocality": null,
+        "factStatus": {
+          "identity": "verified-current-official-list",
+          "idealFormula": "verified-current-official-list",
+          "crystalSystem": "verified-handbook-entry",
+          "supportingPhysicalFields": "verified-handbook-entry-where-not-null",
+          "typeLocality": "not-verified",
+          "specimenSpecificSafetyCare": "not-yet-audited",
+          "atomicCoordinateModel": "not-sourced"
+        }
+      },
+      "selectionRationale": "The tetragonal finale: shared spinel-family architecture does not mean every member has a cubic crystal system.",
+      "relatedExistingCatalogIds": [
+        "rhodochrosite",
+        "pyrolusite",
+        "andradite",
+        "barite"
+      ],
+      "correspondences": null,
+      "authoredAssociationProposal": {
+        "status": "proposed-not-applied",
+        "evidenceClass": "authored-contemplative-correspondence",
+        "version": "proposal-2026-11-01",
+        "fivePhase": "Earth",
+        "channelIdsIfAdopted": [
+          "SP",
+          "ST"
+        ],
+        "rationale": "An optional reflection on stable identity with a different symmetry; Earth names an authored integration theme and does not infer body action.",
+        "authorityNote": "No species-specific traditional TCM source was established. These optional authoring proposals are not mineral facts, canonical mappings, clinical doctrine, meridian locations or claims of physiological effect."
+      },
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September 2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01"
+        },
+        {
+          "id": "HOM-hausmannite",
+          "title": "Handbook of Mineralogy: Hausmannite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/hausmannite.pdf",
+          "fields": [
+            "crystalSystem",
+            "hardnessMohs",
+            "luster",
+            "streak",
+            "cleavageOrParting",
+            "habitSummary",
+            "reportedColors",
+            "occurrenceSummary",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "retrievalRef": "turn419view9"
+        },
+        {
+          "id": "BOSI-2019-SPINEL",
+          "title": "Bosi, Biagioni & Pasero (2019), Nomenclature and classification of the spinel supergroup",
+          "url": "https://iris.uniroma1.it/retrieve/e3835324-215e-15e8-e053-a505fe0a3de9/Bosi_Nomenclature_2019.pdf",
+          "doi": "10.1127/ejm/2019/0031-2788",
+          "fields": [
+            "supergroup",
+            "group",
+            "subgroup",
+            "formulaSiteDistinction"
+          ],
+          "accessed": "2026-11-01"
+        }
+      ],
+      "publicationGaps": [
+        "Confirm all null physical fields from suitable primary records or retain explicit unknowns.",
+        "Record specimen-aware handling/care without inferring toxicity or safety from a formula alone.",
+        "Adopt or reject the authored Five Phase proposal explicitly before adding a body/channel marker.",
+        "Create an individually cited atomic-coordinate link or label structure unavailable; a crystal-system glyph is not a measured structure."
+      ],
+      "collisionCheck": {
+        "againstCatalogRecordCount": 400,
+        "idNameAliasMatch": false,
+        "unicodeAndPunctuationNormalized": true
+      }
+    }
+  ]
+}

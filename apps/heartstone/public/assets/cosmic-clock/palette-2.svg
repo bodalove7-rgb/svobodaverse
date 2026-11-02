@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Ray 02 Yellow Hue Roles Preview V0.2</title>
+  <desc id="desc">Brightfield preview expanding Boda's Ray 02 yellow seed into seven practical app roles.</desc>
+  <defs>
+    <radialGradient id="cosmicField" cx="50%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#3e2d08"/>
+      <stop offset="46%" stop-color="#111018"/>
+      <stop offset="100%" stop-color="#05040a"/>
+    </radialGradient>
+    <radialGradient id="yellowSphere" cx="44%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#fffdf2"/>
+      <stop offset="14%" stop-color="#fff9a6"/>
+      <stop offset="34%" stop-color="#fffd00"/>
+      <stop offset="58%" stop-color="#d8d200"/>
+      <stop offset="80%" stop-color="#5a4800"/>
+      <stop offset="100%" stop-color="#1b1400"/>
+    </radialGradient>
+    <linearGradient id="yellowBridge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b1400"/>
+      <stop offset="16%" stop-color="#5a4800"/>
+      <stop offset="32%" stop-color="#d8d200"/>
+      <stop offset="50%" stop-color="#fffd00"/>
+      <stop offset="66%" stop-color="#fff45d"/>
+      <stop offset="84%" stop-color="#fff9a6"/>
+      <stop offset="100%" stop-color="#fffdf2"/>
+    </linearGradient>
+    <filter id="goldGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="20" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0  0 0 0 0.95 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="whiteFire" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 0.82  0 0 0 1 0" result="fire"/>
+      <feMerge>
+        <feMergeNode in="fire"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font: 800 48px Arial, sans-serif; fill: #fffdf2; letter-spacing: 1px; }
+      .subtitle { font: 500 22px Arial, sans-serif; fill: #fff6a0; }
+      .small { font: 500 18px Arial, sans-serif; fill: #fff2b5; }
+      .label { font: 800 22px Arial, sans-serif; fill: #ffffff; }
+      .hex { font: 700 18px Consolas, monospace; fill: #fff7c4; }
+      .note { font: 500 17px Arial, sans-serif; fill: #ead99a; }
+      .panel { fill: rgba(255,255,255,0.07); stroke: rgba(255,253,0,0.42); stroke-width: 1.5; }
+      .chipText { font: 700 15px Arial, sans-serif; fill: #fffdf2; }
+      .roleText { font: 500 15px Arial, sans-serif; fill: #f4e6a6; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#cosmicField)"/>
+  <g opacity="0.3">
+    <circle cx="120" cy="140" r="2" fill="#fffdf2"/>
+    <circle cx="260" cy="70" r="1.5" fill="#fffd00"/>
+    <circle cx="520" cy="170" r="2" fill="#ffffff"/>
+    <circle cx="1280" cy="110" r="2.5" fill="#fff9a6"/>
+    <circle cx="1460" cy="220" r="1.5" fill="#ffffff"/>
+    <circle cx="230" cy="820" r="2" fill="#fff45d"/>
+    <circle cx="1360" cy="780" r="2" fill="#ffffff"/>
+    <circle cx="1020" cy="900" r="1.5" fill="#fff9a6"/>
+  </g>
+
+  <text x="90" y="92" class="title">Ray 02 Yellow - Seven Role Expansion</text>
+  <text x="92" y="128" class="subtitle">Screenshot seed: #FFFD00 / rgb(255, 253, 0) / hsl(60, 100%, 50%)</text>
+
+  <rect x="78" y="168" width="1444" height="720" rx="28" class="panel"/>
+
+  <g transform="translate(180 260)">
+    <circle cx="300" cy="300" r="220" fill="#d8d200" opacity="0.52" filter="url(#goldGlow)"/>
+    <circle cx="300" cy="300" r="180" fill="url(#yellowSphere)" filter="url(#goldGlow)"/>
+    <circle cx="246" cy="228" r="40" fill="#fffdf2" opacity="0.94" filter="url(#whiteFire)"/>
+    <circle cx="385" cy="380" r="62" fill="none" stroke="#fff45d" stroke-width="5" opacity="0.8"/>
+    <circle cx="300" cy="300" r="206" fill="none" stroke="#fff9a6" stroke-width="2" opacity="0.58"/>
+    <circle cx="300" cy="300" r="236" fill="none" stroke="#fffdf2" stroke-width="1.5" opacity="0.36"/>
+    <text x="82" y="585" class="label">Preview sphere: yellow seed + gold glow + white-fire core</text>
+  </g>
+
+  <g transform="translate(790 228)">
+    <text x="0" y="0" class="label">Prudent candidate roles</text>
+    <text x="0" y="34" class="note">Seven roles: complete enough for UI design, still not canon color declaration.</text>
+
+    <g transform="translate(0 76)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#1b1400" stroke="#6f5a08"/>
+      <text x="102" y="25" class="chipText">Cosmic depth</text>
+      <text x="102" y="50" class="roleText">Warm night behind yellow; background contrast only</text>
+      <text x="560" y="40" class="hex">#1B1400</text>
+    </g>
+    <g transform="translate(0 156)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#5a4800" stroke="#c3a800"/>
+      <text x="102" y="25" class="chipText">Deep field</text>
+      <text x="102" y="50" class="roleText">Shadowed gold glass, sparing structural depth</text>
+      <text x="560" y="40" class="hex">#5A4800</text>
+    </g>
+    <g transform="translate(0 236)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#d8d200" stroke="#fffd00"/>
+      <text x="102" y="25" class="chipText">Wisdom pillar</text>
+      <text x="102" y="50" class="roleText">Readable gold anchor, safer than pure yellow</text>
+      <text x="560" y="40" class="hex">#D8D200</text>
+    </g>
+    <g transform="translate(0 316)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#fffd00" stroke="#fffdf2"/>
+      <text x="102" y="25" class="chipText">Main seed</text>
+      <text x="102" y="50" class="roleText">Boda-picked yellow screenshot value</text>
+      <text x="560" y="40" class="hex">#FFFD00</text>
+    </g>
+    <g transform="translate(0 396)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#fff45d" stroke="#fffdf2"/>
+      <text x="102" y="25" class="chipText">Yellow-fire edge</text>
+      <text x="102" y="50" class="roleText">Rim light, highlight stroke, active state</text>
+      <text x="560" y="40" class="hex">#FFF45D</text>
+    </g>
+    <g transform="translate(0 476)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#fff9a6" stroke="#ffffff"/>
+      <text x="102" y="25" class="chipText">Golden glow</text>
+      <text x="102" y="50" class="roleText">Halo, soft field, low-pressure emphasis</text>
+      <text x="560" y="40" class="hex">#FFF9A6</text>
+    </g>
+    <g transform="translate(0 556)">
+      <rect x="0" y="0" width="78" height="64" rx="14" fill="#fffdf2" stroke="#fff45d"/>
+      <text x="102" y="25" class="chipText">White-fire core</text>
+      <text x="102" y="50" class="roleText">Inner spark, sacred highlight, not small body text</text>
+      <text x="560" y="40" class="hex">#FFFDF2</text>
+    </g>
+  </g>
+
+  <rect x="150" y="828" width="1300" height="22" rx="11" fill="url(#yellowBridge)" opacity="0.96"/>
+  <text x="150" y="884" class="small">Builder note: the seven-role structure now matches Ray 01 blue. Boda chooses the seed; Builder grows the field roles; Lantern guards the naming.</text>
+</svg>

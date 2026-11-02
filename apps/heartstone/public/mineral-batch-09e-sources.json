@@ -1,0 +1,473 @@
+{
+  "version": "0.34.0",
+  "batch": "batch-09",
+  "count": 10,
+  "records": [
+    {
+      "id": "ahrensite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 5,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-ahrensite",
+          "title": "Handbook of Mineralogy: Ahrensite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Ahrensite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-handbook-entry",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "source-explicit",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "filipstadite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 73,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-filipstadite",
+          "title": "Handbook of Mineralogy: Filipstadite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/filipstadite.pdf",
+          "fields": [
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities",
+            "luster",
+            "streak"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        },
+        {
+          "id": "BONAZZI-2013-FILIPSTADITE",
+          "title": "Bonazzi, Chelazzi & Bindi (2013), Superstructure, crystal chemistry, and cation distribution in filipstadite",
+          "url": "https://flore.unifi.it/handle/2158/791728",
+          "fields": [
+            "crystalSystem",
+            "historicalClassificationCorrection"
+          ],
+          "verificationMethod": "Original author-repository abstract inspected; cubic refinement replaces the older Handbook classification.",
+          "accessed": "2026-11-01"
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-original-source",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "not-verified-separately",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "tegengrenite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 213,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-tegengrenite",
+          "title": "Handbook of Mineralogy: Tegengrenite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Tegengrenite.pdf",
+          "fields": [
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities",
+            "luster",
+            "cleavage"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        },
+        {
+          "id": "BONAZZI-2015-TEGENGRENITE",
+          "title": "Bonazzi & Bindi (2015), Determination of the tegengrenite superstructure",
+          "url": "https://www.cambridge.org/core/journals/mineralogical-magazine/article/abs/determination-of-the-tegengrenite-superstructure-another-case-of-tetrahedral-mn3-in-spineltype-minerals/B19928B6CBB8B4173FF1EAEC2B541672",
+          "doi": "10.1180/minmag.2015.079.2.19",
+          "fields": [
+            "crystalSystem",
+            "R3Classification"
+          ],
+          "verificationMethod": "Original publisher abstract inspected; R3 retained as trigonal.",
+          "accessed": "2026-11-01"
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-original-source",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "not-verified-separately",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "chihmingite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 43,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "CNMNC-67-CHIHMINGITE",
+          "title": "Hwang et al. (2022), Chihmingite IMA2022-010, CNMNC Newsletter67",
+          "url": "https://ejm.copernicus.org/articles/34/359/2022/",
+          "doi": "10.5194/ejm-34-359-2022",
+          "fields": [
+            "crystalSystem",
+            "typeLocality",
+            "spinelSupergroup",
+            "announcementCoverage"
+          ],
+          "verificationMethod": "Official open-access newsletter downloaded and its Chihmingite entry read.",
+          "accessed": "2026-11-01"
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-original-source",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "source-explicit",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "guite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 87,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-guite",
+          "title": "Handbook of Mineralogy: Guite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Guite.pdf",
+          "fields": [
+            "crystalSystem",
+            "studyLocalities"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        },
+        {
+          "id": "LEI-2022-GUITE",
+          "title": "Lei et al. (2022), Guite, the spinel-structured Co2+Co3+2O4",
+          "url": "https://www.cambridge.org/core/journals/mineralogical-magazine/article/guite-the-spinelstructured-co2co32o4-a-new-mineral-from-the-sicomines-coppercobalt-mine-democratic-republic-of-congo/09A34F79370193434C047AF86B8A41B0",
+          "doi": "10.1180/mgm.2022.27",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "hardnessMohsEstimate",
+            "luster",
+            "streak",
+            "reportedOccurrence"
+          ],
+          "verificationMethod": "Original open-access publisher article abstract and physical-property section inspected; estimated hardness remains labeled estimated.",
+          "accessed": "2026-11-01"
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-original-source",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "source-explicit",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "dellagiustaite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 55,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-dellagiustaite",
+          "title": "Handbook of Mineralogy: Dellagiustaite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Dellagiustaite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavage",
+            "hardnessMohs"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-handbook-entry",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "source-explicit",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "deltalumite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 56,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-deltalumite",
+          "title": "Handbook of Mineralogy: Deltalumite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Deltalumite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities",
+            "luster"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-handbook-entry",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "not-verified-separately",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "chukochenite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 45,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-chukochenite",
+          "title": "Handbook of Mineralogy: Chukochenite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Chukochenite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities",
+            "luster",
+            "hardnessMohs"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-handbook-entry",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "not-verified-separately",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "thermaerogenite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 216,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "HOM-thermaerogenite",
+          "title": "Handbook of Mineralogy: Thermaerogenite",
+          "url": "https://www.handbookofmineralogy.org/pdfs/Thermaerogenite.pdf",
+          "fields": [
+            "crystalSystem",
+            "habitSummary",
+            "reportedColors",
+            "reportedOccurrences",
+            "studyLocalities",
+            "luster",
+            "streak",
+            "cleavage",
+            "hardnessMohs"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 1,
+          "verificationMethod": "Downloaded and text-extracted official PDF where available; otherwise public PDF text inspected. Blank fields remain unverified; later original structure refinements override conflicting classification."
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-handbook-entry",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "not-verified-separately",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    },
+    {
+      "id": "titanomaghemite",
+      "sourceTags": [
+        {
+          "id": "IMA-2026-09",
+          "title": "IMA-CNMNC Master List, September2026",
+          "url": "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-09).pdf",
+          "fields": [
+            "acceptedName",
+            "idealFormula",
+            "imaStatus"
+          ],
+          "accessed": "2026-11-01",
+          "pdfPageOneBased": 218,
+          "verificationMethod": "Official244-page PDF downloaded and exact row text checked."
+        },
+        {
+          "id": "COLLYER-1988-TITANOMAGHEMITE",
+          "title": "Collyer et al. (1988), Studies of the crystal structure and crystal chemistry of titanomaghemite",
+          "url": "https://research.manchester.ac.uk/en/publications/studies-of-the-crystal-structure-and-crystal-chemistry-of-titanom/",
+          "fields": [
+            "crystalSystem",
+            "naturalSampleLocality",
+            "empiricalVersusIdealFormula"
+          ],
+          "verificationMethod": "Original author-institution abstract inspected; formula and current status are independently taken from IMA2026.",
+          "accessed": "2026-11-01"
+        }
+      ],
+      "scientificStatus": {
+        "identity": "verified-current-official-list",
+        "idealFormula": "verified-current-official-list",
+        "crystalSystem": "verified-original-source",
+        "supportingPhysicalFields": "checked-source-where-not-null",
+        "typeLocality": "not-verified-separately",
+        "specimenSpecificSafetyCare": "not-yet-audited",
+        "atomicCoordinateModel": "not-sourced"
+      }
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "schema": "svobodaverse-reflexology-expansion/1",
+  "version": "0.31.0",
+  "date": "2026-11-01",
+  "status": "source-checked study content; no new anatomical registration",
+  "contracts": {
+    "existingAtlasCounts": {
+      "feet": 19,
+      "hands": 12,
+      "ears": 12,
+      "face": 6,
+      "source": 12,
+      "all": 61,
+      "reflexAndFaceWithoutYuan": 49
+    },
+    "preserveExistingIds": true,
+    "registeredPointCrosswalk": {
+      "source-lu9": "LU9",
+      "source-li4": "LI4",
+      "source-st42": "ST42",
+      "source-sp3": "SP3",
+      "source-ht7": "HT7",
+      "source-si4": "SI4",
+      "source-bl64": "BL64",
+      "source-ki3": "KI3",
+      "source-pc7": "PC7",
+      "source-tb4": "TE4",
+      "source-gb40": "GB40",
+      "source-lv3": "LR3",
+      "face-li20": "LI20",
+      "face-st2": "ST2",
+      "face-st4": "ST4",
+      "face-gb14": "GB14"
+    },
+    "schematicOnlyExistingIds": [
+      "face-yintang",
+      "face-taiyang"
+    ],
+    "earPolicy": "Existing auricular reflex records have no individually verified source-face registration. Do not equate ear-adjacent principal-channel markers with auricular organ points.",
+    "newGeometryPolicy": "Zone bands, toe-reading labels and palmistry diagrams are authored teaching overlays. Keep them independent from native geometry and principal-channel coordinates."
+  },
+  "sources": [
+    {
+      "id": "swiha-elements",
+      "title": "SWIHA · Toe Elements",
+      "url": "https://swiha.edu/beatoereader/toe-elements/",
+      "authority": "SWIHA first-party teaching",
+      "access": "Full indexed page retrieved; direct page returned 502",
+      "fields": [
+        "five toe elements",
+        "left/right Earth-toe distinction"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "swiha-toe-asking-2022",
+      "title": "SWIHA · The Drastic Change in Perspective in the Toe Reading Community (Lauren Miller, 2022)",
+      "url": "https://www.blog.swiha.edu/the-drastic-change-in-perspective-in-the-toe-reading-community?hs_amp=true",
+      "authority": "SWIHA first-party teaching",
+      "access": "Read full page",
+      "fields": [
+        "compassionate inquiry",
+        "toe asking instead of authoritative interpretation"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "fitzgerald-bowers-1917",
+      "title": "Fitzgerald & Bowers · Zone Therapy, or Relieving Pain at Home (1917)",
+      "url": "https://www.gutenberg.org/files/54553/old/54553-h/54553-h.htm",
+      "authority": "Historical primary text",
+      "access": "Read text, longitudinal-zone chapter and figure captions",
+      "fields": [
+        "ten longitudinal zones",
+        "digit correspondence",
+        "historical context"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "cheiro-1916",
+      "title": "Cheiro · Palmistry for All (1916)",
+      "url": "https://www.gutenberg.org/files/20480/20480-h/20480-h.htm",
+      "authority": "Historical palmistry primary text",
+      "access": "Read chapter/plate directory and mounts/lines sections",
+      "fields": [
+        "traditional line names",
+        "mount names",
+        "conventional locations",
+        "brief traditional themes"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "science-history-palm-1685",
+      "title": "Science History Institute · Plate XXIII: Palmistry chart of left hand (1685)",
+      "url": "https://digital.sciencehistory.org/works/cj82k868t",
+      "authority": "Museum/library object record for original historical chart",
+      "access": "Read object record",
+      "fields": [
+        "historical chart",
+        "planetary symbols",
+        "1685 publication",
+        "public domain status"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "nlm-palm-history",
+      "title": "National Library of Medicine · The Palmistry Entertainment of Praetorius, 1661",
+      "url": "https://circulatingnow.nlm.nih.gov/2023/10/12/the-palmistry-entertainment-of-praetorius-1661/amp/",
+      "authority": "NLM historical collection essay by historian Lauren Kassell",
+      "access": "Read full essay",
+      "fields": [
+        "Renaissance context",
+        "manuscript/print history",
+        "divination and astrology"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "who-nomenclature",
+      "title": "WHO Western Pacific · Standard acupuncture nomenclature: 361 classical point names",
+      "url": "https://www.who.int/publications/i/item/9290611057",
+      "authority": "WHO first-party publication record",
+      "access": "Read publication page; not a new audit of individual locations",
+      "fields": [
+        "standard point nomenclature",
+        "361 classical identities"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "who-locations-2008",
+      "title": "WHO · Standard Acupuncture Point Locations in the Western Pacific Region (2008)",
+      "url": "https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?isAllowed=y&sequence=1",
+      "authority": "WHO primary reference",
+      "access": "Publication identity located; full PDF timed out in this pass",
+      "fields": [
+        "further point-location verification reference"
+      ],
+      "status": "reference-only-not-new-location-validation",
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "shiatsu-namikoshi-college",
+      "title": "Canadian College of Shiatsu Therapy · About Shiatsu",
+      "url": "https://www.shiatsuvancouver.ca/about/shiatsu",
+      "authority": "Namikoshi-lineage college describing its own tradition",
+      "access": "Read full page",
+      "fields": [
+        "finger/palm pressure",
+        "style distinction",
+        "Namikoshi and Masunaga distinctions"
+      ],
+      "accessed": "2026-11-01"
+    },
+    {
+      "id": "shiatsu-association-bc",
+      "title": "Shiatsu Therapy Association of BC · Frequently Asked Questions",
+      "url": "https://www.shiatsutherapy.ca/frequently-asked-questions/",
+      "authority": "Professional association describing practice styles",
+      "access": "Read full page",
+      "fields": [
+        "multiple shiatsu styles",
+        "traditional meridian context in some practices"
+      ],
+      "accessed": "2026-11-01"
+    }
+  ],
+  "zoneTherapy": {
+    "id": "zone-therapy",
+    "title": "Zone Therapy · ten longitudinal correspondences",
+    "intro": "Fitzgerald and Bowers described ten longitudinal zones in 1917: five on each side, numbered from the midline outward. This is a historical correspondence map, distinct from meridians and nerves.",
+    "displayNote": "Choose left or right, then a digit pair. A colored strip shows an illustrative zone, not a measured anatomical pathway.",
+    "zonePairs": [
+      {
+        "id": "zone-pair-1",
+        "number": 1,
+        "name": "Longitudinal zone 1",
+        "toe": "Great toe",
+        "finger": "Thumb",
+        "sides": [
+          {
+            "id": "zone-left-1",
+            "side": "left"
+          },
+          {
+            "id": "zone-right-1",
+            "side": "right"
+          }
+        ],
+        "ordering": "Medial to lateral on each side",
+        "evidenceClass": "historical-bodywork-correspondence",
+        "sourceIds": [
+          "fitzgerald-bowers-1917"
+        ]
+      },
+      {
+        "id": "zone-pair-2",
+        "number": 2,
+        "name": "Longitudinal zone 2",
+        "toe": "Second toe",
+        "finger": "Index finger",
+        "sides": [
+          {
+            "id": "zone-left-2",
+            "side": "left"
+          },
+          {
+            "id": "zone-right-2",
+            "side": "right"
+          }
+        ],
+        "ordering": "Medial to lateral on each side",
+        "evidenceClass": "historical-bodywork-correspondence",
+        "sourceIds": [
+          "fitzgerald-bowers-1917"
+        ]
+      },
+      {
+        "id": "zone-pair-3",
+        "number": 3,
+        "name": "Longitudinal zone 3",
+        "toe": "Middle toe",
+        "finger": "Middle finger",
+        "sides": [
+          {
+            "id": "zone-left-3",
+            "side": "left"
+          },
+          {
+            "id": "zone-right-3",
+            "side": "right"
+          }
+        ],
+        "ordering": "Medial to lateral on each side",
+        "evidenceClass": "historical-bodywork-correspondence",
+        "sourceIds": [
+          "fitzgerald-bowers-1917"
+        ]
+      },
+      {
+        "id": "zone-pair-4",
+        "number": 4,
+        "name": "Longitudinal zone 4",
+        "toe": "Fourth toe",
+        "finger": "Ring finger",
+        "sides": [
+          {
+            "id": "zone-left-4",
+            "side": "left"
+          },
+          {
+            "id": "zone-right-4",
+            "side": "right"
+          }
+        ],
+        "ordering": "Medial to lateral on each side",
+        "evidenceClass": "historical-bodywork-correspondence",
+        "sourceIds": [
+          "fitzgerald-bowers-1917"
+        ]
+      },
+      {
+        "id": "zone-pair-5",
+        "number": 5,
+        "name": "Longitudinal zone 5",
+        "toe": "Little toe",
+        "finger": "Little finger",
+        "sides": [
+          {
+            "id": "zone-left-5",
+            "side": "left"
+          },
+          {
+            "id": "zone-right-5",
+            "side": "right"
+          }
+        ],
+        "ordering": "Medial to lateral on each side",
+        "evidenceClass": "historical-bodywork-correspondence",
+        "sourceIds": [
+          "fitzgerald-bowers-1917"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "fitzgerald-bowers-1917"
+    ],
+    "evidenceClass": "historical-bodywork-correspondence",
+    "authoredQuestion": "What do you notice when you compare the same numbered zone in the hand and foot?",
+    "scope": "Study the map and its history; historical treatment claims are not reproduced as current outcomes."
+  },
+  "toeReading": {
+    "id": "toe-reading",
+    "title": "Toe Reading · SWIHA study room",
+    "intro": "A named SWIHA metaphysical coaching tradition. Its Ether–Air–Fire–Water–Earth profile stays separate from TCM Wood–Fire–Earth–Metal–Water.",
+    "methodTitle": "Ask, observe, let the person name the meaning",
+    "method": "SWIHA’s 2022 teaching favors compassionate questions over telling someone who they are from a toe. Begin with a neutral description; invite a story only if the person wants to share.",
+    "methodSourceIds": [
+      "swiha-toe-asking-2022"
+    ],
+    "evidenceClass": "named-metaphysical-teaching",
+    "toes": [
+      {
+        "id": "toe-reading-1",
+        "digit": 1,
+        "name": "Great toe",
+        "element": "Ether",
+        "traditionalTheme": "Purpose / destiny",
+        "evidenceClass": "named-metaphysical-teaching",
+        "authority": "SWIHA Toe Reading profile",
+        "sourceIds": [
+          "swiha-elements"
+        ],
+        "authoredQuestion": "What feels most worth walking toward now?",
+        "questionAuthorship": "Svobuilder study invitation; not a quotation or a reading inferred from toe shape",
+        "leftRightNote": "Compare sides as observations; let the person supply the meaning."
+      },
+      {
+        "id": "toe-reading-2",
+        "digit": 2,
+        "name": "Toe 2",
+        "element": "Air",
+        "traditionalTheme": "Voice / communication",
+        "evidenceClass": "named-metaphysical-teaching",
+        "authority": "SWIHA Toe Reading profile",
+        "sourceIds": [
+          "swiha-elements"
+        ],
+        "authoredQuestion": "What would you like to say in your own words?",
+        "questionAuthorship": "Svobuilder study invitation; not a quotation or a reading inferred from toe shape",
+        "leftRightNote": "Compare sides as observations; let the person supply the meaning."
+      },
+      {
+        "id": "toe-reading-3",
+        "digit": 3,
+        "name": "Toe 3",
+        "element": "Fire",
+        "traditionalTheme": "Action / confidence",
+        "evidenceClass": "named-metaphysical-teaching",
+        "authority": "SWIHA Toe Reading profile",
+        "sourceIds": [
+          "swiha-elements"
+        ],
+        "authoredQuestion": "What small action feels possible today?",
+        "questionAuthorship": "Svobuilder study invitation; not a quotation or a reading inferred from toe shape",
+        "leftRightNote": "Compare sides as observations; let the person supply the meaning."
+      },
+      {
+        "id": "toe-reading-4",
+        "digit": 4,
+        "name": "Toe 4",
+        "element": "Water",
+        "traditionalTheme": "Relationships / emotional life",
+        "evidenceClass": "named-metaphysical-teaching",
+        "authority": "SWIHA Toe Reading profile",
+        "sourceIds": [
+          "swiha-elements"
+        ],
+        "authoredQuestion": "What kind of connection feels supportive?",
+        "questionAuthorship": "Svobuilder study invitation; not a quotation or a reading inferred from toe shape",
+        "leftRightNote": "Compare sides as observations; let the person supply the meaning."
+      },
+      {
+        "id": "toe-reading-5",
+        "digit": 5,
+        "name": "Little toe",
+        "element": "Earth",
+        "traditionalTheme": "Trust / prosperity",
+        "evidenceClass": "named-metaphysical-teaching",
+        "authority": "SWIHA Toe Reading profile",
+        "sourceIds": [
+          "swiha-elements"
+        ],
+        "authoredQuestion": "What helps you feel supported and resourced?",
+        "questionAuthorship": "Svobuilder study invitation; not a quotation or a reading inferred from toe shape",
+        "leftRightNote": "SWIHA distinguishes trust on the left and prosperity/abundance on the right."
+      }
+    ],
+    "noteTemplate": [
+      "Side and toe",
+      "Neutral observation in my words",
+      "Question I chose",
+      "My response or no interpretation",
+      "What I want to remember"
+    ],
+    "notePolicy": "Original observation, chosen traditional lens and personal reflection remain separate fields. Do not infer personality, trauma, diagnosis or cellular memory from a picture or toe shape."
+  },
+  "palmistry": {
+    "id": "palmistry",
+    "title": "Palmistry · lines, mounts & history",
+    "intro": "Learn the names and conventional map of a symbolic hand-reading tradition. This diagram is a glossary, not an individual reading.",
+    "history": "Chiromancy appeared in medieval manuscripts and Renaissance print. A 1685 chart in the Science History Institute shows palm creases beside planetary symbols; later manuals standardized familiar labels.",
+    "historySourceIds": [
+      "nlm-palm-history",
+      "science-history-palm-1685"
+    ],
+    "use": "Traditional readers compare lines, mounts and hand shape for symbolic interpretation. Here, select a name to locate it and read its historical theme.",
+    "diagramFrame": {
+      "view": "palmar right-hand teaching diagram, fingers up, thumb to viewer left",
+      "units": "normalized 0–1 page coordinates",
+      "geometryStatus": "generic authored illustration; native mesh has no individualized palm-crease scan"
+    },
+    "lines": [
+      {
+        "id": "palm-line-heart",
+        "name": "Heart line",
+        "location": "Upper palm, below finger bases.",
+        "traditionalTheme": "Affection",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicPathNormalized": [
+          [
+            0.79,
+            0.44
+          ],
+          [
+            0.64,
+            0.42
+          ],
+          [
+            0.47,
+            0.43
+          ],
+          [
+            0.31,
+            0.4
+          ]
+        ],
+        "geometryStatus": "authored generic 2D teaching path, not measured source-skin geometry"
+      },
+      {
+        "id": "palm-line-head",
+        "name": "Head line",
+        "location": "Across the middle palm.",
+        "traditionalTheme": "Mentality",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicPathNormalized": [
+          [
+            0.26,
+            0.49
+          ],
+          [
+            0.4,
+            0.52
+          ],
+          [
+            0.55,
+            0.56
+          ],
+          [
+            0.73,
+            0.61
+          ]
+        ],
+        "geometryStatus": "authored generic 2D teaching path, not measured source-skin geometry"
+      },
+      {
+        "id": "palm-line-life",
+        "name": "Life line",
+        "location": "Curves around the thumb pad.",
+        "traditionalTheme": "Vitality",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicPathNormalized": [
+          [
+            0.29,
+            0.46
+          ],
+          [
+            0.24,
+            0.55
+          ],
+          [
+            0.26,
+            0.69
+          ],
+          [
+            0.39,
+            0.83
+          ]
+        ],
+        "geometryStatus": "authored generic 2D teaching path, not measured source-skin geometry"
+      },
+      {
+        "id": "palm-line-fate",
+        "name": "Fate / destiny line",
+        "location": "Rises centrally toward the middle finger.",
+        "traditionalTheme": "Life direction",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicPathNormalized": [
+          [
+            0.49,
+            0.88
+          ],
+          [
+            0.48,
+            0.73
+          ],
+          [
+            0.49,
+            0.55
+          ],
+          [
+            0.49,
+            0.35
+          ]
+        ],
+        "geometryStatus": "authored generic 2D teaching path, not measured source-skin geometry"
+      },
+      {
+        "id": "palm-line-sun",
+        "name": "Sun / Apollo line",
+        "location": "Ascends toward the ring finger.",
+        "traditionalTheme": "Expression",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicPathNormalized": [
+          [
+            0.6,
+            0.79
+          ],
+          [
+            0.61,
+            0.64
+          ],
+          [
+            0.62,
+            0.45
+          ],
+          [
+            0.63,
+            0.36
+          ]
+        ],
+        "geometryStatus": "authored generic 2D teaching path, not measured source-skin geometry"
+      },
+      {
+        "id": "palm-line-mercury",
+        "name": "Mercury / historical health line",
+        "location": "Runs toward the little-finger side.",
+        "traditionalTheme": "Mercury symbolism",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicPathNormalized": [
+          [
+            0.47,
+            0.84
+          ],
+          [
+            0.6,
+            0.72
+          ],
+          [
+            0.69,
+            0.58
+          ],
+          [
+            0.75,
+            0.43
+          ]
+        ],
+        "geometryStatus": "authored generic 2D teaching path, not measured source-skin geometry"
+      }
+    ],
+    "mounts": [
+      {
+        "id": "palm-mount-jupiter",
+        "name": "Jupiter",
+        "location": "Below index finger.",
+        "traditionalTheme": "Aspiration",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.36,
+          0.37
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-saturn",
+        "name": "Saturn",
+        "location": "Below middle finger.",
+        "traditionalTheme": "Seriousness",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.49,
+          0.34
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-apollo",
+        "name": "Sun / Apollo",
+        "location": "Below ring finger.",
+        "traditionalTheme": "Expression",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.63,
+          0.36
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-mercury",
+        "name": "Mercury",
+        "location": "Below little finger.",
+        "traditionalTheme": "Communication",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.76,
+          0.41
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-venus",
+        "name": "Venus",
+        "location": "Thumb pad.",
+        "traditionalTheme": "Affection",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.29,
+          0.7
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-moon",
+        "name": "Moon / Luna",
+        "location": "Outer lower palm.",
+        "traditionalTheme": "Imagination",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.75,
+          0.79
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-mars-lower",
+        "name": "Lower / positive Mars",
+        "location": "Inside upper life-line curve.",
+        "traditionalTheme": "Courage",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.28,
+          0.52
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-mount-mars-upper",
+        "name": "Upper / negative Mars",
+        "location": "Outer palm between head/heart lines.",
+        "traditionalTheme": "Steadiness",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.77,
+          0.53
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      },
+      {
+        "id": "palm-plain-mars",
+        "name": "Plain of Mars",
+        "location": "Center of palm.",
+        "traditionalTheme": "Mars symbolism",
+        "sourceIds": [
+          "cheiro-1916"
+        ],
+        "evidenceClass": "historical-symbolic-map",
+        "schematicAnchorNormalized": [
+          0.5,
+          0.62
+        ],
+        "geometryStatus": "authored generic 2D teaching anchor; not individualized anatomy"
+      }
+    ],
+    "evidenceClass": "historical-symbolic-map",
+    "interpretationPolicy": "No lifespan, health, character or future-event prediction is generated. The historical name “health line” is retained only as terminology; it is not a health measurement."
+  },
+  "shiatsu": {
+    "title": "Acupressure & shiatsu · keep the style visible",
+    "intro": "Shiatsu is a Japanese pressure-based bodywork family. Some styles use meridian theory; Namikoshi-lineage teaching describes a distinct anatomical point approach.",
+    "evidenceClass": "named-bodywork-traditions",
+    "cards": [
+      {
+        "id": "shiatsu-style-context",
+        "title": "Choose the practice context",
+        "text": "Name the lineage or school before comparing its point system. Namikoshi, Masunaga and other approaches should not be collapsed into a universal shiatsu grid.",
+        "sourceIds": [
+          "shiatsu-namikoshi-college",
+          "shiatsu-association-bc"
+        ]
+      },
+      {
+        "id": "acupressure-current-points",
+        "title": "Existing source-point study",
+        "text": "The twelve existing Yuan-Source identities can open their retained Body markers. Point naming is standardized separately from this app’s approximate source-skin placement.",
+        "sourceIds": [
+          "who-nomenclature"
+        ]
+      },
+      {
+        "id": "shiatsu-future-profile",
+        "title": "Future shiatsu source profile",
+        "text": "A dedicated named-school tsubo atlas needs its own source list and anatomical registration. Current point records remain available for comparison without being relabeled.",
+        "sourceIds": [
+          "shiatsu-namikoshi-college",
+          "shiatsu-association-bc"
+        ]
+      }
+    ]
+  },
+  "viewerRecommendations": [
+    {
+      "region": "feet",
+      "nativeGeometry": "Existing sole/dorsum/heel/toe skin patches; optional existing tarsals",
+      "registeredLayer": "Use source codes in crosswalk and other retained foot points unchanged",
+      "correspondenceLayer": "Existing foot reflex map as a separate schematic overlay/card panel",
+      "newLayers": [
+        "zone-therapy",
+        "toe-reading"
+      ],
+      "limit": "Do not transform old 2D x/y into clinical 3D coordinates."
+    },
+    {
+      "region": "hands",
+      "nativeGeometry": "Existing palm/dorsum/digit skin patches; optional existing carpals",
+      "registeredLayer": "Use retained hand/wrist principal-channel points",
+      "correspondenceLayer": "Existing hand reflex map separately labeled",
+      "newLayers": [
+        "zone-therapy",
+        "palmistry"
+      ],
+      "limit": "Palmistry teaching lines are not measured creases on this mesh."
+    },
+    {
+      "region": "ears",
+      "nativeGeometry": "Auricular region.r/l and Lobule of auricle.r/l",
+      "registeredLayer": "No auricular reflex point registrations accepted in this pass",
+      "correspondenceLayer": "Existing twelve auricular records in named schematic map",
+      "newLayers": [],
+      "limit": "Principal-channel points near the ear remain head/channel records, not auricular organ points."
+    },
+    {
+      "region": "face",
+      "nativeGeometry": "Existing face/head source patches",
+      "registeredLayer": "LI20/ST2/ST4/GB14 can resolve to retained bilateral points",
+      "correspondenceLayer": "Yintang and Taiyang retained as 2D study entries",
+      "newLayers": [],
+      "limit": "Do not invent surface coordinates for extra points absent from the source registration."
+    }
+  ],
+  "implementationAcceptance": [
+    "All old 61 record IDs and current main/study selection contracts preserved.",
+    "3D native and schematic correspondence modes have distinct visible labels.",
+    "Side and region restore when returning to prior study.",
+    "Every new page has keyboard-accessible selection, source links and an explicit return.",
+    "Map appearance never automatically produces a statement about the person.",
+    "User-authored notes remain private study notes and are not silently converted into First Breath events."
+  ]
+}

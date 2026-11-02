@@ -1,0 +1,540 @@
+{
+  "schema": "svobodaverse-regional-rig/1",
+  "id": "right-forearm-rigid-v1",
+  "version": "0.30.0",
+  "status": "source-bound rigid attachment prototype; anatomical axis not validated",
+  "side": "right",
+  "source": {
+    "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+    "version": 20,
+    "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+    "skinVersion": "skin-v1-registration-2",
+    "units": "metres",
+    "clearance": 0.0008,
+    "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+  },
+  "fixedSkin": [
+    {
+      "id": "mesh-skin-130",
+      "rawName": "Anterior region of arm.r",
+      "name": "Anterior region of arm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-136",
+      "rawName": "Posterior region of arm.r",
+      "name": "Posterior region of arm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-138",
+      "rawName": "Anterior region of elbow.r",
+      "name": "Anterior region of elbow \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-142",
+      "rawName": "Posterior region of elbow.r",
+      "name": "Posterior region of elbow \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    }
+  ],
+  "fixedBones": [
+    {
+      "id": "mesh-skeleton-91",
+      "rawName": "Humerus.r",
+      "name": "Humerus \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    }
+  ],
+  "movingSkin": [
+    {
+      "id": "mesh-skin-144",
+      "rawName": "Posterior region of forearm.r",
+      "name": "Posterior region of forearm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-145",
+      "rawName": "Lateral border of forearm.r",
+      "name": "Lateral border of forearm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-146",
+      "rawName": "Medial border of forearm.r",
+      "name": "Medial border of forearm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-147",
+      "rawName": "Anterior region of forearm.r",
+      "name": "Anterior region of forearm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-152",
+      "rawName": "Anterior region of wrist.r",
+      "name": "Anterior region of wrist \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-153",
+      "rawName": "Posterior region of wrist.r",
+      "name": "Posterior region of wrist \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-158",
+      "rawName": "Palm.r",
+      "name": "Palm \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-160",
+      "rawName": "Palmar surfaces of digits of hand.r",
+      "name": "Palmar surfaces of digits of hand \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-161",
+      "rawName": "Dorsal surfaces of digits of hand.r",
+      "name": "Dorsal surfaces of digits of hand \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skin-164",
+      "rawName": "Dorsum of hand.r",
+      "name": "Dorsum of hand \u00b7 right",
+      "layer": "skin",
+      "assetLayer": "skin",
+      "type": "surface region",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    }
+  ],
+  "movingBones": [
+    {
+      "id": "mesh-skeleton-120",
+      "rawName": "Distal phalanx of first finger of hand.r",
+      "name": "Distal phalanx of first finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-121",
+      "rawName": "Distal phalanx of second finger of hand.r",
+      "name": "Distal phalanx of second finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-122",
+      "rawName": "Distal phalanx of third finger of hand.r",
+      "name": "Distal phalanx of third finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-123",
+      "rawName": "Distal phalanx of fourth finger of hand.r",
+      "name": "Distal phalanx of fourth finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-124",
+      "rawName": "Distal phalanx of fifth finger of hand.r",
+      "name": "Distal phalanx of fifth finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-125",
+      "rawName": "Middle phalanx of second finger of hand.r",
+      "name": "Middle phalanx of second finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-126",
+      "rawName": "Middle phalanx of third finger of hand.r",
+      "name": "Middle phalanx of third finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-127",
+      "rawName": "Middle phalanx of fourth finger of hand.r",
+      "name": "Middle phalanx of fourth finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-128",
+      "rawName": "Middle phalanx of fifth finger of hand.r",
+      "name": "Middle phalanx of fifth finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-129",
+      "rawName": "Proximal phalanx of first finger of hand.r",
+      "name": "Proximal phalanx of first finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-130",
+      "rawName": "Proximal phalanx of second finger of hand.r",
+      "name": "Proximal phalanx of second finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-131",
+      "rawName": "Proximal phalanx of third finger of hand.r",
+      "name": "Proximal phalanx of third finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-132",
+      "rawName": "Proximal phalanx of fourth finger of hand.r",
+      "name": "Proximal phalanx of fourth finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-133",
+      "rawName": "Proximal phalanx of fifth finger of hand.r",
+      "name": "Proximal phalanx of fifth finger of hand \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-134",
+      "rawName": "First metacarpal bone.r",
+      "name": "First metacarpal bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-135",
+      "rawName": "Second metacarpal bone.r",
+      "name": "Second metacarpal bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-136",
+      "rawName": "Third metacarpal bone.r",
+      "name": "Third metacarpal bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-137",
+      "rawName": "Fourth metacarpal bone.r",
+      "name": "Fourth metacarpal bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-138",
+      "rawName": "Fifth metacarpal bone.r",
+      "name": "Fifth metacarpal bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-139",
+      "rawName": "Capitate bone.r",
+      "name": "Capitate bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-140",
+      "rawName": "Hamate bone.r",
+      "name": "Hamate bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-141",
+      "rawName": "Lunate bone.r",
+      "name": "Lunate bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-142",
+      "rawName": "Pisiform bone.r",
+      "name": "Pisiform bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-143",
+      "rawName": "Scaphoid bone.r",
+      "name": "Scaphoid bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-144",
+      "rawName": "Trapezium bone.r",
+      "name": "Trapezium bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-145",
+      "rawName": "Trapezoid bone.r",
+      "name": "Trapezoid bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-146",
+      "rawName": "Triquetrum bone.r",
+      "name": "Triquetrum bone \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-149",
+      "rawName": "Radius.r",
+      "name": "Radius \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    },
+    {
+      "id": "mesh-skeleton-150",
+      "rawName": "Ulna.r",
+      "name": "Ulna \u00b7 right",
+      "layer": "skeleton",
+      "assetLayer": "skeleton",
+      "type": "bone",
+      "side": "right",
+      "organGroup": null,
+      "brainPart": null
+    }
+  ],
+  "primaryPoint": "LU9",
+  "axis": [
+    -1,
+    0,
+    0
+  ],
+  "pivotMethod": {
+    "type": "distal-humerus-bounds",
+    "distalBandMetres": 0.04,
+    "note": "Author-defined reference hinge: bounding-box center of the distal 40 mm of the source humerus. The transverse world axis is a prototype, not measured epicondylar landmarks or personalized kinematics."
+  },
+  "angleRange": [
+    0,
+    70
+  ],
+  "limitations": [
+    "Rigid bodies only: no tissue sliding, elbow skin deformation, pronation/supination, force or activation estimates.",
+    "Skin is deliberately split at the elbow boundary; its cut can open during a bend. A point staying on its source triangle is a software result, not clinical accuracy.",
+    "No production geometry, registered routes, point coordinates or stored views are modified."
+  ],
+  "references": [
+    {
+      "id": "openstax-elbow",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+      "use": "General hinge action and distinction from radioulnar pivot rotation; does not supply this prototype axis."
+    },
+    {
+      "id": "opensim-frames",
+      "url": "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53090629/Coordinate+Systems+in+OpenSim",
+      "use": "Coordinate-frame discipline, not a model import or axis validation."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+/* Archive-owned reading surfaces protect contrast in every surrounding skin. */
+#audit-trail-room { --audit-ink:#162343; --audit-paper:#fffdf4; color:var(--audit-ink); }
+#audit-trail-room .audit-shell { padding:clamp(14px,3vw,30px); border:2px solid #c1c4ff; border-radius:22px; background:linear-gradient(125deg,#defaff,#fffdf4 45%,#f5e7ff); box-shadow:0 0 18px #fff,0 0 36px #22d3ee66,0 0 56px #ff35a833; }
+#audit-trail-room .audit-hero { padding:22px; border-radius:16px; background:#fffdf4; color:#162343; border:1px solid #4676bc; }
+#audit-trail-room .audit-hero>span { float:right; font-size:42px; color:#164794; text-shadow:0 0 7px #fff,0 0 18px #22d3ee; }
+#audit-trail-room h1 { color:#162343; font-size:clamp(1.8rem,4vw,2.8rem); }
+#audit-trail-room p { color:#263550; line-height:1.65; }
+#audit-trail-room .audit-actions,#audit-trail-room .audit-filters { display:flex; gap:12px; flex-wrap:wrap; align-items:end; }
+#audit-trail-room .audit-filters { padding:18px 0; }
+#audit-trail-room label { display:grid; gap:6px; font-weight:700; color:#162343; }
+#audit-trail-room input,#audit-trail-room select { min-height:44px; max-width:100%; color:#162343; background:#fff; border:1px solid #466490; border-radius:8px; padding:8px; font:inherit; }
+#audit-trail-room button,#audit-trail-room .audit-download { display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; border:1px solid #ccdcff; border-radius:9px; background:#15365f; color:#fff; font:inherit; text-decoration:none; cursor:pointer; }
+#audit-trail-room .audit-record { margin:12px 0; border:1px solid #4c63a6; border-left:6px solid #7939e8; border-radius:12px; background:#fffdf4; color:#162343; overflow:hidden; }
+#audit-trail-room summary { cursor:pointer; padding:16px; min-height:44px; color:#162343; background:#edf2ff; }
+#audit-trail-room summary strong { display:block; margin:6px 0; color:#162343; font-size:1.1rem; }
+#audit-trail-room summary small,#audit-trail-room summary span { color:#304360; }
+#audit-trail-room .audit-report { padding:16px; }
+#audit-trail-room .audit-origin { overflow-wrap:anywhere; font-size:.78rem; }
+#audit-trail-room pre { white-space:pre-wrap; overflow-wrap:anywhere; max-width:100%; line-height:1.7; font:clamp(14px,1.2vw,16px)/1.7 ui-monospace,monospace; color:#162343; background:#fffdf4; padding:16px 0; }
+#audit-trail-room :focus-visible { outline:3px solid #0866cf; outline-offset:4px; }
+.b3-native-regions { border-top:2px solid #5c72d4; margin-top:16px; padding-top:12px; }
+.b3-native-regions h4 { color:#18375a; }
+@media(max-width:600px) { #audit-trail-room .audit-actions,#audit-trail-room .audit-filters { display:grid; grid-template-columns:1fr; } #audit-trail-room input { width:100%; } }
