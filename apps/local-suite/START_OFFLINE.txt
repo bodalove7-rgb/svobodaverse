@@ -1,0 +1,45 @@
+BODA — START HEARTSTONE WITH NO INTERNET
+
+HeartStone does not need the internet. Windows Defender does.
+
+When a .cmd file was downloaded, Windows marks it as "from the internet."
+Defender SmartScreen then tries to phone Microsoft to check that file.
+Offline, that check cannot finish, so Windows refuses to start the launcher.
+The study pages themselves are already on this computer.
+
+THE PAGE IN YOUR SCREENSHOT IS THE HOSTED SITE
+https://svobodaverse-heartstone.bodalove7.chatgpt.site
+That address always needs the internet. Do not use it for offline study.
+Offline study is only:
+http://127.0.0.1:4173
+
+ONE-TIME UNBLOCK — WORKS EVEN WHILE OFFLINE
+1. Open the folder that already has START_LOCAL_SUITE.cmd.
+   It is the installed suite, not a new download and not inside a ZIP.
+   Often: C:\Users\Boda's Book\Svobodaverse_Local_Suite
+   or:    C:\Users\<your name>\Svobodaverse_Local_Suite
+2. Right-click START_LOCAL_SUITE.cmd.
+3. Properties.
+4. If you see a box named Unblock at the bottom, check it.
+5. Apply, then OK.
+6. Do the same for the other .cmd files in that same folder if Windows asks later.
+7. Double-click START_LOCAL_SUITE.cmd.
+8. Leave the black server window open.
+9. Edge should open http://127.0.0.1:4173
+   If it does not, type that address yourself.
+
+This does not turn Defender off. It only tells Windows that you already trust
+your own suite. After Unblock, that launcher no longer needs the internet.
+
+DAILY DOOR
+Keep using port 4173. It is already local-only. A different port would not
+fix Defender, and it would break the launchers you already have.
+
+Better daily habit, same server:
+- Put a desktop shortcut on HeartStone that runs the unblocked START_LOCAL_SUITE.cmd.
+- In Edge, bookmark http://127.0.0.1:4173/#home
+- Optional: Edge menu → Apps → Install this site as an app, while that local page is open.
+  It still uses 4173. It just opens like a program.
+
+If Windows blocks a newly downloaded helper, ignore that helper and use the
+Properties → Unblock steps above on the launcher that is already installed.
