@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Resonance Generator · Svobodaverse</title>
+<style>
+:root{color-scheme:dark;font:100%/1.55 system-ui;color:#edf3ff;background:#0c1730}body{margin:0}main{max-width:52rem;margin:auto;padding:clamp(1rem,4vw,3rem)}nav{display:flex;gap:1.4rem;flex-wrap:wrap}a{color:#a6e6ff}h1{font:clamp(2rem,6vw,3.2rem)/1.15 Georgia,serif}form,section{background:#142440;border:1px solid #6782ad;border-radius:1rem;margin:1.1rem 0;padding:clamp(1rem,3vw,1.8rem)}textarea,select,button{font:inherit;color:inherit;background:#162d50;border:1px solid #90b2dc;border-radius:.45rem;padding:.5rem;max-width:100%;box-sizing:border-box}textarea{display:block;width:100%;margin:.4rem 0 .8rem}button,summary{cursor:pointer}details{margin:1rem 0}details button,details select{display:block;margin:.5rem 0}button:disabled{opacity:.65}img{max-width:100%;height:auto}article+article{border-top:1px solid #50678a}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ffdc85}
+</style></head><body><main>
+<nav><a href="/#image-studio">HeartStone prompt workshop</a><a href="/first-breath/">First Breath</a></nav>
+<h1>Image Resonance Generator</h1><p>Review your prompt here. Your paired laptop renders it when the studio is running.</p>
+<form><label for="prompt">Image prompt</label><textarea id="prompt" required minlength="3" maxlength="4000" rows="6"></textarea>
+<details data-image-ledger><summary>Choose a First Breath response</summary><button type="button">Load my response lines</button><select aria-label="Response line"></select><textarea aria-label="Edit the chosen excerpt" rows="2"></textarea><button type="button" data-use-excerpt disabled>Add excerpt to my prompt</button><p role="status"></p></details>
+<button id="send">Send one image request</button><p id="status" role="status"></p></form>
+<section><h2>My image jobs</h2><button id="refresh">Refresh jobs and results</button><p id="jobs-status" role="status"></p><div id="jobs"></div></section>
+</main><script src="/image-ledger.js"></script><script src="/image-studio/studio.js"></script></body></html>

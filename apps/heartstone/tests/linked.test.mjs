@@ -50,3 +50,43 @@ test('laptop merge backs up, reads back writes and keeps both conflicting edits'
 test('image progress is device scoped and retains reviewed prompt provenance',async()=>{const env=setup();const pair=await request(env,'/api/linked/pair',{body:{name:'Laptop'}}),device=pair.data,auth={owner:null,device,body:{}};const submitted=await request(env,'/api/linked/images',{body:{prompt:'White fire crystal',source:{edition:'heartstone'}}}),job=submitted.data;await request(env,'/api/linked/image-claim',auth);const posted=await request(env,'/api/linked/image-progress',{...auth,body:{id:job.id,status:'generating',started:1775401200,step:3,steps:12,model:'fixture'}});assert.equal(posted.status,200);const list=(await request(env,'/api/linked/images')).data;assert.equal(list.jobs[0].prompt,'White fire crystal');assert.equal(JSON.parse(list.jobs[0].source).edition,'heartstone');assert.equal(JSON.parse(list.jobs[0].source).progress.step,3);const browser=await request(env,'/api/linked/image-progress',{body:{id:job.id}});assert.equal(browser.status,403);env.sqlite.close();});
 
 test('Field Lens snapshots round-trip privately with source references and never become ritual sessions',async()=>{const env=setup(),payload={schema:'svobodaverse-field-lens-study/1',id:'lens-fixture',createdAt:'2026-11-01T06:00:00Z',input:'My garden study',summary:'A deterministic study interpretation',historySources:[{kind:'first-breath-session',id:'source-one',revision:2}]};let r=await request(env,'/api/linked/record',{body:{kind:'field-lens-study',id:payload.id,payload,baseRevision:0}});assert.equal(r.status,200);assert.equal(r.data.record.kind,'field-lens-study');assert.equal(r.data.record.payload.historySources[0].revision,2);r=await request(env,'/api/linked/changes?since=0',{owner:'bob'});assert.equal(r.data.records.length,0);r=await request(env,'/api/linked/changes?since=0');assert.equal(r.data.records.length,1);assert.equal(r.data.records.some(x=>x.kind==='first-breath-session'),false);assert.equal((await request(env,'/api/linked/record',{body:{kind:'field-lens-study',id:'bad',payload:{...payload,id:'other'},baseRevision:0}})).status,400);env.sqlite.close();});
+
+test('hosted studio can load only its owner’s projected blessing lines', async () => {
+ const env=setup();
+ await request(env,'/api/linked/record',{body:{kind:'first-breath-session',id:breath.id,payload:breath,baseRevision:0}});
+ const path='/api/linked/image-response-lines';
+ const result=await request(env,path);
+ assert.equal(result.data.entries[0].generatedBlessing.wisdom,'Original');
+ assert.equal('mainEvent' in result.data.entries[0],false);
+ assert.deepEqual((await request(env,path,{owner:'bob'})).data.entries,[]);
+ assert.equal((await request(env,path,{owner:null})).status,401);
+ env.sqlite.close();
+});
+
+test('correspondence corrections are private and stale sheet edits receive a conflict',async()=>{
+ const env=setup(),id='master-20261029-channels',kind='correspondence-sheet';
+ const edit=(value,baseRevision)=>request(env,'/api/linked/record',{body:{id,kind,baseRevision,payload:{added:0,cells:{'0:1':value}}}});
+ assert.equal((await edit('source review',0)).status,200);
+ assert.equal((await edit('competing edit',0)).status,409);
+ const path='/api/linked/record?kind='+kind+'&id='+id;
+ assert.equal((await request(env,path,{owner:'bob'})).data.record,null);
+ assert.equal((await request(env,path)).data.record.payload.cells['0:1'],'source review');
+ env.sqlite.close();
+});
+
+test('paired 0.34 laptop skips hosted-only records without losing later journal changes',async()=>{
+ const env=setup(),device=(await request(env,'/api/linked/pair',{body:{}})).data;
+ const write=(kind,id,payload)=>request(env,'/api/linked/record',{body:{kind,id,payload,baseRevision:0}});
+ await write('correspondence-sheet','master-20261029-channels',{added:0,cells:{'0:1':'fixture'}});
+ await write('image-study','fixture-image',{schema:'svobodaverse-image-study/1',jobId:'fixture-image',prompt:'fixture'});
+ await write('field-lens-study','lens',{schema:'svobodaverse-field-lens-study/1',id:'lens',input:'fixture',historySources:[]});
+ await write('first-breath-session',breath.id,breath);
+ const browser=await request(env,'/api/linked/changes?since=0');
+ assert.deepEqual(browser.data.records.map(r=>r.kind),['correspondence-sheet','image-study','field-lens-study','first-breath-session']);
+ const laptop=await request(env,'/api/linked/changes?since=0',{owner:null,device});
+ assert.deepEqual(laptop.data.records.map(r=>r.kind),['first-breath-session']);
+ assert.equal(laptop.data.records[0].payload.id,breath.id);
+ assert.equal(laptop.data.cursor,browser.data.cursor);
+ assert.deepEqual((await request(env,'/api/linked/changes?since='+laptop.data.cursor,{owner:null,device})).data.records,[]);
+ env.sqlite.close();
+});

@@ -60,6 +60,17 @@
           <small>The workbook doorway is intentionally available on this laptop through localhost only. Update V0.4 in place and record material changes in 07_CHANGELOG. These cards do not create build authority.</small>
         </div>
       </header>
+      <section class="matrix-review-panel" aria-labelledby="body-map-intro-title">
+        <p class="eyebrow">First page · correspondence table</p>
+        <h2 id="body-map-intro-title">Body &amp; language map</h2><p><a class="matrix-workbook-link" href="/correspondence/index.html">Open editable master correspondence table</a></p>
+        <p>A starting doorway to the working body map and journal-language catalogue. This introduction is a read-only preview; it does not edit or replace the workbook.</p>
+        <div style="overflow-x:auto"><table><thead><tr><th scope="col">Map</th><th scope="col">Current starting point</th><th scope="col">What comes next</th></tr></thead><tbody>
+        <tr><th scope="row">Body sections</th><td>111 proposed section names</td><td>Review boundaries and register each section to the 3D body.</td></tr>
+        <tr><th scope="row">Body inventory</th><td>3,290 source records of different types</td><td>Keep anatomical, traditional and symbolic layers distinct.</td></tr>
+        <tr><th scope="row">Language</th><td>595 original signals and 209 new candidate terms</td><td>Review terms and connect them to chosen study journeys.</td></tr>
+        <tr><th scope="row">First example</th><td>Right arm · the user's words and side</td><td>Open an optional Body study; ask before assuming a smaller area.</td></tr>
+        </tbody></table></div>
+      </section>
       <section class="matrix-review-panel" aria-labelledby="matrix-current-review-title">
         <p class="eyebrow">Dated reconciliation / ${escapeHtml(registry.reviewedOn)}</p>
         <h2 id="matrix-current-review-title">Current reality and next complete steps</h2>

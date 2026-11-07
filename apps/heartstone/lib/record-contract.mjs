@@ -1,4 +1,4 @@
-export const KINDS=new Set(['first-breath-session','first-breath-completion','guide-transcript','canonical','field-lens-study','body-study']);
+export const KINDS=new Set(['first-breath-session','first-breath-completion','guide-transcript','correspondence-sheet','image-study','canonical','field-lens-study','body-study']);
 export function stable(value,depth=0){
  if(depth>32)throw new Error('Record nesting is too deep.');
  if(value===null||typeof value!=='object')return value;
@@ -10,6 +10,8 @@ export function validateRecord(kind,id,payload){
  if(!payload||typeof payload!=='object'||Array.isArray(payload))throw new Error('Expected one record object.');
  const encoded=JSON.stringify(stable(payload));
  if(new TextEncoder().encode(encoded).length>65536)throw new Error('Record is too large (64 KB maximum).');
+ if(kind==='image-study'&&(payload.jobId!==id||typeof payload.prompt!=='string'||payload.prompt.length>4000||payload.schema!=='svobodaverse-image-study/1'))throw new Error('Invalid image study.');
+ if(kind==='correspondence-sheet'&&(!/^master-20261029-[a-z-]+$/.test(id)||!Number.isSafeInteger(payload.added)||payload.added<0||payload.added>5000||!payload.cells||Array.isArray(payload.cells)||typeof payload.cells!=='object'||Object.entries(payload.cells).some(([key,v])=>!/^\d{1,6}:\d{1,3}$/.test(key)||typeof v!=='string'||v.length>8000)))throw new Error('Invalid correspondence edit.');
  if(kind==='field-lens-study'&&(payload.schema!=='svobodaverse-field-lens-study/1'||payload.id!==id||typeof payload.input!=='string'||!Array.isArray(payload.historySources)||payload.historySources.length>200))throw new Error('Invalid Field Lens snapshot.');
  if(kind==='body-study'&&(!Array.isArray(payload.position)||payload.position.length!==3||!payload.position.every(Number.isFinite)||typeof payload.sourceVersion!=='string'))throw new Error('Saved body study needs a source and finite camera position.');
  return encoded;

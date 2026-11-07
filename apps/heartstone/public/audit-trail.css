@@ -20,4 +20,8 @@
 #audit-trail-room :focus-visible { outline:3px solid #0866cf; outline-offset:4px; }
 .b3-native-regions { border-top:2px solid #5c72d4; margin-top:16px; padding-top:12px; }
 .b3-native-regions h4 { color:#18375a; }
+#audit-trail-room .audit-collection { margin:12px 0 24px; border:2px solid #4676bc; border-radius:14px; background:var(--audit-paper); overflow:hidden; }
+#audit-trail-room .audit-collection>summary { background:linear-gradient(110deg,#defaff,#fffdf4 55%,#f5e7ff); }
+#audit-trail-room .audit-collection-body { padding:clamp(10px,2vw,22px); }
+#audit-trail-room .audit-collection strong { overflow-wrap:anywhere; }
 @media(max-width:600px) { #audit-trail-room .audit-actions,#audit-trail-room .audit-filters { display:grid; grid-template-columns:1fr; } #audit-trail-room input { width:100%; } }

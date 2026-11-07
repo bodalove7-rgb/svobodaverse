@@ -225,6 +225,8 @@
         quality: ray.quality || "",
         color: ray.color || "#fffdf4"
       },
+      ...(raw.realmId ? { realmId: String(raw.realmId), realmName: window.SVO_JOURNAL_FIELDS?.realms[raw.realmId] || String(raw.realmName || "") } : {}),
+      ...(Array.isArray(raw.journalTermIds) ? { journalTermIds: [...new Set(raw.journalTermIds.filter(value => typeof value === "string"))] } : {}),
       globalStateId: state.id,
       globalStateCode: state.code,
       globalStateName: state.name,

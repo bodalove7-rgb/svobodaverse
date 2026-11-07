@@ -647,7 +647,7 @@ function renderFirstBreathGateway() {
     <div class="ray-day-content">${rayDayCrystal(ray, `${state.firstBreathMode}-${index}`)}<p class="ray-day-witness">I witness this moment</p><p class="ray-day-blessing">${escapeHtml(ray.blessing)}</p><div class="ray-day-name"><strong>${escapeHtml(ray.day)}</strong><span>${escapeHtml(ray.ray)} / ${escapeHtml(ray.energy)}</span></div>${celebration ? `<b class="ray-day-celebration">Celebration</b>` : ""}</div>
   </article>`).join("");
   $("#first-breath-phases").innerHTML = gateway.phases.map((phase) => `<article><span>${String(phase.number).padStart(2, "0")}</span><div><strong>${escapeHtml(phase.name)}</strong><p>${escapeHtml(phase.note)}</p></div></article>`).join("");
-  $("#first-breath-states").innerHTML = `<strong>Five Angel Realm states</strong>${gateway.states.map((item) => `<button type="button" data-first-breath-state="${item.id}" class="${state.firstBreathState === item.id ? "is-active" : ""}"><span>${escapeHtml(item.name)}</span></button>`).join("")}`;
+  $("#first-breath-states").innerHTML = `<strong>Five arrival states</strong>${gateway.states.map((item) => `<button type="button" data-first-breath-state="${item.id}" class="${state.firstBreathState === item.id ? "is-active" : ""}"><span>${escapeHtml(item.name)}</span></button>`).join("")}`;
   const activeState = gateway.states.find((item) => item.id === state.firstBreathState) || gateway.states[0];
   $("#first-breath-seal").innerHTML = `<div class="tribodas-seal-field">${heartSparkfield(72, ["#fffdf4", "#2f6bff", "#ffd84d", "#ff8fb7"], "ripple")}<div class="tribodas-seal-center"><p class="ray-day-witness">${escapeHtml(gateway.seal.witness)}</p>${triBodasCrystal()}<strong>TriBodas Crystal Center</strong><span>${escapeHtml(activeState.name)} state</span></div></div><div class="triune-blessings">${gateway.seal.facets.map((facet) => `<article style="--facet:${facet.color}"><p class="eyebrow">${escapeHtml(facet.name)} / ${escapeHtml(facet.seat)}</p><p>${escapeHtml(activeState.blessings[facet.id])}</p></article>`).join("")}<small>${escapeHtml(gateway.seal.crystalMeaning)}</small></div>`;
   $("#first-breath-boundary-copy").textContent = gateway.boundary;
@@ -767,16 +767,12 @@ function renderFirstBreathDailyPractice(currentRay) {
   mount.style.setProperty("--daily-state", dailyState.color);
   mount.style.setProperty("--daily-accent", dailyState.accent);
   const subStateOptions = dailyState.subStates.map((item) => `<option value="${escapeHtml(item.id)}">${escapeHtml(item.name)}</option>`).join("");
-  const moodButtons = daily.moodTags.map((tag) => `
-    <label class="daily-mood-chip">
-      <input type="checkbox" name="moodTags" value="${escapeHtml(tag)}">
-      <span>${escapeHtml(tag)}</span>
-    </label>`).join("");
   const spiralOptions = daily.spiralPositions.map(([id, label]) => `<option value="${escapeHtml(id)}">${escapeHtml(label)}</option>`).join("");
   const resonanceOptions = daily.resonanceCategories.map((item) => `<option value="${escapeHtml(item.id)}" ${lastEntry?.resonanceFeedback?.category === item.id ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join("");
   const resonanceScore = lastEntry?.resonanceFeedback?.score ?? 8;
+  const mentionsArm = /\b(?:arm|arms|forearm|forearms)\b/i.test([lastEntry?.mainEvent, lastEntry?.needPrayer, lastEntry?.freeReflection, lastEntry?.bodySignal].filter(Boolean).join(" "));
   const intro = !state.firstBreathDailyOpen
-    ? `<div class="daily-practice-intro"><p>Choose one Angel Realm state to open today's Daily Breath Entry. Your defined journey fields are saved locally here and synchronized to the local shared Journey Ledger for First Breath.</p><button type="button" data-first-breath-daily-open>Open ${escapeHtml(dailyState.name)} Entry</button></div>`
+    ? `<div class="daily-practice-intro"><p>Choose one arrival state to open today's Daily Breath Entry. Your defined journey fields are saved locally here and synchronized to the local shared Journey Ledger for First Breath.</p><button type="button" data-first-breath-daily-open>Open ${escapeHtml(dailyState.name)} Entry</button></div>`
     : "";
   const form = state.firstBreathDailyOpen ? `
     <form id="first-breath-daily-form" class="daily-practice-form">
@@ -784,10 +780,8 @@ function renderFirstBreathDailyPractice(currentRay) {
         <label><span>Sub-State</span><select name="subState">${subStateOptions}</select></label>
         <label><span>Energy Level <b id="daily-energy-readout">5</b></span><input type="range" name="energyLevel" min="1" max="10" value="5"></label>
       </div>
-      <fieldset class="daily-mood-field">
-        <legend>Mood / Emotion Tags</legend>
-        <div>${moodButtons}</div>
-      </fieldset>
+      <label>Realm <select name="realmId">${window.SVO_JOURNAL_FIELDS.realmOptions()}</select></label>
+      <journal-tag-picker></journal-tag-picker>
       <label><span>Main Event</span><input name="mainEvent" placeholder="What is the main thing in the field today?"></label>
       <label><span>Need / Prayer</span><input name="needPrayer" placeholder="What do you need from the field right now?"></label>
       <label><span>Free Reflection</span><textarea name="freeReflection" rows="4" placeholder="Let the breath speak in your own words."></textarea></label>
@@ -802,8 +796,14 @@ function renderFirstBreathDailyPractice(currentRay) {
     </form>` : "";
   const blessing = lastEntry ? `
     <article class="daily-blessing-card" style="--daily-state:${escapeHtml(daily.stateById(lastEntry.globalStateId).color)}">
-      <p class="eyebrow">${escapeHtml(lastEntry.globalStateCode)} / ${escapeHtml(lastEntry.globalStateName)} / ${escapeHtml(lastEntry.subStateName)}</p>
+      <p class="eyebrow">${escapeHtml(lastEntry.globalStateCode)} / ${escapeHtml(lastEntry.globalStateName)} / ${escapeHtml(lastEntry.subStateName)}${lastEntry.realmName ? " / " + escapeHtml(lastEntry.realmName) : ""}</p>
       <h3>Triune Blessing</h3>
+      ${mentionsArm ? `<div class="daily-body-bridge" aria-label="Explore a body area">
+        <p>Would you like to explore your arm in HeartStone Body?</p>
+        <button type="button" data-daily-body-arm="right">Explore right arm in 3D</button>
+        <button type="button" data-daily-body-arm="left">Explore left arm in 3D</button>
+        <small>Your journal words stay here; this opens a general study region without diagnosing or choosing treatment.</small>
+      </div>` : ""}
       <div class="daily-blessing-lines">
         <p><strong>Power</strong>${escapeHtml(lastEntry.generatedBlessing.power)}</p>
         <p><strong>Wisdom</strong>${escapeHtml(lastEntry.generatedBlessing.wisdom)}</p>
@@ -1087,6 +1087,8 @@ function collectFirstBreathDailyForm(form) {
     globalStateId: state.firstBreathState,
     subState: data.get("subState"),
     energyLevel: data.get("energyLevel"),
+    realmId: data.get("realmId"),
+    journalTermIds: data.getAll("journalTermIds"),
     moodTags: data.getAll("moodTags"),
     bodySignal: data.get("bodySignal"),
     mainEvent: data.get("mainEvent"),
@@ -4774,6 +4776,13 @@ document.addEventListener("click", (event) => {
         updateFirstBreathMemoryStatus(`Exported ${payload.memories.length} local memories as unencrypted JSON. No AI request was made.`);
       })
       .catch((error) => updateFirstBreathMemoryStatus(`Export stopped: ${error.message}`));
+    return;
+  }
+
+  const dailyArmBridge = event.target.closest("[data-daily-body-arm]");
+  if (dailyArmBridge) {
+    const side = dailyArmBridge.dataset.dailyBodyArm;
+    if (["right", "left"].includes(side)) window.SVO_BODY3D?.openStudy({kind:"region", id:"arm", side});
     return;
   }
 

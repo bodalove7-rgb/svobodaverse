@@ -95,7 +95,13 @@ export async function linkedService(request,env){
   }
   if(p==='/api/linked/changes'&&request.method==='GET'){
    const since=Number(url.searchParams.get('since')||0);if(!Number.isSafeInteger(since)||since<0)throw fail('Invalid cursor.');
-   const rows=await db.prepare('SELECT * FROM records WHERE owner=? AND seq>? ORDER BY seq LIMIT 100').bind(auth.owner,since).all();
+   // The 0.34 laptop connector understands only these five record kinds.
+   // Keep hosted-only study records in the browser feed while allowing the
+   // existing laptop client to continue reading later supported changes.
+   const query=auth.device
+    ? "SELECT * FROM records WHERE owner=? AND seq>? AND kind IN ('first-breath-session','first-breath-completion','guide-transcript','canonical','body-study') ORDER BY seq LIMIT 100"
+    : 'SELECT * FROM records WHERE owner=? AND seq>? ORDER BY seq LIMIT 100';
+   const rows=await db.prepare(query).bind(auth.owner,since).all();
    return reply({records:rows.results.map(publicRecord),cursor:rows.results.at(-1)?.seq||since,hasMore:rows.results.length===100});
   }
   if(p==='/api/linked/record'&&request.method==='GET')return reply({record:publicRecord(await latest(db,auth.owner,url.searchParams.get('kind'),url.searchParams.get('id')))});
@@ -126,6 +132,14 @@ export async function linkedService(request,env){
   }
   if(p==='/api/journey-ledger/first-breath-sessions'&&request.method==='GET')return reply({entries:(await list(db,auth.owner,'first-breath-session')).map(r=>r.payload)});
   if(p==='/api/journey-ledger/first-breath-completions'&&request.method==='GET')return reply({entries:(await list(db,auth.owner,'first-breath-completion')).map(r=>r.payload)});
+  if(p==='/api/linked/image-response-lines'&&request.method==='GET'){
+   const sessions=await list(db,auth.owner,'first-breath-session');
+   const entries=sessions.map(({payload})=>({
+    createdAt:payload.createdAt,localDate:payload.localDate,
+    generatedBlessing:Object.fromEntries(['power','wisdom','love'].filter(k=>typeof payload.generatedBlessing?.[k]==='string').map(k=>[k,payload.generatedBlessing[k].slice(0,4000)]))
+   }));
+   return reply({entries});
+  }
   if(p==='/api/linked/images'&&request.method==='POST'){
    const b=await body(request,8000);if(typeof b.prompt!=='string'||b.prompt.trim().length<3||b.prompt.length>4000)throw fail('Write a prompt between 3 and 4000 characters.');
    const id=typeof b.id==='string'&&/^[a-z0-9-]{36}$/.test(b.id)?b.id:crypto.randomUUID();

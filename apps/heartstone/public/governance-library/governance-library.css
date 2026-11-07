@@ -1,0 +1,21 @@
+.govdoc-library { margin: 1.4rem 0; padding: clamp(1rem, 2.5vw, 1.8rem); border: 1px solid #93b2d6; border-radius: 18px; color: #e3edf8; background: #11243b; color-scheme: dark; }
+.govdoc-library h2 { color: #eab3cf; margin: .25rem 0 .7rem; }
+.govdoc-library .eyebrow { color: #bad3ec; }
+.govdoc-library p { max-width: 85ch; }
+.govdoc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin: 1rem 0; }
+.govdoc-actions button, .govdoc-actions a { box-sizing: border-box; display: inline-flex; align-items: center; text-decoration: none; font: inherit; font-size: .94rem; color: #e3eef8; background: #244362; border: 1px solid #9cb9d9; border-radius: 9px; padding: .65rem .85rem; min-height: 44px; cursor: pointer; }
+.govdoc-actions :is(button,a):first-child { color: #ffe3f0; background: #783654; border-color: #eaa1c5; }
+.govdoc-actions button:focus-visible, .govdoc-actions a:focus-visible, .govdoc-card summary:focus-visible, .govdoc-verbatim:focus-visible { outline: 3px solid #a9e9e1; outline-offset: 3px; }
+.govdoc-actions [hidden] { display: none !important; }
+.govdoc-archived { display: inline-flex; gap: .4rem; align-items: center; font-size: .9rem; }
+.govdoc-archived input { width: 1.1rem; height: 1.1rem; }
+.govdoc-note { color: #c0d3e8; line-height: 1.55; font-size: .94rem; }
+.govdoc-card { margin: .8rem 0; border: 1px solid #7898bc; border-radius: 12px; background: #142c46; }
+.govdoc-card summary { padding: .9rem 1rem; cursor: pointer; overflow-wrap: anywhere; color: #e9bed6; }
+.govdoc-card summary small { display: block; padding: .35rem 0 0 1.1rem; color: #bfd5e9; }
+.govdoc-reader { padding: .15rem 1rem 1rem; }
+.govdoc-verbatim { white-space: pre-wrap; overflow-wrap: anywhere; font: 1rem/1.65 Georgia, serif; color: #e1eaf5; background: #0c1c30; border: 1px solid #5b799b; border-radius: 9px; padding: 1.15rem; max-height: 68vh; overflow: auto; tab-size: 4; }
+.govdoc-reader > small { display: block; overflow-wrap: anywhere; color: #b6cde3; }
+.govdoc-status { white-space: pre-wrap; color: #a5e8c9; }
+.govdoc-status[data-error="true"] { color: #ffd39d; }
+@media (max-width: 600px) { .govdoc-actions { align-items: stretch; } .govdoc-actions button, .govdoc-actions a { flex: 1 1 100%; } .govdoc-verbatim { padding: .7rem; } }
