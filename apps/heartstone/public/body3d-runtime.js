@@ -1,6 +1,6 @@
 /* Small native Body doorway; anatomy code/data wait for an explicit 3D choice. */
 (function(root){'use strict';
-let mode='2d',engine=null,pending=null,phase='idle',attempt=0,api=null,lastLegacy='',pendingStudy=null;
+let mode='3d',engine=null,pending=null,phase='idle',attempt=0,api=null,lastLegacy='',pendingStudy=null;
 const panel=()=>document.getElementById('body'),workspace=()=>document.getElementById('body3d-workspace');
 function status(message,error=false){const n=document.getElementById('body3d-load-status');if(!n)return;n.hidden=!message;n.textContent=message||'';n.dataset.error=String(error);document.getElementById('body3d-retry').hidden=!error;}
 function sync(){const p=panel();if(!p)return;const active=api?.state.view==='body'&&mode==='3d';p.dataset.bodyMode=mode;workspace().hidden=mode!=='3d';for(const b of document.querySelectorAll('[data-body-mode]'))b.setAttribute('aria-pressed',String(b.dataset.bodyMode===mode));engine?.setActive(active&&phase!=='error');const legacy=api?.legacySelection?.();const key=JSON.stringify(legacy);if(engine&&active&&key!==lastLegacy){lastLegacy=key;engine.seed?.(legacy);}if(active&&!engine&&!pending&&phase!=='error')start();}

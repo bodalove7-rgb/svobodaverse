@@ -3,9 +3,15 @@
 const native=window.fetch.bind(window),HOSTED=!!document.querySelector('script[src="/hosted-companion.js"]')||location.pathname==='/connect.html',FIRST=location.pathname.includes('/first-breath/')||location.port==='5173',PREFIX=HOSTED?'':'http://127.0.0.1:4181';
 const STORE='svobodaverse-linked-client-v1',DBS=[['svobodaverse_first_breath_practice','entries'],['svobodaverse_daily_practice','daily_entries']];
 let state;try{state=JSON.parse(localStorage.getItem(STORE)||'null');}catch{}state=Object.assign({cursor:0,records:{},queue:{},conflicts:{},mirrored:{},enabled:true},state||{});
-let imageRequest=null,arrived=false,pendingWrite=Promise.resolve(),draftPrompt='',running=false,dialog,summary='Connecting…',onlineStatus=null,readyResolve;const ready=new Promise(r=>readyResolve=r);
+let imageRequest=null,arrived=false,pendingWrite=Promise.resolve(),fallbackLock=Promise.resolve(),draftPrompt='',running=false,dialog,summary='Connecting…',onlineStatus=null,readyResolve;const ready=new Promise(r=>readyResolve=r);
 const save=()=>{const snapshot=JSON.parse(JSON.stringify(state));pendingWrite=pendingWrite.then(()=>dbTask('svobodaverse_connected_records','state',true,s=>s.put({id:'current',value:snapshot}))).catch(()=>{summary='Device storage could not save. Export your records before continuing.';});paint();return pendingWrite;};
-async function locked(fn){const work=async()=>{await pendingWrite;const stored=await dbTask('svobodaverse_connected_records','state',false,s=>s.get('current'));if(stored?.value)state=stored.value;try{return await fn();}finally{await pendingWrite;}};return navigator.locks?navigator.locks.request('svobodaverse-connected-state',work):work();}
+async function locked(fn){
+ const work=async()=>{await pendingWrite;const stored=await dbTask('svobodaverse_connected_records','state',false,s=>s.get('current'));if(stored?.value)state=stored.value;try{return await fn();}finally{await pendingWrite;}};
+ if(navigator.locks)return navigator.locks.request('svobodaverse-connected-state',work);
+ // Serialize overlapping actions within this page when Web Locks is unavailable.
+ // Cross-tab coordination still depends on browser Web Locks support.
+ const result=fallbackLock.then(work,work);fallbackLock=result.catch(()=>{});return result;
+}
 function canonical(x){if(x===null||typeof x!=='object')return x;if(Array.isArray(x))return x.map(canonical);return Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])]));}
 const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
 const rk=(kind,id)=>kind+'/'+id;

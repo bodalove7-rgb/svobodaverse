@@ -32,3 +32,23 @@ test('a standalone breath projects the HeartStone state identifier without alter
  try{await waitFor(async()=>{const saved=await openDb(w,'svobodaverse_daily_practice','daily_entries',s=>s.get(entry.id));return saved?.globalStateId==='activating';});const heart=await openDb(w,'svobodaverse_daily_practice','daily_entries',s=>s.get(entry.id)),first=await openDb(w,'svobodaverse_first_breath_practice','entries',s=>s.get(entry.id));assert.equal(heart.globalStateId,'activating');assert.equal(first.globalStateId,undefined);assert.equal(first.generatedBlessing.power,'p');const saved=await openDb(w,'svobodaverse_connected_records','state',s=>s.get('current'));assert.equal(Object.keys(saved.value.queue).length,0);
  }finally{dom.window.close();}
 });
+
+test('simultaneous entries without Web Locks remain separate and durable',async()=>{
+ let writing=false,writes=[];
+ const {dom,w}=client(async(url,o={})=>{
+  if(url.includes('/status'))return Response.json({devices:[]});
+  if(url.includes('/changes'))return Response.json({records:[],cursor:0,hasMore:false});
+  if(url.includes('/record')){
+   assert.equal(writing,false,'A second cloud write must wait for the first');
+   writing=true;const p=JSON.parse(o.body);await new Promise(r=>setTimeout(r,25));writes.push(p.id);writing=false;
+   return Response.json({record:{...p,seq:writes.length,revision:1,hash:'fixture'}});
+  }throw Error('Unexpected request');
+ });
+ try{
+  await waitFor(()=>w.document.querySelector('[data-linked-badge]'));
+  const mk=id=>({id,createdAt:'2026-11-07T12:00:00Z',globalStateCode:'ST01',generatedBlessing:{power:'p',wisdom:'w',love:'l'}});
+  const send=entry=>w.fetch('/api/journey-ledger/first-breath-session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({entry})});
+  const result=await Promise.all([send(mk('one')),send(mk('two'))]);assert.deepEqual(result.map(r=>r.status),[200,200]);assert.deepEqual(writes,['one','two']);
+  const state=await openDb(w,'svobodaverse_connected_records','state',s=>s.get('current'));assert.ok(state.value.records['first-breath-session/one']);assert.ok(state.value.records['first-breath-session/two']);
+ }finally{dom.window.close();}
+});
