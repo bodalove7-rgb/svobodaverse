@@ -1,0 +1,161 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "rows": [
+    [
+      "OCTABLETS REGISTER",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Authoritative source index for the Octablet continuity layer. The Matrix references these sources; it does not replace or silently revise them.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Octablet",
+      "Title / source",
+      "Primary role",
+      "Current use in Matrix",
+      "Source location",
+      "Authority / review posture",
+      "Open question or next action",
+      "Notes",
+      null,
+      null
+    ],
+    [
+      "01",
+      "TriBodas and TriLens Master",
+      "Roles, operating laws, advisory workflow, BodaBook model",
+      "Governance terms and Decision Gates",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Review-controlled governance source",
+      "Reconcile with current recovery passkeys and role-boundary documents",
+      "Use with BodaLantern when a seat or authority question arises.",
+      null,
+      null
+    ],
+    [
+      "02",
+      "Sacred-Scientific Language Model",
+      "Voice, source tags, language architecture, Brightfield language principles",
+      "Governance language and evidence/provenance labels",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Review-controlled language source",
+      "Cross-check current Brightfield terminology before new copy",
+      "Supports careful distinction among source, adaptation, and reflection.",
+      null,
+      null
+    ],
+    [
+      "03",
+      "Svobodaverse Master Canon Reference",
+      "Orientation, protected First Breath core, phase status, operating laws",
+      "Source Matrix and protected-surface context",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Canon reference pending current review",
+      "Confirm which statements remain current after later builds",
+      "Historical and current status must be kept distinct.",
+      null,
+      null
+    ],
+    [
+      "04",
+      "Octablet Living Codex - Canon and Continuity",
+      "Continuity, canon, and reference indexing",
+      "Source and project provenance",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Living workbook; do not duplicate",
+      "Keep Matrix links and terminology aligned with its current sheets",
+      "Part of the Octablet reference workbook.",
+      null,
+      null
+    ],
+    [
+      "05",
+      "Octablet Living Codex - Build and Technical",
+      "Build records, project indexes, technical continuity",
+      "Projects and decision gates",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Living workbook; do not duplicate",
+      "Cross-reference active build surfaces and recovery reports",
+      "Part of the Octablet reference workbook.",
+      null,
+      null
+    ],
+    [
+      "06",
+      "HeartStone Atlas Architecture Brief",
+      "Two build surfaces, protected integration boundary, architecture and source protocol",
+      "HeartStone relation and protected surfaces",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Architecture reference; verify code claims separately",
+      "Refresh against live repository before any implementation",
+      "Useful boundary between First Breath and HeartStone.",
+      null,
+      null
+    ],
+    [
+      "07",
+      "First Breath Map",
+      "Daily entries, rays, 12 Breaths, prompts, lookups, dashboard",
+      "First Breath historical/current source inquiry",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Living workbook; review before using content",
+      "Compare semantic data with FirstBreathMVP when a gate opens",
+      "Do not import without an approved source-of-truth crosswalk.",
+      null,
+      null
+    ],
+    [
+      "08",
+      "Octablet Living Codex - Ideas, Glossary, Deep Architecture, and project terms",
+      "Parked ideas, project vocabulary, deep architecture terms",
+      "Crosswalks, project register, future decision queue",
+      "PAGES_CANON_TREAT_AS_CANON/20_TRIBODAS_GOVERNANCE/OCTABLETS",
+      "Living workbook; do not duplicate",
+      "Use as a controlled reference for terms and parked work",
+      "Part of the Octablet reference workbook.",
+      null,
+      null
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

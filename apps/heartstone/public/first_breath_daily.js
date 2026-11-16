@@ -111,6 +111,9 @@
   ];
 
   const spiralPositions = [
+    ["unspecified", "Not selected"],
+    ["integrating", "Integrating"],
+    ["unknown", "Not sure yet"],
     ["ascending", "Ascending"],
     ["plateau", "Plateau"],
     ["descending", "Descending"],
@@ -183,7 +186,9 @@
   }
 
   function energyTone(level) {
+    if (level === null || level === undefined || (typeof level === "string" && !level.trim())) return "naturally";
     const value = Number(level);
+    if (!Number.isFinite(value)) return "naturally";
     if (value <= 3) return "gently";
     if (value <= 6) return "steadily";
     if (value <= 8) return "clearly";
@@ -207,13 +212,34 @@
     };
   }
 
+  // Keep serializable extension fields without sharing nested references with the caller.
+  // This prepares a new entry only; saved/imported records are not rewritten here.
+  function copyJournalData(value, depth = 0) {
+    if (depth > 32) throw new Error("Journal metadata is nested too deeply.");
+    if (value === null || typeof value === "string" || typeof value === "boolean") return value;
+    if (typeof value === "number" && Number.isFinite(value)) return value;
+    if (Array.isArray(value)) return value.map((item) => item === undefined ? null : copyJournalData(item, depth + 1));
+    if (value && typeof value === "object" && Object.prototype.toString.call(value) === "[object Object]") {
+      return Object.fromEntries(Object.entries(value).filter(([, item]) => item !== undefined).map(([key, item]) => {
+        if (["__proto__", "constructor", "prototype"].includes(key)) throw new Error("Journal metadata contains an unsupported key.");
+        return [key, copyJournalData(item, depth + 1)];
+      }));
+    }
+    throw new Error("Journal metadata must contain plain JSON values.");
+  }
+
   function normalizeEntry(raw, gateway) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) throw new Error("Expected one journal entry.");
+    raw = copyJournalData(raw);
     const parts = phoenixDateParts();
     const state = stateById(raw.globalStateId);
     const subState = subStateById(state.id, raw.subState);
     const now = new Date().toISOString();
     const ray = raw.rayDay || currentRay(gateway);
+    const energy = raw.energyLevel === null || raw.energyLevel === undefined || (typeof raw.energyLevel === "string" && !raw.energyLevel.trim())
+      ? null : Number(raw.energyLevel);
     const entry = {
+      ...raw,
       id: raw.id || uuid(),
       schemaVersion: SCHEMA_VERSION,
       createdAt: raw.createdAt || now,
@@ -221,24 +247,27 @@
       localDate: raw.localDate || parts.localDate,
       timezone: raw.timezone || parts.timezone,
       rayDay: {
+        ...ray,
         name: ray.name || "",
         quality: ray.quality || "",
         color: ray.color || "#fffdf4"
       },
+      ...(raw.realmId ? { realmId: String(raw.realmId), realmName: window.SVO_JOURNAL_FIELDS?.realms[raw.realmId] || String(raw.realmName || "") } : {}),
+      ...(Array.isArray(raw.journalTermIds) ? { journalTermIds: [...new Set(raw.journalTermIds.filter(value => typeof value === "string"))] } : {}),
       globalStateId: state.id,
       globalStateCode: state.code,
       globalStateName: state.name,
       subState: subState.id,
       subStateName: subState.name,
-      energyLevel: Math.max(1, Math.min(10, Number(raw.energyLevel) || 5)),
+      energyLevel: energy !== null && Number.isFinite(energy) ? Math.max(1, Math.min(10, energy)) : null,
       moodTags: Array.isArray(raw.moodTags) ? raw.moodTags.map(String) : [],
-      bodySignal: String(raw.bodySignal || "").trim(),
-      mainEvent: String(raw.mainEvent || "").trim(),
-      needPrayer: String(raw.needPrayer || "").trim(),
-      cosmicClockPosition: String(raw.cosmicClockPosition || "").trim(),
-      spiralPosition: raw.spiralPosition || "ascending",
-      freeReflection: String(raw.freeReflection || "").trim(),
-      ascensionSpiralNote: String(raw.ascensionSpiralNote || "").trim(),
+      bodySignal: String(raw.bodySignal ?? ""),
+      mainEvent: String(raw.mainEvent ?? ""),
+      needPrayer: String(raw.needPrayer ?? ""),
+      cosmicClockPosition: String(raw.cosmicClockPosition ?? ""),
+      spiralPosition: raw.spiralPosition || "unspecified",
+      freeReflection: String(raw.freeReflection ?? ""),
+      ascensionSpiralNote: String(raw.ascensionSpiralNote ?? ""),
       generatedBlessing: raw.generatedBlessing || null,
       resonanceFeedback: raw.resonanceFeedback || {
         score: null,

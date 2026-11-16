@@ -1,0 +1,774 @@
+{
+  "schema": "svobodaverse-forearm-landmark-review/1",
+  "asOf": "2026-11-08 America/Phoenix",
+  "status": "source review complete; anatomical landmark acceptance blocked",
+  "accepted": false,
+  "source": {
+    "asset": "body3d/models/skeleton.glb",
+    "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+    "frame": "Source coordinates in metres: +Y superior, +Z anterior, -X anatomical right; node-local transforms absent for these four meshes.",
+    "ancestry": {
+      "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+      "version": 20,
+      "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+      "skinVersion": "skin-v1-registration-2",
+      "units": "metres",
+      "clearance": 0.0008,
+      "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+    }
+  },
+  "bones": [
+    {
+      "sourceName": "Radius.r",
+      "vertexCount": 167,
+      "anatomicalTarget": "radial-head center (unidentified)",
+      "accepted": false,
+      "existingWitness": {
+        "vertex": 16,
+        "position": [
+          -0.24038982391357422,
+          1.0934020280838013,
+          -0.02468252368271351
+        ],
+        "estimatedBandCenter": [
+          -0.2383929267525673,
+          1.0895167589187622,
+          -0.031129023991525173
+        ],
+        "bandMetres": 0.008,
+        "vertexIds": [
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          51,
+          52
+        ],
+        "centerToVertexMetres": 0.007787186975278669
+      },
+      "endSlices": [
+        {
+          "offsetMetres": [
+            0,
+            0.004
+          ],
+          "vertexCount": 15,
+          "vertexIds": [
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            23,
+            24,
+            25,
+            31,
+            32,
+            33
+          ],
+          "bounds": [
+            [
+              -0.24918773770332336,
+              -0.2278730571269989
+            ],
+            [
+              1.0895240306854248,
+              1.0934020280838013
+            ],
+            [
+              -0.03757552430033684,
+              -0.020355915650725365
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.004,
+            0.008
+          ],
+          "vertexCount": 13,
+          "vertexIds": [
+            19,
+            21,
+            22,
+            26,
+            30,
+            34,
+            35,
+            36,
+            37,
+            39,
+            40,
+            51,
+            52
+          ],
+          "bounds": [
+            [
+              -0.2500125467777252,
+              -0.22677330672740936
+            ],
+            [
+              1.0856314897537231,
+              1.0893359184265137
+            ],
+            [
+              -0.04190213233232498,
+              -0.02076108194887638
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.008,
+            0.012
+          ],
+          "vertexCount": 7,
+          "vertexIds": [
+            13,
+            27,
+            38,
+            49,
+            50,
+            53,
+            54
+          ],
+          "bounds": [
+            [
+              -0.24810247123241425,
+              -0.2330823391675949
+            ],
+            [
+              1.0816667079925537,
+              1.0845462083816528
+            ],
+            [
+              -0.04129438102245331,
+              -0.021036017686128616
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.012,
+            0.016
+          ],
+          "vertexCount": 9,
+          "vertexIds": [
+            28,
+            29,
+            41,
+            55,
+            56,
+            58,
+            72,
+            73,
+            74
+          ],
+          "bounds": [
+            [
+              -0.2469448447227478,
+              -0.23072369396686554
+            ],
+            [
+              1.0782227516174316,
+              1.0807839632034302
+            ],
+            [
+              -0.03864632546901703,
+              -0.02200552448630333
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "Ulna.r",
+      "vertexCount": 192,
+      "anatomicalTarget": "ulnar-head center distinct from styloid (unidentified)",
+      "accepted": false,
+      "existingWitness": {
+        "vertex": 68,
+        "position": [
+          -0.24635230004787445,
+          0.8600956201553345,
+          0.011870373040437698
+        ],
+        "estimatedBandCenter": [
+          -0.247849240899086,
+          0.859549880027771,
+          0.012907315045595169
+        ],
+        "bandMetres": 0.008,
+        "vertexIds": [
+          59,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          83,
+          84,
+          85,
+          86,
+          87,
+          96,
+          97
+        ],
+        "centerToVertexMetres": 0.0019010294371521316
+      },
+      "endSlices": [
+        {
+          "offsetMetres": [
+            0,
+            0.004
+          ],
+          "vertexCount": 7,
+          "vertexIds": [
+            69,
+            70,
+            71,
+            84,
+            85,
+            86,
+            96
+          ],
+          "bounds": [
+            [
+              -0.24582213163375854,
+              -0.24112862348556519
+            ],
+            [
+              0.8555580377578735,
+              0.859222412109375
+            ],
+            [
+              0.007925320416688919,
+              0.01243172213435173
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.004,
+            0.008
+          ],
+          "vertexCount": 12,
+          "vertexIds": [
+            59,
+            65,
+            66,
+            67,
+            68,
+            72,
+            73,
+            74,
+            75,
+            83,
+            87,
+            97
+          ],
+          "bounds": [
+            [
+              -0.2545698583126068,
+              -0.2421889454126358
+            ],
+            [
+              0.8600956201553345,
+              0.8635417222976685
+            ],
+            [
+              0.00635041669011116,
+              0.019464213401079178
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.008,
+            0.012
+          ],
+          "vertexCount": 9,
+          "vertexIds": [
+            60,
+            61,
+            62,
+            64,
+            81,
+            82,
+            88,
+            95,
+            98
+          ],
+          "bounds": [
+            [
+              -0.2535563111305237,
+              -0.23804117739200592
+            ],
+            [
+              0.8637132048606873,
+              0.8663796186447144
+            ],
+            [
+              0.006288047879934311,
+              0.022255372256040573
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.012,
+            0.016
+          ],
+          "vertexCount": 4,
+          "vertexIds": [
+            63,
+            76,
+            80,
+            89
+          ],
+          "bounds": [
+            [
+              -0.2556301951408386,
+              -0.24469943344593048
+            ],
+            [
+              0.8681260943412781,
+              0.8694202899932861
+            ],
+            [
+              0.009079206734895706,
+              0.022847909480333328
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "Radius.l",
+      "vertexCount": 167,
+      "anatomicalTarget": "radial-head center (unidentified)",
+      "accepted": false,
+      "existingWitness": {
+        "vertex": 16,
+        "position": [
+          0.2403884083032608,
+          1.0934020280838013,
+          -0.02468252368271351
+        ],
+        "estimatedBandCenter": [
+          0.23839150369167328,
+          1.0895167589187622,
+          -0.031129023991525173
+        ],
+        "bandMetres": 0.008,
+        "vertexIds": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          50,
+          51
+        ],
+        "centerToVertexMetres": 0.007787188885861941
+      },
+      "endSlices": [
+        {
+          "offsetMetres": [
+            0,
+            0.004
+          ],
+          "vertexCount": 15,
+          "vertexIds": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            21,
+            22,
+            23,
+            24,
+            30,
+            31,
+            32
+          ],
+          "bounds": [
+            [
+              0.2278716266155243,
+              0.24918632209300995
+            ],
+            [
+              1.0895240306854248,
+              1.0934020280838013
+            ],
+            [
+              -0.03757552430033684,
+              -0.020355915650725365
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.004,
+            0.008
+          ],
+          "vertexCount": 13,
+          "vertexIds": [
+            19,
+            20,
+            25,
+            29,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            50,
+            51
+          ],
+          "bounds": [
+            [
+              0.22677189111709595,
+              0.2500111162662506
+            ],
+            [
+              1.0856314897537231,
+              1.0893359184265137
+            ],
+            [
+              -0.04190213233232498,
+              -0.02076108194887638
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.008,
+            0.012
+          ],
+          "vertexCount": 7,
+          "vertexIds": [
+            10,
+            28,
+            40,
+            41,
+            52,
+            55,
+            56
+          ],
+          "bounds": [
+            [
+              0.23309539258480072,
+              0.24810105562210083
+            ],
+            [
+              1.0816667079925537,
+              1.0845462083816528
+            ],
+            [
+              -0.04129438102245331,
+              -0.021036017686128616
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.012,
+            0.016
+          ],
+          "vertexCount": 9,
+          "vertexIds": [
+            26,
+            27,
+            49,
+            53,
+            54,
+            57,
+            58,
+            72,
+            75
+          ],
+          "bounds": [
+            [
+              0.23072227835655212,
+              0.2469434291124344
+            ],
+            [
+              1.0782227516174316,
+              1.0807839632034302
+            ],
+            [
+              -0.03864632546901703,
+              -0.02200552448630333
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "Ulna.l",
+      "vertexCount": 192,
+      "anatomicalTarget": "ulnar-head center distinct from styloid (unidentified)",
+      "accepted": false,
+      "existingWitness": {
+        "vertex": 9,
+        "position": [
+          0.24635213613510132,
+          0.8600956201553345,
+          0.011870373040437698
+        ],
+        "estimatedBandCenter": [
+          0.24784908443689346,
+          0.859549880027771,
+          0.012907315045595169
+        ],
+        "bandMetres": 0.008,
+        "vertexIds": [
+          0,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          24,
+          25,
+          26,
+          27,
+          28,
+          38,
+          39
+        ],
+        "centerToVertexMetres": 0.0019010353040202544
+      },
+      "endSlices": [
+        {
+          "offsetMetres": [
+            0,
+            0.004
+          ],
+          "vertexCount": 7,
+          "vertexIds": [
+            12,
+            13,
+            14,
+            25,
+            26,
+            27,
+            39
+          ],
+          "bounds": [
+            [
+              0.24112845957279205,
+              0.2458219826221466
+            ],
+            [
+              0.8555580377578735,
+              0.859222412109375
+            ],
+            [
+              0.007925320416688919,
+              0.01243172213435173
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.004,
+            0.008
+          ],
+          "vertexCount": 12,
+          "vertexIds": [
+            0,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            15,
+            16,
+            24,
+            28,
+            38
+          ],
+          "bounds": [
+            [
+              0.24218878149986267,
+              0.2545697093009949
+            ],
+            [
+              0.8600956201553345,
+              0.8635417222976685
+            ],
+            [
+              0.00635041669011116,
+              0.019464213401079178
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.008,
+            0.012
+          ],
+          "vertexCount": 9,
+          "vertexIds": [
+            1,
+            2,
+            3,
+            17,
+            23,
+            29,
+            30,
+            37,
+            40
+          ],
+          "bounds": [
+            [
+              0.23804102838039398,
+              0.25355616211891174
+            ],
+            [
+              0.8637132048606873,
+              0.8663796186447144
+            ],
+            [
+              0.006288047879934311,
+              0.022255372256040573
+            ]
+          ]
+        },
+        {
+          "offsetMetres": [
+            0.012,
+            0.016
+          ],
+          "vertexCount": 4,
+          "vertexIds": [
+            5,
+            18,
+            22,
+            31
+          ],
+          "bounds": [
+            [
+              0.24469926953315735,
+              0.2556300461292267
+            ],
+            [
+              0.8681260943412781,
+              0.8694202899932861
+            ],
+            [
+              0.009079206734895706,
+              0.022847909480333328
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "mirrorPairs": [
+    {
+      "bone": "Radius",
+      "rightVertexCount": 167,
+      "leftVertexCount": 167,
+      "method": "symmetric nearest-vertex distances after reflecting X; vertex ordering is not assumed equal",
+      "mirrorNearestRmsMetres": 0.00001555889309146073,
+      "mirrorNearestMaxMetres": 0.00013734440492875843,
+      "interpretation": "Near-mirror geometry is not independent anatomical validation; the source-generation procedure was not established."
+    },
+    {
+      "bone": "Ulna",
+      "rightVertexCount": 192,
+      "leftVertexCount": 192,
+      "method": "symmetric nearest-vertex distances after reflecting X; vertex ordering is not assumed equal",
+      "mirrorNearestRmsMetres": 0.0000011240987601240771,
+      "mirrorNearestMaxMetres": 0.000015422701835632324,
+      "interpretation": "Near-mirror geometry is not independent anatomical validation; the source-generation procedure was not established."
+    }
+  ],
+  "reviewFinding": "No anatomical radial-head/ulnar-head center annotations are present in the decoded bone nodes. A most-distal ulna band must not be assumed to isolate the ulnar head rather than the styloid. The current witnesses are reproducible inspection seeds only.",
+  "nextEvidence": [
+    "Identify radial head articular surface and ulnar head separately from styloid on this source or a compatible higher-detail source.",
+    "Record a reviewed center/frame construction, source vertices or surface region, units and observer decision on each side.",
+    "Only then compare coupled radius/ulna motion; keep unchanged reference skin distinct until surface ownership is validated."
+  ],
+  "references": [
+    {
+      "id": "FU2009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730984/",
+      "role": "Primary five-subject in-vivo study; supports separate anatomical frames and coupled motion, not source-specific coordinates."
+    },
+    {
+      "id": "OPENSTAX96",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+      "role": "Textbook anatomical orientation; not a calibration or patient-specific source."
+    }
+  ]
+}

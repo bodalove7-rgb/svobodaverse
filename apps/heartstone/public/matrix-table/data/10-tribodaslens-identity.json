@@ -1,0 +1,96 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "rows": [
+    [
+      "TRIBODASLENS IDENTITY AND BOUNDARIES",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Controlled intake register for seat identity, authority, and boundary sources. Formal role language is not automatically a build or canon instruction.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Identity ID",
+      "Seat / system",
+      "Artifact name",
+      "Focus",
+      "Source location",
+      "Version / date",
+      "Authority posture",
+      "Review state",
+      "Relationship to passkeys",
+      "Next action",
+      "Notes"
+    ],
+    [
+      "ID-001",
+      "TriBodasLens",
+      "TRI BODASLENS MASTER IDENTITY & BOUNDARY MATRIX",
+      "Master seat identity, authority, and boundaries",
+      "Downloads/SVOARCHITECT_Canon_Alignment_Assistance_Documents",
+      "2026",
+      "pre-canon",
+      "located - review pending",
+      "Primary comparison source for the five recovery-passkey families",
+      "Review with BodaLantern, then compare against current operating practice",
+      "Use to align language; do not silently replace current role boundaries."
+    ],
+    [
+      "ID-002",
+      "TriBodasLens",
+      "Additional identity and operating-reality sources",
+      "Future intake placeholder",
+      "To be added after source location and version are confirmed",
+      "not located",
+      "candidate",
+      "not located",
+      "Will cross-reference each relevant seat passkey",
+      "Add verified documents before any formal consolidation",
+      "This row intentionally makes no claim that a missing document has been reviewed."
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

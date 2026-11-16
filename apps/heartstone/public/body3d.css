@@ -109,3 +109,19 @@ body :is(#body3d-workspace,#body3d-study-workspace).b3-compact{padding:12px}
 .b3-direction-compass [data-local-compass]{height:104px;border-top:1px solid #a6bace}.b3-direction-compass [data-local-compass][hidden]{display:none}.b3-direction-compass [data-local-compass] text{font-size:12px}
 
 .b3-pose-comparison{background:#eff8ff;color:#17354f;border:1px solid #87a9c0;border-radius:12px;padding:12px;margin:12px 0}.b3-pose-comparison :is(p,label,summary){color:#17354f!important}.b3-pose-comparison summary{font-weight:700;cursor:pointer}.b3-pose-comparison button{background:#204565;color:#fff!important;min-height:44px}
+
+/* Movement portal lives outside the native viewer; give it its own readable surface. */
+#body #movement-study-portal{color:#172e50;background:linear-gradient(125deg,#edfaff,#fff2f9);border:1px solid #97b1d7;border-radius:18px;margin-block:1.25rem;padding:1.25rem;line-height:1.6}
+#body #movement-study-portal :is(summary,h3,h4,p,label,small,strong){color:#172e50!important;text-shadow:none}
+#body #movement-study-portal a{color:#164d89!important;text-decoration:underline;text-underline-offset:.15em}
+#body #movement-study-portal :is(a,summary,select):focus-visible{outline:3px solid #0767f8;outline-offset:3px}
+
+/* Completeness gate stays readable in both sacred and scientific surfaces. */
+#body .b3-packet-review{padding:14px;border:1px solid #6ea3cc;border-radius:10px;background:#f1f8ff;color:#173453;margin-top:16px}
+#body .b3-packet-review :is(summary,p,h4,label,li){color:#173453!important;text-shadow:none}
+#body .b3-packet-review textarea{display:block;width:100%;font:13px ui-monospace,monospace;color:#173453;background:#fff;border:1px solid #6787af;padding:12px}
+#body .b3-packet-review button{margin:8px 8px 8px 0;background:#173f6c!important;color:#fff!important}
+.personal-study-keep{margin:12px 0;padding:12px;border:1px solid #84b6db;border-radius:10px;background:#edf7ff;color:#173453}
+.personal-study-keep :is(summary,p,label){color:#173453!important;text-shadow:none}
+.personal-study-keep :is(textarea,select){display:block;width:100%;color:#173453;background:#fff}
+.b3-guide-point-card{padding:10px 12px;margin:8px 0;border:1px solid #98b7cd;border-left:4px solid #316ca0;border-radius:10px;background:#f0f8ff;color:#17395f}.b3-guide-point-card p{margin:5px 0 0}

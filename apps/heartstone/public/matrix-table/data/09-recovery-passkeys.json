@@ -1,0 +1,125 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "rows": [
+    [
+      "RECOVERY PASSKEYS",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Controlled intake register for seat-specific recovery artifacts. A passkey supports continuity; it does not independently authorize canon or a build.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Passkey ID",
+      "Seat / role",
+      "Artifact name",
+      "Platform / variant",
+      "Source location",
+      "Version / date",
+      "Authority posture",
+      "Review state",
+      "Next action",
+      "Notes"
+    ],
+    [
+      "PK-001",
+      "SvoBuilder",
+      "SVOBUILDER RECOVERY PASSKEY_BASE_CODEX_MANUS",
+      "Codex / Manus base",
+      "Downloads/PROJECT_RECOVERY_PASSKEYS",
+      "2026",
+      "pre-canon",
+      "located - review pending",
+      "Cross-reference with the current Builder role and boundary matrix",
+      "Passkey constrains role recovery; build authority remains explicit and task-specific."
+    ],
+    [
+      "PK-002",
+      "BodaLantern",
+      "BODALANTERN RECOVERY PASSKEY_BASE_CODEX_MANUS",
+      "Codex / Manus base",
+      "Downloads/PROJECT_RECOVERY_PASSKEYS",
+      "2026",
+      "pre-canon",
+      "located - review pending",
+      "Cross-reference with the current Lantern role and boundary matrix",
+      "Canon protection is distinct from direct implementation authority."
+    ],
+    [
+      "PK-003",
+      "Analyst",
+      "ANALYST RECOVERY PASSKEY set",
+      "General and Codex / Manus variants",
+      "Downloads/PROJECT_RECOVERY_PASSKEYS",
+      "2026",
+      "pre-canon",
+      "located - review pending",
+      "Compare variants and identify stable common controls",
+      "No current formalization inferred."
+    ],
+    [
+      "PK-004",
+      "Researcher",
+      "RESEARCHER RECOVERY PASSKEY set",
+      "General, written, and Codex / Manus variants",
+      "Downloads/PROJECT_RECOVERY_PASSKEYS",
+      "2026",
+      "pre-canon",
+      "located - review pending",
+      "Compare variants and identify stable common controls",
+      "Grounding and research advice do not activate project scope."
+    ],
+    [
+      "PK-005",
+      "SvoArchitect",
+      "SVOARCHITECT RECOVERY PASSKEY set",
+      "PDF and Codex / Manus variants",
+      "Downloads/PROJECT_RECOVERY_PASSKEYS",
+      "2026",
+      "pre-canon",
+      "located - review pending",
+      "Compare variants and align with identity/boundary sources",
+      "Architecture advice remains advisory until TriBodas decision."
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

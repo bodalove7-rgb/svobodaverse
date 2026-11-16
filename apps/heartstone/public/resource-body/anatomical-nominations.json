@@ -1,0 +1,443 @@
+{
+  "schema": "svobodaverse-resource-anatomy-nominations/1",
+  "classification": "authored-anatomical-study-navigation-nominations",
+  "reviewedOn": "2026-11-10 America/Phoenix",
+  "sources": {
+    "public/resource-body/data.json": "1de9a4ac41c514a8cdc2e131e57cc118cb42f9ed72c15f88b722e1d5c4b801e7",
+    "public/body3d/structure-catalog.js": "ca406045cbcf09b80e397ca86ff27a7d53c20ac953ed9d9392aced0dbf66b8da",
+    "public/correspondence/body-inventory.json": "6d83cf9b0abb17b038cda74e4ed125921eee67e0475b04268908d4f96cd8c4eb",
+    "public/body3d/models/skin.glb": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639",
+    "public/body3d/models/organs.glb": "c30dc26806cd3a380bc625dd1407c3a08d8cbe3808c6c3d1d79d13c697cfe304",
+    "public/body3d/models/nerves.glb": "4c84983f06202c8f0c0f1f362dd9e01bc13d8f6b3394c7f58ba1983890afd483"
+  },
+  "reviewedSources": [
+    {
+      "id": "NIDCD-SMELL",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "title": "NIDCD · Smell Disorders",
+      "locator": "How does your sense of smell work?",
+      "reviewedOn": "2026-11-10",
+      "scope": "General smell anatomy: nasal sensory tissue and its neural connections; not a lavender efficacy or application study."
+    },
+    {
+      "id": "NCCIH-LAVENDER",
+      "url": "https://www.nccih.nih.gov/health/lavender",
+      "title": "NCCIH · Lavender",
+      "locator": "Background; What Have We Learned?",
+      "reviewedOn": "2026-11-10",
+      "scope": "Lavandula angustifolia identity and distinct aromatic/preparation contexts; effects remain uncertain."
+    },
+    {
+      "id": "NCCIH-PEPPERMINT",
+      "url": "https://www.nccih.nih.gov/health/peppermint-oil",
+      "title": "NCCIH · Peppermint Oil",
+      "locator": "What Have We Learned?; What Do We Know About Safety?",
+      "reviewedOn": "2026-11-10",
+      "scope": "Research concerns specified peppermint preparations; digestive studies do not identify a universal anatomical action site."
+    },
+    {
+      "id": "NCCIH-TEATREE",
+      "url": "https://www.nccih.nih.gov/health/tea-tree-oil",
+      "title": "NCCIH · Tea Tree Oil",
+      "locator": "How Much Do We Know?; What Have We Learned?",
+      "reviewedOn": "2026-11-10",
+      "scope": "Limited preparation-specific skin/foot research; no arbitrary skin-use instruction or plant-to-oil transfer."
+    },
+    {
+      "id": "NCCIH-CHAMOMILE",
+      "url": "https://www.nccih.nih.gov/health/chamomile",
+      "title": "NCCIH · Chamomile",
+      "locator": "Background; What Have We Learned?",
+      "reviewedOn": "2026-11-10",
+      "scope": "German chamomile and specific mouth preparations; uncertain evidence is not a gingiva-specific mechanism or effect of the raw plant."
+    }
+  ],
+  "viewerActivated": false,
+  "anatomicalEffectsAccepted": 0,
+  "coverage": {
+    "catalogResources": 320,
+    "resourcesNominated": 4,
+    "placesNominated": 6,
+    "nativeSelections": 12,
+    "unassignedResources": 316,
+    "viewerMounted": 0,
+    "anatomicalEffectsAccepted": 0
+  },
+  "scope": "Candidate 1–2 places per resource as bounded native structure selections. A place may group bilateral/organ-region meshes; it is not a count of clinical sites. Unreviewed resources remain unassigned. No coordinates, active Body routes or application instructions.",
+  "identityComparison": {
+    "historicalMeshRows": 2743,
+    "currentNativeStructures": 2740,
+    "historicalIdsAbsentFromCurrent": [
+      {
+        "id": "mesh-ligaments-309",
+        "name": "Common tendinous ring · left"
+      },
+      {
+        "id": "mesh-ligaments-310",
+        "name": "Common tendinous ring · right"
+      },
+      {
+        "id": "mesh-ligaments-313",
+        "name": "Epicranial aponeurosis · left"
+      },
+      {
+        "id": "mesh-ligaments-314",
+        "name": "Epicranial aponeurosis · right"
+      },
+      {
+        "id": "mesh-ligaments-315",
+        "name": "Tendon of extensor digitorum longus · left"
+      },
+      {
+        "id": "mesh-ligaments-316",
+        "name": "Tendon of extensor digitorum longus · right"
+      },
+      {
+        "id": "mesh-ligaments-321",
+        "name": "Calcaneal tendon · left"
+      },
+      {
+        "id": "mesh-ligaments-322",
+        "name": "Calcaneal tendon · right"
+      },
+      {
+        "id": "mesh-ligaments-323",
+        "name": "Iliotibial tract · left"
+      },
+      {
+        "id": "mesh-ligaments-324",
+        "name": "Iliotibial tract · right"
+      },
+      {
+        "id": "mesh-ligaments-351",
+        "name": "Tendinous arch of levator ani · left"
+      },
+      {
+        "id": "mesh-ligaments-352",
+        "name": "Tendinous arch of levator ani · right"
+      },
+      {
+        "id": "mesh-organs-17",
+        "name": "Pulmonary trunk"
+      },
+      {
+        "id": "mesh-organs-18",
+        "name": "Anterior communicating artery"
+      },
+      {
+        "id": "mesh-organs-19",
+        "name": "Basilar venous plexus"
+      },
+      {
+        "id": "mesh-organs-20",
+        "name": "Cavernous sinus · right"
+      },
+      {
+        "id": "mesh-organs-21",
+        "name": "Cavernous sinus · left"
+      }
+    ],
+    "currentIdsAbsentFromHistorical": [
+      {
+        "id": "native-muscles-4",
+        "name": "Common tendinous ring · right"
+      },
+      {
+        "id": "native-muscles-10",
+        "name": "Trochlea of superior oblique muscle · right"
+      },
+      {
+        "id": "native-muscles-11",
+        "name": "Common tendinous ring · left"
+      },
+      {
+        "id": "native-muscles-17",
+        "name": "Trochlea of superior oblique muscle · left"
+      },
+      {
+        "id": "native-muscles-20",
+        "name": "Epicranial aponeurosis · right"
+      },
+      {
+        "id": "native-muscles-23",
+        "name": "Epicranial aponeurosis · left"
+      },
+      {
+        "id": "native-muscles-409",
+        "name": "Tendon of extensor digitorum longus · right"
+      },
+      {
+        "id": "native-muscles-411",
+        "name": "Tendon of extensor digitorum longus · left"
+      },
+      {
+        "id": "native-muscles-424",
+        "name": "Calcaneal tendon · right"
+      },
+      {
+        "id": "native-muscles-427",
+        "name": "Calcaneal tendon · left"
+      },
+      {
+        "id": "native-muscles-470",
+        "name": "Iliotibial tract · right"
+      },
+      {
+        "id": "native-muscles-471",
+        "name": "Iliotibial tract · left"
+      },
+      {
+        "id": "native-muscles-474",
+        "name": "Tendinous arch of levator ani · right"
+      },
+      {
+        "id": "native-muscles-475",
+        "name": "Tendinous arch of levator ani · left"
+      }
+    ],
+    "boundary": "A net count difference is not a count of changed identities. Historical table rows remain preserved; nominations resolve exact current IDs and hashes."
+  },
+  "rows": [
+    {
+      "resourceId": "oil:oil-oil01",
+      "name": "Lavender",
+      "botanical": "Lavandula angustifolia",
+      "kind": "oil",
+      "materialScope": "English lavender essential oil; scent-context study only. No inference for lavender ingestion, topical use or another lavender species.",
+      "status": "proposed",
+      "reviewedOn": "2026-11-10 America/Phoenix",
+      "effectAccepted": false,
+      "mounted": false,
+      "targets": [
+        {
+          "role": "primary",
+          "kind": "native-structure-selection",
+          "title": "Nasal sensory context",
+          "structures": [
+            {
+              "id": "mesh-organs-114",
+              "rawName": "Mucosa of nasal cavity",
+              "name": "Mucosa of nasal cavity",
+              "layer": "organs",
+              "assetLayer": "organs",
+              "side": "midline"
+            }
+          ],
+          "rationale": "Use the existing nasal-mucosa mesh as a coarse place to study the scent context.",
+          "limit": "The whole mucosa mesh is broader than the small olfactory sensory epithelium described by the source; no lavender action or application site is mapped.",
+          "evidenceClass": "topic-navigation-proxy",
+          "sourceIds": [
+            "NIDCD-SMELL",
+            "NCCIH-LAVENDER"
+          ],
+          "effectAccepted": false,
+          "applicationInstructions": null
+        },
+        {
+          "role": "helper",
+          "kind": "native-structure-selection",
+          "title": "Olfactory neural context",
+          "structures": [
+            {
+              "id": "mesh-nerves-6",
+              "rawName": "Olfactory nerve (I).r",
+              "name": "Olfactory nerve (I) · right",
+              "layer": "nerves",
+              "assetLayer": "nerves",
+              "side": "right"
+            },
+            {
+              "id": "mesh-nerves-7",
+              "rawName": "Olfactory nerve (I).l",
+              "name": "Olfactory nerve (I) · left",
+              "layer": "nerves",
+              "assetLayer": "nerves",
+              "side": "left"
+            }
+          ],
+          "rationale": "Compare the bilateral named olfactory nerves with the nasal sensory context.",
+          "limit": "These nerve meshes are anatomical orientation, not individual receptor cells, a measured odor response or a proven lavender benefit. Bilateral display does not imply a side-specific effect.",
+          "evidenceClass": "topic-navigation-proxy",
+          "sourceIds": [
+            "NIDCD-SMELL",
+            "NCCIH-LAVENDER"
+          ],
+          "effectAccepted": false,
+          "applicationInstructions": null
+        }
+      ]
+    },
+    {
+      "resourceId": "oil:oil-oil06",
+      "name": "Peppermint",
+      "botanical": "Mentha × piperita",
+      "kind": "oil",
+      "materialScope": "Specific enteric-coated peppermint-oil preparations in digestive research; no inference for undiluted oil, skin application or living peppermint leaves.",
+      "status": "proposed",
+      "reviewedOn": "2026-11-10 America/Phoenix",
+      "effectAccepted": false,
+      "mounted": false,
+      "targets": [
+        {
+          "role": "primary",
+          "kind": "native-structure-selection",
+          "title": "Colon study context",
+          "structures": [
+            {
+              "id": "mesh-organs-42",
+              "rawName": "Sigmoid colon",
+              "name": "Sigmoid colon",
+              "layer": "organs",
+              "assetLayer": "organs",
+              "side": "midline"
+            },
+            {
+              "id": "mesh-organs-43",
+              "rawName": "Ascending colon",
+              "name": "Ascending colon",
+              "layer": "organs",
+              "assetLayer": "organs",
+              "side": "midline"
+            },
+            {
+              "id": "mesh-organs-44",
+              "rawName": "Descending colon",
+              "name": "Descending colon",
+              "layer": "organs",
+              "assetLayer": "organs",
+              "side": "midline"
+            },
+            {
+              "id": "mesh-organs-45",
+              "rawName": "Transverse colon",
+              "name": "Transverse colon",
+              "layer": "organs",
+              "assetLayer": "organs",
+              "side": "midline"
+            }
+          ],
+          "rationale": "Display a bounded group of existing colon meshes for the digestive-research topic.",
+          "limit": "The source does not nominate these four mesh pieces, establish local drug distribution or select a smaller symptomatic segment; this grouping is our anatomical study navigation.",
+          "evidenceClass": "preparation-specific-study-topic",
+          "sourceIds": [
+            "NCCIH-PEPPERMINT"
+          ],
+          "effectAccepted": false,
+          "applicationInstructions": null
+        },
+        {
+          "role": "helper",
+          "kind": "native-structure-selection",
+          "title": "Abdominal surface orientation",
+          "structures": [
+            {
+              "id": "mesh-skin-109",
+              "rawName": "Lateral region of abdomen.r",
+              "name": "Lateral region of abdomen · right",
+              "layer": "skin",
+              "assetLayer": "skin",
+              "side": "right"
+            },
+            {
+              "id": "mesh-skin-113",
+              "rawName": "Lateral region of abdomen.l",
+              "name": "Lateral region of abdomen · left",
+              "layer": "skin",
+              "assetLayer": "skin",
+              "side": "left"
+            }
+          ],
+          "rationale": "Compare the deeper digestive context with the existing bilateral lateral-abdominal surface regions.",
+          "limit": "The surface regions are broad orientation proxies, not application sites or a localization of IBS, pain or therapeutic action.",
+          "evidenceClass": "topic-navigation-proxy",
+          "sourceIds": [
+            "NCCIH-PEPPERMINT"
+          ],
+          "effectAccepted": false,
+          "applicationInstructions": null
+        }
+      ]
+    },
+    {
+      "resourceId": "oil:oil-oil46",
+      "name": "Tea tree",
+      "botanical": "Melaleuca alternifolia",
+      "kind": "oil",
+      "materialScope": "Melaleuca alternifolia oil in specified topical research preparations; no inference for living tea tree or lemon tea tree.",
+      "status": "proposed",
+      "reviewedOn": "2026-11-10 America/Phoenix",
+      "effectAccepted": false,
+      "mounted": false,
+      "targets": [
+        {
+          "role": "primary",
+          "kind": "native-structure-selection",
+          "title": "Foot skin context",
+          "structures": [
+            {
+              "id": "mesh-skin-202",
+              "rawName": "Sole.r",
+              "name": "Sole · right",
+              "layer": "skin",
+              "assetLayer": "skin",
+              "side": "right"
+            },
+            {
+              "id": "mesh-skin-203",
+              "rawName": "Sole.l",
+              "name": "Sole · left",
+              "layer": "skin",
+              "assetLayer": "skin",
+              "side": "left"
+            }
+          ],
+          "rationale": "Use the existing bilateral sole meshes as a coarse foot-skin study doorway.",
+          "limit": "Athlete’s-foot research does not establish the entire sole as an effect or application site. Exact skin subregions and product scope require further review. No helper is filled just to meet a two-place quota.",
+          "evidenceClass": "preparation-specific-study-topic",
+          "sourceIds": [
+            "NCCIH-TEATREE"
+          ],
+          "effectAccepted": false,
+          "applicationInstructions": null
+        }
+      ]
+    },
+    {
+      "resourceId": "plant:plant-matricaria-chamomilla",
+      "name": "German chamomile",
+      "botanical": "Matricaria chamomilla",
+      "kind": "plant",
+      "materialScope": "German chamomile identity, linked only to research on specific chamomile-containing mouth preparations; no effect attributed to the raw plant, Roman chamomile or distilled oil.",
+      "status": "proposed",
+      "reviewedOn": "2026-11-10 America/Phoenix",
+      "effectAccepted": false,
+      "mounted": false,
+      "targets": [
+        {
+          "role": "primary",
+          "kind": "native-structure-selection",
+          "title": "Oral-tissue study context",
+          "structures": [
+            {
+              "id": "mesh-organs-23",
+              "rawName": "Gingiva",
+              "name": "Gingiva",
+              "layer": "organs",
+              "assetLayer": "organs",
+              "side": "midline"
+            }
+          ],
+          "rationale": "The named gingiva mesh is an available oral-tissue orientation doorway for the mouth-preparation topic.",
+          "limit": "Gingiva is a narrower authored proxy than the source’s mouth-tissue description. It is not proof of a gingiva-specific mechanism or an instruction to put raw chamomile on gums.",
+          "evidenceClass": "topic-navigation-proxy",
+          "sourceIds": [
+            "NCCIH-CHAMOMILE"
+          ],
+          "effectAccepted": false,
+          "applicationInstructions": null
+        }
+      ]
+    }
+  ],
+  "version": "resource-anatomy-nominations/a656c711d4320a9f"
+}

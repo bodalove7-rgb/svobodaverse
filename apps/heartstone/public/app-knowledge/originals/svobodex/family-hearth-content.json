@@ -1,0 +1,897 @@
+{
+  "schema": "svobodex-family-room-content/1",
+  "researchedAt": "2026-11-01",
+  "status": "bounded research and proposed original app content; not deployment proof",
+  "stableMemberIds": {
+    "boda": "Boda",
+    "mom": "Bonnie",
+    "brother": "Mark",
+    "uncle": "Tom"
+  },
+  "sharedRecordContract": {
+    "required": [
+      "id",
+      "recordType",
+      "memberId",
+      "createdAt",
+      "updatedAt"
+    ],
+    "optional": [
+      "sourceRefs",
+      "visibility"
+    ],
+    "notes": [
+      "Keep stable memberId values across local and hosted adapters.",
+      "Do not place private First Breath journal content on family-room surfaces.",
+      "Suggested study content is not a saved user observation or preference."
+    ]
+  },
+  "music": {
+    "gateId": "08",
+    "memberId": "brother",
+    "title": "Mark’s Music & Harmony",
+    "intro": "Try a chord, find a rhythm, and keep the musical ideas you want to return to.",
+    "implementation": "Original deterministic Web Audio lab; no AI model, paid service, sample downloads or API key required.",
+    "audioRules": [
+      "Start or resume AudioContext after an explicit user click.",
+      "Provide persistent Stop and volume controls; stop voices and timers when leaving the room.",
+      "Use AudioContext time for metronome scheduling; avoid relying on animation-frame timing for rhythm.",
+      "Synthesized tone is a learning aid, not a realistic guitar recording."
+    ],
+    "widgets": [
+      {
+        "id": "chord-lab",
+        "label": "Chord laboratory",
+        "controls": [
+          "root note",
+          "major/minor quality",
+          "play chord",
+          "strum/blocked chord",
+          "volume"
+        ],
+        "note": "Show the same chord on piano and as a standard open guitar shape where supplied."
+      },
+      {
+        "id": "piano",
+        "label": "Touch piano",
+        "controls": [
+          "one-octave keys",
+          "computer key labels",
+          "octave shift",
+          "show note names"
+        ],
+        "note": "A beginner note explorer; not a complete piano course."
+      },
+      {
+        "id": "metronome",
+        "label": "Practice pulse",
+        "controls": [
+          "40–200 BPM",
+          "tap tempo",
+          "beats per bar",
+          "accent first beat",
+          "start/stop"
+        ]
+      },
+      {
+        "id": "sketch",
+        "label": "Song sketchbook",
+        "controls": [
+          "four-bar chord sequence",
+          "key",
+          "BPM",
+          "own note",
+          "save idea",
+          "export JSON"
+        ],
+        "note": "Preserve original author and original note; optional suggested sequence never overwrites a saved sketch."
+      }
+    ],
+    "pitchClasses": [
+      "C",
+      "C♯/D♭",
+      "D",
+      "D♯/E♭",
+      "E",
+      "F",
+      "F♯/G♭",
+      "G",
+      "G♯/A♭",
+      "A",
+      "A♯/B♭",
+      "B"
+    ],
+    "tuning": {
+      "name": "standard guitar tuning",
+      "midiLowToHigh": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "notesLowToHigh": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "chords": [
+      {
+        "symbol": "C",
+        "quality": "major",
+        "rootPitchClass": 0,
+        "pitchClasses": [
+          0,
+          4,
+          7
+        ],
+        "guitarFretsLowToHigh": [
+          null,
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "symbol": "D",
+        "quality": "major",
+        "rootPitchClass": 2,
+        "pitchClasses": [
+          2,
+          6,
+          9
+        ],
+        "guitarFretsLowToHigh": [
+          null,
+          null,
+          0,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "symbol": "E",
+        "quality": "major",
+        "rootPitchClass": 4,
+        "pitchClasses": [
+          4,
+          8,
+          11
+        ],
+        "guitarFretsLowToHigh": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "symbol": "G",
+        "quality": "major",
+        "rootPitchClass": 7,
+        "pitchClasses": [
+          7,
+          11,
+          2
+        ],
+        "guitarFretsLowToHigh": [
+          3,
+          2,
+          0,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "symbol": "A",
+        "quality": "major",
+        "rootPitchClass": 9,
+        "pitchClasses": [
+          9,
+          1,
+          4
+        ],
+        "guitarFretsLowToHigh": [
+          null,
+          0,
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "symbol": "Am",
+        "quality": "minor",
+        "rootPitchClass": 9,
+        "pitchClasses": [
+          9,
+          0,
+          4
+        ],
+        "guitarFretsLowToHigh": [
+          null,
+          0,
+          2,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "symbol": "Dm",
+        "quality": "minor",
+        "rootPitchClass": 2,
+        "pitchClasses": [
+          2,
+          5,
+          9
+        ],
+        "guitarFretsLowToHigh": [
+          null,
+          null,
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "symbol": "Em",
+        "quality": "minor",
+        "rootPitchClass": 4,
+        "pitchClasses": [
+          4,
+          7,
+          11
+        ],
+        "guitarFretsLowToHigh": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "symbol": "F",
+        "quality": "major",
+        "rootPitchClass": 5,
+        "pitchClasses": [
+          0,
+          5,
+          9
+        ],
+        "guitarFretsLowToHigh": [
+          null,
+          null,
+          3,
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "chordDataNote": "Original encodings of ordinary chord facts, mathematically checked against tuning and triad pitch classes. null means do not play that string. Fingering numbers intentionally omitted. F compact four-string shape xx3211 added as an original standard-tuning triad construction; all sounding notes validated.",
+    "progressions": [
+      {
+        "id": "c-major-four",
+        "label": "C major exploration",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ],
+        "note": "F requires piano playback or a later verified guitar shape."
+      },
+      {
+        "id": "three-chord-guitar",
+        "label": "Open-chord practice",
+        "chords": [
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "id": "minor-sketch",
+        "label": "A minor sketch",
+        "chords": [
+          "Am",
+          "Dm",
+          "Em",
+          "Am"
+        ]
+      }
+    ],
+    "learningLinks": [
+      {
+        "sourceId": "justin",
+        "title": "Beginner Course",
+        "url": "https://www.justinguitar.com/beginner"
+      },
+      {
+        "sourceId": "theory",
+        "title": "Lessons",
+        "url": "https://www.musictheory.net/lessons"
+      },
+      {
+        "sourceId": "theory-exercises",
+        "title": "Exercises",
+        "url": "https://www.musictheory.net/exercises"
+      },
+      {
+        "sourceId": "ableton",
+        "title": "Learning Music",
+        "url": "https://learningmusic.ableton.com/"
+      },
+      {
+        "sourceId": "shared-piano",
+        "title": "Shared Piano",
+        "url": "https://musiclab.chromeexperiments.com/Shared-Piano/"
+      },
+      {
+        "sourceId": "song-maker",
+        "title": "Song Maker",
+        "url": "https://musiclab.chromeexperiments.com/Song-Maker/"
+      }
+    ],
+    "externalToolsNote": "Open links rather than embed. Third-party tools need internet. Shared Piano collaboration requires its own external session; not automatically family-authenticated."
+  },
+  "books": {
+    "gateId": "07",
+    "memberId": "mom",
+    "title": "Bonnie’s Books & Stories",
+    "intro": "A place for the books in your hands, the stories on your shelf, and the next good read.",
+    "shelfFields": [
+      "title",
+      "author",
+      "format",
+      "status",
+      "currentPage",
+      "totalPages",
+      "startedOn",
+      "finishedOn",
+      "ownNotes",
+      "lentTo",
+      "returnBy"
+    ],
+    "formats": [
+      "paperback",
+      "hardback",
+      "ebook",
+      "audiobook",
+      "other"
+    ],
+    "statuses": [
+      "want to read",
+      "reading",
+      "paused",
+      "finished",
+      "lent"
+    ],
+    "widgets": [
+      "Physical-book bookmark",
+      "My shelf",
+      "Family recommendations",
+      "Book of the week",
+      "Optional reading timer",
+      "Print a reading list"
+    ],
+    "discussionPrompts": [
+      "What stayed with you after reading?",
+      "Which person would enjoy this book?",
+      "What would you like to ask the author?"
+    ],
+    "starterShelf": [
+      {
+        "id": "book:pg:1342",
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "tags": [
+          "social novel",
+          "relationships"
+        ],
+        "sourceId": "pg-1342",
+        "catalogUrl": "https://www.gutenberg.org/ebooks/1342",
+        "formats": [
+          "read online",
+          "EPUB",
+          "plain text"
+        ],
+        "rightsLabel": "Public domain in the USA — check local copyright elsewhere",
+        "userShelfEntry": false,
+        "alternateProvider": {
+          "sourceId": "standard-austen",
+          "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+          "label": "Standard Ebooks edition"
+        }
+      },
+      {
+        "id": "book:pg:11",
+        "title": "Alice’s Adventures in Wonderland",
+        "author": "Lewis Carroll",
+        "tags": [
+          "fantasy",
+          "wordplay"
+        ],
+        "sourceId": "pg-11",
+        "catalogUrl": "https://www.gutenberg.org/ebooks/11",
+        "formats": [
+          "read online",
+          "EPUB",
+          "plain text"
+        ],
+        "rightsLabel": "Public domain in the USA — check local copyright elsewhere",
+        "userShelfEntry": false
+      },
+      {
+        "id": "book:pg:113",
+        "title": "The Secret Garden",
+        "author": "Frances Hodgson Burnett",
+        "tags": [
+          "garden",
+          "friendship"
+        ],
+        "sourceId": "pg-113",
+        "catalogUrl": "https://www.gutenberg.org/ebooks/113",
+        "formats": [
+          "read online",
+          "EPUB",
+          "plain text"
+        ],
+        "rightsLabel": "Public domain in the USA — check local copyright elsewhere",
+        "userShelfEntry": false
+      },
+      {
+        "id": "book:pg:45",
+        "title": "Anne of Green Gables",
+        "author": "L. M. Montgomery",
+        "tags": [
+          "coming of age",
+          "family"
+        ],
+        "sourceId": "pg-45",
+        "catalogUrl": "https://www.gutenberg.org/ebooks/45",
+        "formats": [
+          "read online",
+          "EPUB",
+          "plain text"
+        ],
+        "rightsLabel": "Public domain in the USA — check local copyright elsewhere",
+        "userShelfEntry": false
+      }
+    ],
+    "starterShelfNote": "Optional reference suggestions, not assumed favorites and not automatically added to Bonnie’s saved shelf.",
+    "rightsNote": "Catalog links are verified official sources. No book text or covers bundled. Public domain in the USA is not a worldwide determination. Gutenberg packaging/trademark terms still apply if files are later redistributed.",
+    "sourceLinks": [
+      {
+        "sourceId": "pg-license",
+        "title": "License policy",
+        "url": "https://www.gutenberg.org/policy/license"
+      },
+      {
+        "sourceId": "standard-about",
+        "title": "About Standard Ebooks",
+        "url": "https://standardebooks.org/about"
+      },
+      {
+        "sourceId": "standard-austen",
+        "title": "Pride and Prejudice",
+        "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice"
+      },
+      {
+        "sourceId": "standard-cc0",
+        "title": "Pride and Prejudice ebook source",
+        "url": "https://github.com/standardebooks/jane-austen_pride-and-prejudice"
+      }
+    ]
+  },
+  "insects": {
+    "gateId": "09",
+    "memberId": "uncle",
+    "title": "Tom’s Insects & Nature",
+    "intro": "Observe closely, keep the evidence, and let a careful identification emerge.",
+    "notebookFields": [
+      "observedAt",
+      "broadLocality",
+      "habitat",
+      "substrate",
+      "lifeStage",
+      "count",
+      "tentativeScientificName",
+      "taxonRank",
+      "identificationConfidence",
+      "diagnosticFeatures",
+      "behavior",
+      "hostPlantObserved",
+      "photoRefs",
+      "determinedBy",
+      "determinedAt",
+      "sourceRefs",
+      "ownNotes"
+    ],
+    "identificationConfidence": [
+      "not identified",
+      "tentative",
+      "expert reviewed"
+    ],
+    "rules": [
+      "A study card never identifies an uploaded insect automatically.",
+      "Observation and inference occupy separate fields.",
+      "Do not guess external taxon IDs.",
+      "Keep genus-level records at genus level until evidence supports species.",
+      "Store original identification and later determination separately.",
+      "Keep photographs unaltered as evidence; decorative Brightfield imagery must be labeled illustrative.",
+      "Exact coordinates are optional private data, not automatically published on the family board."
+    ],
+    "catalog": [
+      {
+        "id": "study:az-insect:palo-verde-root-borer",
+        "commonName": "Palo verde root borer",
+        "scientificName": "Derobrachus hovorei",
+        "taxonRank": "species",
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "region": "Arizona / Sonoran Desert reference; not proof of a particular sighting",
+        "studyNote": "Adults emerge around monsoon rains; compare observations with the source before determining a specimen.",
+        "sourceId": "ua-monsoon",
+        "identityStatus": "source-reported reference name; not specimen identification",
+        "currentTaxonomicRevisionVerified": false,
+        "externalTaxonId": null,
+        "imageUrl": null
+      },
+      {
+        "id": "study:az-insect:giant-mesquite-bug",
+        "commonName": "Giant mesquite bug",
+        "scientificName": "Thasus neocalifornicus",
+        "taxonRank": "species",
+        "class": "Insecta",
+        "order": "Hemiptera",
+        "region": "Arizona / Sonoran Desert reference; not proof of a particular sighting",
+        "studyNote": "A mesquite-associated insect; nymph and adult appearance differ substantially.",
+        "sourceId": "ua-monsoon",
+        "identityStatus": "source-reported reference name; not specimen identification",
+        "currentTaxonomicRevisionVerified": false,
+        "externalTaxonId": null,
+        "imageUrl": null
+      },
+      {
+        "id": "study:az-insect:glorious-beetle",
+        "commonName": "Glorious beetle",
+        "scientificName": "Chrysina gloriosa",
+        "taxonRank": "species",
+        "class": "Insecta",
+        "order": "Coleoptera",
+        "region": "Arizona / Sonoran Desert reference; not proof of a particular sighting",
+        "studyNote": "Higher-elevation juniper–oak settings; the source describes adults feeding on juniper.",
+        "sourceId": "ua-monsoon",
+        "identityStatus": "source-reported reference name; not specimen identification",
+        "currentTaxonomicRevisionVerified": false,
+        "externalTaxonId": null,
+        "imageUrl": null
+      },
+      {
+        "id": "study:az-insect:tarantula-hawks",
+        "commonName": "Tarantula hawks",
+        "scientificName": "Pepsis",
+        "taxonRank": "genus",
+        "class": "Insecta",
+        "order": "Hymenoptera",
+        "region": "Arizona / Sonoran Desert reference; not proof of a particular sighting",
+        "studyNote": "Several Sonoran species occur; wing color alone does not establish species identity.",
+        "sourceId": "asdm-wasps",
+        "identityStatus": "source-reported reference name; not specimen identification",
+        "currentTaxonomicRevisionVerified": false,
+        "externalTaxonId": null,
+        "imageUrl": null
+      },
+      {
+        "id": "study:az-insect:velvet-ants",
+        "commonName": "Velvet ants",
+        "scientificName": "Dasymutilla",
+        "taxonRank": "genus",
+        "class": "Insecta",
+        "order": "Hymenoptera",
+        "region": "Arizona / Sonoran Desert reference; not proof of a particular sighting",
+        "studyNote": "These are wasps; wingless females are often seen moving over bare ground.",
+        "sourceId": "asdm-wasps",
+        "identityStatus": "source-reported reference name; not specimen identification",
+        "currentTaxonomicRevisionVerified": false,
+        "externalTaxonId": null,
+        "imageUrl": null
+      },
+      {
+        "id": "study:az-insect:paper-wasps",
+        "commonName": "Paper wasps",
+        "scientificName": "Polistes",
+        "taxonRank": "genus",
+        "class": "Insecta",
+        "order": "Hymenoptera",
+        "region": "Arizona / Sonoran Desert reference; not proof of a particular sighting",
+        "studyNote": "Social wasps that build exposed paper combs; retain genus rank unless diagnostic evidence supports more.",
+        "sourceId": "asdm-wasps",
+        "identityStatus": "source-reported reference name; not specimen identification",
+        "currentTaxonomicRevisionVerified": false,
+        "externalTaxonId": null,
+        "imageUrl": null
+      }
+    ],
+    "taxonomyNotes": [
+      {
+        "topic": "Rhinoceros beetle spelling",
+        "note": "The UA monsoon source uses Dynastes granti; NCBI and Smithsonian search records use Dynastes grantii. Preserve the existing app spelling pending Tom’s review; this content pack does not migrate its identity.",
+        "sourceIds": [
+          "ua-monsoon",
+          "ncbi-dynastes"
+        ]
+      },
+      {
+        "topic": "Older Arizona landscape source",
+        "note": "Older Extension text reports different mesquite bug/root borer names and a mesquite-bug caption conflict. The pack uses the 2021 monsoon article’s names as source-reported references, not a claim of a completed taxonomic revision audit.",
+        "sourceIds": [
+          "ua-legacy",
+          "ua-monsoon"
+        ]
+      },
+      {
+        "topic": "Fig beetle",
+        "note": "Excluded pending cross-check of the genus spelling in the UA article."
+      },
+      {
+        "topic": "Other arthropods",
+        "note": "Tarantulas and millipedes are not insects. They can have a separate comparison collection without being counted in this insect catalog."
+      }
+    ],
+    "referenceLinks": [
+      {
+        "sourceId": "ua-monsoon",
+        "title": "Bug Bonanza: 7 Big, Colorful Critters to Try to Spot This Monsoon Season",
+        "url": "https://news.arizona.edu/news/bug-bonanza-7-big-colorful-critters-try-spot-monsoon-season"
+      },
+      {
+        "sourceId": "asdm-wasps",
+        "title": "Wasps — Justin O. Schmidt",
+        "url": "https://desertmuseum.org/books/nhsd_wasps.php"
+      },
+      {
+        "sourceId": "inat-search",
+        "title": "How to use iNaturalist Search URLs",
+        "url": "https://help.inaturalist.org/en/support/solutions/articles/151000170738"
+      },
+      {
+        "sourceId": "inat-license",
+        "title": "What are licenses? How can I update the licenses on my content?",
+        "url": "https://help.inaturalist.org/en/support/solutions/articles/151000175695"
+      }
+    ],
+    "referenceDiscoveryLinks": [
+      {
+        "title": "University of Arizona Insect Collection",
+        "url": "https://www.uainsectcollection.com/",
+        "status": "Linked by the UA source; direct interface not tested"
+      },
+      {
+        "title": "SCAN specimen portal",
+        "url": "https://scan-bugs.org/portal/",
+        "status": "Direct retrieval blocked with HTTP 403; do not claim integration works"
+      }
+    ],
+    "rightsNote": "No specimen images imported. For a future iNaturalist import, check observation and each media license independently; not all records are reusable."
+  },
+  "visualApplication": {
+    "shared": [
+      "Responsive full-page room with Home return",
+      "Local dark-glass controls in a luminous spectral field",
+      "Visible selected member name plus color; never color alone",
+      "Readable text and keyboard focus",
+      "Optional animation and reduced motion",
+      "No factual specimens recolored as documentation"
+    ],
+    "music": "Pearl-center piano/chord instrument with restrained cobalt/cyan radiance; technical note names remain readable.",
+    "books": "Warm gold reading light, pearl cards and restrained botanical detail; physical-book controls remain primary.",
+    "insects": "Emerald/cyan study cabinet; actual photos retain their colors; taxonomy and uncertainty are visible.",
+    "threefold": "Form = saved record and identity; Motion = playable/interactive feedback; Meaning = source-linked study and each member’s own notes.",
+    "twelvefold": "Use the natural twelve chromatic pitch classes in music. Do not invent twelve insect species or twelve book preferences to fill a symbolic quota."
+  },
+  "sources": [
+    {
+      "id": "webaudio",
+      "provider": "MDN Web Docs",
+      "title": "Web Audio API best practices",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices",
+      "ref": "turn447search0",
+      "reuse": "Implementation guidance only; use original application code. No copied documentation."
+    },
+    {
+      "id": "justin",
+      "provider": "JustinGuitar",
+      "title": "Beginner Course",
+      "url": "https://www.justinguitar.com/beginner",
+      "ref": "turn449search1",
+      "reuse": "External link only. Free beginner website course; optional products/apps may be paid. No copied lessons or videos."
+    },
+    {
+      "id": "justin-free",
+      "provider": "JustinGuitar",
+      "title": "Free Beginner Course",
+      "url": "https://www.justinguitar.com/signup/free-beginner-course",
+      "ref": "turn449search0",
+      "reuse": "Official free-course confirmation. Account may be offered; link rather than bundle."
+    },
+    {
+      "id": "theory",
+      "provider": "musictheory.net",
+      "title": "Lessons",
+      "url": "https://www.musictheory.net/lessons",
+      "ref": "turn430search0",
+      "reuse": "Free external lessons. No license to reproduce lessons verified; link only."
+    },
+    {
+      "id": "theory-exercises",
+      "provider": "musictheory.net",
+      "title": "Exercises",
+      "url": "https://www.musictheory.net/exercises",
+      "ref": "turn430search1",
+      "reuse": "Free external exercises. No copied content."
+    },
+    {
+      "id": "ableton",
+      "provider": "Ableton",
+      "title": "Learning Music",
+      "url": "https://learningmusic.ableton.com/",
+      "ref": "turn449view1",
+      "reuse": "External browser lessons; free access confirmed by official announcement turn430search27. No lesson/audio copying."
+    },
+    {
+      "id": "musiclab",
+      "provider": "Google Creative Lab",
+      "title": "Chrome Music Lab",
+      "url": "https://musiclab.chromeexperiments.com/",
+      "ref": "turn430search5",
+      "reuse": "External tool links. Embedding, source-code licensing and Edge interactivity not tested."
+    },
+    {
+      "id": "shared-piano",
+      "provider": "Google Creative Lab",
+      "title": "Shared Piano",
+      "url": "https://musiclab.chromeexperiments.com/Shared-Piano/",
+      "ref": "turn448view0",
+      "reuse": "External tool only; page reachable but no readable content. Function described by official Experiments with Google turn430search10."
+    },
+    {
+      "id": "song-maker",
+      "provider": "Google Creative Lab",
+      "title": "Song Maker",
+      "url": "https://musiclab.chromeexperiments.com/Song-Maker/",
+      "ref": "turn448view1",
+      "reuse": "External tool only. Retrieval returned Chrome guidance, so keep optional and do not promise Edge compatibility."
+    },
+    {
+      "id": "pg-license",
+      "provider": "Project Gutenberg",
+      "title": "License policy",
+      "url": "https://www.gutenberg.org/policy/license",
+      "ref": "turn430search26",
+      "reuse": "Catalogs identify the included texts as public domain in the USA. Gutenberg trademark/license provisions still apply to Gutenberg-packaged redistribution. No text bundled in this increment."
+    },
+    {
+      "id": "pg-1342",
+      "provider": "Project Gutenberg",
+      "title": "Pride and Prejudice",
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "ref": "turn437view1",
+      "reuse": "Catalog states public domain in the USA; free online reading and ebook download options."
+    },
+    {
+      "id": "pg-11",
+      "provider": "Project Gutenberg",
+      "title": "Alice’s Adventures in Wonderland",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "ref": "turn437view2",
+      "reuse": "Catalog states public domain in the USA; free online reading and ebook download options."
+    },
+    {
+      "id": "pg-113",
+      "provider": "Project Gutenberg",
+      "title": "The Secret Garden",
+      "url": "https://www.gutenberg.org/ebooks/113",
+      "ref": "turn437view3",
+      "reuse": "Catalog states public domain in the USA; free online reading and ebook download options."
+    },
+    {
+      "id": "pg-45",
+      "provider": "Project Gutenberg",
+      "title": "Anne of Green Gables",
+      "url": "https://www.gutenberg.org/ebooks/45",
+      "ref": "turn448view3",
+      "reuse": "Catalog states public domain in the USA; free online reading and ebook download options."
+    },
+    {
+      "id": "standard-about",
+      "provider": "Standard Ebooks",
+      "title": "About Standard Ebooks",
+      "url": "https://standardebooks.org/about",
+      "ref": "turn449search10",
+      "reuse": "Source text and art believed US public domain; Standard Ebooks dedicates its contributions to public domain. Scope is ebook files, not every website asset."
+    },
+    {
+      "id": "standard-austen",
+      "provider": "Standard Ebooks",
+      "title": "Pride and Prejudice",
+      "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+      "ref": "turn449search8",
+      "reuse": "Official catalog verified by search. Direct reader returned unsupported XHTML, not a title failure. Country-specific copyright caveat on catalog."
+    },
+    {
+      "id": "standard-cc0",
+      "provider": "Standard Ebooks",
+      "title": "Pride and Prejudice ebook source",
+      "url": "https://github.com/standardebooks/jane-austen_pride-and-prejudice",
+      "ref": "turn449search11",
+      "reuse": "Contributors dedicate their work under CC0 1.0. Underlying text/art believed US public domain; other jurisdictions must be checked."
+    },
+    {
+      "id": "ua-monsoon",
+      "provider": "University of Arizona",
+      "title": "Bug Bonanza: 7 Big, Colorful Critters to Try to Spot This Monsoon Season",
+      "url": "https://news.arizona.edu/news/bug-bonanza-7-big-colorful-critters-try-spot-monsoon-season",
+      "ref": "turn437view0",
+      "reuse": "Original short paraphrases and source links only. No permissive photo/text license established. Photos have individual credits."
+    },
+    {
+      "id": "asdm-wasps",
+      "provider": "Arizona-Sonora Desert Museum",
+      "title": "Wasps — Justin O. Schmidt",
+      "url": "https://desertmuseum.org/books/nhsd_wasps.php",
+      "ref": "turn449view0",
+      "reuse": "Short original paraphrases and links only. No permissive text/photo license established."
+    },
+    {
+      "id": "ua-legacy",
+      "provider": "University of Arizona Cooperative Extension",
+      "title": "Mesquite and Palo Verde Trees for the Urban Landscape",
+      "url": "https://extension.arizona.edu/publication/mesquite-and-palo-verde-trees-urban-landscape",
+      "ref": "turn435search5",
+      "reuse": "Reference link only; includes older/conflicting taxon spellings. Not adopted as a current taxonomy authority."
+    },
+    {
+      "id": "inat-license",
+      "provider": "iNaturalist",
+      "title": "What are licenses? How can I update the licenses on my content?",
+      "url": "https://help.inaturalist.org/en/support/solutions/articles/151000175695",
+      "ref": "turn447search1",
+      "reuse": "Users retain ownership. Observation, photo and sound licenses must be checked separately; default CC BY-NC is not universal permission."
+    },
+    {
+      "id": "inat-search",
+      "provider": "iNaturalist",
+      "title": "How to use iNaturalist Search URLs",
+      "url": "https://help.inaturalist.org/en/support/solutions/articles/151000170738",
+      "ref": "turn447search5",
+      "reuse": "External search resource only; no automatic data/photo import."
+    },
+    {
+      "id": "ncbi-dynastes",
+      "provider": "NCBI Taxonomy",
+      "title": "Dynastes grantii",
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=60843&mode=Info",
+      "ref": "turn447search27",
+      "reuse": "Spelling cross-check only; not a stand-alone determination of any photographed specimen."
+    }
+  ]
+}

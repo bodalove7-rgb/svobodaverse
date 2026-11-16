@@ -1,0 +1,27 @@
+{
+  "schema": "svobodaverse-mineral-pilot-baseline/1",
+  "sourceCommit": "b0b9050ce2ae391016fd751070ed6dd0cd526706",
+  "registry": {
+    "count": 3383,
+    "edgesSha256": "49c3c55429d8bc9dac148c20c3e74f38271f460ba2a98d37aa1c84112440e454",
+    "version": "relationships/ebf224363eb156c2"
+  },
+  "tables": {
+    "resources": {
+      "rowCount": 968,
+      "rowsSha256": "5a83cd46c941dadb9615dc56b2e17eb2edc43f00378440fa0afac59f8081b6f1"
+    },
+    "resource-elements": {
+      "rowCount": 606,
+      "rowsSha256": "19eda5c118e27a2ed32fb460863cc7df3575fbe6e7b3d9725084f1702d70ea87"
+    },
+    "resource-categories": {
+      "rowCount": 1821,
+      "rowsSha256": "00fb1cb25f690bf41b31767b9f34cff80e2c906ee4404ccd23d6a6506a4db947"
+    },
+    "sources": {
+      "rowCount": 23,
+      "rowsSha256": "fa034b9fdba87bda1c040ea0ed8582a0e02ffd27dd940538a9a1d7d76dc48688"
+    }
+  }
+}

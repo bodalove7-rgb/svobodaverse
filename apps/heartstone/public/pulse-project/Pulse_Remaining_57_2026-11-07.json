@@ -1,0 +1,580 @@
+{
+  "as_of": "2026-11-07",
+  "snapshot": "Hosted HeartStone v42 / 64cb1bb2b07fa54b08f6fe6e78cce77fc8fa3779, before newly authored review candidates.",
+  "count": 57,
+  "complete_in_baseline": 21,
+  "not_present_in_baseline": 57,
+  "scope": "Source census, not a canon seal or claim that no other writing exists elsewhere. Expanded editions and review candidates do not increment this baseline.",
+  "identities": [
+    {
+      "trusted_id": "sp-01",
+      "exact_pair": "COSMOS × COSMOS",
+      "canonical_title": "COSMOS Knows Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-02",
+      "exact_pair": "SACRED × SACRED",
+      "canonical_title": "SACRED Meets Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-03",
+      "exact_pair": "PSYCHE × PSYCHE",
+      "canonical_title": "PSYCHE Sees Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-05",
+      "exact_pair": "BREATH-AIR-WATER × BREATH-AIR-WATER",
+      "canonical_title": "BREATH, AIR and WATER Flow",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-06",
+      "exact_pair": "FIELD × FIELD",
+      "canonical_title": "FIELD Reveals Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-07",
+      "exact_pair": "LIFE × LIFE",
+      "canonical_title": "LIFE Transforms Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-08",
+      "exact_pair": "PLANT KINGDOM × PLANT KINGDOM",
+      "canonical_title": "PLANT KINGDOM Speaks",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-09",
+      "exact_pair": "TOUCH × TOUCH",
+      "canonical_title": "TOUCH Meets Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-10",
+      "exact_pair": "BODY × BODY",
+      "canonical_title": "BODY Masters Itself",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "sp-11",
+      "exact_pair": "EARTH × EARTH",
+      "canonical_title": "EARTH Remembers",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-17",
+      "exact_pair": "SACRED × PLANT KINGDOM",
+      "canonical_title": "Holy Plants and Sacred Smoke",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-29",
+      "exact_pair": "PSYCHE × EARTH",
+      "canonical_title": "The Lithium Field",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-44",
+      "exact_pair": "BREATH-AIR-WATER × EARTH",
+      "canonical_title": "The Earth Breathes",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-63",
+      "exact_pair": "TOUCH × MATTER",
+      "canonical_title": "Pressure, Piezoelectricity, and Chemical Cascade",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-02",
+      "exact_pair": "COSMOS × PSYCHE",
+      "canonical_title": "The Starry Mind",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-03",
+      "exact_pair": "COSMOS × HEART",
+      "canonical_title": "The Sun and Its Mirror",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-04",
+      "exact_pair": "COSMOS × BREATH-AIR-WATER",
+      "canonical_title": "Lunar Tides and Cellular Water",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-05",
+      "exact_pair": "COSMOS × FIELD",
+      "canonical_title": "The Music of the Spheres",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-06",
+      "exact_pair": "COSMOS × LIFE",
+      "canonical_title": "Biological Rhythms and Astronomical Clocks",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-08",
+      "exact_pair": "COSMOS × TOUCH",
+      "canonical_title": "The Astrological Body",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-10",
+      "exact_pair": "COSMOS × EARTH",
+      "canonical_title": "Every Atom Born in a Star",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-13",
+      "exact_pair": "SACRED × HEART",
+      "canonical_title": "The Secret Chamber and the Sacred Flame",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-14",
+      "exact_pair": "SACRED × BREATH-AIR-WATER",
+      "canonical_title": "Breath as Decree, Water as Sacrament",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-16",
+      "exact_pair": "SACRED × LIFE",
+      "canonical_title": "Metamorphosis as Resurrection",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-18",
+      "exact_pair": "SACRED × TOUCH",
+      "canonical_title": "The Laying On of Hands",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-19",
+      "exact_pair": "SACRED × BODY",
+      "canonical_title": "The Temple Body",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-20",
+      "exact_pair": "SACRED × EARTH",
+      "canonical_title": "Holy Ground",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-21",
+      "exact_pair": "SACRED × MATTER",
+      "canonical_title": "The Great Work as Spiritual Alchemy",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-22",
+      "exact_pair": "PSYCHE × HEART",
+      "canonical_title": "The Intelligence of the Feeling Body",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-23",
+      "exact_pair": "PSYCHE × BREATH-AIR-WATER",
+      "canonical_title": "The Breath That Thinks",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-24",
+      "exact_pair": "PSYCHE × FIELD",
+      "canonical_title": "The Observer Effect in Living Consciousness",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-25",
+      "exact_pair": "PSYCHE × LIFE",
+      "canonical_title": "The Epigenetic Mind",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-26",
+      "exact_pair": "PSYCHE × PLANT KINGDOM",
+      "canonical_title": "The Flower and the Wound",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-27",
+      "exact_pair": "PSYCHE × TOUCH",
+      "canonical_title": "Hands That Know the Story",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-34",
+      "exact_pair": "HEART × PLANT KINGDOM",
+      "canonical_title": "Cacao, Rose, and the Heart's Botanicals",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-35",
+      "exact_pair": "HEART × TOUCH",
+      "canonical_title": "Polarity and the Cardiac Field",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-36",
+      "exact_pair": "HEART × BODY",
+      "canonical_title": "Training the Physical Heart",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-39",
+      "exact_pair": "BREATH-AIR-WATER × FIELD",
+      "canonical_title": "Prana, Biophotons, and the Physics of Breath",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-41",
+      "exact_pair": "BREATH-AIR-WATER × PLANT KINGDOM",
+      "canonical_title": "The Breathing Forest",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-42",
+      "exact_pair": "BREATH-AIR-WATER × TOUCH",
+      "canonical_title": "The Touch of the Tide",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-43",
+      "exact_pair": "BREATH-AIR-WATER × BODY",
+      "canonical_title": "The Elite Athlete's Hidden Variable",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-46",
+      "exact_pair": "FIELD × LIFE",
+      "canonical_title": "Biophotons and the Morphic Field",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-47",
+      "exact_pair": "FIELD × PLANT KINGDOM",
+      "canonical_title": "The Living Light of Plants",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-49",
+      "exact_pair": "FIELD × BODY",
+      "canonical_title": "The Bioelectric Training Body",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-50",
+      "exact_pair": "FIELD × EARTH",
+      "canonical_title": "Crystal Electrodynamics and the Planetary Biofield",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-51",
+      "exact_pair": "FIELD × MATTER",
+      "canonical_title": "Quantum Chemistry: Physics and Matter at the Threshold",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-52",
+      "exact_pair": "LIFE × PLANT KINGDOM",
+      "canonical_title": "The Underground Mind",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-53",
+      "exact_pair": "LIFE × TOUCH",
+      "canonical_title": "The Biology of Healing Contact",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-56",
+      "exact_pair": "LIFE × MATTER",
+      "canonical_title": "Chemistry Is Biology's Mother Tongue",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-58",
+      "exact_pair": "PLANT KINGDOM × BODY",
+      "canonical_title": "You Are What the Soil Ate",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-59",
+      "exact_pair": "PLANT KINGDOM × EARTH",
+      "canonical_title": "From Volcanic Ash to Healing Root",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-60",
+      "exact_pair": "PLANT KINGDOM × MATTER",
+      "canonical_title": "Phytochemistry: Plants as Living Laboratories",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-61",
+      "exact_pair": "TOUCH × BODY",
+      "canonical_title": "Manual Mastery and the Athletic Body",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-62",
+      "exact_pair": "TOUCH × EARTH",
+      "canonical_title": "Stone Medicine: Geological Bodywork",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-64",
+      "exact_pair": "BODY × EARTH",
+      "canonical_title": "You Are Made of Stars and Stone",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-65",
+      "exact_pair": "BODY × MATTER",
+      "canonical_title": "The Biochemistry of the Trained Body",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    },
+    {
+      "trusted_id": "connection-66",
+      "exact_pair": "EARTH × MATTER",
+      "canonical_title": "Geological Alchemy",
+      "baseline_full_prose_status": "full_prose_not_present_in_reviewed_baseline",
+      "chapter_title": "",
+      "prose_words": null,
+      "production_wave_verified": null,
+      "note": "Trusted identity retained; no guessed future production wave."
+    }
+  ]
+}

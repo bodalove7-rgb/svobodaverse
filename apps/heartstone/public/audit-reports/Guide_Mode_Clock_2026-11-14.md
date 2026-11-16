@@ -1,0 +1,15 @@
+# Svobo-Guide Mode · Cosmic Clock first increment
+
+14 November 2026 · HeartStone hosted source baseline `54ae9450b8ef9b9add688c302873870b5bc92f81` · source implementation verified; live acceptance remains open.
+
+Boda approved the four Guide Mode directions within the existing Guide and ledger project. The project planner adds clock orientation, correspondence workspace, reversible Body controls, response context and the Body avatar as open milestones. An existing private plan can use its additive source-step control, preserving its saved notes and checks.
+
+The first code increment connects explicit Clock-opening requests in the embedded Guide dock to the existing Cosmic Clock. The parent checks the source and origin, opens the page, checks the time-layer section and supplies its selected study instant and 12/24-hour period. Requests containing now or today select a fresh instant. The Guide gets a server-recomputed context and can return to the previous page. Full chat answers questions without claiming it opened the page. Unknown or failed page actions retain the draft and do not start a paid response. Normal dock questions refresh the page context before a paid turn; saved retries keep their original identity and context.
+
+The Why this reply card summarizes context actually supplied to a completed or partial saved turn, including available selected Body study, clock context, journal source identities, confirmed notes, kept studies and published source identities. It provides a route to the existing personal memory desk. This view describes inputs; it cannot expose the model's hidden reasoning or prove which input caused a particular sentence. Older saved turns can have incomplete receipts.
+
+The Body avatar focus work remains an isolated prototype. Three software tests cover focus, undo and changed viewer/camera conditions. It is not connected to the Guide or published as a user-facing control. Correspondence workspace and other display actions remain open. Anatomical elbow remains on hold at 6/12.
+
+Svobo-Guide completed a real agent-authored consultation on 14 November. It advised checking selected time versus now, mapping Clock and Breath separately, matching action IDs, checking page readiness and handling late results. Its saved reply was revision 3 in thread `e3b81551-b254-41be-9837-d2cfa7b7ab94`. The method receipt listed three selected references and zero executed reference-tool calls. The Guide could not inspect the live page or execute navigation from that consultation.
+
+Verification: 40 focused Guide and planner tests passed, as did the hosted production build and compiled linked-route authentication and methods smoke. The isolated Body focus prototype passed three tests. Live acceptance remains open before calling the action complete. In particular, return to the former page does not yet restore a specific camera or scroll position. Clock navigation currently recognizes a bounded set of explicit phrases in the HeartStone dock. The other three apps have not been tested in this increment. The relationship registry was not extended because this pass added no newly reviewed relationship source.

@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="classroom-study.css">
       <link rel="stylesheet" href="rainbow-mineral.css">
       <link rel="stylesheet" href="performance-study.css">
-    <link rel="stylesheet" href="body3d.css">
+    <link rel="stylesheet" href="body3d.css?v=20261114c">
   <link rel="stylesheet" href="body3d-study-next.css">
     <link rel="stylesheet" href="star-lab.css">
     <link rel="stylesheet" href="navigation-health.css">
@@ -45,7 +45,14 @@
 <link rel="stylesheet" href="resonance-home.css">
 <script defer src="resonance-home.js"></script>
 <script type="module" src="/shared-field/shared-field.js"></script><link rel="stylesheet" href="reflexology-study.css">
-</head>
+<link rel="stylesheet" href="/hearths.css"><link rel="stylesheet" href="/hearth-variation.css">
+<link rel="stylesheet" href="/governance-dashboard.css">
+<link rel="stylesheet" href="/sky-calendar.css">
+<script type="module" src="/sky-calendar.mjs"></script>
+<script type="module" src="/guide-reply-standard.mjs"></script>
+<link rel="stylesheet" href="/project-plans/project-plans.css">
+<link rel="stylesheet" href="/orientation-portals.css">
+<link rel="stylesheet" href="/svobo-guide-dock.css?v=20261114c"><script defer src="/svobo-guide-dock.js?v=20261114c"></script><link rel="stylesheet" href="/rhythm-dock.css"><script type="module" src="/rhythm-dock.js"></script><link rel="stylesheet" href="/boda-vibe.css"><script type="module" src="/boda-vibe.js"></script><link rel="stylesheet" href="/five-elements-study.css"><script defer src="/five-elements-study.js"></script><script src="/svobodasearch-engine.js"></script><script defer src="/knowledge-doors.js"></script><script type="module" src="/resource-body/overlay.js"></script></head>
   <body>
     <div class="svo-radiance-wash" aria-hidden="true"></div>
     <div class="app-shell">
@@ -128,7 +135,25 @@
             </div>
             <div class="hearth-invocation"><strong>Everything Goes With Everything</strong><span>Build the Breath, not the Universe.</span></div>
           </div>
+          <div class="classroom-home-doorway living-light-home-doorway"><a href="/living-light/" style="display:block;padding:14px 18px;border:1px solid #9dc9ff;border-radius:12px;background:linear-gradient(120deg,#112b53,#20305c);color:#fff;text-decoration:none;box-shadow:0 0 14px #5599ff66"><span style="display:block;color:#b9d9ff;font-size:.82em">Study reference · work in progress</span><strong style="display:block;margin:4px 0">✦ Open TSL Living Light Reference</strong><small>Explore 100 entries · a living encyclopedia growing toward 500</small></a></div>
           <div class="classroom-home-doorway"><button type="button" data-view="audit-trail"><span>Builder continuity</span><strong>Audit Trail &amp; Build Records</strong><small>Original reports, named limits and next steps · open one report at a time</small></button></div>
+          <details id="heartstone-sky-calendar">
+            <summary>Sky calendar · Sun &amp; Moon</summary>
+            <p>Select a date for Sun and Moon signs, Moon phase and season. Dates use Arizona time.</p>
+            <div class="sky-calendar-tools">
+              <button type="button" data-sky-move="-1" aria-label="Previous calendar months">←</button>
+              <button type="button" data-sky-today>Today</button>
+              <button type="button" data-sky-move="1" aria-label="Next calendar months">→</button>
+              <label>View <select><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></label>
+              <label>Go to month <input type="month" min="1900-01" max="2100-12"></label>
+            </div>
+            <section class="sky-date-details" aria-live="polite"></section>
+            <div class="sky-months"></div>
+            <details><summary>Calendar sources</summary>
+              <p><span data-sky-source></span> calculates geocentric tropical signs and Northern Hemisphere astronomical seasons. The day summary uses noon Arizona time. Eclipse entries show global peaks. NOAA reports observed flare peaks on a rolling seven-day feed.</p>
+              <p><a href="https://svobodex-family-world.bodalove7.chatgpt.site/#hearth/02">Open SvobodeX’s family calendar and notes</a> · <a href="https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json">NOAA flare feed</a></p>
+            </details>
+          </details>
           <div id="home-hub" class="home-hub" aria-label="Twelvefold realm navigation"></div>
           <div id="home-realm-key" class="home-realm-key"></div>
           <div class="classroom-home-doorway">
@@ -154,7 +179,15 @@
         </section>
 
         <section id="matrix" class="view matrix-view" data-view-panel="matrix" aria-labelledby="matrix-overview-title">
-          <div id="svobodaverse-matrix-overview"></div><div class="classroom-home-doorway"><button type="button" data-view="audit-trail"><span>Tribodas Governance · continuity</span><strong>Open Audit Trail &amp; Build Records</strong><small>Verbatim reports; dates and remaining work remain visible</small></button></div>
+          <section id="project-completion-plans" class="project-plans" aria-labelledby="project-plans-title">
+            <p class="eyebrow">Finish the breath · preserve where to resume</p>
+            <h2 id="project-plans-title">Project finish lines &amp; working checklists</h2>
+            <p>One amendable plan per project: what completion means, evidence for finished steps, what remains, and the next complete action. Checklists complement the Build &amp; Audit Trail.</p>
+            <p data-plan-status role="status">Open Governance to load the reviewed checklists and your private saved progress.</p>
+            <div class="pp-grid" data-plan-grid></div>
+          </section>
+          <details class="temple-card" id="guide-reply-standard"><summary>Svobo-Guide reply standard</summary><div data-guide-reply-standard></div><p><a href="/terra-chat/">Open Svobo-Guide</a></p></details>
+          <details class="temple-card" id="terra-orientation-panel"><summary>Terra orientation &amp; scoped app checks</summary><p>A reviewed orientation packet plus current private planning status. Pass/fail applies only to the check and timestamp shown; unchecked apps stay unknown.</p><button type="button">Review orientation and run read-only checks</button><div data-terra-orientation-output role="status"></div></details><details class="temple-card" id="personal-study-memory-door"><summary>Evidence, personal meanings &amp; dated study history</summary><p>Review versioned relationships, confirm your own corrections and meanings, or return to deliberately kept body studies. Sources remain separate from personal context.</p><a href="/study-memory/index.html">Open evidence &amp; personal study memory</a></details><details class="temple-card" id="terra-conversation-door"><summary>Svobo-Guide · ongoing chat &amp; TriBodasLens roles</summary><p>Speak with Svobo-Guide through BodaLantern’s guiding voice or choose Analyst, Researcher, SvoArchitect or SvoBuilder. Conversations, available memory and source references remain inspectable.</p><a href="/terra-chat/">Open Svobo-Guide conversation</a> · <a href="/terra-methods/">Review Guide methods, references and implementation plan</a><p id="source-catalogue-live">Source coverage is maintained in the evidence desk and App Knowledge Library.</p><a href="/study-memory/">Review source coverage and personal memory</a></details><p><a href="/audit-reports/Hearth_Sweep_Health_2026-11-09_P26.md">Twelve-hearth color sweep · current coverage and next rooms</a></p><div id="svobodaverse-matrix-overview"></div><div class="classroom-home-doorway"><button type="button" data-view="audit-trail"><span>Tribodas Governance · continuity</span><strong>Open Audit Trail &amp; Build Records</strong><small>Verbatim reports; dates and remaining work remain visible</small></button></div>
         </section>
 
         <section id="firstbreath" class="view" data-view-panel="firstbreath" aria-labelledby="first-breath-title">
@@ -431,6 +464,15 @@
             </div>
             <div id="body-live-summary" class="body-live-summary" aria-live="polite"></div>
           </div>
+
+          <details class="body-control-group" id="movement-study-portal">
+            <summary>Svobodaverse Movement · study and meaning</summary>
+            <p>Explore how a body region moves and what it helps us do. Reflections are optional invitations; point locations are approximate study registrations.</p>
+            <label for="movement-region">Choose a body region</label>
+            <select id="movement-region"><option>Open this card to load the study</option></select>
+            <div id="movement-study-content" aria-live="polite"></div>
+            <p><a href="/audit-reports/Svobodaverse_Movement_Research_2026-11-07.md">Movement research and evidence</a></p>
+          </details>
 
           <div class="body-master-controls" aria-label="HeartStone Body master controls">
             <div class="body-control-group body-preset-control-group">
@@ -872,9 +914,15 @@
     <script src="spectroscopy_cabinet.js"></script>
     <script src="periodic_table_pilot.js"></script>
     <script src="first_breath_gateway.js"></script>
+    <script src="journal-terms.js"></script>
+    <script src="journal-fields.js"></script>
+    <script src="/personal-study.js"></script><script src="/terra-study-links.js"></script>
+    <script src="ascension-journal.js"></script>
     <script src="first_breath_daily.js"></script>
     <script src="first_breath_memory.js"></script>
     <script src="first_breath_ai.js"></script>
+<script src="first-breath-auto.js"></script>
+<script src="/guide-feedback.js" defer></script>
     <script src="chakra_room.js"></script>
     <script src="image_resonance_registry.js?v=0.1"></script>
     <script src="vendor/suncalc.js"></script>
@@ -932,6 +980,7 @@
     <script src="study-image-cabinet.js"></script>
     <script src="living-kingdoms.js"></script>
     <script src="image-embed.js"></script>
+    <script src="image-ledger.js"></script>
     <script src="image-resonance-studio.js"></script>
     <script src="somatic-study-data.js"></script>
     <script src="somatic-study.js"></script>
@@ -945,7 +994,7 @@
     <script src="rainbow-bridge.js"></script>
     <script src="globe-runtime.js"></script>
     <script src="muscle-action-data.js"></script>
-    <script src="body3d-runtime.js"></script>
+    <script src="body3d-runtime.js?v=20261114c"></script>
 <script defer src="reflexology-study-index.js"></script>
 <script defer src="reflexology-study.js"></script>
     <script src="portable-study.js"></script>
@@ -962,12 +1011,14 @@
     <script src="activity-audit.js"></script>
     <script src="navigation-catalog.js"></script>
     <script src="viewer-directory.js"></script>
+    <script src="audit-grouping.js"></script>
     <script src="audit-trail.js"></script>
     <script src="home-navigation.js"></script>
     <script src="star-look.js"></script>
     <script src="star-lab.js"></script>
     <script src="svobodasearch-engine.js"></script>
   <script src="svobodasearch-adapter.js"></script>
+  <script src="pulse-study.js"></script>
   <script src="private-memory-lens.js"></script><script src="research-search.js"></script><script src="svobodasearch.js"></script>
   <script src="realm-journey-data.js"></script>
 <script src="realm-observatory.js"></script>
@@ -979,6 +1030,7 @@
 <script src="mineral_batch_09c.js"></script>
 <script src="mineral_batch_09d.js"></script>
 <script src="mineral_batch_09e.js"></script>
+<script src="mineral_pilot_p30.js"></script>
 <script src="app.js"></script>
     <script src="study-navigation.js"></script>
     <script src="svobodavibrancy.js"></script>
@@ -986,5 +1038,16 @@
 <script src="workspace-navigation.js"></script>
     <script src="workspace-comfort.js"></script>
 
-  </body>
+    <script type="module" src="./governance-library/governance-library.mjs" data-governance-library="1"></script>
+  <script src="./heartstone-card-collapse.js" defer></script>
+<script src="/hearth-map.js"></script><script src="/hearths.js"></script><script src="/governance-dashboard.js" defer></script>
+<script src="/project-plans/project-plans.js" defer></script>
+<script src="/orientation-portals.js" defer></script>
+<script src="/hearth-variation.js" defer></script>
+<link rel="stylesheet" href="pulse-project.css">
+<script src="pulse-project.js" defer></script>
+<script src="/movement-system/portal.js" defer></script>
+<script src="/terra-orientation.js" defer></script>
+</body>
 </html>
+

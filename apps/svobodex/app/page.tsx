@@ -7,7 +7,7 @@ import {GroundMap,type GroundMapPreset} from './components/GroundMap';
 import {FamilyBoard} from './components/FamilyBoard';
 import {FamilyPlans} from './components/FamilyPlans';
 import {HearthCards} from './components/HearthCards';
-import {GlobalGuide} from './components/GlobalGuide';
+import {SvoboGuide as GlobalGuide} from './components/SvoboGuide';
 import {HearthCalendar} from './components/HearthCalendar';
 import {HearthMusic} from './components/HearthMusic';
 import {PhotoHive} from './components/PhotoHive';

@@ -1,0 +1,46 @@
+{
+  "schema": "svobodaverse-wrist-plan/1",
+  "version": "wrist-plan/2026-11-10.1",
+  "status": "planning-only-not-mounted",
+  "baseline": "a34f50671ed9164c96026e2d40c7d8f8642a9709",
+  "priorRegistryCount": 3386,
+  "priorRegistryEdgesSha256": "7c4bac71d61d4442cfe79e9e27cf361a8956213e2a7afbe2bf4dc9ba6341f157",
+  "frame": "+Y superior, +Z anterior, -X anatomical right; metres",
+  "neutral": "unresolved; source export zero is not anatomical neutral",
+  "motionClasses": [
+    "wrist-flexion-extension",
+    "wrist-radial-ulnar-deviation",
+    "forearm-pronation-supination"
+  ],
+  "nativeInventory": [
+    {
+      "id": "mesh-skeleton-139",
+      "name": "Capitate bone · right",
+      "side": "right",
+      "rowOrdinal": 925
+    },
+    {
+      "id": "mesh-skeleton-143",
+      "name": "Scaphoid bone · right",
+      "side": "right",
+      "rowOrdinal": 929
+    },
+    {
+      "id": "mesh-skeleton-255",
+      "name": "Capitate bone · left",
+      "side": "left",
+      "rowOrdinal": 1041
+    },
+    {
+      "id": "mesh-skeleton-259",
+      "name": "Scaphoid bone · left",
+      "side": "left",
+      "rowOrdinal": 1045
+    }
+  ],
+  "sourceContract": "/body3d/elbow-educational-handoff-2026-11-10-p30.json",
+  "axisAccepted": false,
+  "softTissueValidated": false,
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7376386/",
+  "nextGate": "Inspect bilateral distal radius, ulna, carpal and third-metacarpal source geometry, declare a candidate frame/neutral and ownership before choosing an educational wrist proxy. No elbow axis transfer."
+}

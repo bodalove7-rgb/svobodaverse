@@ -1,0 +1,968 @@
+{
+  "schema": "svobodaverse-movement-atlas/1",
+  "title": "Svobodaverse Movement · Form, Motion and Meaning",
+  "asOf": "2026-11-07 America/Phoenix",
+  "status": "proposal for study; identities and meanings have not been canonized",
+  "summary": "A movement can be studied as anatomy and everyday function, then contemplated through optional personally chosen meaning. The body, language, traditional meridian and symbolic layers remain distinct.",
+  "provenance": "Point records refer to current correspondence/body-inventory.json and its BF20 source. Each is a logical identity with approximate reference-model placement, not proof of where the point belongs on moving tissue.",
+  "regions": [
+    {
+      "id": "movement:shoulder",
+      "title": "Shoulder and shoulder girdle",
+      "anatomy": "Glenohumeral motion combines with scapular movement; the shoulder moves in several directions.",
+      "functions": "Places and orients the hand for reaching, carrying or bringing someone close.",
+      "example": "Reaching toward a shelf",
+      "reflection": {
+        "physical": "What support and space help this action?",
+        "mental": "What am I reaching toward in my attention?",
+        "emotional": "How does reaching or resting feel to me?",
+        "spiritual": "I can choose an image of openness while honoring limits."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:LI15",
+          "code": "LI15",
+          "name": "Shoulder Bone",
+          "channel": "LI",
+          "channelElement": "Metal",
+          "fiveShuElement": null,
+          "description": "Anterior-inferior to the acromion process, in the depression when arm is raised to horizontal",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:SI9",
+          "code": "SI9",
+          "name": "True Shoulder",
+          "channel": "SI",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: shoulder girdle; shoulder joint; posterior axillary fold.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:TE14",
+          "code": "TE14",
+          "name": "Shoulder Crevice",
+          "channel": "TE",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: humerus; shoulder girdle; acromial angle.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:elbow",
+      "title": "Elbow bend and straighten",
+      "anatomy": "The humeroulnar and humeroradial complex primarily flexes and extends, approximately hinge-like. Axis orientation and small translations are not proven perfectly fixed.",
+      "functions": "Changes the distance between hand and upper arm, contributing to eating, lifting, working and embracing with other joints.",
+      "example": "Bring a cup toward the mouth",
+      "reflection": {
+        "physical": "Where is support needed while bending or straightening?",
+        "mental": "What would I like to bring closer, or give more room?",
+        "emotional": "Do I notice comfort, effort or another feeling, in my own words?",
+        "spiritual": "I may contemplate receiving and offering as chosen meanings."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:LU5",
+          "code": "LU5",
+          "name": "Cubit Marsh",
+          "channel": "LU",
+          "channelElement": "Metal",
+          "fiveShuElement": "Water",
+          "description": "Cubital (elbow) crease, on the radial side of the biceps tendon",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:LI11",
+          "code": "LI11",
+          "name": "Crooked Pond",
+          "channel": "LI",
+          "channelElement": "Metal",
+          "fiveShuElement": "Earth",
+          "description": "Lateral end of the cubital (elbow) crease when elbow is fully flexed",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:HT3",
+          "code": "HT3",
+          "name": "Lesser Sea",
+          "channel": "HT",
+          "channelElement": "Fire",
+          "fiveShuElement": "Water",
+          "description": "Medial end of the cubital crease when elbow is fully flexed",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:SI8",
+          "code": "SI8",
+          "name": "Small Sea",
+          "channel": "SI",
+          "channelElement": "Fire",
+          "fiveShuElement": "Earth",
+          "description": "Reference landmarks: elbow; humerus bone; olecranon.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:PC3",
+          "code": "PC3",
+          "name": "Marsh at the Crook",
+          "channel": "PC",
+          "channelElement": "Fire",
+          "fiveShuElement": "Water",
+          "description": "Cubital crease, on the ulnar side of the biceps tendon",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:TE10",
+          "code": "TE10",
+          "name": "Heavenly Well",
+          "channel": "TE",
+          "channelElement": "Fire",
+          "fiveShuElement": "Earth",
+          "description": "Reference landmarks: elbow; olecranon; olecranon fossa.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "NISHIWAKI-2009",
+        "TAY-2010",
+        "OPENSTAX-JOINTS",
+        "WHO-POINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:forearm",
+      "title": "Forearm turn",
+      "anatomy": "Pronation and supination involve the proximal and distal radioulnar articulations; radius motion is coupled and the effective axis can change.",
+      "functions": "Helps orient the hand for turning a key, receiving an object or placing a palm down.",
+      "example": "Turn a palm up and then down",
+      "reflection": {
+        "physical": "How does changing hand orientation alter the task?",
+        "mental": "Can I consider another orientation to this question?",
+        "emotional": "What does the turning experience feel like to me?",
+        "spiritual": "I may hold receiving and offering as optional reflections."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:PC6",
+          "code": "PC6",
+          "name": "Inner Pass",
+          "channel": "PC",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "2 cun above the wrist crease, between the palmaris longus and flexor carpi radialis tendons",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:TE5",
+          "code": "TE5",
+          "name": "Outer Pass",
+          "channel": "TE",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "2 cun above the dorsal wrist crease, between the radius and ulna",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:LU5",
+          "code": "LU5",
+          "name": "Cubit Marsh",
+          "channel": "LU",
+          "channelElement": "Metal",
+          "fiveShuElement": "Water",
+          "description": "Cubital (elbow) crease, on the radial side of the biceps tendon",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:LI11",
+          "code": "LI11",
+          "name": "Crooked Pond",
+          "channel": "LI",
+          "channelElement": "Metal",
+          "fiveShuElement": "Earth",
+          "description": "Lateral end of the cubital (elbow) crease when elbow is fully flexed",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "NISHIWAKI-2009",
+        "TAY-2010",
+        "DRUJ-2021",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:wrist",
+      "title": "Wrist",
+      "anatomy": "The wrist complex flexes, extends and deviates toward the radius or ulna; hand position also depends on the forearm.",
+      "functions": "Adjusts the position of the hand for grasping, writing and supporting objects.",
+      "example": "Angle the hand to write",
+      "reflection": {
+        "physical": "What angle is comfortable for the activity?",
+        "mental": "What small adjustment helps my task?",
+        "emotional": "Do I notice ease, effort or something else?",
+        "spiritual": "I may reflect on adaptation and choice."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:LU9",
+          "code": "LU9",
+          "name": "Supreme Abyss",
+          "channel": "LU",
+          "channelElement": "Metal",
+          "fiveShuElement": "Earth",
+          "description": "Radial wrist crease, in the depression lateral to the radial artery",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:HT7",
+          "code": "HT7",
+          "name": "Spirit Gate",
+          "channel": "HT",
+          "channelElement": "Fire",
+          "fiveShuElement": "Earth",
+          "description": "Ulnar end of the wrist crease, in the depression on the radial side of the pisiform bone",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:PC6",
+          "code": "PC6",
+          "name": "Inner Pass",
+          "channel": "PC",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "2 cun above the wrist crease, between the palmaris longus and flexor carpi radialis tendons",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:TE5",
+          "code": "TE5",
+          "name": "Outer Pass",
+          "channel": "TE",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "2 cun above the dorsal wrist crease, between the radius and ulna",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:hand-fingers",
+      "title": "Hand, thumb and fingers",
+      "anatomy": "Finger joints flex and extend, with additional motion at the knuckles; thumb opposition supports many grips.",
+      "functions": "Hands can touch, type, garden, communicate and hold; individual abilities and adaptations differ.",
+      "example": "Bring thumb and fingertip together",
+      "reflection": {
+        "physical": "What grip or tool fits this person and activity?",
+        "mental": "How do I shape a small, deliberate action?",
+        "emotional": "What does contact or release evoke for me?",
+        "spiritual": "I may choose to contemplate making, giving or receiving."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:LI1",
+          "code": "LI1",
+          "name": "Shang Yang",
+          "channel": "LI",
+          "channelElement": "Metal",
+          "fiveShuElement": "Metal",
+          "description": "Radial corner of the index fingernail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:LU11",
+          "code": "LU11",
+          "name": "Lesser Shang",
+          "channel": "LU",
+          "channelElement": "Metal",
+          "fiveShuElement": "Wood",
+          "description": "Radial corner of the thumbnail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:PC9",
+          "code": "PC9",
+          "name": "Middle Rushing",
+          "channel": "PC",
+          "channelElement": "Fire",
+          "fiveShuElement": "Wood",
+          "description": "Center of the tip of the middle finger",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:HT9",
+          "code": "HT9",
+          "name": "Lesser Rushing",
+          "channel": "HT",
+          "channelElement": "Fire",
+          "fiveShuElement": "Wood",
+          "description": "Radial corner of the little fingernail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:SI1",
+          "code": "SI1",
+          "name": "Lesser Marsh",
+          "channel": "SI",
+          "channelElement": "Fire",
+          "fiveShuElement": "Metal",
+          "description": "Ulnar corner of the little fingernail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:TE1",
+          "code": "TE1",
+          "name": "Rushing Pass",
+          "channel": "TE",
+          "channelElement": "Fire",
+          "fiveShuElement": "Metal",
+          "description": "Ulnar corner of the ring fingernail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:LI4",
+          "code": "LI4",
+          "name": "Joining Valley",
+          "channel": "LI",
+          "channelElement": "Metal",
+          "fiveShuElement": null,
+          "description": "Dorsum of hand, at the midpoint of the 2nd metacarpal bone (webbing of thumb and index finger)",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "FINGER-2023",
+        "OPENSTAX-MOVEMENT",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:neck",
+      "title": "Neck and head",
+      "anatomy": "Several cervical joints share flexion, extension, side-bending and rotation; the upper cervical joints contribute distinct motions.",
+      "functions": "Supports and positions the head, allowing vision, hearing, breathing and attention to meet the environment.",
+      "example": "Turn toward a voice",
+      "reflection": {
+        "physical": "What movement and support are comfortable?",
+        "mental": "Where might I direct attention next?",
+        "emotional": "What does turning toward or away feel like?",
+        "spiritual": "I may reflect on orientation and listening."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:GB20",
+          "code": "GB20",
+          "name": "Wind Pool",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": null,
+          "description": "In the depression between the upper ends of the sternocleidomastoid and trapezius muscles, below the occiput",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:GB21",
+          "code": "GB21",
+          "name": "Shoulder Well",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": null,
+          "description": "Midpoint of the line connecting the C7 spinous process and the acromion (midpoint of the trapezius)",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:jaw",
+      "title": "Jaw and temporomandibular joint",
+      "anatomy": "Jaw opening combines rotation and gliding, with closing, forward and side-to-side motions.",
+      "functions": "Contributes to speaking, chewing and expression in coordination with other structures.",
+      "example": "Speak or chew",
+      "reflection": {
+        "physical": "What range and support are comfortable?",
+        "mental": "What do I wish to express or leave unsaid?",
+        "emotional": "What feeling, if any, do I notice when speaking?",
+        "spiritual": "I may reflect on a voice that can speak and rest."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:ST6",
+          "code": "ST6",
+          "name": "Jaw Bone",
+          "channel": "ST",
+          "channelElement": "Earth",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: mandible; face.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:ST7",
+          "code": "ST7",
+          "name": "Below the Joint",
+          "channel": "ST",
+          "channelElement": "Earth",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: zygomatic arch; mandibular notch; face.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:GB2",
+          "code": "GB2",
+          "name": "Meeting of Hearing",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: mandible; face; intertragic notch.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:SI19",
+          "code": "SI19",
+          "name": "Palace of Hearing",
+          "channel": "SI",
+          "channelElement": "Fire",
+          "fiveShuElement": null,
+          "description": "Anterior to the tragus of the ear, in the depression formed when the mouth is slightly open",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:spine",
+      "title": "Spine and back",
+      "anatomy": "Small motions across multiple vertebral segments combine into bending, extension, side-bending and rotation.",
+      "functions": "Supports and positions the trunk while enabling adaptable movement and protection.",
+      "example": "Turn the trunk to look behind",
+      "reflection": {
+        "physical": "What support, range and position fit me?",
+        "mental": "What structure helps me meet this task?",
+        "emotional": "What do support and rest mean to me today?",
+        "spiritual": "I may reflect on steadiness with flexibility."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:BL23",
+          "code": "BL23",
+          "name": "Kidney Shu",
+          "channel": "BL",
+          "channelElement": "Water",
+          "fiveShuElement": null,
+          "description": "1.5 cun lateral to the lower border of the spinous process of L2",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:breath",
+      "title": "Breathing and rib cage",
+      "anatomy": "Breathing is a coordinated movement of diaphragm, ribs and other tissues, not one joint or a guaranteed voluntary experience.",
+      "functions": "Ventilation and speech depend on coordinated changes in the chest and airway.",
+      "example": "Observe a natural breath",
+      "reflection": {
+        "physical": "Let the body choose its own comfortable rhythm.",
+        "mental": "Where does attention settle during a pause?",
+        "emotional": "What do I notice without requiring a particular result?",
+        "spiritual": "I may regard an ordinary breath as an invitation to presence."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:LU1",
+          "code": "LU1",
+          "name": "Middle Palace",
+          "channel": "LU",
+          "channelElement": "Metal",
+          "fiveShuElement": null,
+          "description": "Lateral chest, 1st intercostal space, 6 cun lateral to the midline",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:CV17",
+          "code": "CV17",
+          "name": "Chest Center",
+          "channel": "CV",
+          "channelElement": null,
+          "fiveShuElement": null,
+          "description": "Reference landmarks: anterior thoracic region; fourth intercostal space; anterior median line.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": null,
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY",
+        "OPENSTAX-BREATH"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:hip",
+      "title": "Hip and pelvis",
+      "anatomy": "The hip is a multiaxial ball-and-socket joint; pelvic and spinal movements contribute to whole-body actions.",
+      "functions": "Helps position the leg and transfer forces in activities such as stepping, sitting and standing.",
+      "example": "Rise from a chair with suitable support",
+      "reflection": {
+        "physical": "What balance or assistance makes this action possible?",
+        "mental": "What direction or transition am I considering?",
+        "emotional": "How does this transition feel to me?",
+        "spiritual": "I may reflect on movement between stability and change."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:GB29",
+          "code": "GB29",
+          "name": "Stationary Crevice",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: greater trochanter; buttock region; anterior superior iliac spine.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:GB30",
+          "code": "GB30",
+          "name": "Jumping Circle",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": null,
+          "description": "At the junction of the lateral one-third and medial two-thirds of the line connecting the greater trochanter and the sacral hiatus",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:ST31",
+          "code": "ST31",
+          "name": "Thigh Gate",
+          "channel": "ST",
+          "channelElement": "Earth",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: thigh; rectus femoris muscle; sartorius muscle; tensor fasciae latae muscle; patella; anterior superior iliac spine; pubic symphysis.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:knee",
+      "title": "Knee",
+      "anatomy": "The knee primarily flexes and extends, with coupled rotation and translation that vary with position.",
+      "functions": "Supports and coordinates the leg for standing, sitting, stepping or transferring with appropriate assistance.",
+      "example": "Bend a knee while seated",
+      "reflection": {
+        "physical": "What position and support feel appropriate?",
+        "mental": "Where might a measured adjustment help?",
+        "emotional": "How do I experience yielding or support?",
+        "spiritual": "I may contemplate a flexible response to the ground."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:ST35",
+          "code": "ST35",
+          "name": "Calf's Nose",
+          "channel": "ST",
+          "channelElement": "Earth",
+          "fiveShuElement": null,
+          "description": "Reference landmarks: knee; patellar ligament; patella.",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:ST36",
+          "code": "ST36",
+          "name": "Leg Three Miles",
+          "channel": "ST",
+          "channelElement": "Earth",
+          "fiveShuElement": "Earth",
+          "description": "3 cun below ST 35 (Dúbí), one finger-breadth lateral to the anterior crest of the tibia",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:SP9",
+          "code": "SP9",
+          "name": "Yin Mound Spring",
+          "channel": "SP",
+          "channelElement": "Earth",
+          "fiveShuElement": "Water",
+          "description": "In the depression on the lower border of the medial condyle of the tibia",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:GB34",
+          "code": "GB34",
+          "name": "Yang Mound Spring",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": "Earth",
+          "description": "In the depression anterior and inferior to the head of the fibula",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:BL40",
+          "code": "BL40",
+          "name": "Middle of the Crook",
+          "channel": "BL",
+          "channelElement": "Water",
+          "fiveShuElement": "Earth",
+          "description": "Midpoint of the popliteal crease",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:ankle",
+      "title": "Ankle and foot complex",
+      "anatomy": "The ankle contributes dorsiflexion and plantarflexion; inversion and eversion involve additional foot joints.",
+      "functions": "Adjusts foot position for balance and movement; mobility can also use many forms of assistive support.",
+      "example": "Lift the toes or point the foot comfortably",
+      "reflection": {
+        "physical": "How can the foot or support surface adapt?",
+        "mental": "What small adjustment helps my balance?",
+        "emotional": "What feels secure or uncertain to me?",
+        "spiritual": "I may reflect on finding a chosen point of contact."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:KI3",
+          "code": "KI3",
+          "name": "Supreme Stream",
+          "channel": "KI",
+          "channelElement": "Water",
+          "fiveShuElement": "Earth",
+          "description": "In the depression between the medial malleolus and Achilles tendon, level with the tip of the medial malleolus",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:GB40",
+          "code": "GB40",
+          "name": "Mound of Ruins",
+          "channel": "GB",
+          "channelElement": "Wood",
+          "fiveShuElement": null,
+          "description": "Anterior and inferior to the lateral malleolus, in the depression lateral to the extensor digitorum longus tendon",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:foot",
+      "title": "Foot and sole",
+      "anatomy": "Many foot joints share small movements; the foot changes shape and distributes load during different activities.",
+      "functions": "Can sense contact, adapt to terrain and assist propulsion; people navigate with diverse bodies and mobility aids.",
+      "example": "Notice contact with the ground or a footrest",
+      "reflection": {
+        "physical": "What surface and support fit me?",
+        "mental": "What is the next available direction?",
+        "emotional": "What does contact or support feel like?",
+        "spiritual": "I may contemplate ground as support, however I travel."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:KI1",
+          "code": "KI1",
+          "name": "Gushing Spring",
+          "channel": "KI",
+          "channelElement": "Water",
+          "fiveShuElement": "Wood",
+          "description": "On the sole of the foot, in the depression when the foot is plantar-flexed, at the junction of the anterior one-third and posterior two-thirds of the sole",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:LR3",
+          "code": "LR3",
+          "name": "Great Rushing",
+          "channel": "LR",
+          "channelElement": "Wood",
+          "fiveShuElement": "Earth",
+          "description": "On the dorsum of the foot, in the depression distal to the junction of the 1st and 2nd metatarsal bones (1–2 cun proximal to web margin)",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:toes",
+      "title": "Toes",
+      "anatomy": "Toe joints flex and extend; metatarsophalangeal and interphalangeal joints contribute different motions.",
+      "functions": "Can help adapt contact and contribute to propulsion during walking when available.",
+      "example": "Gently spread or flex toes",
+      "reflection": {
+        "physical": "What range is comfortable or accessible?",
+        "mental": "What small part of a larger action can I notice?",
+        "emotional": "Do I experience grounding, effort or something else?",
+        "spiritual": "I may reflect on small contacts participating in a larger journey."
+      },
+      "pointRefs": [
+        {
+          "bodyId": "body:classical:SP1",
+          "code": "SP1",
+          "name": "Hidden White",
+          "channel": "SP",
+          "channelElement": "Earth",
+          "fiveShuElement": "Wood",
+          "description": "Medial corner of the big toenail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        },
+        {
+          "bodyId": "body:classical:BL67",
+          "code": "BL67",
+          "name": "Reaching Yin",
+          "channel": "BL",
+          "channelElement": "Water",
+          "fiveShuElement": "Metal",
+          "description": "Lateral corner of the little toenail, 0.1 cun from the nail",
+          "registrationLimit": "Approximate registration on a reference adult body; not measured to clinical cun.",
+          "sideConvention": "bilateral logical identity",
+          "source": "BF20 / current body-inventory"
+        }
+      ],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    },
+    {
+      "id": "movement:whole-motion",
+      "title": "Walking, jumping, yoga and everyday movement",
+      "anatomy": "Whole actions coordinate multiple joints, muscles and sensory systems; the combination and available methods vary.",
+      "functions": "Supports navigation, play, work, communication and participation through many approaches and assistive technologies.",
+      "example": "Study one chosen action or adapted pose",
+      "reflection": {
+        "physical": "Which parts contribute, and what support is useful?",
+        "mental": "What is the sequence and what matters in it?",
+        "emotional": "How would I describe my own experience?",
+        "spiritual": "I may treat a chosen motion or stillness as a mindful breath."
+      },
+      "pointRefs": [],
+      "sourceIds": [
+        "OPENSTAX-MOVEMENT",
+        "OPENSTAX-JOINTS",
+        "HEARTSTONE-INVENTORY"
+      ],
+      "status": "proposed study and reflection; not a calibrated motion map"
+    }
+  ],
+  "sources": [
+    {
+      "id": "NISHIWAKI-2009",
+      "title": "Elbow Position Affects Distal Radioulnar Joint Kinematics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730984/",
+      "kind": "primary human research",
+      "limit": "Five uninjured participants; CT and dual fluoroscopy of selected positions. Not a calibration dataset for this model or soft-tissue weights."
+    },
+    {
+      "id": "TAY-2010",
+      "title": "In-vivo kinematic analysis of forearm rotation using helical axis analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20483515/",
+      "kind": "primary human research",
+      "limit": "Five volunteers, four sampled forearm positions; variable axis, not a universal point-placement or disease claim."
+    },
+    {
+      "id": "DRUJ-2021",
+      "title": "Biomechanics of the Distal Radioulnar Joint During In Vivo Forearm Pronosupination",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8169167/",
+      "kind": "primary human research",
+      "limit": "Nine healthy participants; observed dynamic radius-ulna kinematics do not provide mesh-specific rig weights."
+    },
+    {
+      "id": "OPENSTAX-MOVEMENT",
+      "title": "Anatomy and Physiology 2e: Types of Body Movements",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+      "kind": "educational anatomy reference",
+      "limit": "General anatomy terminology; bodies and abilities vary."
+    },
+    {
+      "id": "OPENSTAX-JOINTS",
+      "title": "Anatomy and Physiology 2e: Anatomy of Selected Synovial Joints",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+      "kind": "educational anatomy reference",
+      "limit": "General joint structures; not a model registration."
+    },
+    {
+      "id": "FINGER-2023",
+      "title": "Finger Kinematics during Human Hand Grip and Release",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10296280/",
+      "kind": "primary human research",
+      "limit": "A controlled grip/release study; its movement patterns do not define every hand or all tasks."
+    },
+    {
+      "id": "WHO-POINTS",
+      "title": "WHO Standard Acupuncture Point Locations in the Western Pacific Region",
+      "url": "https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf",
+      "kind": "traditional point nomenclature and location standard",
+      "limit": "Indexed WHO text inspected; direct PDF access returned 403. The existing app registration remains approximate, not independently calibrated against WHO."
+    },
+    {
+      "id": "HEARTSTONE-INVENTORY",
+      "title": "HeartStone Body Inventory and Channels, current correspondence table",
+      "url": "/correspondence/index.html",
+      "kind": "existing project reference",
+      "limit": "Existing BF20 logical IDs and approximate registrations. These records do not establish precise moving anatomical sites or a treatment set."
+    },
+    {
+      "id": "OPENSTAX-BREATH",
+      "title": "OpenStax Anatomy and Physiology 2e: The Process of Breathing",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "kind": "educational reference",
+      "limit": "General respiratory physiology, not patient-specific assessment."
+    }
+  ],
+  "elbowStudy": {
+    "mode": "research and illustrative prototype",
+    "current": "The existing lab flexes the elbow and separately shows a rigid rotating radius, three bone-owned vertex probes and opt-in pink surface-point rigid-follow hypotheses.",
+    "passed": "Software geometry transforms, source probes, reset and identity preservation were tested in prior builds.",
+    "open": [
+      "Model-specific anatomical elbow and forearm landmarks and axes",
+      "Coupled radius/ulna translation and individual kinematics",
+      "Physiological deformation and tissue-specific ownership / skin weights",
+      "Validated attachment and point paths across motion and sides",
+      "Broader joints, source-specific landmarks and live cross-app round trips"
+    ],
+    "meaning": "For Boda, elbow flexion may invite reflection on drawing near or making room, and forearm rotation may invite reflection on receiving and offering. These are optional authored metaphors, not necessary emotions or meanings caused by a joint.",
+    "endpoint": "Verified stable registrations to appropriate model bones or a validated tissue model, with source and uncertainty visible through representative movements. No current demonstration establishes patient-specific anatomical or treatment-point accuracy."
+  },
+  "inventoryScope": "Source body-inventory baseline only; private saved correspondence edits or live overlays were not inspected or merged."
+}

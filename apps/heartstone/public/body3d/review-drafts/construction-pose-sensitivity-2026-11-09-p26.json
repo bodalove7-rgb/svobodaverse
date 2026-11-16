@@ -1,0 +1,821 @@
+{
+  "schema": "svobodaverse-elbow-construction-sensitivity/1",
+  "asOf": "2026-11-09 America/Phoenix",
+  "sourceHash": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+  "sourceInputs": {
+    "registration.json": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff",
+    "regional-rig.json": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9",
+    "regional-rig-left.json": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79",
+    "review-drafts/center-patch-sensitivity-2026-11-09-p25.json": "0bfdd07fd7f6677ae212edf92e6946a943d8b8dcd44e4d198a48cbb1c931c544"
+  },
+  "status": "18-pose offline sensitivity comparison complete; anatomical construction unresolved",
+  "comparisonSelection": "one-ring boundary diagnostic centers, solely for comparison; not adopted as joint centers",
+  "referencePosture": "Original exported source pose at 0/0, not established anatomical neutral. Bend/turn signs match existing isolated lab, not a claim of ISB clinical-angle equivalence.",
+  "compositionOrder": "radius-only rigid turn hypothesis, then existing exported-region elbow hinge; source skin registration is retained and never reassigned",
+  "sides": [
+    {
+      "side": "right",
+      "referencePivotSourceMetres": [
+        -0.21620512753725052,
+        1.1068252921104431,
+        -0.03687011078000069
+      ],
+      "referenceHingeAxis": [
+        -1,
+        0,
+        0
+      ],
+      "referenceHingeMethod": {
+        "type": "distal-humerus-bounds",
+        "distalBandMetres": 0.04,
+        "note": "Author-defined reference hinge: bounding-box center of the distal 40 mm of the source humerus. The transverse world axis is a prototype, not measured epicondylar landmarks or personalized kinematics."
+      },
+      "comparisonOnlyAxis": {
+        "start": [
+          -0.23746416719170974,
+          1.0897004790967988,
+          -0.032099438670878985
+        ],
+        "end": [
+          -0.24925752012717303,
+          0.866995105620817,
+          0.012728044400648094
+        ],
+        "axis": [
+          -0.05184391280155237,
+          -0.9790191157772193,
+          0.1970628824721098
+        ],
+        "lengthMetres": 0.22747806440855997
+      },
+      "sourceSkinPointIds": [
+        "LU6:right",
+        "LU7:right",
+        "LU8:right",
+        "LU9:right",
+        "LU10:right",
+        "LU11:right",
+        "LI2:right",
+        "LI3:right",
+        "LI4:right",
+        "LI6:right",
+        "LI7:right",
+        "LI8:right",
+        "LI9:right",
+        "LI10:right",
+        "HT4:right",
+        "HT5:right",
+        "HT6:right",
+        "HT7:right",
+        "HT8:right",
+        "HT9:right",
+        "SI2:right",
+        "SI3:right",
+        "SI4:right",
+        "SI5:right",
+        "SI6:right",
+        "SI7:right",
+        "PC4:right",
+        "PC5:right",
+        "PC6:right",
+        "PC7:right",
+        "PC8:right",
+        "PC9:right",
+        "TE2:right",
+        "TE3:right",
+        "TE4:right",
+        "TE5:right",
+        "TE6:right",
+        "TE7:right",
+        "TE8:right",
+        "TE9:right"
+      ],
+      "boneVertexCount": 167,
+      "anatomicallyAccepted": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "referencePivotSourceMetres": [
+        0.2161995992064476,
+        1.1068252921104431,
+        -0.03687010519206524
+      ],
+      "referenceHingeAxis": [
+        1,
+        0,
+        0
+      ],
+      "referenceHingeMethod": {
+        "type": "distal-humerus-bounds",
+        "distalBandMetres": 0.04,
+        "note": "Author-defined reference hinge: bounding-box center of the distal 40 mm of the source humerus. The transverse world axis is a prototype, not measured epicondylar landmarks or personalized kinematics."
+      },
+      "comparisonOnlyAxis": {
+        "start": [
+          0.23746274705918038,
+          1.0897004790048432,
+          -0.03209943894686124
+        ],
+        "end": [
+          0.24925736561642442,
+          0.8669951058727136,
+          0.012728044722047312
+        ],
+        "axis": [
+          0.0518494616040769,
+          -0.9790188328001442,
+          0.19706282844314013
+        ],
+        "lengthMetres": 0.22747812980794058
+      },
+      "sourceSkinPointIds": [
+        "LU6:left",
+        "LU7:left",
+        "LU8:left",
+        "LU9:left",
+        "LU10:left",
+        "LU11:left",
+        "LI2:left",
+        "LI3:left",
+        "LI4:left",
+        "LI6:left",
+        "LI7:left",
+        "LI8:left",
+        "LI9:left",
+        "LI10:left",
+        "HT4:left",
+        "HT5:left",
+        "HT6:left",
+        "HT7:left",
+        "HT8:left",
+        "HT9:left",
+        "SI2:left",
+        "SI3:left",
+        "SI4:left",
+        "SI5:left",
+        "SI6:left",
+        "SI7:left",
+        "PC4:left",
+        "PC5:left",
+        "PC6:left",
+        "PC7:left",
+        "PC8:left",
+        "PC9:left",
+        "TE2:left",
+        "TE3:left",
+        "TE4:left",
+        "TE5:left",
+        "TE6:left",
+        "TE7:left",
+        "TE8:left",
+        "TE9:left"
+      ],
+      "boneVertexCount": 167,
+      "anatomicallyAccepted": false,
+      "axisApplied": false
+    }
+  ],
+  "rows": [
+    {
+      "side": "right",
+      "flexionDegrees": 0,
+      "turnDegrees": -60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.220446049250313e-16,
+      "maxNumericalRoundTripMetres": 2.514331927660129e-16,
+      "boneEndpointDistanceChangeMetres": 2.7755575615628914e-17,
+      "maxHypotheticalSkinShiftMm": 92.10565220349804,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.700617078933172,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5173868658448704,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.845514300150855,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.849845288842351,
+          "pointId": "PC9:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 0,
+      "turnDegrees": 0,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 1.3877787807814457e-17,
+      "maxNumericalRoundTripMetres": 6.938893903907228e-18,
+      "boneEndpointDistanceChangeMetres": 0,
+      "maxHypotheticalSkinShiftMm": 1.3877787807814457e-14,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "LI2:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "HT7:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "LI2:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 0,
+      "turnDegrees": 60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.238801616996866e-16,
+      "maxNumericalRoundTripMetres": 2.3016322584809547e-16,
+      "boneEndpointDistanceChangeMetres": 1.734723475976807e-17,
+      "maxHypotheticalSkinShiftMm": 92.10565220349805,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7262949399565604,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5225067261189176,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.759463341366157,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.807462138212587,
+          "pointId": "PC9:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 35,
+      "turnDegrees": -60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.6558837364083264e-16,
+      "maxNumericalRoundTripMetres": 2.7755575615628914e-16,
+      "boneEndpointDistanceChangeMetres": 3.469446951953614e-17,
+      "maxHypotheticalSkinShiftMm": 92.10565220349801,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.700617078933221,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5173868658448988,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.845514300150867,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.849845288842358,
+          "pointId": "PC9:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 35,
+      "turnDegrees": 0,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.2215299868541707e-16,
+      "maxNumericalRoundTripMetres": 2.514331927660129e-16,
+      "boneEndpointDistanceChangeMetres": 7.979727989493313e-17,
+      "maxHypotheticalSkinShiftMm": 2.7755575615628914e-14,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "HT7:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "HT7:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "HT7:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "HT7:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 35,
+      "turnDegrees": 60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.3055512673781017e-16,
+      "maxNumericalRoundTripMetres": 2.486410087150353e-16,
+      "boneEndpointDistanceChangeMetres": 7.632783294297951e-17,
+      "maxHypotheticalSkinShiftMm": 92.10565220349801,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7262949399565604,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5225067261189262,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.759463341366054,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.807462138212636,
+          "pointId": "PC9:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 70,
+      "turnDegrees": -60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 3.091508911360544e-16,
+      "maxNumericalRoundTripMetres": 2.612012026770126e-16,
+      "boneEndpointDistanceChangeMetres": 5.204170427930421e-17,
+      "maxHypotheticalSkinShiftMm": 92.10565220349805,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7006170789331625,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5173868658449592,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.845514300150851,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.849845288842375,
+          "pointId": "PC9:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 70,
+      "turnDegrees": 0,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.237726045655905e-16,
+      "maxNumericalRoundTripMetres": 3.2375721956934847e-16,
+      "boneEndpointDistanceChangeMetres": 6.938893903907228e-18,
+      "maxHypotheticalSkinShiftMm": 5.551115123125783e-14,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.220446049250313e-13,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 5.551115123125783e-14,
+          "pointId": "LI2:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "LI9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 5.551115123125783e-14,
+          "pointId": "LI2:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "right",
+      "flexionDegrees": 70,
+      "turnDegrees": 60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.7755575615628914e-16,
+      "maxNumericalRoundTripMetres": 3.253335019733305e-16,
+      "boneEndpointDistanceChangeMetres": 1.3877787807814457e-17,
+      "maxHypotheticalSkinShiftMm": 92.10565220349798,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.726294939956554,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.522506726118977,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.759463341366052,
+          "pointId": "PC9:right"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.807462138212522,
+          "pointId": "PC9:right"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 0,
+      "turnDegrees": -60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.2215299868541707e-16,
+      "maxNumericalRoundTripMetres": 2.3431856514635593e-16,
+      "boneEndpointDistanceChangeMetres": 5.551115123125783e-17,
+      "maxHypotheticalSkinShiftMm": 92.10459091986182,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7096138807559367,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5210987702623213,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.876005881825789,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.8662870295872445,
+          "pointId": "PC9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 0,
+      "turnDegrees": 0,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 6.938893903907228e-18,
+      "maxNumericalRoundTripMetres": 1.3877787807814457e-17,
+      "boneEndpointDistanceChangeMetres": 0,
+      "maxHypotheticalSkinShiftMm": 1.3877787807814457e-14,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "LU9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "LU9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "LU9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 1.3877787807814457e-14,
+          "pointId": "LU9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 0,
+      "turnDegrees": 60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.2215299868541707e-16,
+      "maxNumericalRoundTripMetres": 2.2929868617541516e-16,
+      "boneEndpointDistanceChangeMetres": 4.85722573273506e-17,
+      "maxHypotheticalSkinShiftMm": 92.1045909198618,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7346556921723124,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.526039580042518,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.792461862629162,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.825283429043595,
+          "pointId": "PC9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 35,
+      "turnDegrees": -60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.423651445728339e-16,
+      "maxNumericalRoundTripMetres": 2.3099847731463266e-16,
+      "boneEndpointDistanceChangeMetres": 5.551115123125783e-17,
+      "maxHypotheticalSkinShiftMm": 92.10459091986185,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.709613880755949,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5210987702622805,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.8760058818258,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.866287029587266,
+          "pointId": "PC9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 35,
+      "turnDegrees": 0,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.237726045655905e-16,
+      "maxNumericalRoundTripMetres": 2.6948023297739525e-16,
+      "boneEndpointDistanceChangeMetres": 2.0816681711721685e-17,
+      "maxHypotheticalSkinShiftMm": 2.7755575615628914e-14,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "LU11:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 5.551115123125783e-14,
+          "pointId": "HT9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "LU11:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 2.7755575615628914e-14,
+          "pointId": "LU11:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 35,
+      "turnDegrees": 60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.423651445728339e-16,
+      "maxNumericalRoundTripMetres": 2.793066411846225e-16,
+      "boneEndpointDistanceChangeMetres": 1.734723475976807e-17,
+      "maxHypotheticalSkinShiftMm": 92.10459091986175,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.7346556921723386,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5260395800425202,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.792461862629128,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.825283429043583,
+          "pointId": "PC9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 70,
+      "turnDegrees": -60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.830524433501838e-16,
+      "maxNumericalRoundTripMetres": 2.391654643720554e-16,
+      "boneEndpointDistanceChangeMetres": 5.551115123125783e-17,
+      "maxHypotheticalSkinShiftMm": 92.10459091986188,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.70961388075591,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.5210987702623544,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.876005881825789,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.866287029587256,
+          "pointId": "PC9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 70,
+      "turnDegrees": 0,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.237726045655905e-16,
+      "maxNumericalRoundTripMetres": 2.5438405243138006e-16,
+      "boneEndpointDistanceChangeMetres": 3.8163916471489756e-17,
+      "maxHypotheticalSkinShiftMm": 5.551115123125783e-14,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 5.551115123125783e-14,
+          "pointId": "LU9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.1102230246251565e-13,
+          "pointId": "SI3:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 5.551115123125783e-14,
+          "pointId": "LU9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 5.551115123125783e-14,
+          "pointId": "LU9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    },
+    {
+      "side": "left",
+      "flexionDegrees": 70,
+      "turnDegrees": 60,
+      "sourceSkinPointCount": 40,
+      "maxSoftwareCompositionResidualMetres": 2.482534153247273e-16,
+      "maxNumericalRoundTripMetres": 2.240145354958912e-16,
+      "boneEndpointDistanceChangeMetres": 0,
+      "maxHypotheticalSkinShiftMm": 92.10459091986166,
+      "constructionSensitivity": [
+        {
+          "construction": "seed-boundary",
+          "maxPointDifferenceMm": 2.734655692172281,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "one-ring-all-selected",
+          "maxPointDifferenceMm": 1.526039580042455,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "two-ring-boundary-rejected-region-growth",
+          "maxPointDifferenceMm": 9.792461862629223,
+          "pointId": "PC9:left"
+        },
+        {
+          "construction": "existing-eight-mm-band-proxy",
+          "maxPointDifferenceMm": 4.825283429043586,
+          "pointId": "PC9:left"
+        }
+      ],
+      "anatomicallyAccepted": false,
+      "physiologicalPointMotionValidated": false,
+      "axisApplied": false
+    }
+  ],
+  "anatomicallyAccepted": false,
+  "axisApplied": false,
+  "softTissueModelImplemented": false,
+  "limits": [
+    "Construction spread measures alternatives on this mesh; it is not an anatomical confidence interval or clinical tolerance.",
+    "The eight-mm band, seed, one-ring and two-ring fits are unaccepted diagnostic alternatives.",
+    "The two-ring alternative is retained to measure rejected region growth, not to recommend it.",
+    "Skin-point coordinates in this experiment are rigid-radius hypotheses, not adopted surface motion.",
+    "No standing Body, private saved point, model asset or live lab axis is modified."
+  ]
+}

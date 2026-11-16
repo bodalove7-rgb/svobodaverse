@@ -1,0 +1,192 @@
+{
+  "schema": "svobodaverse-elbow-educational-handoff/1",
+  "id": "elbow-educational-handoff/2026-11-10.1",
+  "date": "2026-11-10",
+  "timezone": "America/Phoenix",
+  "capturedBaselineCommit": "b0b9050ce2ae391016fd751070ed6dd0cd526706",
+  "sourceProfile": "existing-source-relative-proxy/1",
+  "decisionId": "elbow-source-relative-proxy/2026-11-10.1",
+  "status": {
+    "educational": "closed-within-frozen-teaching-scope",
+    "anatomicalChecklistCompleted": 6,
+    "anatomicalChecklistTotal": 12,
+    "anatomicalCalibration": "unresolved",
+    "softTissue": "open",
+    "standingBodyModified": false,
+    "privateRecordsIncluded": false
+  },
+  "bundleRole": "focused-offline-source-and-check-preservation;not-full-app-installer",
+  "reproduceCommands": [
+    "node public/body3d/elbow-handoff-verify-p30.mjs",
+    "node --test tests/elbow-suitability-p29.test.mjs"
+  ],
+  "transferRule": "Reuse source/frame/ownership/reset/evidence contracts; do not reuse elbow-specific pivots, band widths, axes, ranges or marker quotas for another joint.",
+  "files": [
+    {
+      "path": "package.json",
+      "bytes": 2195,
+      "sha256": "4812690717df45241133f49fb2c827c8f99770b23b16e1c4d30b8277aa495fbc"
+    },
+    {
+      "path": "scripts/elbow-suitability-p29.mjs",
+      "bytes": 18139,
+      "sha256": "61f3c0710ea6d960e61f6403eb9d29b9deb6041b8c1362ce8dbae2befba8722a"
+    },
+    {
+      "path": "scripts/review-forearm-ownership.mjs",
+      "bytes": 8859,
+      "sha256": "bce7dc446780b321b5b0f67bab5f1e4f6ac90b10fac8b0d406657b0d833374bf"
+    },
+    {
+      "path": "tests/elbow-suitability-p29.test.mjs",
+      "bytes": 5332,
+      "sha256": "c0daf1c8d01985b2ca5cb11e28109f3a8c5f674e13ff75b839c2795c0316a0cc"
+    },
+    {
+      "path": "public/vendor/three.module.min.js",
+      "bytes": 364998,
+      "sha256": "36a60b0120335f89a80a0dab70292292b0ec414b3d05e83cd09a3ea428c6712a"
+    },
+    {
+      "path": "public/vendor/three.core.min.js",
+      "bytes": 384222,
+      "sha256": "6486aa0d719cfa87ec88dc47223b59b1fb8417a1a407fc0e52467c943e2f8cc9"
+    },
+    {
+      "path": "public/body3d/vendor/draco/draco_wasm_wrapper.js",
+      "bytes": 58456,
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+    },
+    {
+      "path": "public/body3d/vendor/draco/draco_decoder.wasm",
+      "bytes": 192420,
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+    },
+    {
+      "path": "public/body3d/vendor/three-MIT.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "public/body3d/vendor/three-tools-MIT.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "public/body3d/ATTRIBUTION.html",
+      "bytes": 9147,
+      "sha256": "2b00384a59ff55d48e7f6e6379392c89ecf6e8388a7faf32308effd9320efaef"
+    },
+    {
+      "path": "public/body3d/models/skeleton.glb",
+      "bytes": 1195788,
+      "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb"
+    },
+    {
+      "path": "public/body3d/models/skin.glb",
+      "bytes": 770296,
+      "sha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639"
+    },
+    {
+      "path": "public/body3d/registration.json",
+      "bytes": 1922343,
+      "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff"
+    },
+    {
+      "path": "public/body3d/regional-rig.json",
+      "bytes": 15366,
+      "sha256": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9"
+    },
+    {
+      "path": "public/body3d/regional-rig-left.json",
+      "bytes": 15100,
+      "sha256": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79"
+    },
+    {
+      "path": "public/body3d/regional-rig.js",
+      "bytes": 21544,
+      "sha256": "e0c223458f530ce6e82205d0bd738a5842bf207dfce5385fb7c0dbec57e653f1"
+    },
+    {
+      "path": "public/body3d/forearm-source-manifest.json",
+      "bytes": 9249,
+      "sha256": "9ab25a7aad6d21be648689ee614ef3450aca7474278865308bc29e6a631bd326"
+    },
+    {
+      "path": "public/body3d/elbow-lab.js",
+      "bytes": 7868,
+      "sha256": "da754ed29dccd1a1be5cd2102ce32c86f921c5d600c9e2939fabc5559d234edb"
+    },
+    {
+      "path": "public/body3d/elbow-math.js",
+      "bytes": 756,
+      "sha256": "2f18a85551363cb0eaa79f23920df2d4a4692d3ffb30e9612b535287bf7522e3"
+    },
+    {
+      "path": "public/body3d/forearm-turn.js",
+      "bytes": 20627,
+      "sha256": "10ae2626edca5238ac98c505fb31edec9858294c052122fd57a6169e34ae33a5"
+    },
+    {
+      "path": "public/body3d/rig-math.js",
+      "bytes": 1505,
+      "sha256": "3856f67e530850aeb925ed00212c4f424f590ecbb37655b90153ab03d2db119f"
+    },
+    {
+      "path": "public/body3d/forearm-math.js",
+      "bytes": 5902,
+      "sha256": "cf86d6ff8850ca2c34e825f8b58f1ccf301ae5a3c7b2da6afcdb11ac1074c658"
+    },
+    {
+      "path": "public/body3d/forearm-frame-review.json",
+      "bytes": 5484,
+      "sha256": "bf5f5796dea8d0c13d9692ab21e7426a546887963819deef159e7b6d10b04c66"
+    },
+    {
+      "path": "public/body3d/forearm-ownership-review.json",
+      "bytes": 130571,
+      "sha256": "58bc6238699ed3b1dad472156a63a6d9393392a983b07d648182423bd5c92b42"
+    },
+    {
+      "path": "public/body3d/review-drafts/bilateral-expanded-comparison-2026-11-09-p25.json",
+      "bytes": 20402,
+      "sha256": "2b61f9ed7c97562afe4846dcc2ad5015abe4c906b29cf4302e3b8a5f64b63f48"
+    },
+    {
+      "path": "public/body3d/review-drafts/center-patch-sensitivity-2026-11-09-p25.json",
+      "bytes": 193817,
+      "sha256": "0bfdd07fd7f6677ae212edf92e6946a943d8b8dcd44e4d198a48cbb1c931c544"
+    },
+    {
+      "path": "public/body3d/review-drafts/construction-pose-sensitivity-2026-11-09-p26.json",
+      "bytes": 27106,
+      "sha256": "5a90ddeaecd023e044272d284663b3f4e7af2fb8784e7a457cca85c849b13097"
+    },
+    {
+      "path": "public/body3d/elbow-suitability-decision-2026-11-10-p29.json",
+      "bytes": 33022,
+      "sha256": "f1a27c1b5d238d51b0c3e6a44e8d30a2a77606476d81885be1cff549568c9cf2"
+    },
+    {
+      "path": "public/body3d/review-drafts/elbow-live-acceptance-2026-11-10-p29.json",
+      "bytes": 3571,
+      "sha256": "2938c220ba71dfa13f85c5142ec68bfed52a07981649c9ee7ccbdc7be927c357"
+    },
+    {
+      "path": "public/audit-reports/Elbow_Suitability_2026-11-10_P29.md",
+      "bytes": 12542,
+      "sha256": "50f9d1905b97226e868ea9b07c709baecaec16888ca07d1db74081d84a3d1c9c"
+    },
+    {
+      "path": "public/body3d/elbow-educational-handoff-2026-11-10-p30.md",
+      "bytes": 8991,
+      "sha256": "6652ef2bf7bd29885ea337858f4c858fa157835ecff3a5992bbebae2e2c680b2"
+    },
+    {
+      "path": "public/body3d/elbow-handoff-verify-p30.mjs",
+      "bytes": 2339,
+      "sha256": "3ead478073de4a099c6b19d71ee442354ff5088ff166e576e9b92632c7d5afc8"
+    }
+  ],
+  "contentVersion": "elbow-handoff/3be25ab2ef86823f"
+}

@@ -1,0 +1,810 @@
+{
+  "schema": "svobodaverse-hearth1-acceptance-checklist/1",
+  "phase": "P33",
+  "reviewedOn": "2026-11-10 America/Phoenix",
+  "baselineSource": "33232c1a038efdb55b32d5a727aef5ee401c7c83",
+  "edition": "owner-private hosted HeartStone",
+  "paused": [
+    "Mineral Temple",
+    "Periodic Temple"
+  ],
+  "scope": "Next finite53-member source-review cohort from the existing21-group Hearth1 inventory; not a whole-hearth percentage. Root owns live appearance acceptance and publication.",
+  "parentInventory": "/hearth-sweep/p32-checklist.json",
+  "rules": [
+    "Each live case identifies actual member, viewport, appearance and state. Source presence/tests do not establish visual acceptance.",
+    "Governance uses Crystal Clarity and Vibrant Hue, plus retained Original/reset. Standalone methods page has independent fixed Blue theme.",
+    "Open real detail controls and inspect content/source links; do not write private notes or fabricate journals as visual fixtures.",
+    "Scientific images, source illustrations, exact palette strings and meaningful status colors are not recolored by this sweep.",
+    "No paid Guide request, model generation, image render or all-app runtime certification is part of this subtask."
+  ],
+  "counts": {
+    "governanceSummaries": 22,
+    "grandPlanLanes": 12,
+    "methods": 14,
+    "references": 17,
+    "methodSourceLocators": 18,
+    "namedMembers": 53
+  },
+  "groups": [
+    {
+      "id": "H1-GOV-DECK",
+      "route": "/#matrix",
+      "component": "22 preserved Matrix sheet summaries",
+      "sourceFiles": [
+        "matrix-overview.js",
+        "svobodaverse_matrix_registry.js"
+      ],
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open every listed sheet summary, its historical summary and Current orientation · November 7 block",
+        "For Twelvefold Grand Plan inspect all twelve lane rows",
+        "All Open editable Matrix destinations remain readable; no private cells are changed"
+      ],
+      "members": [
+        {
+          "id": "00_README",
+          "title": "Matrix orientation",
+          "order": 1,
+          "summaryText": "01 Matrix orientation 00_README",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "01_DASHBOARD",
+          "title": "Live dashboard",
+          "order": 2,
+          "summaryText": "02 Live dashboard 01_DASHBOARD",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "02_SOURCE_MATRIX",
+          "title": "Source register",
+          "order": 3,
+          "summaryText": "03 Source register 02_SOURCE_MATRIX",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "03_DECISION_GATES",
+          "title": "Decision gates",
+          "order": 4,
+          "summaryText": "04 Decision gates 03_DECISION_GATES",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "04_CROSSWALKS",
+          "title": "Crosswalks",
+          "order": 5,
+          "summaryText": "05 Crosswalks 04_CROSSWALKS",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "05_PROJECTS_PHASES",
+          "title": "Projects and phases",
+          "order": 6,
+          "summaryText": "06 Projects and phases 05_PROJECTS_PHASES",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "06_GOVERNANCE",
+          "title": "Governance",
+          "order": 7,
+          "summaryText": "07 Governance 06_GOVERNANCE",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "07_CHANGELOG",
+          "title": "Matrix changelog",
+          "order": 8,
+          "summaryText": "08 Matrix changelog 07_CHANGELOG",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "08_OCTABLETS_REGISTER",
+          "title": "Octablets register",
+          "order": 9,
+          "summaryText": "09 Octablets register 08_OCTABLETS_REGISTER",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "09_RECOVERY_PASSKEYS",
+          "title": "Recovery passkeys",
+          "order": 10,
+          "summaryText": "10 Recovery passkeys 09_RECOVERY_PASSKEYS",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "10_TRIBODASLENS_IDENTITY",
+          "title": "TriBodasLens identity",
+          "order": 11,
+          "summaryText": "11 TriBodasLens identity 10_TRIBODASLENS_IDENTITY",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "11_SVOBODAVERSE_IDENTITY",
+          "title": "Svobodaverse identity",
+          "order": 12,
+          "summaryText": "12 Svobodaverse identity 11_SVOBODAVERSE_IDENTITY",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "12_CLAIMS_EVIDENCE",
+          "title": "Claims and evidence",
+          "order": 13,
+          "summaryText": "13 Claims and evidence 12_CLAIMS_EVIDENCE",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "13_CURRENT_STATE",
+          "title": "Current state",
+          "order": 14,
+          "summaryText": "14 Current state 13_CURRENT_STATE",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "14_FUTURE_IDEAS_PARKED",
+          "title": "Future ideas",
+          "order": 15,
+          "summaryText": "15 Future ideas 14_FUTURE_IDEAS_PARKED",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "15_GIT_AND_BUILD_STATUS",
+          "title": "Git and build status",
+          "order": 16,
+          "summaryText": "16 Git and build status 15_GIT_AND_BUILD_STATUS",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "00_MATRIX_CONTROL",
+          "title": "Matrix control",
+          "order": 17,
+          "summaryText": "17 Matrix control 00_MATRIX_CONTROL",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "00_CONTROLLED_VOCABULARY",
+          "title": "Controlled vocabulary",
+          "order": 18,
+          "summaryText": "18 Controlled vocabulary 00_CONTROLLED_VOCABULARY",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "16_DEPENDENCIES_AND_HANDOFFS",
+          "title": "Dependencies and handoffs",
+          "order": 19,
+          "summaryText": "19 Dependencies and handoffs 16_DEPENDENCIES_AND_HANDOFFS",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "17_GRAND_PLAN",
+          "title": "Twelvefold Grand Plan",
+          "order": 20,
+          "summaryText": "20 Twelvefold Grand Plan 17_GRAND_PLAN",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "18_FILE_LINKS",
+          "title": "File and folder directory",
+          "order": 21,
+          "summaryText": "21 File and folder directory 18_FILE_LINKS",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        },
+        {
+          "id": "19_ID_RECONCILIATION",
+          "title": "Preserved record identities",
+          "order": 22,
+          "summaryText": "22 Preserved record identities 19_ID_RECONCILIATION",
+          "liveCases": {
+            "Crystal Clarity normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Vibrant Hue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "targeted390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "Original/reset": "pending"
+          }
+        }
+      ],
+      "memberCount": 22,
+      "sourceReview": "P33 inspected exact source, original identities and body/provenance text; no blanket palette change",
+      "liveReview": "Root acceptance pending; no browser operation performed by SvoBuilder",
+      "sourceCss": "Governance: existing Blue family reading surfaces, .matrix-sheet-body and .gov-sheet-current. Methods: independent fixed Blue /study-memory/style.css.",
+      "locator": "section[aria-label=\"Svobodaverse Matrix sheet summaries\"] details.matrix-sheet-card > summary",
+      "expectedContent": [
+        "Historical workbook summary",
+        "Current orientation · November7",
+        "Open editable Matrix link",
+        "October27 reconciliation where supplied",
+        "Twelvefold Grand Plan12 lane rows"
+      ]
+    },
+    {
+      "id": "H1-METHOD-CARDS",
+      "route": "/terra-methods/",
+      "component": "Available reviewed working methods",
+      "sourceFiles": [
+        "terra-methods/index.html",
+        "terra-methods/library.js",
+        "terra-methods/library.json",
+        "study-memory/style.css"
+      ],
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open each method listed here; long preformatted guidance must wrap or own its scroll",
+        "Filter by role, palette and a no-result term; clear filter"
+      ],
+      "members": [
+        {
+          "id": "svobodaverse",
+          "title": "Svobodaverse working foundation",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "tribodaslens",
+          "title": "TriBodasLens coordination",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-analyst",
+          "title": "Analyst",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-researcher",
+          "title": "Researcher",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-svoarchitect",
+          "title": "SvoArchitect",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-bodalantern",
+          "title": "BodaLantern",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-svobuilder",
+          "title": "SvoBuilder",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "threefold",
+          "title": "Threefold / Twelvefold integration",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "brightfield-suite",
+          "title": "Brightfield specialty coordination",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "color-ledger",
+          "title": "Exact twelvefold color identities",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "brightfield-visual",
+          "title": "Brightfield World-Gate language",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "radiant",
+          "title": "Radiant whole field",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "color-skin",
+          "title": "Svobodavibrancy appearance",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "tribodas-vibrancy",
+          "title": "TriBodas identity accents",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        }
+      ],
+      "memberCount": 14,
+      "sourceReview": "P33 inspected exact source, original identities and body/provenance text; no blanket palette change",
+      "liveReview": "Root acceptance pending; no browser operation performed by SvoBuilder",
+      "sourceCss": "Governance: existing Blue family reading surfaces, .matrix-sheet-body and .gov-sheet-current. Methods: independent fixed Blue /study-memory/style.css.",
+      "locator": "#methods details > summary",
+      "expectedContent": [
+        "Exact method ID/version",
+        "instructions in preformatted source block",
+        "sourceHash",
+        "referenceIds where supplied"
+      ]
+    },
+    {
+      "id": "H1-REFERENCE-CARDS",
+      "route": "/terra-methods/",
+      "component": "References Terra may request by ID",
+      "sourceFiles": [
+        "terra-methods/library.js",
+        "terra-methods/library.json"
+      ],
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open every listed exact-ID reference and inspect source hash/class/protected status",
+        "Palette JSON is textual source data and retains exact identity numbers and colors"
+      ],
+      "members": [
+        {
+          "id": "svobodaverse-foundation",
+          "title": "Purpose, truth and useful completion",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "tribodaslens-roles",
+          "title": "The five working roles and Boda’s authority",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-analyst",
+          "title": "Analyst working method",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-researcher",
+          "title": "Researcher working method",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-svoarchitect",
+          "title": "SvoArchitect working method",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-bodalantern",
+          "title": "BodaLantern working method",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "role-svobuilder",
+          "title": "SvoBuilder working method",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "threefold-identity-and-memory",
+          "title": "Form, Motion, Meaning and typed correspondence",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "brightfield-suite-routing",
+          "title": "Brightfield specialty routing and protected content",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "color-ledger-profile-rules",
+          "title": "Twelve Brightfield families and two preserved profiles",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "palette-ledger-v1.1",
+          "title": "Exact palette data · ledger-v1.1",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "palette-uploaded-2026-10-25",
+          "title": "Exact palette data · uploaded-2026-10-25",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "brightfield-world-gate",
+          "title": "Brightfield World-Gate art direction and geometry limits",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "radiant-whole-field",
+          "title": "Radiant whole-field identity",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "hearth-vibrancy",
+          "title": "Memory Hearth appearance versus twelvefold identity",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "tribodas-seat-identity",
+          "title": "TriBodas seat identities",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        },
+        {
+          "id": "elbow-source-contract",
+          "title": "Elbow source identities and acceptance boundary",
+          "liveCases": {
+            "fixedBlue normal": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit",
+            "fixedBlue390x844": "P33 opened-content and DOM ink/layout check passed; see exact root liveObservations, narrow visual capture limit"
+          }
+        }
+      ],
+      "memberCount": 17,
+      "sourceReview": "P33 inspected exact source, original identities and body/provenance text; no blanket palette change",
+      "liveReview": "Root acceptance pending; no browser operation performed by SvoBuilder",
+      "sourceCss": "Governance: existing Blue family reading surfaces, .matrix-sheet-body and .gov-sheet-current. Methods: independent fixed Blue /study-memory/style.css.",
+      "locator": "#references details > summary",
+      "expectedContent": [
+        "Exact reference ID/version/evidence class",
+        "reference body text",
+        "sourceHash",
+        "source boundary including anatomy/canon uncertainty"
+      ]
+    }
+  ],
+  "methodSourceLocators": [
+    {
+      "id": "svobodaverse:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978aa9638819193f2deedaf25fabf/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 6816,
+      "sha256": "e362dd288d64db8041c9ac331eb1e72da8e653426837f99bde89cb50285f9010"
+    },
+    {
+      "id": "svobodaverse:references/foundation.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978aa9638819193f2deedaf25fabf/references/foundation.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 4131,
+      "sha256": "5d6d0e649233f33cf2ad80e67d3668590f2d92a0eaa779bd01b486ef1a096d87"
+    },
+    {
+      "id": "roles:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978e34588819187c8845638bec878/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 5616,
+      "sha256": "6b1420b53ab9c9833765eb6a292cc571e87d0b3001950346086c5a7953a949f1"
+    },
+    {
+      "id": "roles:references/analyst.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978e34588819187c8845638bec878/references/analyst.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 2522,
+      "sha256": "71b80060da5c3da8139dcc54badf87494741ddfe55a017fcae3f7497034de465"
+    },
+    {
+      "id": "roles:references/researcher.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978e34588819187c8845638bec878/references/researcher.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 2655,
+      "sha256": "fd47ab9b71e91d2abfa64d5959dbc46e22cbb0e1a2eebb41ff31384383812210"
+    },
+    {
+      "id": "roles:references/svoarchitect.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978e34588819187c8845638bec878/references/svoarchitect.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 2169,
+      "sha256": "804e83b1622cc98138c27dc5db9a09d7ff2df87f38a7cfb08facabdab880a04f"
+    },
+    {
+      "id": "roles:references/bodalantern.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978e34588819187c8845638bec878/references/bodalantern.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 2492,
+      "sha256": "ec5e03b23e0b10d685ed9279b6a48a58db51868d62c6ed89173ad9eaf71b67c2"
+    },
+    {
+      "id": "roles:references/svobuilder.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae978e34588819187c8845638bec878/references/svobuilder.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 2454,
+      "sha256": "b049428342d33477da8c9dc81aef262d014834b7a05141f80c3ee954b7c054fc"
+    },
+    {
+      "id": "threefold:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae61c08cbd88191bf0dc810810d6771/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 9655,
+      "sha256": "308635e4c4a9a9bad6ffd88e1a9d265b38e356fee17632a48158b590f910f5ce"
+    },
+    {
+      "id": "suite:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6aebf60101848191b31724febb5a574d/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 5468,
+      "sha256": "1225bbd4b3201862b0c48ac476ceb025bea376a1cb05631c652afff68551c48d"
+    },
+    {
+      "id": "ledger:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae95bbebe508191883e251090bda745/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 7545,
+      "sha256": "4dcd904fca036bae62bf6aa4afb33af9130f0353bf1d7e8fbf86b2492a91420c"
+    },
+    {
+      "id": "ledger:references/conflicts.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae95bbebe508191883e251090bda745/references/conflicts.md",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 5317,
+      "sha256": "fbaccff5429cf1e7c56b09e6bc778c4d1a2c8e4144668823be500ef218ad3692"
+    },
+    {
+      "id": "ledger:references/ledger.json",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae95bbebe508191883e251090bda745/references/ledger.json",
+      "scope": "Read named reference; no claim to all ancestral originals",
+      "bytes": 30614,
+      "sha256": "2e45aa3bac4a81fb44d0ca136ea400bc36e0fa3ff4ece58b3b71ca33cff6da04"
+    },
+    {
+      "id": "visual:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6acef2fe6d148191a68aa8662ee9190d/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 6750,
+      "sha256": "c2fca0c14ac24bf36c9f8ff12ae092e3c68374bb89833531d4bc29740464e9ed"
+    },
+    {
+      "id": "radiant:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ade73e3e3008191a04b7621ae8bb9fc/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 3570,
+      "sha256": "797da5c835de6e114a3fb26e13c50846c8f0c89e970765978e51f664304a4d0f"
+    },
+    {
+      "id": "skin:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae296f19dfc8191852cf9525eeb0dd9/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 3916,
+      "sha256": "011da2142d9e266fcc8def078b0661b8248f72befdfa4057223b6bd20a084ace"
+    },
+    {
+      "id": "vibrancy:SKILL.md",
+      "locator": "skill://flora-user-skills/root/.codex/skills/remote-skills/skill-6ae95c98c3688191be896c2e2c77e498/SKILL.md",
+      "scope": "Read main guidance",
+      "bytes": 7014,
+      "sha256": "9d81ccc0539fe5baa8a29986c49b395ebaffd77b7b133580bcc1035a7759fc02"
+    },
+    {
+      "id": "hosted-source:forearm-source-manifest",
+      "locator": "/body3d/forearm-source-manifest.json",
+      "scope": "Current pinned source identity manifest, not anatomy acceptance",
+      "bytes": 9249,
+      "sha256": "9ab25a7aad6d21be648689ee614ef3450aca7474278865308bc29e6a631bd326"
+    }
+  ],
+  "methodSearchCases": [
+    {
+      "query": "Wrist_Foundation_2026-11-10_P31",
+      "expectedFamily": "app-document",
+      "expectedSource": "audit-reports/Wrist_Foundation_2026-11-10_P31.md",
+      "expectedDisplay": "Actual extracted-text/chunk locator; Open source quotation; exact original hash; no invented worksheet row",
+      "sourceTests": "passed; fake transport, no model/record writes",
+      "liveReview": "pending root"
+    },
+    {
+      "query": "LU5",
+      "expectedFamily": "correspondence",
+      "expectedDisplay": "JSON row ordinal; Open source table; source/hash/omitted columns retained",
+      "sourceTests": "passed; fake transport, no model/record writes",
+      "liveReview": "pending root"
+    }
+  ],
+  "liveObservationsP33": [
+    {
+      "route": "/#matrix",
+      "members": 22,
+      "states": "All22 summaries opened, current-orientation blocks and historical text present; Grand Plan12lane rows. Crystal Clarity and Vibrant Hue normal and375px document width from390x844 override. No card-local overflow; document375/375. Body ink rgb105,174,255 on active Blue gradients. Keyboard opens verified. Normal visual sample inspected; narrow screenshot capture timed out, so no pixel-by-pixel narrow visual claim. Original/reset retained from P32. No private writes."
+    },
+    {
+      "route": "/terra-methods/",
+      "members": 31,
+      "states": "All14 methods and17 references opened at normal width and375px document width from390x844 override; document375/375, no detail overflow. Source pre ink rgb208,232,255 on rgb2,11,42. Fixed standalone Blue theme; sources preserve exact text/hash. No private writes."
+    }
+  ],
+  "remainingOutsideCohort": [
+    "Existing planner, importer/archive/private/error variants remain in P32 inventory.",
+    "Full source-library downloads and all prior linked documents remain distinct acceptance gates.",
+    "Hearths2–12 queued until Hearth1 exact acceptance completes."
+  ],
+  "nextBoundedGate": "Remaining private/error/importer and nested planner/memory/history states from P32 parent inventory. This53member cohort is not wholeHearth1 acceptance."
+}

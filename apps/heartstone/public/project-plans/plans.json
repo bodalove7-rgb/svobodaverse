@@ -1,0 +1,959 @@
+{
+  "schema": "svobodaverse-project-plan-seeds/1",
+  "asOf": "2026-11-14 America/Phoenix",
+  "plans": [
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "elbow-forearm",
+      "title": "Elbow & forearm movement",
+      "goal": "Establish a reusable regional movement method that keeps mapped points attached to the appropriate structures, alongside optional movement meaning.",
+      "finishCriteria": "Accept source-specific landmarks and coordinate frames on both sides; verify coupled radius/ulna motion and separate skin/point ownership through a defined range; pass reset/source preservation checks; document limits and the reusable handoff.",
+      "stage": "Paused at 6/12 anatomical gates. Educational proxy preserved with bilateral live control, reset and return checks.",
+      "nextStep": "When resumed, review the source-bound dense radial-head witnesses and pursue compatible registered neutral and motion evidence before anatomical acceptance.",
+      "resumeNote": "Governance audit: Forearm_Landmark_Frame_Review_2026-11-08. body3d/forearm-frame-review.json and forearm-ownership-review.json contain the exact source-bound requirements and point inventory. Hosted structural checker: /body3d/forearm-review.html. It never accepts anatomy or applies an axis. Wrist next: flexion/extension plus radial/ulnar deviation; forearm pronation/supination remains distinct. See Movement_Wrist_Handoff_2026-11-08.md. Build22: /body3d/forearm-witness.html collects exact-source bilateral patches without accepting them. See Elbow_Source_Review_2026-11-09.md and Phase6_22_2026-11-09.md. Real Terra study thread is 17ec2842-5a20-4666-8d0e-97f083a50406; project context, not a pain report. Build23: bilateral-source-review-2026-11-09.json contains four candidate patches with distinct right/left IDs; Elbow_Bilateral_Review_2026-11-09.md records exact evidence and unresolved labels. Reviewed draft loading is explicit and leaves device backup unchanged. Build24: Elbow_Landmark_Review_2026-11-09_P24.md and bilateral-patch-diagnostics-2026-11-09-p24.json. Two radial patches1face95.234mm² each, two ulnar3faces23.579mm² each. Eight witnessrows/12structuralissues remain. Means are not adopted joint centers. P25: Elbow_Center_Construction_2026-11-09_P25.md; explicit expanded comparison loader in witness workspace. One-ring radius17faces andulna19faces per side; additional growth shifts diagnosticcenters, so trianglecount is not acceptance. Scientificfunction and optionalSacredmeaning share one motion/registration system. P26: Elbow_Construction_Decision_2026-11-09_P26.md;18-pose source-pinned sensitivity,40 skin references per side. Existing30-combination software checks already existed; anatomical calibration and soft-tissue acceptance remain distinct. Guide generated advice reviewed, not adopted as anatomy. P29: /body3d/elbow-suitability-decision-2026-11-10-p29.json freezes the current source-relative proxy and records18pose/80skin-marker/6bone-probe arithmetic checks. Educational suitability is sufficient; anatomy, neutral reference and soft-tissue following remain unresolved. The existing packet review displays the decision without applying an axis; editing a checked packet invalidates its old downloadable report. Source baseline/resume guidance remains visible alongside private notes without overwriting them. Research and reproduction record: Elbow_Suitability_2026-11-10_P29.md. P29 root live acceptance: both sides0→45→0,40source-matched markers each and0.800mmLU9clearance; separateforearmturn+60→0, close/return and viewerreactivation checked. See source-pinned live acceptance in body3d/review-drafts/elbow-live-acceptance-2026-11-10-p29.json and regenerated decision live-release passed-live. Educational increment closed; anatomy remains6/12.",
+      "estimate": "Paused at Boda’s direction. Anatomical and soft-tissue completion timing depends on compatible evidence.",
+      "updatedAt": "2026-11-10T11:44:20.900788+00:00",
+      "changes": [
+        {
+          "at": "2026-11-09T12:46:37.190931+00:00",
+          "summary": "Build24: actual source retrieval/recall and elbow diagnostic evidence; preserve unpassed gates."
+        },
+        {
+          "at": "2026-11-09T23:30:43.328093+00:00",
+          "summary": "P25: grouped audit archive,77 sourced rows with continuity proof, expanded center comparisons; existing completion gates preserved."
+        },
+        {
+          "at": "2026-11-10T00:29:01.417242+00:00",
+          "summary": "P26: Svobo-Guide interface/reliability, bounded source increment and finite elbow construction review; unpassed gates preserved."
+        },
+        {
+          "at": "2026-11-10T11:44:20.900788+00:00",
+          "summary": "P29: finite source-suitability disposition and exact proxy ownership receipt; original6/12 anatomical statuses retained. Private plans unchanged."
+        },
+        {
+          "at": "2026-11-10T12:06:00Z",
+          "summary": "P29 root bilateral UI control/reset/return passed and source-pinned live acceptance consumed; close educational increment without accepting anatomy or overwriting private owner checks."
+        }
+      ],
+      "steps": [
+        {
+          "id": "regional-lab",
+          "title": "Build an isolated bilateral source-geometry lab",
+          "status": "done",
+          "evidence": "Elbow_Forearm_Progress_2026-11-07.md",
+          "note": "Geometric prototype; standing Body retained."
+        },
+        {
+          "id": "attachment-checks",
+          "title": "Check rigid transforms, selected identity, zero return and source preservation",
+          "status": "done",
+          "evidence": "Elbow_Forearm_Progress_2026-11-07.md",
+          "note": "Software correctness does not establish skin physiology."
+        },
+        {
+          "id": "axis-sensitivity",
+          "title": "Measure sensitivity to estimated endpoint/axis choices",
+          "status": "done",
+          "evidence": "Forearm_Axis_Sensitivity_2026-11-07.md",
+          "note": "Source-mesh comparisons only."
+        },
+        {
+          "id": "witnesses",
+          "title": "Expose reproducible endpoint source vertices",
+          "status": "done",
+          "evidence": "Forearm_Endpoint_Witnesses_2026-11-07.md",
+          "note": "Inspection aids, not accepted joint centers."
+        },
+        {
+          "id": "landmark-draft",
+          "title": "Preview and export a source-landmark draft with provenance",
+          "status": "done",
+          "evidence": "Forearm_Landmark_Draft_2026-11-08.md",
+          "note": "Draft exports retain accepted:false."
+        },
+        {
+          "id": "landmark-review",
+          "title": "Review and accept bilateral landmarks and frames",
+          "status": "in-progress",
+          "evidence": "Forearm_Landmark_Frame_Review_2026-11-08.md; Forearm_Landmark_Source_Review_2026-11-08.md; Elbow_Landmark_Review_2026-11-09_P24.md",
+          "note": "Six required types on BOTH sides remain missing. In-app/CLI completeness gate now shares the same validator and pinned mesh manifest; an apparently complete packet still needs anatomical acceptance. Phase6_21 fixes actual GLB node/mesh side mismatch and wrong-bone rejection. Anatomical acceptance remains blocked; next compatible-surface review then coupled motion. Build22 supplies direct source picking and a complete bilateral packet authoring workspace; capture is not anatomical acceptance. Decide each source region accepted/refine/unresolvable, retaining original source frame and provenance. Build24 measures four candidate patches, rejects their arithmetic means as joint centers, and defines8missingwitnessrows/12structuralissues and finite acceptance suite. P29 finite disposition: current educational construction is sufficient for source-relative teaching, anatomical calibration remains unresolved; no further blind ring growth."
+        },
+        {
+          "id": "coupled-motion",
+          "title": "Validate coupled radius/ulna mechanics through the selected range",
+          "status": "open",
+          "evidence": "",
+          "note": "Depends on accepted landmarks."
+        },
+        {
+          "id": "skin-ownership",
+          "title": "Define skin and soft-tissue motion separately from bone motion",
+          "status": "in-progress",
+          "evidence": "Forearm_Landmark_Frame_Review_2026-11-08.md; body3d/forearm-ownership-review.json",
+          "note": "Completed exact inventory: 80 moving skin-owned traditional points,32 fixed-context surface points,6 bone-vertex probes across both sides. No muscles/tendons/ligaments loaded by this lab. Physiological deformation and pose/seam validation remain open. P29 independently checks80unique skin markers and6separate bone probes across18poses; source inputs/owners unchanged, physiological deformation remains open."
+        },
+        {
+          "id": "moving-points",
+          "title": "Verify mapped points at representative angles on both sides",
+          "status": "open",
+          "evidence": "",
+          "note": "Use stated tolerances, references and documented exceptions."
+        },
+        {
+          "id": "finish-contract",
+          "title": "Complete reset/recovery checks and publish reusable movement contract",
+          "status": "open",
+          "evidence": "",
+          "note": "Document what transfers to later joints and what needs new calibration."
+        },
+        {
+          "id": "movement-meaning",
+          "title": "Keep physical function and optional authored meaning alongside the study",
+          "status": "done",
+          "evidence": "Svobodaverse_Movement_Research_2026-11-07.md",
+          "note": "Initial 15-region foundation exists; correspondence work remains amendable."
+        },
+        {
+          "id": "final-review",
+          "title": "Review finish criteria and record completion or remaining exceptions",
+          "status": "open",
+          "evidence": "",
+          "note": "User experience and empirical anatomical claims have distinct evidence."
+        }
+      ],
+      "orientationReport": "Elbow_Suitability_2026-11-10_P29.md"
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "wrist-hand",
+      "title": "Wrist → hand movement foundation",
+      "goal": "Reuse elbow provenance, point ownership and reset method while constructing wrist motion independently.",
+      "finishCriteria": "Bilateral source frame and neutral reviewed; isolated educational wrist controls preserve skin owners and source; reset/disposal verified; anatomical/tissue limits visible.",
+      "stage": "8/8 reviewed educational steps complete. Both sides, point withholding, source reset, close/reopen and standing Body return verified in Edge.",
+      "nextStep": "Use the educational wrist viewer from HeartStone Body. Reuse the motion and verification method for a chosen future movement when needed.",
+      "resumeNote": "P31 wrist-plan-p31.json and Wrist_Foundation_2026-11-10_P31.md. Scientific movement classes separate FE/RU from forearm rotation. Sacred meaning remains optional authored reflection. Elbow anatomy stays6/12. P32: /body3d/wrist-source-frame-p32.json inventories22 bones and22 skin meshes, preserving82 scoped point contracts. Two independently measured source-relative frames are proposals; exported zero is not anatomical neutral. HT9 source owners differ left/right and are preserved. Read Wrist_Source_Frame_2026-11-10_P32.md; P32 left tissue and coupling policy for the next review. P33 /body3d/wrist-ownership-coupling-p33.json specifies54 moving hand bones,4 context bones,22 skin owners and82 point contracts; bones-only default, optional rigid hand skin, seam/context withholding rules.54 arithmetic settings/2214 independent probes/15 negative cases and8 protected files unchanged are software specification checks, not mounted poses. P34: /body3d/wrist-study.html provides the isolated viewer. In the runtime test, real pinned Draco geometry confirmed 54 bilateral settings, 2,214 marker checks and exact source reset. Cloud preview reached the WebGL failure and retry state. Read Wrist_Viewer_2026-11-11_P34.md. P34 live: version 92 passed bilateral Edge movement, point ownership, exact control reset, close/reopen and standing Body return. Read Wrist_Live_Acceptance_2026-11-11_P34.md.",
+      "estimate": "Educational milestone complete. Anatomical wrist and elbow work depends on compatible source evidence.",
+      "updatedAt": "2026-11-11T16:08:28-07:00",
+      "changes": [
+        {
+          "at": "2026-11-10T17:20:00-07:00",
+          "summary": "P32:22-bone/22-skin source inventory,82 retained point contracts and reproducible independent bilateral frame proposals; source/frame gate3/8 complete only."
+        },
+        {
+          "at": "2026-11-10T18:15:00-07:00",
+          "summary": "P33:finite executable wrist ownership/seam/coupling specification closes planning gate4/8 only."
+        },
+        {
+          "at": "2026-11-11T05:50:00-07:00",
+          "summary": "P34: isolated educational wrist viewer and actual copied-source bilateral/reset validation close steps 5–6."
+        },
+        {
+          "at": "2026-11-11T16:08:28-07:00",
+          "summary": "P34 live closeout: Edge verifies both sides, reset, original point owners, close/reopen and standing Body return. Educational plan 8/8."
+        }
+      ],
+      "steps": [
+        {
+          "id": "wrist-step-1",
+          "title": "Preserve elbow reusable contract",
+          "status": "done",
+          "evidence": "Wrist_Foundation_2026-11-10_P31.md",
+          "note": "Planning only; no geometry or anatomy acceptance."
+        },
+        {
+          "id": "wrist-step-2",
+          "title": "Define movement classes and native ID candidates",
+          "status": "done",
+          "evidence": "Wrist_Foundation_2026-11-10_P31.md",
+          "note": "Planning only; no geometry or anatomy acceptance."
+        },
+        {
+          "id": "wrist-step-3",
+          "title": "Review bilateral source geometry, frame and neutral",
+          "status": "done",
+          "evidence": "Wrist_Source_Frame_2026-11-10_P32.md",
+          "note": "Exact bilateral source geometry and construction frames reviewed; source zero declared, anatomical neutral unresolved. No rig mounted or anatomical acceptance."
+        },
+        {
+          "id": "wrist-step-4",
+          "title": "Define skin versus bone owners and coupled motion limits",
+          "status": "done",
+          "evidence": "Wrist_Ownership_Coupling_2026-11-10_P33.md",
+          "note": "Executable educational ownership, seam visibility, bilateral signs/order and separate parent coupling specification. No viewer/rig/anatomy acceptance."
+        },
+        {
+          "id": "wrist-step-5",
+          "title": "Build isolated educational wrist proxy",
+          "status": "done",
+          "evidence": "Wrist_Viewer_2026-11-11_P34.md",
+          "note": "Independent on-demand WebGL viewer uses exact pinned source assets, bones by default, optional rigid skin, and no standing Body state dependency."
+        },
+        {
+          "id": "wrist-step-6",
+          "title": "Verify bilateral motion, source hashes and zero reset",
+          "status": "done",
+          "evidence": "Wrist_Viewer_2026-11-11_P34.md",
+          "note": "54 settings exercised both real copied assemblies with 2,214 marker checks, exact source reset, immutable originals, and copy-resource disposal."
+        },
+        {
+          "id": "wrist-step-7",
+          "title": "Check disposal, unchanged return and optional meaning",
+          "status": "done",
+          "evidence": "Wrist_Live_Acceptance_2026-11-11_P34.md",
+          "note": "Edge confirmed optional reflection, closing removed the wrist canvas and focused Start, reopening reset to bones-only, and the original standing Body canvas and handoff stayed open."
+        },
+        {
+          "id": "wrist-step-8",
+          "title": "Publish teaching acceptance with remaining anatomical limits",
+          "status": "done",
+          "evidence": "Wrist_Live_Acceptance_2026-11-11_P34.md",
+          "note": "Dated acceptance records live v92, observed bilateral specimens, source scope and remaining anatomical limits."
+        }
+      ],
+      "orientationReport": "Wrist_Live_Acceptance_2026-11-11_P34.md"
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "terra-ledger",
+      "title": "Svobo-Guide · Svoboda-ledger & Guide Mode",
+      "goal": "One dependable private journal, response and Guide Mode experience across chosen app doorways, connecting Boda to studies, the Body and sourced correspondences.",
+      "finishCriteria": "Both First Breath entry points save and recover entries/responses; optional automatic jobs have visible states and duplicate protection; feedback and explainable Pulse variety are verified; app adapters preserve owner identity, provenance, conflicts and recovery. Guide Mode provides verified page-aware orientation, correspondence exploration, reversible Body controls, Body avatar interactions and an inspectable reply-context card, with cross-app capabilities reported accurately. Conversations can be found and organized by subject with durable thread identity and intact history. Multi-point study actions and memory/source coverage give traceable results and recover reliably.",
+      "stage": "Ledger baseline 17/20. Cosmic Clock and one right LU9 Body action checked live; wider Guide Mode and avatar work remain open.",
+      "nextStep": "Complete a bounded multi-point Body request and strengthen Guide recall and coverage receipts; preserve each source and study return.",
+      "resumeNote": "Field Lens → Pulse study suggestions. First Breath → optional Terra Pulse study context. Connections → Terra response jobs shows exact saved study context. Phase6_17 audit records live tests. Evidence & memory desk: /study-memory/index.html. New source checklist step is additive; preserve private notes/checkmarks. Terra chat /terra-chat/; whole-hosted snapshot search reports exact scanned/eligible counts and bounded excerpts. Source coverage /study-memory/coverage.json. Wrist handoff follows elbow landmark acceptance. Build24: Phase6_24_2026-11-09.md; actual source-search and other-thread memory receipts, owner recall correction controls. No new Image/SvobodeX adapter gate completed. P25: 77 sourcedregistry additions and exactprior-note compatibility; referenceversion relationships/d2d6cf6a1b73d7db. No ImageResonance/SvobodeX adapter gate completed. Nextjournalparitygap recordedinTerraExperienceRoadmap. P26: shared hosted companion doorway plus journal partial/completion receipts and exact original/generated follow-up source. Image generation and separate SvobodeX writers remain distinct adapter gates. P28: one shared Guide doorway now published separately in SvobodeX; historical SvobodeX archive/context migration remains separate. Shipped app-knowledge package and validated image proposal handoff are in live acceptance; no all-four-app completion inferred. P31 saved Guide follow-up used five explicitly fictional test excerpts, not Boda personal experience. No new standalone job was run; keep16/20 and remaining adapter/recovery gates open. P32: quiet once/session welcome, device opt-out and current-page editable help draft ship on HeartStone shared dock; no automatic paid request or overwrite of a busy/nonempty composer. Exact published filename/stem retrieval repaired after actual Guide consultation exposed a wrong-source result. Read Svobo_Guide_Companion_2026-11-10_P32.md. Next proposed companion gate: typed Resume/Why card; genuine journal/response/Body acceptance and separate-app adapters remain open. P33:Resume/Why card uses actual completed source receipts and freshness checks; existing saved journals now have an explicit revision-checked response doorway, without creating another original. Exact quoted-passage ranking improves older-journal selection; future source-search receipts record the actual bounded query/count/empty reason. See Svobo_Guide_Resume_2026-11-10_P33.md. Genuine live loop and remaining adapters/recovery still require exact acceptance; no complete-use gate inferred from project conversation. P33 live: owner-authored saved original at revision1 produced one completed Guide job at revision3; read-only recovery returned the same response and its exact follow-up source. The Body section found no explicit target. Image Resonance kept job and exact Guide-draft receipt matched across Image Studio and First Breath ledger readback. Reviewed ledger baseline17/20. See Phase6_33_Live_Acceptance_2026-11-11.md. 14 November: Boda approved Guide Mode as part of the Svobo-Guide integration project. Four approved directions are page-aware study navigation, a correspondence workspace, reversible Body display controls, and the Why this reply? card. The Body avatar is a fifth coordinated milestone. Start with Cosmic Clock and its four separate layers. Existing source and private plan remain distinct. The preparation and prototype are not live acceptance. 14 November follow-up: Cosmic Clock first slice reported live. Continue the page-orientation milestone across additional routes and return behaviors. Subject-based conversation organization belongs to the same project. Keep thread identity, owner scope, saved content and prior revisions. Anatomical elbow is paused. v96 Edge: right LU9 opened and focused; Undo restored prior view. One side tested. Guide lacked action receipt. Subjects device-local.",
+      "estimate": "Three original ledger gates remain. Guide Mode and Body avatar continue through bounded feature and live acceptance steps; timing depends on integrations and coverage evidence.",
+      "updatedAt": "2026-11-11T03:55:00-07:00",
+      "changes": [
+        {
+          "at": "2026-11-09T12:46:37.190931+00:00",
+          "summary": "Build24: actual source retrieval/recall and elbow diagnostic evidence; preserve unpassed gates."
+        },
+        {
+          "at": "2026-11-09T23:30:43.328093+00:00",
+          "summary": "P25: grouped audit archive,77 sourced rows with continuity proof, expanded center comparisons; existing completion gates preserved."
+        },
+        {
+          "at": "2026-11-10T00:29:01.417242+00:00",
+          "summary": "P26: Svobo-Guide interface/reliability, bounded source increment and finite elbow construction review; unpassed gates preserved."
+        },
+        {
+          "at": "2026-11-10T10:40:00Z",
+          "summary": "P28: one shared Guide doorway now published separately in SvobodeX; historical SvobodeX archive/context migration remains separate. Shipped app-knowledge package and validated image proposal handoff are in live acceptance; no all-four-app completion inferred."
+        },
+        {
+          "at": "2026-11-10T17:20:00-07:00",
+          "summary": "P32: programmed companion doorway and exact named-document retrieval; retained original completion counts and private-plan separation."
+        },
+        {
+          "at": "2026-11-10T18:15:00-07:00",
+          "summary": "P33:source-bound Resume/Why and existing-original response doorway; original completion counts retained pending live acceptance."
+        },
+        {
+          "at": "2026-11-11T03:55:00-07:00",
+          "summary": "P33 live original/response/recovery verified and Image Resonance read/write/provenance gate closed; original and private plan unchanged."
+        },
+        {
+          "at": "2026-11-14T00:00:00-07:00",
+          "summary": "Boda approved Guide Mode within Svobo-Guide integration: page orientation, correspondence workspace, Body display controls, reply-context card and Body avatar. Begin with Cosmic Clock."
+        },
+        {
+          "at": "2026-11-14T08:51:11-07:00",
+          "summary": "Cosmic Clock first slice reported live; continue page orientation. Add subject-based Guide conversation organization and preserve existing thread histories."
+        },
+        {
+          "at": "2026-11-14T09:15:12-07:00",
+          "summary": "v96 live right LU9 Body focus and Undo observed; Guide did not receive action receipt. Add bounded multi-point and recall/coverage milestones."
+        }
+      ],
+      "steps": [
+        {
+          "id": "typed-records",
+          "title": "Preserve typed private records, IDs, revisions and conflicts",
+          "status": "done",
+          "evidence": "Svoboda_Ledger_Increment_2026-11-07.md",
+          "note": "Competing laptop edits still require case-by-case review."
+        },
+        {
+          "id": "metadata",
+          "title": "Preserve original text, source form and missing ratings",
+          "status": "done",
+          "evidence": "Svoboda_Ledger_Progress_2026-11-07.md",
+          "note": "New writer paths tested; old records were not rewritten."
+        },
+        {
+          "id": "api-config",
+          "title": "Configure protected HeartStone Terra connection",
+          "status": "done",
+          "evidence": "Phase6_14_2026-11-07.md",
+          "note": "Standalone shares this runtime; SvobodeX remains separate."
+        },
+        {
+          "id": "manual-live",
+          "title": "Verify live manual replies through both First Breath interfaces",
+          "status": "done",
+          "evidence": "Phase6_14_2026-11-07.md",
+          "note": "Fictional live tests."
+        },
+        {
+          "id": "selected-history",
+          "title": "Verify bounded owner-scoped past-journal retrieval",
+          "status": "done",
+          "evidence": "Phase6_15_2026-11-08.md",
+          "note": "The ledger supplies context; this is not model training."
+        },
+        {
+          "id": "jobs",
+          "title": "Build durable automatic-response jobs and duplicate protection",
+          "status": "done",
+          "evidence": "Guide_Response_Jobs_2026-11-08.md",
+          "note": "Uncertain outcomes are not silently retried."
+        },
+        {
+          "id": "heartstone-auto",
+          "title": "Verify HeartStone automatic response and status recovery live",
+          "status": "done",
+          "evidence": "Phase6_15_2026-11-08.md",
+          "note": "One fictional request and saved-status recovery passed."
+        },
+        {
+          "id": "standalone-auto",
+          "title": "Verify standalone automatic response live",
+          "status": "done",
+          "evidence": "Phase6_17_2026-11-08.md",
+          "note": "Fictional automatic response with3 study titles completed and was saved; the standalone Check saved response status action recovered the same result live. Phase6_17 supersedes the earlier unverified recovery check."
+        },
+        {
+          "id": "feedback",
+          "title": "Persist separate response/Pulse choices and neutral offer/open history",
+          "status": "done",
+          "evidence": "Phase6_17_2026-11-08.md",
+          "note": "Response ratings and named Pulse choices are distinct. Explicit choices and neutral offers/opens verified live; test helpful/less-like choice cleared. No inferred skip or like. Current choice can be cleared; historical revisions remain."
+        },
+        {
+          "id": "pulse-variety",
+          "title": "Verify explainable repeat-aware Pulse study selection and optional Terra context",
+          "status": "done",
+          "evidence": "Phase6_17_2026-11-08.md",
+          "note": "Live helpful reordered The Mineral Heart; less-like withheld it; clear restored it. Neutral offer counts have explicit reasons. A fictional standalone automatic Terra response used3 exact titles/source-status/reasons and saved-status recovery passed. No invented chapter prose or current test preference remains."
+        },
+        {
+          "id": "preferences",
+          "title": "Review, correct and clear current Pulse preferences",
+          "status": "done",
+          "evidence": "Phase6_17_2026-11-08.md",
+          "note": "Live review list exposes excluded Pulse choices; correction and clear succeeded. Clear removes current ranking influence, not historical revisions or the original journal. General orientation and response ratings remain separate."
+        },
+        {
+          "id": "image-adapter",
+          "title": "Verify Image Resonance ledger reader/writer and provenance",
+          "status": "done",
+          "evidence": "Phase6_33_Live_Acceptance_2026-11-11.md",
+          "note": "Actual P28 completed render and keep; P33 live readback matched image-study job ID, Guide draft revision/hash and worker receipt. Recorded settingsApplied:false."
+        },
+        {
+          "id": "svobodex-adapter",
+          "title": "Verify explicit private SvobodeX ledger adapter",
+          "status": "open",
+          "evidence": "",
+          "note": "No app migration; its working Guide does not establish shared access."
+        },
+        {
+          "id": "recovery",
+          "title": "Test cross-app conflicts, offline/interrupt recovery and access boundaries",
+          "status": "open",
+          "evidence": "",
+          "note": "Use fictional fixtures and controlled live checks."
+        },
+        {
+          "id": "suite-finish",
+          "title": "Review save → remember → respond → feedback → study → return",
+          "status": "open",
+          "evidence": "",
+          "note": "Record acceptance and unresolved limits before declaring completion."
+        },
+        {
+          "id": "governance-orientation",
+          "title": "Supply current reviewed orientation and scoped checks on each Terra request",
+          "status": "done",
+          "evidence": "Phase6_19_2026-11-08.md",
+          "note": "8 November: Governance scoped checks reviewed live; HeartStone fictional response returned exact named body references. Native LU5, Lung channel, heart overlay and elbow movement doors selected correctly; source-journal return passed. Standalone uses shared contract/component, fixture-verified; its complete live Body return remains wider acceptance."
+        },
+        {
+          "id": "body-study-bridge",
+          "title": "Verify journal → Terra study references → native Body → exact source original",
+          "status": "done",
+          "evidence": "Phase6_19_2026-11-08.md",
+          "note": "8 November: Governance scoped checks reviewed live; HeartStone fictional response returned exact named body references. Native LU5, Lung channel, heart overlay and elbow movement doors selected correctly; source-journal return passed. Standalone uses shared contract/component, fixture-verified; its complete live Body return remains wider acceptance."
+        },
+        {
+          "id": "personal-study-memory",
+          "title": "Keep source evidence, confirmed personal notes and dated studies distinct in Terra memory",
+          "status": "done",
+          "evidence": "Phase6_20_2026-11-08.md; personal-memory.test.mjs; /study-memory/index.html",
+          "note": "1,395 source relationships; revisioned confirmed/withdrawn owner notes; explicitly kept study history. Current-version relevant selection, max5+5, opt-in in both First Breath interfaces. No automatic personal meaning or anatomical adoption."
+        },
+        {
+          "id": "whole-hosted-memory",
+          "title": "Search all accessible hosted journal snapshots and disclose actual coverage",
+          "status": "done",
+          "evidence": "Phase6_21_2026-11-08.md; phase21-memory-motion.test.mjs",
+          "note": "Paginated bounded-memory scan; older relevant entry beyond500 tested; complete/partial scan receipts. All app/external files are authorized but unconnected files remain unavailable."
+        },
+        {
+          "id": "ongoing-terra-chat",
+          "title": "Save ongoing Terra conversation with named TriBodasLens working roles",
+          "status": "done",
+          "evidence": "Phase6_21_2026-11-08.md; terra-chat.test.mjs; /terra-chat/",
+          "note": "Durable owner threads/turns, bounded prior-turn excerpts, role-specific guidance and duplicate protection. First chat increment; no app-edit/browser/generator tools yet."
+        },
+        {
+          "id": "guide-page-orientation",
+          "title": "Guide Mode · orient and navigate through pages",
+          "status": "in-progress",
+          "evidence": "Guide_Mode_Clock_2026-11-14.md",
+          "note": "Cosmic Clock open-and-orient first slice reported live. Verify and extend page-aware orientation across additional routes, selected study context, action results and return behavior."
+        },
+        {
+          "id": "guide-correspondence-workspace",
+          "title": "Guide Mode · explore sourced correspondences",
+          "status": "open",
+          "evidence": "",
+          "note": "Connect multi-term requests to exact correspondence identities, relationship records, source versions and study links."
+        },
+        {
+          "id": "guide-body-display-controls",
+          "title": "Guide Mode · control Body displays",
+          "status": "open",
+          "evidence": "",
+          "note": "Connect requested reversible Body layers and views to existing controls, with observed results, reset and recovery."
+        },
+        {
+          "id": "guide-why-reply",
+          "title": "Guide Mode · explain reply context",
+          "status": "in-progress",
+          "evidence": "Guide_Mode_Clock_2026-11-14.md",
+          "note": "Reply-context card exists for saved turns. Keep improving disclosed source and memory coverage and traceable action receipts; older turns may lack receipts."
+        },
+        {
+          "id": "guide-body-avatar",
+          "title": "Body avatar · connect Guide to HeartStone Body",
+          "status": "in-progress",
+          "evidence": "Guide_Mode_Body_2026-11-14.md",
+          "note": "One explicit right LU9 Body selection and camera focus were verified live in Edge; Undo reported restoring the prior point and view. Guide response did not receive an action receipt. Other points, sides, layers and motion remain open."
+        },
+        {
+          "id": "guide-conversation-subjects",
+          "title": "Guide Mode · organize saved conversations by subject",
+          "status": "in-progress",
+          "evidence": "Guide_Mode_Body_2026-11-14.md",
+          "note": "Title/subject search and explicit subject labels are implemented. Labels stay on the current device. Cross-device and wider live acceptance remain open."
+        },
+        {
+          "id": "guide-body-multi-point",
+          "title": "Guide Mode · show multiple Body study points",
+          "status": "open",
+          "evidence": "",
+          "note": "Accept a bounded set of explicit native point IDs and sides, verify each selection or highlight, report unavailable targets, preserve user control and offer a safe return."
+        },
+        {
+          "id": "guide-recall-coverage",
+          "title": "Guide Mode · deepen recall and expose coverage",
+          "status": "open",
+          "evidence": "",
+          "note": "Improve retrieval of relevant original conversations, journals and source materials with explicit source/version and scanned/available coverage. Verify exclusions, corrections and unavailable adapters."
+        }
+      ],
+      "orientationReport": "Phase6_33_Live_Acceptance_2026-11-11.md"
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "ascension-spiral",
+      "title": "Ascension Spiral · journal, clock & Terra",
+      "goal": "Preserve Boda’s path back to God and ascension in the Light as an authored, dated journey connected to First Breath, clock context and relevant Terra reflection.",
+      "finishCriteria": "Both journal doorways preserve original and structured Spiral records; relevant memory and typed sources are inspectable; chronological view, study-return, correction/export and end-to-end acceptance pass.",
+      "stage": "Both live Spiral journal flows and saved Terra responses verified · chronological view, wider retrieval and final acceptance remain",
+      "nextStep": "Build the chronological Spiral view, integrate private correspondence corrections, then verify exact study-return, correction/export and final acceptance.",
+      "resumeNote": "Read Ascension_Spiral_Source_Review_2026-11-08.md and Phase6_18_2026-11-08.md. Do not equate clock lines with attainment.",
+      "estimate": "First integration increment is implemented. Plan three bounded increments after live checks: chronological view; table/study-return; correction/export and acceptance. This is a scope estimate, not a calendar promise.",
+      "orientationReport": "Ascension_Spiral_Source_Review_2026-11-08.md",
+      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "changes": [],
+      "steps": [
+        {
+          "id": "sources",
+          "title": "Review sources and register conflicts",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Six complete texts reviewed; search capped, two Markdown variants unread."
+        },
+        {
+          "id": "clock",
+          "title": "Record the four-layer clock contract",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Uses the existing snapshot function and fixed Phoenix birth anchor."
+        },
+        {
+          "id": "schema",
+          "title": "Define a versioned personal reflection and clock snapshot",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Original spiralPosition and note retained; missing passage remains unspecified."
+        },
+        {
+          "id": "forms",
+          "title": "Install both journal doorways",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Shared minimizable fields; focus, practice, noticed change and next step."
+        },
+        {
+          "id": "roundtrip",
+          "title": "Verify original and structured save/sync/export retention",
+          "status": "in-progress",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Backend and writer fixtures cover retention; live two-doorway readback remains."
+        },
+        {
+          "id": "orientation",
+          "title": "Orient Terra on every applicable request",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Calendar context is separate from personal meaning and source teaching."
+        },
+        {
+          "id": "history",
+          "title": "Default relevant saved-original retrieval on with an off control",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Bounded latest-500 owner corpus, at most five selected excerpts; not complete archive recall."
+        },
+        {
+          "id": "table",
+          "title": "Connect typed correspondence references",
+          "status": "in-progress",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "626 published rows in four sheets; at most eight literal matches. Private table overlays and other sheets remain open."
+        },
+        {
+          "id": "timeline",
+          "title": "Build a chronological Spiral reflection view",
+          "status": "open",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Show original records, snapshots, dates, sample count and missing-data limits."
+        },
+        {
+          "id": "return",
+          "title": "Verify exact study links and return to the source entry",
+          "status": "open",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Clock entry exists; full provenance-preserving study-return acceptance remains."
+        },
+        {
+          "id": "regression",
+          "title": "Check clock boundaries, legacy metadata and ownership",
+          "status": "in-progress",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Focused backend fixtures added; full cross-boundary acceptance remains."
+        },
+        {
+          "id": "live",
+          "title": "Run both live fictional Spiral-to-Terra flows",
+          "status": "done",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "8 November: HeartStone integrating entry and standalone plateau entry both saved exact structured fields/snapshots. Terra compared the earlier fictional reflection; saved status and Connections readback passed."
+        },
+        {
+          "id": "correction",
+          "title": "Complete inspect, correction and export acceptance",
+          "status": "open",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Keep original journal and generated response distinct."
+        },
+        {
+          "id": "finish",
+          "title": "Accept the complete entry-to-reflection-to-study-and-return loop",
+          "status": "open",
+          "evidence": "Phase6_18_2026-11-08.md",
+          "note": "Record exceptions and Boda review; no spiritual-attainment scoring."
+        }
+      ]
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "terra-methods-tools",
+      "title": "Svobo-Guide methods, knowledge & controlled tools",
+      "goal": "A familiar Svobodaverse companion that applies reviewed methods, retrieves attributable records, uses deterministic checks and performs only implemented authorized tools.",
+      "finishCriteria": "Twelve gates: methods and bounded read tool; source indexing and correctable cross-thread continuity; all four adapters/journal parity; one controlled write with recovery; representative end-to-end Boda acceptance.",
+      "stage": "7/12 complete; foundation source retrieval live, initial cross-thread retrieval and recall controls verified; confirmed semantic memory remains open",
+      "nextStep": "Verify journal completion receipts and the retained Svobo-Guide chat panel, explicit Body context and exact saved-journal follow-up. Then complete structured readout parity and remaining app adapters; general confirmed conversational memory remains separate.",
+      "resumeNote": "Terra_Methods_Implementation_Plan_2026-11-09.md gives the full twelve-gate plan. /terra-methods/ is the inspectable library. This plan is separate from the existing20-step shared-ledger plan. Build23 real live consultation: thread1db23bfc-2dbe-411e-ae61-ef51213a66a3. Exact palette reference tool read confirmed by server receipt; no anatomical acceptance or all-app completion. Build24: Phase6_24_2026-11-09.md;6,072 indexed published row locators/41 sheets,47,685 unindexed. Live thread0df00097-ebe4-4fb7-b592-3fa7e67e5e16 verified source search, other-thread recall, exclude/restore and note-based correction. Relationship registry unchanged; published snapshots exclude private overlays. P25: Terra_Experience_Roadmap_2026-11-09_P25.md and Relationship_Increment_2026-11-09_P25.md. Registry1472/703quoted; exactunchanged-edge compatibility preserves prior confirmations without rewriting. Generalconfirmedconversationfacts and active-viewselection bridge remain proposals. P26: Svobo_Guide_Integration_2026-11-09_P26.md; journal completion consistency, source-pinned response follow-up, selected Body context and persistent hosted chat doorways. Registry1628/859quoted. Same protected Terra provider; no new model identity or unlimited memory. P28: updateable app knowledge manifest, document extraction and source-tool retrieval now include 9 DOCX and 1 XLSX; keep current inventory version and coverage visible. Image mode validates a prompt proposal; rendering/settings/Qwen remain distinct adapters. See Phase6_28_2026-11-10.md. P32: quiet once/session welcome, device opt-out and current-page editable help draft ship on HeartStone shared dock; no automatic paid request or overwrite of a busy/nonempty composer. Exact published filename/stem retrieval repaired after actual Guide consultation exposed a wrong-source result. Read Svobo_Guide_Companion_2026-11-10_P32.md. Next proposed companion gate: typed Resume/Why card; genuine journal/response/Body acceptance and separate-app adapters remain open. P33:Resume/Why card uses actual completed source receipts and freshness checks; existing saved journals now have an explicit revision-checked response doorway, without creating another original. Exact quoted-passage ranking improves older-journal selection; future source-search receipts record the actual bounded query/count/empty reason. See Svobo_Guide_Resume_2026-11-10_P33.md. Genuine live loop and remaining adapters/recovery still require exact acceptance; no complete-use gate inferred from project conversation.",
+      "estimate": "7/12 gates complete. Next finite milestone: confirmed memory correction/withdrawal and journal parity. Remaining adapters and controlled-write/final-use acceptance prevent a defensible whole-project date.",
+      "orientationReport": "Terra_Methods_Implementation_Plan_2026-11-09.md",
+      "updatedAt": "2026-11-10T18:15:00-07:00",
+      "changes": [
+        {
+          "at": "2026-11-09T12:46:37.190931+00:00",
+          "summary": "Build24: actual source retrieval/recall and elbow diagnostic evidence; preserve unpassed gates."
+        },
+        {
+          "at": "2026-11-09T23:30:43.328093+00:00",
+          "summary": "P25: grouped audit archive,77 sourced rows with continuity proof, expanded center comparisons; existing completion gates preserved."
+        },
+        {
+          "at": "2026-11-10T00:29:01.417242+00:00",
+          "summary": "P26: Svobo-Guide interface/reliability, bounded source increment and finite elbow construction review; unpassed gates preserved."
+        },
+        {
+          "at": "2026-11-10T10:40:00Z",
+          "summary": "P28: updateable app knowledge manifest, document extraction and source-tool retrieval now include 9 DOCX and 1 XLSX; keep current inventory version and coverage visible. Image mode validates a prompt proposal; rendering/settings/Qwen remain distinct adapters. See Phase6_28_2026-11-10.md."
+        },
+        {
+          "at": "2026-11-10T17:20:00-07:00",
+          "summary": "P32: programmed companion doorway and exact named-document retrieval; retained original completion counts and private-plan separation."
+        },
+        {
+          "at": "2026-11-10T18:15:00-07:00",
+          "summary": "P33:source-bound Resume/Why and existing-original response doorway; original completion counts retained pending live acceptance."
+        }
+      ],
+      "steps": [
+        {
+          "id": "baseline",
+          "title": "Record exact baseline, scope and connection gaps",
+          "status": "done",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": ""
+        },
+        {
+          "id": "method-library",
+          "title": "Publish versioned methods, exact references and source provenance",
+          "status": "done",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": ""
+        },
+        {
+          "id": "request-routing",
+          "title": "Verify relevant methods reach a real request and saved receipt",
+          "status": "done",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": "Live saved Terra tool receipt read palette-ledger-v1.1 at version2026-11-09.1, distinct from supplied context; body/meaning boundaries retained."
+        },
+        {
+          "id": "read-tool",
+          "title": "Verify bounded read-only reference tool through live Terra",
+          "status": "done",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": "Live saved Terra tool receipt read palette-ledger-v1.1 at version2026-11-09.1, distinct from supplied context; body/meaning boundaries retained."
+        },
+        {
+          "id": "invariants",
+          "title": "Verify deterministic identity, palette and source checks",
+          "status": "done",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": "Structural checks and generated prose never certify anatomy, canon or untested adapters."
+        },
+        {
+          "id": "partial-recovery",
+          "title": "Preserve incomplete replies, disclose status and prevent silent retries",
+          "status": "done",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": ""
+        },
+        {
+          "id": "source-index",
+          "title": "Index prioritized source records with versioned locators and coverage",
+          "status": "done",
+          "evidence": "Phase6_24_2026-11-09.md; terra-source-index.test.mjs",
+          "note": "6,072 quoted locators,41 sheets; exact hashes/JSON ordinals and bounded live retrieval.47,685 additional rows remain unindexed; no automatic relationship acceptance."
+        },
+        {
+          "id": "cross-thread-memory",
+          "title": "Retrieve, correct and withdraw confirmed facts/preferences across threads",
+          "status": "in-progress",
+          "evidence": "Phase6_24_2026-11-09.md; terra-project-memory.test.mjs; terra-retrieval-integration.test.mjs",
+          "note": "Initial owner-scoped cross-thread retrieval and explicit recall exclusion/restoration/note verified live; confirmed semantic facts/preferences remain open."
+        },
+        {
+          "id": "app-adapters",
+          "title": "Verify all four app adapters and journal method parity",
+          "status": "open",
+          "evidence": "",
+          "note": ""
+        },
+        {
+          "id": "controlled-write",
+          "title": "Implement one reviewed write proposal with readback, audit and rollback",
+          "status": "open",
+          "evidence": "",
+          "note": ""
+        },
+        {
+          "id": "resilience",
+          "title": "Complete source, owner, failure and adversarial evaluation",
+          "status": "in-progress",
+          "evidence": "Phase6_23_2026-11-09.md",
+          "note": ""
+        },
+        {
+          "id": "complete-use",
+          "title": "Review the complete journal/source/body/Pulse/correction/return journey",
+          "status": "open",
+          "evidence": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "hearth-color-sweep",
+      "title": "Twelve-hearth reading surfaces & contrast sweep",
+      "goal": "Inspect each hearth and owned subroom in order, repairing unintended white reading cards and contrast while preserving source/media colors.",
+      "finishCriteria": "All twelve hearth route inventories, opened reading cards, controls and return paths checked in both current appearances plus Original/reset; dated route-level evidence and unresolved exceptions recorded.",
+      "stage": "Hearth1 source review and bounded fixes; live coverage tracked separately. Hearths2–12 queued.",
+      "nextStep": "Finish Home & Governance expanded cards and linked documents, then inventory all23 Classroom chambers in Hearth2.",
+      "resumeNote": "Hearth_Sweep_Health_2026-11-09_P26.md and /hearth-sweep/status.json give exact routes, scope, source/live coverage and remaining rooms. P28: named App Knowledge, Resource Body and shared SvobodeX Guide surfaces added to the scoped sweep. Hearth1 remains in progress; no whole-hearth certification.",
+      "estimate": "Complete one hearth at a time; route/subroom inventory determines scope before a finish date can be estimated.",
+      "orientationReport": "Hearth_Sweep_Health_2026-11-09_P26.md",
+      "updatedAt": "2026-11-10T00:29:01.417242+00:00",
+      "changes": [
+        {
+          "at": "2026-11-10T00:29:01.417242+00:00",
+          "summary": "P26: created a finite twelve-hearth sweep, beginning with Home & Governance."
+        },
+        {
+          "at": "2026-11-10T10:40:00Z",
+          "summary": "P28: named App Knowledge, Resource Body and shared SvobodeX Guide surfaces added to the scoped sweep. Hearth1 remains in progress; no whole-hearth certification."
+        }
+      ],
+      "steps": [
+        {
+          "id": "hearth-1",
+          "title": "1 · Home & Governance · Blue",
+          "status": "in-progress",
+          "evidence": "Hearth_Sweep_Health_2026-11-09_P26.md",
+          "note": "Live-check realm-key reading cards, Governance open/nested cards and preserved Audit Trail Blue; add linked standalone documents as explicit follow-ups."
+        },
+        {
+          "id": "hearth-2",
+          "title": "2 · Sacred-Scientific Classrooms · Yellow",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-3",
+          "title": "3 · 144 Heart-Field Atlas · Pink",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-4",
+          "title": "4 · First Breath · White",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-5",
+          "title": "5 · Plant Kingdom · Green",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-6",
+          "title": "6 · Meridians & Five Elements · Purple",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-7",
+          "title": "7 · Chakra Room · Violet",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-8",
+          "title": "8 · Cosmic Clock · Crystalline",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-9",
+          "title": "9 · Holy Oil Room · Peach",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-10",
+          "title": "10 · HeartStone Body · Ruby Palm",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-11",
+          "title": "11 · LAPIDIS & Mineral Earth · Seafoam",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        },
+        {
+          "id": "hearth-12",
+          "title": "12 · Find & Connect · Turquoise",
+          "status": "open",
+          "evidence": "",
+          "note": "Inventory named routes and all their owned subrooms; then source and live inspect before marking complete."
+        }
+      ]
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "boda-vibe-rhythms",
+      "title": "Boda Vibe, rhythms & source-aware Guide",
+      "goal": "Give Boda one inspectable reflection view joining original words, clock context and source-aware Body study.",
+      "finishCriteria": "Verified event-time records, optional symbolic snapshots, correctable memory, typed Body returns and clock miniatures across all intended apps; source library access is versioned and its coverage visible.",
+      "stage": "Hosted clock displays verified across4apps; single-source Vibe keep → Guide → withdraw loop verified",
+      "nextStep": "Finish source-specific journal response Vibe handoffs and separate app memory adapters, then typed multi-target Body bundle and OneDrive import.",
+      "resumeNote": "See Phase6_27_2026-11-09, Clock_Ledger_2026-11-09_P27 and Source_Coverage_2026-11-09_P27. Existing elbow and shared-ledger planners retain their original gates. P28: all 320 oil/plant resources now have two authored typed study anchors and a resource directory; no accepted physiological locations. This does not complete the multiple-target Body bundle or journal adapters.",
+      "estimate": "No defensible whole-project deadline until the separate adapters and Body bundle are scoped; first hosted loop is one bounded acceptance pass.",
+      "updatedAt": "2026-11-10T02:08:00Z",
+      "steps": [
+        {
+          "id": "clock-contract",
+          "title": "One source-identical event-time Qi and four-layer contract",
+          "status": "done",
+          "evidence": "P27 clock parity and event receipt tests passed.",
+          "note": ""
+        },
+        {
+          "id": "source-search",
+          "title": "Full published table source access",
+          "status": "done",
+          "evidence": "53,757 nonblank rows /66 sheets searchable; quoted rows separate.",
+          "note": ""
+        },
+        {
+          "id": "vibe-preview",
+          "title": "Single/range original-word symbolic preview",
+          "status": "done",
+          "evidence": "P27 core tests; source-linked original events only.",
+          "note": ""
+        },
+        {
+          "id": "snapshot-memory",
+          "title": "Private snapshot keep/withdraw and Guide context",
+          "status": "done",
+          "evidence": "Live snapshot revision1 kept, Guide retrieved originalKI/currentPC distinctly, withdrawal revision2 succeeded.",
+          "note": ""
+        },
+        {
+          "id": "three-hosted",
+          "title": "Mini clocks and Body return across hosted surfaces",
+          "status": "done",
+          "evidence": "Live HeartStone, hosted First Breath and Image Resonance dock/navigation observed.",
+          "note": ""
+        },
+        {
+          "id": "svobodex",
+          "title": "Distinct SvobodeX clock adapter",
+          "status": "done",
+          "evidence": "Separate source1449f470 private deployment and live sky dock verified; journal/Guide memory adapter still open.",
+          "note": ""
+        },
+        {
+          "id": "journal-followups",
+          "title": "Vibe invitation after both saved journal response experiences",
+          "status": "open",
+          "evidence": "Chat question doorway implemented; journal UI completion remains.",
+          "note": ""
+        },
+        {
+          "id": "body-bundle",
+          "title": "Typed multiple Body targets with per-claim evidence",
+          "status": "open",
+          "evidence": "Single-channel doors and Fire expansion exist; lavender is a resource without anatomical placement.",
+          "note": ""
+        },
+        {
+          "id": "onedrive",
+          "title": "Versioned OneDrive folder import and changed-file retrieval",
+          "status": "open",
+          "evidence": "Archival pointers verified; no autonomous Guide Drive connector.",
+          "note": ""
+        },
+        {
+          "id": "acceptance",
+          "title": "Boda review and complete four-app round trip",
+          "status": "open",
+          "evidence": "Keep originals, reset paths and exact source receipts; no health or spiritual score.",
+          "note": ""
+        }
+      ],
+      "changes": [
+        {
+          "at": "2026-11-10T02:08:00Z",
+          "summary": "Created from Boda’s P27 rhythm, source-library and Boda Vibe request; no four-app completion inferred."
+        },
+        {
+          "at": "2026-11-10T10:40:00Z",
+          "summary": "P28: all 320 oil/plant resources now have two authored typed study anchors and a resource directory; no accepted physiological locations. This does not complete the multiple-target Body bundle or journal adapters."
+        }
+      ]
+    },
+    {
+      "schema": "svobodaverse-project-plan/1",
+      "id": "body-movement",
+      "title": "Brightfield transfer and walking pilot",
+      "goal": "Bring useful Brightfield movements into HeartStone and use the same viewer for a finite educational walking study.",
+      "finishCriteria": "Demonstrate transferred holds and loop with exact source identity and reset. For walking, complete one left–right cycle with declared foot contacts, bounded foot drift, root motion and reset.",
+      "stage": "2/4 source and software gates complete. Edge acceptance and a walking cycle are open.",
+      "nextStep": "Check all four studies in Edge, including scrub, play/pause, reset, close/reopen and standing Body return. Then fit one left–right walk with contact checks.",
+      "resumeNote": "The original Brightfield v20 skeleton and skin match HeartStone v93. See Brightfield_Movement_Transfer_2026-11-12_P35.md and /body3d/brightfield-movement.html. The educational elbow and wrist checklists remain independent.",
+      "estimate": "Walking is one bounded pilot after viewer acceptance and clip choice. Point following and Guide control can be scoped after its contact and ownership checks.",
+      "updatedAt": "2026-11-12T10:56:00Z",
+      "changes": [
+        {
+          "at": "2026-11-12T10:56:00Z",
+          "summary": "Recovered Brightfield movement sources and added a bounded four-study skeleton transfer."
+        }
+      ],
+      "steps": [
+        {
+          "id": "source",
+          "title": "Pin the original Brightfield and HeartStone source assets",
+          "status": "done",
+          "evidence": "Brightfield_Movement_Transfer_2026-11-12_P35.md",
+          "note": "Exact skeleton and skin SHA-256 match."
+        },
+        {
+          "id": "transfer",
+          "title": "Extract and verify three yoga holds and the Cloud Hands loop",
+          "status": "done",
+          "evidence": "Brightfield_Movement_Transfer_2026-11-12_P35.md",
+          "note": "Verify geometry samples, interpolation, reset and disposal."
+        },
+        {
+          "id": "edge",
+          "title": "Verify movement viewer lifecycle and standing return in Edge",
+          "status": "open",
+          "evidence": "",
+          "note": "Record the owner-browser result before accepting the release gate."
+        },
+        {
+          "id": "walking",
+          "title": "Verify one educational left–right walking cycle",
+          "status": "open",
+          "evidence": "",
+          "note": "Declare contact timing, pelvis/root progression, limb ownership, foot drift tolerance and neutral return."
+        }
+      ]
+    }
+  ]
+}

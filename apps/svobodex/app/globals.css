@@ -2203,3 +2203,17 @@ textarea:focus-visible,
 .guide-archive article div { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 11px; }
 .guide-archive button { border: 1px solid rgba(144,176,248,.45); background: #112650; color: #f7f4ff; border-radius: 9px; padding: 7px 10px; cursor: pointer; }
 .guide-archive button:last-child { border-color: rgba(255,125,155,.5); }
+
+/* Shared Svobo-Guide: one hosted conversation, with independent legacy recovery. */
+.svobo-guide-shared[hidden]{display:none!important}
+.svobo-guide-shared{position:fixed;inset:0 0 0 auto;z-index:112;width:min(760px,96vw);height:100dvh;display:flex;flex-direction:column;box-sizing:border-box;color:#eef5ff;background:radial-gradient(ellipse at 0 0,#225b9355,transparent 60%),linear-gradient(140deg,#12375a,#08172f 78%);border-left:1px solid #69aeff;box-shadow:-16px 0 60px #01071499;font:14px/1.45 system-ui,sans-serif;overflow:hidden}
+.svobo-guide-shared header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 10px;border-bottom:1px solid #69aeff55}
+.svobo-guide-shared header small{font-size:10px;letter-spacing:.1em;color:#c5e9ff}.svobo-guide-shared h2{margin:4px 0;font-size:24px;color:#eef5ff}
+.svobo-guide-shared button,.svobo-guide-shared a{box-sizing:border-box;border:1px solid #69aeff88;background:#14385d;color:#eef5ff;border-radius:9px;padding:8px 10px;font:inherit;min-height:40px;text-decoration:none;cursor:pointer}
+.svobo-guide-shared header button{font-size:26px;line-height:1;width:42px;height:42px;flex:none;padding:0}
+.svobo-guide-shared nav{display:flex;flex-wrap:wrap;gap:8px;padding:10px 18px 0}.svobo-guide-shared-note{padding:0 18px;margin:9px 0;font-size:12px;color:#d0e8ff}
+.svobo-guide-shared-frame{flex:1 1 auto;min-height:180px;position:relative;margin:0 10px;overflow:hidden;border:1px solid #69aeff88;border-radius:12px;background:#0a1d3f}.svobo-guide-shared-frame iframe{width:100%;height:100%;border:0;display:block}
+.svobo-guide-legacy-tools{flex:none;max-height:26dvh;overflow-y:auto;margin:8px 10px 10px;padding:9px 12px;border:1px solid #69aeff66;border-radius:11px;background:#102a48;color:#d0e8ff}.svobo-guide-legacy-tools summary{cursor:pointer;font-weight:700;min-height:26px}.svobo-guide-legacy-tools p{font-size:12px;margin:7px 0}.svobo-guide-legacy-tools>div{display:flex;flex-wrap:wrap;gap:8px}
+.svobo-guide-shared :focus-visible{outline:3px solid #eef5ff;outline-offset:3px}
+@media(max-width:520px){.svobo-guide-shared{width:100vw}.svobo-guide-shared header{padding:10px 12px 6px}.svobo-guide-shared header small{font-size:8px}.svobo-guide-shared nav{padding:7px 12px 0}.svobo-guide-shared nav a{font-size:12px}.svobo-guide-shared-note{padding:0 12px;font-size:11px}.svobo-guide-legacy-tools{max-height:24dvh}}
+@media(max-height:550px){.svobo-guide-shared-note{display:none}.svobo-guide-shared nav a{min-height:30px;padding:5px 8px}.svobo-guide-shared header{padding:5px 12px}.svobo-guide-shared h2{font-size:20px}.svobo-guide-shared-frame{min-height:120px}}

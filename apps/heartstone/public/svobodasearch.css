@@ -27,3 +27,60 @@
 
 #field-lens-room input[type=text]{display:block;background:#fff;color:#102641;border:1px solid #647b9c;border-radius:8px;padding:10px;width:100%;box-sizing:border-box;font:inherit}
 #field-lens-room [data-fl-field][aria-pressed=true]{background:#0e438f;outline:3px solid #13bce6;outline-offset:1px}
+
+/* Field Lens visual study surface: source data and scores are shared with the reader. */
+#field-lens-room .fl-presentation-switch{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:18px 0;padding:10px;border:1px solid #637fa8;border-radius:14px;background:#102b48}
+#field-lens-room .fl-presentation-switch span{color:#cfedff;font-size:.9rem}
+#field-lens-room .fl-presentation-switch button[aria-pressed=true]{background:linear-gradient(105deg,#185aaf,#12627b);border-color:#9fefff;box-shadow:0 0 0 2px #62d9ff55,0 0 18px #4dc5ff44}
+#field-lens-room .fl-workspace{display:grid;grid-template-columns:minmax(240px,.68fr) minmax(0,1.7fr);align-items:start;gap:18px}
+#field-lens-room .fl-entry-card{margin:0;background:linear-gradient(155deg,#e8f9ff,#fffdf4 55%,#fff0f7);border-top:4px solid #2d74dc;position:sticky;top:14px}
+/* The selected hearth can supply a dark reading surface; keep this entry panel explicit. */
+body #field-lens-room .fl-entry-card{background:linear-gradient(145deg,#073c46,#102b48 65%,#173c4a)!important;color:#e6f6ff!important}
+body #field-lens-room .fl-entry-card :is(label,legend,summary,p,small){color:#e6f6ff!important}
+body #field-lens-room .fl-entry-card :is(textarea,input[type=text],select,option){color:#102641!important;background:#f5fcff!important}
+#field-lens-room[data-fl-presentation=reader] .fl-workspace{display:block}
+#field-lens-room[data-fl-presentation=reader] .fl-entry-card{position:static}
+#field-lens-room [data-fl-visual]{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,1fr);gap:14px;align-items:start}
+#field-lens-room [data-fl-visual][hidden]{display:none}
+#field-lens-room :is(.fl-visual-atlas,.fl-return-panel){padding:18px;border:1px solid #77b7d8;border-radius:20px;background:radial-gradient(ellipse at 50% 15%,#23547255,transparent 60%),linear-gradient(150deg,#0e2339,#10182e 65%,#23233e);box-shadow:inset 0 0 24px #76cfff0d,0 0 20px #30bde222}
+#field-lens-room :is(.fl-visual-atlas,.fl-return-panel) :is(h2,h3,p,span,label,strong,small,summary,figcaption){color:#e6f6ff}
+#field-lens-room .fl-panel-heading>span{display:block;color:#91eeff;font-size:.72rem;letter-spacing:.12em;font-weight:800}
+#field-lens-room .fl-panel-heading h2{font-size:clamp(1.35rem,1.6vw,1.85rem);line-height:1.15;margin:10px 0}
+#field-lens-room .fl-panel-heading p{font-size:.9rem;line-height:1.5}
+#field-lens-room .fl-atlas-controls{display:flex;flex-wrap:wrap;gap:6px 12px;border-top:1px solid #77b7d855;padding-top:8px}
+#field-lens-room .fl-atlas-controls label{font-size:.82rem;margin:3px 0}
+#field-lens-room .fl-atlas-controls select{display:block;font-size:.84rem;padding:6px;min-height:36px}
+#field-lens-room .fl-body-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+#field-lens-room .fl-body-pair.is-single{grid-template-columns:minmax(0,1fr);max-width:280px;margin-inline:auto}
+#field-lens-room .fl-body-figure{margin:0;min-width:0}
+#field-lens-room .fl-body-figure figcaption{text-align:center;font-size:.75rem;font-weight:800;letter-spacing:.02em;padding-bottom:8px}
+#field-lens-room .fl-body-map{position:relative;aspect-ratio:600/660;background:radial-gradient(ellipse,#23557755,transparent 65%);border-radius:48%}
+#field-lens-room .fl-body-map svg{display:block;width:100%;height:100%}
+#field-lens-room .fl-body-map button{position:absolute;transform:translate(-50%,-50%);margin:0;padding:0;min-height:0;min-width:0;line-height:1;cursor:pointer}
+#field-lens-room .fl-body-map .fl-region-node{border:1px solid #b1e6ff88;background:#123553e6;color:#def5ff;min-height:23px;padding:4px 5px;border-radius:6px;font-size:clamp(.52rem,.6vw,.7rem);z-index:2;white-space:nowrap}
+#field-lens-room .fl-body-map .fl-region-node.is-mentioned{background:#165763;color:#fffdf4;border-color:#8fffe9;box-shadow:0 0 0 2px #a2ffe544,0 0 14px #57ffe599;z-index:4}
+#field-lens-room .fl-body-map .fl-center-node{width:clamp(18px,1.8vw,25px);height:clamp(18px,1.8vw,25px);border:1px solid #fffdf4;border-radius:50%;color:#102641;background:var(--fl-center);font-size:clamp(.55rem,.65vw,.75rem);font-weight:900;box-shadow:0 0 7px var(--fl-center),0 0 16px var(--fl-center);z-index:3}
+#field-lens-room .fl-body-map .fl-center-node.is-selected{outline:3px solid #fffdf4;outline-offset:3px;z-index:5}
+#field-lens-room :is(.fl-schematic-note,.fl-map-side,.fl-center-hint,.fl-weight-note){font-size:.78rem;line-height:1.5}
+#field-lens-room .fl-map-side{text-align:center;color:#b8d6e6}
+#field-lens-room .fl-selected-center{padding:12px;background:linear-gradient(110deg,#314d6f66,#172c47);border:1px solid #86d9ee77;border-radius:12px;margin-top:12px}
+#field-lens-room .fl-selected-center h3{font-size:1.05rem;margin:8px 0}
+#field-lens-room .fl-selected-center p{font-size:.86rem}
+#field-lens-room .fl-return-panel h3{font-size:1rem;margin:22px 0 9px}
+#field-lens-room .fl-return-panel p{font-size:.87rem;line-height:1.5}
+#field-lens-room .fl-weight-row{display:grid;grid-template-columns:72px minmax(0,1fr) 24px;gap:8px;align-items:center;margin:11px 0;font-size:.8rem}
+#field-lens-room .fl-weight-track{height:8px;border-radius:9px;background:#8196b633;overflow:hidden}
+#field-lens-room .fl-weight-track i{display:block;height:100%;background:var(--fl-weight);border-radius:9px}
+#field-lens-room textarea[data-fl-report]{background:#0b192b;color:#def5ff;border-color:#6b8fae;font:12px/1.55 ui-monospace,Consolas,monospace;resize:vertical;min-height:160px}
+#field-lens-room [data-fl-report]:focus-visible,#field-lens-room .fl-body-map button:focus-visible{outline:3px solid #fffdf4;outline-offset:3px;z-index:6}
+#field-lens-room .fl-return-panel details{border-top:1px solid #77b7d855;padding-top:12px}
+#field-lens-room .fl-return-panel summary{font-size:.88rem}
+#field-lens-room .fl-private-drawer>.fl-card{box-shadow:none}
+@media(max-width:1250px){#field-lens-room .fl-workspace{grid-template-columns:minmax(0,1fr)}#field-lens-room .fl-entry-card{position:static}#field-lens-room [data-fl-visual]{grid-template-columns:minmax(0,1.25fr) minmax(230px,1fr)}#field-lens-room .fl-body-map .fl-region-node{font-size:.62rem}#field-lens-room .fl-body-map .fl-center-node{width:23px;height:23px;font-size:.7rem}}
+@media(max-width:650px){#field-lens-room [data-fl-visual]{grid-template-columns:minmax(0,1fr)}#field-lens-room .fl-body-map .fl-region-node{font-size:.57rem;padding:3px}#field-lens-room .fl-body-map .fl-center-node{width:21px;height:21px;font-size:.65rem}#field-lens-room :is(.fl-visual-atlas,.fl-return-panel){padding:13px}}
+
+#field-lens-room .pulse-study{margin:18px 0}
+#field-lens-room .pulse-study article{padding:16px;margin:12px 0;border:1px solid #78bcd088;border-radius:14px;background:linear-gradient(120deg,#14334d,#151c3c)}
+#field-lens-room .pulse-study textarea{display:block;width:100%;box-sizing:border-box;background:#10283e;color:#f4f9ff}
+#field-lens-room .pulse-study button{margin:5px}
+#field-lens-room .pulse-choice{border-top:1px solid #83b6c577;margin-top:12px}

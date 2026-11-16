@@ -1,0 +1,118 @@
+{
+  "schema": "svobodaverse-elbow-live-acceptance/1",
+  "id": "elbow-educational-live/2026-11-10-p29",
+  "date": "2026-11-10",
+  "observer": "Root connected Edge browser QA",
+  "classification": "dated-scoped-ui-observation;not-anatomical-validation",
+  "constructionProfileId": "existing-source-relative-proxy/1",
+  "result": "passed-scoped-ui",
+  "inputs": [
+    {
+      "path": "/body3d/models/skeleton.glb",
+      "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb"
+    },
+    {
+      "path": "/body3d/models/skin.glb",
+      "sha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639"
+    },
+    {
+      "path": "/body3d/registration.json",
+      "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff"
+    },
+    {
+      "path": "/body3d/regional-rig.json",
+      "sha256": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9"
+    },
+    {
+      "path": "/body3d/regional-rig-left.json",
+      "sha256": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79"
+    },
+    {
+      "path": "/body3d/forearm-source-manifest.json",
+      "sha256": "9ab25a7aad6d21be648689ee614ef3450aca7474278865308bc29e6a631bd326"
+    },
+    {
+      "path": "/body3d/elbow-lab.js",
+      "sha256": "da754ed29dccd1a1be5cd2102ce32c86f921c5d600c9e2939fabc5559d234edb"
+    },
+    {
+      "path": "/body3d/forearm-turn.js",
+      "sha256": "10ae2626edca5238ac98c505fb31edec9858294c052122fd57a6169e34ae33a5"
+    },
+    {
+      "path": "/body3d/rig-math.js",
+      "sha256": "3856f67e530850aeb925ed00212c4f424f590ecbb37655b90153ab03d2db119f"
+    },
+    {
+      "path": "/body3d/forearm-math.js",
+      "sha256": "cf86d6ff8850ca2c34e825f8b58f1ccf301ae5a3c7b2da6afcdb11ac1074c658"
+    }
+  ],
+  "sides": [
+    {
+      "side": "right",
+      "skinMarkerCount": 40,
+      "selectedPoint": "LU9",
+      "clearanceMillimetres": 0.8,
+      "elbowDegrees": [
+        0,
+        45,
+        0
+      ],
+      "selectedPointResidualMillimetres": [
+        null,
+        2e-05,
+        2e-05
+      ],
+      "forearmDegrees": [
+        0,
+        60,
+        0
+      ],
+      "turnProbeResidualMillimetres": 3.11e-14,
+      "turnReturnedToZero": true,
+      "closeReturnUnchanged": true,
+      "dialogDisposed": true,
+      "standingBodyActiveAfterReturn": true,
+      "residualNote": "Initial zero residual was not separately reported; the returned zero and45-degree readouts were both0.00002mm."
+    },
+    {
+      "side": "left",
+      "skinMarkerCount": 40,
+      "selectedPoint": "LU9",
+      "clearanceMillimetres": 0.8,
+      "elbowDegrees": [
+        0,
+        45,
+        0
+      ],
+      "selectedPointResidualMillimetres": [
+        1e-05,
+        2e-05,
+        1e-05
+      ],
+      "forearmDegrees": [
+        0,
+        60,
+        0
+      ],
+      "turnProbeResidualMillimetres": 9.81e-15,
+      "turnReturnedToZero": true,
+      "closeReturnUnchanged": true,
+      "dialogDisposed": true,
+      "standingBodyActiveAfterReturn": true
+    }
+  ],
+  "checks": {
+    "decisionManifestVerified": true,
+    "stalePacketReportInvalidated": true,
+    "finalSideRestored": "right"
+  },
+  "anatomicalAcceptance": false,
+  "physiologicalMotionValidated": false,
+  "limits": [
+    "Observed isolated educational labs and their controls only; no general GPU, all-body or clinical certification.",
+    "UI rounded values are copied as displayed in millimetres and are not precision measurements.",
+    "No source-specific anatomical neutral, accepted joint center, coupling or skin deformation is established."
+  ]
+}

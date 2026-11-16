@@ -1,0 +1,125 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "rows": [
+    [
+      "CLAIMS AND EVIDENCE",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "A shared ledger for claims that need a source, evidence type, review posture, and explicit next action before they influence a design or build.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Claim ID",
+      "Claim / statement",
+      "Domain",
+      "Source ID(s)",
+      "Evidence type",
+      "Authority posture",
+      "Review state",
+      "Allowed current use",
+      "Next action",
+      "Notes"
+    ],
+    [
+      "CL-001",
+      "First Breath and HeartStone must retain distinct protected functions while sharing only controlled data or navigation bridges.",
+      "Architecture",
+      "SRC-012",
+      "Architecture reference",
+      "pre-canon",
+      "reviewed in matrix context",
+      "Planning and boundary review only",
+      "Verify against current application code before any adapter/build proposal",
+      "No direct merge authority."
+    ],
+    [
+      "CL-002",
+      "The 12-center model remains a candidate extension and must not overwrite the current trusted profile model without an approved crosswalk.",
+      "Correspondence model",
+      "SRC-001; SRC-012",
+      "Research synthesis and governed reference",
+      "candidate",
+      "open",
+      "Crosswalk analysis only",
+      "Resolve DG-004",
+      "Keep both models visibly distinct."
+    ],
+    [
+      "CL-003",
+      "A proposed correspondence needs a clear evidence type and confidence/validation posture before it becomes data used by a feature.",
+      "Evidence practice",
+      "SRC-001; SRC-012",
+      "Governance and schema practice",
+      "pre-canon",
+      "open",
+      "Schema and registry planning",
+      "Define controlled fields in a future evidence packet",
+      "Do not infer evidence from a visual association."
+    ],
+    [
+      "CL-004",
+      "A realistic body and small numerical projection error do not establish clinical/cun accuracy.",
+      "Anatomy and point registration",
+      "SRC-029",
+      "Geometry and representative UI observations",
+      "verified current",
+      "reviewed in matrix context",
+      "State model limitations alongside study geometry",
+      "Require anatomical registration review before any stronger location claim",
+      "Religious light overlays remain separate from anatomical and TCM evidence."
+    ],
+    [
+      "CL-005",
+      "A separate Guide archive is bounded storage, not an immutable complete transcript history.",
+      "Journey Ledger retention",
+      "SRC-031; SRC-033",
+      "Source inspection and synthetic truncation test",
+      "verified current",
+      "reviewed in matrix context",
+      "Label retention and summary boundaries accurately",
+      "Review capacity and retry behavior before making stronger persistence claims",
+      "Latest 288 transcripts retained; each transcript text capped at 12,000 characters."
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

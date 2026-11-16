@@ -1,0 +1,129 @@
+{
+  "schema": "svobodaverse-forearm-annotation-packet/1",
+  "source": {
+    "asset": "body3d/models/skeleton.glb",
+    "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+    "frame": "Source coordinates in metres: +Y superior, +Z anterior, -X anatomical right; node-local transforms absent for these four meshes.",
+    "ancestry": {
+      "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+      "version": 20,
+      "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+      "skinVersion": "skin-v1-registration-2",
+      "units": "metres",
+      "clearance": 0.0008,
+      "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+    },
+    "units": "metres"
+  },
+  "anatomicallyAccepted": false,
+  "instructions": "Complete the six anatomical annotation types on both sides using reviewed source vertices, constructions and evidence. This template and completeness validator do not accept an axis. Each witness must specify exact node, matching mesh and vertex: e.g. {\"node\":\"Radius.r.001\",\"mesh\":\"Radius.001\",\"vertex\":0}. This example is a syntax example, NOT a landmark recommendation. Required bone categories are checked separately from anatomical acceptance.",
+  "sides": {
+    "right": {
+      "annotations": [
+        {
+          "id": "radial-head-articular-region",
+          "purpose": "Reviewed surface patch and center construction; not a single bounding-band vertex.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "ulnar-head-dome-region",
+          "purpose": "Separate head from styloid; record reviewed center construction.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "radial-and-ulnar-styloids",
+          "purpose": "Named surface witnesses distinct from head centers.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "humeral-epicondyles",
+          "purpose": "Review flexion axis/frame rather than adopting transverse world X.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "frame-plane-witnesses",
+          "purpose": "Non-collinear source witnesses with an attributed convention and side mapping.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "neutral-reference",
+          "purpose": "Record radius relative to ulna at chosen neutral pose; source anatomical pose is not automatically neutral.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": [],
+          "relativeRadiusUlnaConvention": ""
+        }
+      ]
+    },
+    "left": {
+      "annotations": [
+        {
+          "id": "radial-head-articular-region",
+          "purpose": "Reviewed surface patch and center construction; not a single bounding-band vertex.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "ulnar-head-dome-region",
+          "purpose": "Separate head from styloid; record reviewed center construction.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "radial-and-ulnar-styloids",
+          "purpose": "Named surface witnesses distinct from head centers.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "humeral-epicondyles",
+          "purpose": "Review flexion axis/frame rather than adopting transverse world X.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "frame-plane-witnesses",
+          "purpose": "Non-collinear source witnesses with an attributed convention and side mapping.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "neutral-reference",
+          "purpose": "Record radius relative to ulna at chosen neutral pose; source anatomical pose is not automatically neutral.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": [],
+          "relativeRadiusUlnaConvention": ""
+        }
+      ]
+    }
+  },
+  "sourceManifest": "/body3d/forearm-source-manifest.json"
+}

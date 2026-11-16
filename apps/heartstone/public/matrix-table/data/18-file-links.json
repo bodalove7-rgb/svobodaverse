@@ -1,0 +1,885 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "rows": [
+    [
+      "File and folder links",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Use desktop Excel on your Windows laptop for local links. Browser previews may block them.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Maintained V0.4. October records reconciled under new IDs; prior records preserved. See 19_ID_RECONCILIATION.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "OneDrive root",
+      "C:\\Users\\Boda's Book\\OneDrive",
+      "Editable sync root for derived document paths. Open file = local app; Open folder = File Explorer.",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Reference ID",
+      "File / reference",
+      "Windows file path (editable)",
+      "Open file",
+      "Windows folder path (editable)",
+      "Open folder",
+      "Uploaded / web copy",
+      "Location evidence / status"
+    ],
+    [
+      "SRC-001",
+      "Researcher Sections Threefold Trinity 12-Fold Cosmic Body Project (20-document bundle)",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-002",
+      "SVOBODÄVERSE DEEP ARCHITECTURE CODEX",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-003",
+      "Ascension Spiral Status",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-004",
+      "Motherload Concept Map",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-005",
+      "Svobod verse - First Breath MVP Blueprint",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobod verse - First Breath MVP Blueprint.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Matching filename found in OneDrive. Local path derived from B5; sync/opening not checked."
+    ],
+    [
+      "SRC-006",
+      "Svobodaverse_First_Breath_MVP_Blueprint",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaverse_First_Breath_MVP_Blueprint.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Matching filename found in OneDrive. Local path derived from B5; sync/opening not checked."
+    ],
+    [
+      "SRC-007",
+      "Svobodaver First Breath MVP Module workbooks",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-008",
+      "SvobodäVerse Components Build and Sheets 40-49",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-009",
+      "Svobodäverse First Breath MVP slide decks",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-010",
+      "svobodaverse1233",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-011",
+      "svobodaverse_plain_system_map",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-012",
+      "Octablets source set",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-013",
+      "Recovery Passkeys source set",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-014",
+      "TriBodasLens identity and boundary source set",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-015",
+      "What Is Svobodaverse",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-016",
+      "SVOBODAVERSE - COMPLETE ORIENTATION & OPERATING REALITY",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-017",
+      "PULSE_MEMBERSHIP_REGISTRY_STAGE1_SEAL_V1.md",
+      "C:\\Users\\Boda's Book\\Downloads\\PULSE_MEMBERSHIP_REGISTRY_STAGE1_SEAL_V1.md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\Downloads",
+      "Open folder",
+      null,
+      "Historical documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-018",
+      "BRIGHTFIELD_CONTRAST_INVENTORY_V0.1_2026-07-29.md",
+      "C:\\Users\\Boda's Book\\OneDrive\\Svobodäverse\\SHARED_CONTINUITY_LIBRARY\\BRIGHTFIELD_CONTRAST_AUDIT_2026-07-29\\BRIGHTFIELD_CONTRAST_INVENTORY_V0.1_2026-07-29.md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\Svobodäverse\\SHARED_CONTINUITY_LIBRARY\\BRIGHTFIELD_CONTRAST_AUDIT_2026-07-29",
+      "Open folder",
+      null,
+      "Historical documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-019",
+      "HeartStone–First Breath Shared Journey Ledger V2.1 implementation and health checks",
+      null,
+      "",
+      "C:\\Users\\Boda's Book\\Documents\\Svobodaverse_Git\\FirstBreathMVP",
+      "Open folder",
+      null,
+      "Preserved V0.4 documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-020",
+      "Sacred-Scientific Classroom Foundation worktree",
+      "C:\\Users\\Boda's Book\\Documents\\Svobodaverse_Git\\HeartStoneAtlas-Classroom-Foundation-v0.1",
+      "Open file",
+      "C:\\Users\\Boda's Book\\Documents\\Svobodaverse_Git",
+      "Open folder",
+      null,
+      "Preserved V0.4 documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-021",
+      "Brightfield Canon + First Breath and Dreamer 96 Brightfield World-Gates",
+      null,
+      "",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\11_IMAGE_RESONANCE\\BRIGHTFIELD_WORLD_GATE",
+      "Open folder",
+      null,
+      "Preserved V0.4 documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-022",
+      "Sri Yantra deep-architecture bundle",
+      null,
+      "",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodäverse_CONTINUITY_CODEX",
+      "Open folder",
+      null,
+      "Preserved V0.4 documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-023",
+      "Seven-version Svobodaverse Matrix consolidation audit",
+      "C:\\Users\\Boda's Book\\Documents\\Codex\\2026-07-12\\referenced-chatgpt-conversation-this-is-untrusted\\outputs\\SVOBODAVERSE_MATRIX_V0.4.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\Documents\\Codex\\2026-07-12\\referenced-chatgpt-conversation-this-is-untrusted\\outputs",
+      "Open folder",
+      null,
+      "Preserved V0.4 documented path; current laptop existence not checked"
+    ],
+    [
+      "SRC-024",
+      "HeartStoneAtlas-Classroom-Foundation-v0.1(1).zip",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-025",
+      "HeartStoneAtlas-Main.zip",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-026",
+      "HeartStoneAtlas-Brightfield-Skin-Pilot-v0.1.zip",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-027",
+      "HeartStoneAtlas-Integration-Review.zip",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-028",
+      "FirstBreathMVP - Copy.zip",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-029",
+      "Brightfield owner-private version 20 and audit record",
+      null,
+      "",
+      null,
+      "",
+      "Open private app",
+      "Owner-private hosted app; no local file path supplied"
+    ],
+    [
+      "SRC-030",
+      "Boda direction: native HeartStone 3D and reciprocal AI handoff",
+      null,
+      "",
+      null,
+      "",
+      null,
+      "Conversation decision; no standalone file supplied"
+    ],
+    [
+      "SRC-031",
+      "journey-ledger.cjs",
+      "C:\\Users\\Boda's Book\\Svobodaverse_Shared\\journey-ledger.cjs",
+      "Open file",
+      "C:\\Users\\Boda's Book\\Svobodaverse_Shared",
+      "Open folder",
+      "Open uploaded copy",
+      "Path documented in recovery manifest; laptop existence not checked"
+    ],
+    [
+      "SRC-032",
+      "FirstBreathMVP-source.zip",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-033",
+      "BRIDGE_RECOVERY_MANIFEST_V1.md",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Laptop file path needed"
+    ],
+    [
+      "SRC-034",
+      "Boda instruction: consolidate and maintain Matrix V0.4",
+      null,
+      "",
+      null,
+      "",
+      "Open main Matrix",
+      "Current V0.4 maintenance record"
+    ],
+    [
+      "SRC-035",
+      "To Build TCM Explorer AI: October review handoff",
+      null,
+      "",
+      null,
+      "",
+      "Open builder report",
+      "Downloadable handoff; laptop save location unknown"
+    ],
+    [
+      "DOC-001",
+      "Created - Svobodaverse_FirstBreath_ClickablePrototype_v01.pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Created - Svobodaverse_FirstBreath_ClickablePrototype_v01.pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-002",
+      "Svobod verse - First Breath MVP Blueprint (1).docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobod verse - First Breath MVP Blueprint (1).docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-005. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-003",
+      "Svobod verse - First Breath MVP Blueprint (2).docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobod verse - First Breath MVP Blueprint (2).docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-005. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-004",
+      "Svobod verse - First Breath MVP Blueprint (3).docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobod verse - First Breath MVP Blueprint (3).docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-005. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-005",
+      "Svobod verse - First Breath MVP Blueprint.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobod verse - First Breath MVP Blueprint.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-005. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-006",
+      "Svobodaver First Breath MVP Module (2).xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaver First Breath MVP Module (2).xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-007. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-007",
+      "Svobodaver First Breath MVP Module (3).xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaver First Breath MVP Module (3).xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-007. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-008",
+      "Svobodaver First Breath MVP Module-1 (2).xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaver First Breath MVP Module-1 (2).xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-007. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-009",
+      "Svobodaver First Breath MVP Module-1.xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaver First Breath MVP Module-1.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-007. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-010",
+      "Svobodaver First Breath MVP Module-2 (2).xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaver First Breath MVP Module-2 (2).xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-007. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-011",
+      "Svobodaver First Breath MVP Module-2.xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaver First Breath MVP Module-2.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-007. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-012",
+      "SvobodäVerse Components Build.xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\SvobodäVerse Components Build.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-008. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-013",
+      "Svobodäverse First Breath MVP (1).pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodäverse First Breath MVP (1).pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-014",
+      "Svobodäverse First Breath MVP (2).pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodäverse First Breath MVP (2).pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-015",
+      "Svobodäverse First Breath MVP (3).pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodäverse First Breath MVP (3).pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-016",
+      "Svobodäverse First Breath MVP (4).pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodäverse First Breath MVP (4).pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-017",
+      "Svobodäverse First Breath MVP.pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodäverse First Breath MVP.pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-018",
+      "SvobodäVerse Sheets 40-43.xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\SvobodäVerse Sheets 40-43.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-008. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-019",
+      "SvobodäVerse Sheets 44–49 (1).xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\SvobodäVerse Sheets 44–49 (1).xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-008. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-020",
+      "SvobodäVerse Sheets 44–49.xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\SvobodäVerse Sheets 44–49.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-008. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-021",
+      "SvobodäVerse Update Sheets 40-43.xlsx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\SvobodäVerse Update Sheets 40-43.xlsx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-008. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-022",
+      "Svobodaverse_First_Breath_MVP_Blueprint (2).docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaverse_First_Breath_MVP_Blueprint (2).docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-006. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-023",
+      "Svobodaverse_First_Breath_MVP_Blueprint.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaverse_First_Breath_MVP_Blueprint.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-006. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-024",
+      "Svobodaverse_FirstBreath_ClickablePrototype_v01.pptx.pptx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP\\Svobodaverse_FirstBreath_ClickablePrototype_v01.pptx.pptx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\Svobodaverse_First_Breatrh_MVP",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-009. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-025",
+      "#00_READ_ME_FIRST.md",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#00_READ_ME_FIRST.md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-026",
+      "#01A_MASTER_CONTINUITY_ANCHOR.md.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#01A_MASTER_CONTINUITY_ANCHOR.md.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-027",
+      "#01B_CURRENT_STATE_SNAPSHOT.md",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#01B_CURRENT_STATE_SNAPSHOT.md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-028",
+      "#02_FUTURE_IDEAS_FOLDER.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#02_FUTURE_IDEAS_FOLDER.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-029",
+      "#03_PROMPT_VAULT.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#03_PROMPT_VAULT.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-030",
+      "#04_EXCEL_BUILD_TRACKER.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#04_EXCEL_BUILD_TRACKER.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-031",
+      "#05_PASSKEY_INTAKE_LOG.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#05_PASSKEY_INTAKE_LOG.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-032",
+      "#06_BUILDER_CONTINUITY.md",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#06_BUILDER_CONTINUITY.md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-033",
+      "#06_DEEP_ARCHITECTURE_CODEX.md.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#06_DEEP_ARCHITECTURE_CODEX.md.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-034",
+      "#07_CENTER_STACK_AND_MOTHER_FLAME.md.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#07_CENTER_STACK_AND_MOTHER_FLAME.md.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-035",
+      "#08_COSMIC_CLOCK_AND_SPIRAL_MAP.md.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#08_COSMIC_CLOCK_AND_SPIRAL_MAP.md.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-036",
+      "#09_TRIBODAS_IDENTITY_AND_COLOR.md.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#09_TRIBODAS_IDENTITY_AND_COLOR.md.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-037",
+      "#SVOBODAVERSE_BODALANTERN_RECOVERY_PASSKEY_TRIBODALENS_PLATEAU_v1.0.docx.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#SVOBODAVERSE_BODALANTERN_RECOVERY_PASSKEY_TRIBODALENS_PLATEAU_v1.0.docx.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-038",
+      "#SVOBODAVERSE_BODALANTERN_RECOVERY_PASSKEY_TRIBODALENS_PLATEAU_v1.0.md",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\#SVOBODAVERSE_BODALANTERN_RECOVERY_PASSKEY_TRIBODALENS_PLATEAU_v1.0.md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-039",
+      "2E-A_SEAL_DESIGN_SPEC (2).md",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15\\2E-A_SEAL_DESIGN_SPEC (2).md",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\12_CONTINUITY_CODEX_KEEPER_00_15",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-040",
+      "#svobodaverse_Researcher_cosmic_clock_project.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\#svobodaverse_Researcher_cosmic_clock_project.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-041",
+      "DOC_SACRED_SCIENTIFIC_DEFINITION.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\DOC_SACRED_SCIENTIFIC_DEFINITION.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-042",
+      "svobodaverse_COSMIC_CLOCK_QUICK_SUMMARY_QUADRANT.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\svobodaverse_COSMIC_CLOCK_QUICK_SUMMARY_QUADRANT.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "DOC-043",
+      "TSL Encyclopedia — Comprehensive Reference Compilation.docx",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON\\TSL Encyclopedia — Comprehensive Reference Compilation.docx",
+      "Open file",
+      "C:\\Users\\Boda's Book\\OneDrive\\SVOBODAVERSE_MAIN\\BODALANTERN_BOOK\\PAGES_CANON_TREAT_AS_CANON",
+      "Open folder",
+      "Open OneDrive copy",
+      "Related to SRC-012. OneDrive metadata found; local path derived from B5. Sync/desktop opening not checked. Content not re-reviewed."
+    ],
+    [
+      "HANDOFF",
+      "Report for the Build TCM Explorer AI",
+      null,
+      "",
+      null,
+      "",
+      "Open uploaded copy",
+      "Downloadable report; laptop save location not yet known"
+    ],
+    [
+      "REPO-CLASS",
+      "HeartStone Classroom worktree folder",
+      null,
+      "",
+      "C:\\Users\\Boda's Book\\Documents\\Svobodaverse_Git\\HeartStoneAtlas-Classroom-Foundation-v0.1",
+      "Open folder",
+      null,
+      "Previously supplied file-tab path; current HTTP identity remains unverified"
+    ],
+    [
+      "REPO-FB",
+      "First Breath repository folder (recovery manifest)",
+      null,
+      "",
+      "C:\\Users\\Boda's Book\\Documents\\Svobodaverse_Git\\FirstBreathMVP",
+      "Open folder",
+      null,
+      "Manifest path; laptop existence not checked"
+    ],
+    [
+      "REPO-HS",
+      "HeartStone repository folder (recovery manifest)",
+      null,
+      "",
+      "C:\\Users\\Boda's Book\\Documents\\Svobodaverse_Git\\HeartStoneAtlas",
+      "Open folder",
+      null,
+      "Manifest path; this does not identify the chosen Classroom worktree"
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

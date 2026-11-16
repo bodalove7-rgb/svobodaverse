@@ -1,0 +1,41 @@
+// Reproducible first candidate cohort. Pins current resource/native identities;
+// does not register clinical effects or activate a new viewer target kind.
+import fs from 'node:fs';import crypto from 'node:crypto';
+import {structureCatalog} from '../public/body3d/structure-catalog.js';
+import {validateAnatomicalNominations,NOMINATION_SCHEMA} from '../public/resource-body/nomination-contract.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=v=>crypto.createHash('sha256').update(v).digest('hex'),resourceData=read('public/resource-body/data.json');
+const sourcePaths=['public/resource-body/data.json','public/body3d/structure-catalog.js','public/correspondence/body-inventory.json','public/body3d/models/skin.glb','public/body3d/models/organs.glb','public/body3d/models/nerves.glb'];
+const sources=Object.fromEntries(sourcePaths.map(p=>[p,hash(fs.readFileSync(p))]));
+const structures=ids=>ids.map(id=>{const r=structureCatalog.find(s=>s.id===id);if(!r)throw Error('Unknown current native ID '+id);return Object.fromEntries(['id','rawName','name','layer','assetLayer','side'].map(k=>[k,r[k]]));});
+const target=(role,title,ids,rationale,limit,evidenceClass,sourceIds)=>({role,kind:'native-structure-selection',title,structures:structures(ids),rationale,limit,evidenceClass,sourceIds,effectAccepted:false,applicationInstructions:null});
+const nomination=(resourceId,materialScope,targets)=>{const r=resourceData.rows.find(r=>r.id===resourceId);if(!r)throw Error('Unknown resource '+resourceId);return{resourceId,name:r.name,botanical:r.botanical,kind:r.kind,materialScope,status:'proposed',reviewedOn:'2026-11-10 America/Phoenix',effectAccepted:false,mounted:false,targets};};
+const reviewedSources=[
+ {id:'NIDCD-SMELL',url:'https://www.nidcd.nih.gov/health/smell-disorders',title:'NIDCD · Smell Disorders',locator:'How does your sense of smell work?',reviewedOn:'2026-11-10',scope:'General smell anatomy: nasal sensory tissue and its neural connections; not a lavender efficacy or application study.'},
+ {id:'NCCIH-LAVENDER',url:'https://www.nccih.nih.gov/health/lavender',title:'NCCIH · Lavender',locator:'Background; What Have We Learned?',reviewedOn:'2026-11-10',scope:'Lavandula angustifolia identity and distinct aromatic/preparation contexts; effects remain uncertain.'},
+ {id:'NCCIH-PEPPERMINT',url:'https://www.nccih.nih.gov/health/peppermint-oil',title:'NCCIH · Peppermint Oil',locator:'What Have We Learned?; What Do We Know About Safety?',reviewedOn:'2026-11-10',scope:'Research concerns specified peppermint preparations; digestive studies do not identify a universal anatomical action site.'},
+ {id:'NCCIH-TEATREE',url:'https://www.nccih.nih.gov/health/tea-tree-oil',title:'NCCIH · Tea Tree Oil',locator:'How Much Do We Know?; What Have We Learned?',reviewedOn:'2026-11-10',scope:'Limited preparation-specific skin/foot research; no arbitrary skin-use instruction or plant-to-oil transfer.'},
+ {id:'NCCIH-CHAMOMILE',url:'https://www.nccih.nih.gov/health/chamomile',title:'NCCIH · Chamomile',locator:'Background; What Have We Learned?',reviewedOn:'2026-11-10',scope:'German chamomile and specific mouth preparations; uncertain evidence is not a gingiva-specific mechanism or effect of the raw plant.'}
+];
+const rows=[
+ nomination('oil:oil-oil01','English lavender essential oil; scent-context study only. No inference for lavender ingestion, topical use or another lavender species.',[
+  target('primary','Nasal sensory context',['mesh-organs-114'],'Use the existing nasal-mucosa mesh as a coarse place to study the scent context.','The whole mucosa mesh is broader than the small olfactory sensory epithelium described by the source; no lavender action or application site is mapped.','topic-navigation-proxy',['NIDCD-SMELL','NCCIH-LAVENDER']),
+  target('helper','Olfactory neural context',['mesh-nerves-6','mesh-nerves-7'],'Compare the bilateral named olfactory nerves with the nasal sensory context.','These nerve meshes are anatomical orientation, not individual receptor cells, a measured odor response or a proven lavender benefit. Bilateral display does not imply a side-specific effect.','topic-navigation-proxy',['NIDCD-SMELL','NCCIH-LAVENDER'])
+ ]),
+ nomination('oil:oil-oil06','Specific enteric-coated peppermint-oil preparations in digestive research; no inference for undiluted oil, skin application or living peppermint leaves.',[
+  target('primary','Colon study context',['mesh-organs-42','mesh-organs-43','mesh-organs-44','mesh-organs-45'],'Display a bounded group of existing colon meshes for the digestive-research topic.','The source does not nominate these four mesh pieces, establish local drug distribution or select a smaller symptomatic segment; this grouping is our anatomical study navigation.','preparation-specific-study-topic',['NCCIH-PEPPERMINT']),
+  target('helper','Abdominal surface orientation',['mesh-skin-109','mesh-skin-113'],'Compare the deeper digestive context with the existing bilateral lateral-abdominal surface regions.','The surface regions are broad orientation proxies, not application sites or a localization of IBS, pain or therapeutic action.','topic-navigation-proxy',['NCCIH-PEPPERMINT'])
+ ]),
+ nomination('oil:oil-oil46','Melaleuca alternifolia oil in specified topical research preparations; no inference for living tea tree or lemon tea tree.',[
+  target('primary','Foot skin context',['mesh-skin-202','mesh-skin-203'],'Use the existing bilateral sole meshes as a coarse foot-skin study doorway.','Athlete’s-foot research does not establish the entire sole as an effect or application site. Exact skin subregions and product scope require further review. No helper is filled just to meet a two-place quota.','preparation-specific-study-topic',['NCCIH-TEATREE'])
+ ]),
+ nomination('plant:plant-matricaria-chamomilla','German chamomile identity, linked only to research on specific chamomile-containing mouth preparations; no effect attributed to the raw plant, Roman chamomile or distilled oil.',[
+  target('primary','Oral-tissue study context',['mesh-organs-23'],'The named gingiva mesh is an available oral-tissue orientation doorway for the mouth-preparation topic.','Gingiva is a narrower authored proxy than the source’s mouth-tissue description. It is not proof of a gingiva-specific mechanism or an instruction to put raw chamomile on gums.','topic-navigation-proxy',['NCCIH-CHAMOMILE'])
+ ])
+];
+const historical=read('public/correspondence/body-inventory.json').rows.filter(r=>r[3]==='mesh'),oldIds=new Set(historical.map(r=>r[1])),newIds=new Set(structureCatalog.map(r=>r.id));
+const identityComparison={historicalMeshRows:historical.length,currentNativeStructures:structureCatalog.length,historicalIdsAbsentFromCurrent:historical.filter(r=>!newIds.has(r[1])).map(r=>({id:r[1],name:r[2]})),currentIdsAbsentFromHistorical:structureCatalog.filter(r=>!oldIds.has(r.id)).map(r=>({id:r.id,name:r.name})),boundary:'A net count difference is not a count of changed identities. Historical table rows remain preserved; nominations resolve exact current IDs and hashes.'};
+const coverage={catalogResources:resourceData.rows.length,resourcesNominated:rows.length,placesNominated:rows.reduce((n,r)=>n+r.targets.length,0),nativeSelections:rows.reduce((n,r)=>n+r.targets.reduce((m,t)=>m+t.structures.length,0),0),unassignedResources:resourceData.rows.length-rows.length,viewerMounted:0,anatomicalEffectsAccepted:0};
+const content={schema:NOMINATION_SCHEMA,classification:'authored-anatomical-study-navigation-nominations',reviewedOn:'2026-11-10 America/Phoenix',sources,reviewedSources,viewerActivated:false,anatomicalEffectsAccepted:0,coverage,scope:'Candidate 1–2 places per resource as bounded native structure selections. A place may group bilateral/organ-region meshes; it is not a count of clinical sites. Unreviewed resources remain unassigned. No coordinates, active Body routes or application instructions.',identityComparison,rows};
+const data={...content,version:'resource-anatomy-nominations/'+hash(JSON.stringify(content)).slice(0,16)};
+const result=validateAnatomicalNominations(data,{resources:resourceData.rows,nativeCatalog:structureCatalog,sourceHashes:sources});
+fs.writeFileSync('public/resource-body/anatomical-nominations.json',JSON.stringify(data,null,2)+'\n');console.log(JSON.stringify({version:data.version,...result}));

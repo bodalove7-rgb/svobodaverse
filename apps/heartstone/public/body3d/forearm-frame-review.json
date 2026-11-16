@@ -1,0 +1,158 @@
+{
+  "schema": "svobodaverse-forearm-frame-review/1",
+  "asOf": "2026-11-08 America/Phoenix",
+  "source": {
+    "asset": "body3d/models/skeleton.glb",
+    "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+    "frame": "Source coordinates in metres: +Y superior, +Z anterior, -X anatomical right; node-local transforms absent for these four meshes.",
+    "ancestry": {
+      "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+      "version": 20,
+      "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+      "skinVersion": "skin-v1-registration-2",
+      "units": "metres",
+      "clearance": 0.0008,
+      "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+    }
+  },
+  "accepted": false,
+  "status": "frame requirements reviewed; anatomical annotations and neutral reference still missing",
+  "inspectionOnly": [
+    {
+      "side": "right",
+      "frame": {
+        "origin": [
+          -0.247849240899086,
+          0.859549880027771,
+          0.012907315045595169
+        ],
+        "x": [
+          -0.28483363549168317,
+          0.1915674387298719,
+          0.9392399674795936
+        ],
+        "y": [
+          0.040353645828459926,
+          0.9813550860574762,
+          -0.18791960604863592
+        ],
+        "z": [
+          -0.9577271967324215,
+          -0.015624067575392121,
+          -0.287253381444775
+        ],
+        "determinant": 1.0000000000000002,
+        "anatomicalStatus": "unvalidated-geometric-frame"
+      },
+      "sourceWitnesses": [
+        [
+          -0.24038982391357422,
+          1.0934020280838013,
+          -0.02468252368271351
+        ],
+        [
+          -0.24635230004787445,
+          0.8600956201553345,
+          0.011870373040437698
+        ]
+      ],
+      "maxRoundTripMetres": 2.0540180827887784e-16,
+      "accepted": false
+    },
+    {
+      "side": "left",
+      "frame": {
+        "origin": [
+          0.24784908443689346,
+          0.859549880027771,
+          0.012907315045595169
+        ],
+        "x": [
+          0.2848361971128654,
+          0.19156890677565266,
+          0.9392388912151488
+        ],
+        "y": [
+          -0.04035904207762071,
+          0.9813548719963417,
+          -0.18791956505808657
+        ],
+        "z": [
+          -0.9577262075023621,
+          0.01561951234275906,
+          0.2872569273269432
+        ],
+        "determinant": 0.9999999999999999,
+        "anatomicalStatus": "unvalidated-geometric-frame"
+      },
+      "sourceWitnesses": [
+        [
+          0.2403884083032608,
+          1.0934020280838013,
+          -0.02468252368271351
+        ],
+        [
+          0.24635213613510132,
+          0.8600956201553345,
+          0.011870373040437698
+        ]
+      ],
+      "maxRoundTripMetres": 4.888966589787748e-16,
+      "accepted": false
+    }
+  ],
+  "requiredAnnotations": [
+    {
+      "id": "radial-head-articular-region",
+      "purpose": "Reviewed surface patch and center construction; not a single bounding-band vertex."
+    },
+    {
+      "id": "ulnar-head-dome-region",
+      "purpose": "Separate head from styloid; record reviewed center construction."
+    },
+    {
+      "id": "radial-and-ulnar-styloids",
+      "purpose": "Named surface witnesses distinct from head centers."
+    },
+    {
+      "id": "humeral-epicondyles",
+      "purpose": "Review flexion axis/frame rather than adopting transverse world X."
+    },
+    {
+      "id": "frame-plane-witnesses",
+      "purpose": "Non-collinear source witnesses with an attributed convention and side mapping."
+    },
+    {
+      "id": "neutral-reference",
+      "purpose": "Record radius relative to ulna at chosen neutral pose; source anatomical pose is not automatically neutral."
+    }
+  ],
+  "acceptanceGates": [
+    "Retain source hash, units, side, region/vertex identities and compatible source registration.",
+    "Record reviewer, method, uncertainty and explicit accepted or unaccepted decision separately for each anatomical annotation.",
+    "Name one coordinate convention and source-to-convention transform; do not mix elbow and wrist frame definitions.",
+    "Verify proper handedness, neutral pose and positive motion direction on each side.",
+    "Set the educational motion/point tolerances before comparing representative poses; numerical round-trip tolerance is not anatomical accuracy."
+  ],
+  "softwareCriteria": {
+    "axisUnitAndOrthogonalityTolerance": 1e-10,
+    "determinantTarget": 1,
+    "determinantTolerance": 1e-10,
+    "sourceFrameRoundTripMetres": 1e-10,
+    "interpretation": "Engineering arithmetic checks only; no clinical error bound."
+  },
+  "nextAction": "Review the named source articular regions and neutral-pose convention; if the existing export cannot resolve them, use a compatible higher-detail source with an explicit registration transform before coupling bone motion.",
+  "references": [
+    {
+      "id": "ISB2005",
+      "url": "https://media.isbweb.org/images/documents/standards/Wu%20et%20al%20J%20Biomech%2038%20%282005%29%20981%E2%80%93992.pdf",
+      "locations": "Sections 3.3–3.4, 4.3–4.4; figure 8",
+      "use": "Coordinate-frame and neutral-pose conventions; no source-specific coordinates."
+    }
+  ],
+  "limits": [
+    "No anatomical annotation is accepted by this generator.",
+    "No viewer, GLB, rig, registered point, source dossier or private record is modified.",
+    "No coupled bone motion, surface deformation or live GPU result is established."
+  ]
+}

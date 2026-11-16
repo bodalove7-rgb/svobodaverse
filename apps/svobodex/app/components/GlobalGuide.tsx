@@ -16,6 +16,7 @@ import type {
   GuideSseEvent,
   StudioProposal,
 } from "@/app/lib/ai/types";
+import { proposalFallback } from "@/app/lib/ai/guide-controls";
 import { exportStudioDocument } from "@/app/lib/studio/document-export";
 import { GuideArchive } from "@/app/components/GuideArchive";
 
@@ -28,7 +29,7 @@ type GuideMessage = {
   error?: boolean;
 };
 
-type GlobalGuideProps = {
+export type GlobalGuideProps = {
   open: boolean;
   localTestMode: boolean;
   context: GuideContext;
@@ -96,9 +97,6 @@ export function GlobalGuide({
   const [proposal, setProposal] = useState<GuideProposal | null>(null);
   const [studioProposal, setStudioProposal] = useState<StudioProposal | null>(null);
   const [studioResult, setStudioResult] = useState<string | null>(null);
-  const [privateBridgeUrl, setPrivateBridgeUrl] = useState("");
-  const [bridgeImage, setBridgeImage] = useState<string | null>(null);
-  const [isGeneratingImage, setIsGeneratingImage] = useState(false);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [isExporting, setIsExporting] = useState(false);
   const [modelLabel, setModelLabel] = useState("Terra");
@@ -123,9 +121,6 @@ export function GlobalGuide({
 
   useEffect(() => () => abortRef.current?.abort(), []);
 
-  useEffect(() => {
-    setPrivateBridgeUrl(window.localStorage.getItem("svobodex-private-image-bridge") ?? "");
-  }, []);
 
   async function sendMessage(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -153,7 +148,7 @@ export function GlobalGuide({
     const controller = new AbortController();
     abortRef.current = controller;
     let receivedText = false;
-    let receivedProposal = false;
+    let receivedProposal: "globe" | "document" | "image" | null = null;
     try {
       const response = await fetch("/api/guide", {
         method: "POST",
@@ -168,6 +163,7 @@ export function GlobalGuide({
           mode,
           engine,
           webSearch,
+          reviewCards,
           conversationId: conversationIdRef.current,
           history,
           context,
@@ -209,10 +205,10 @@ export function GlobalGuide({
                 : { ...message, citations: [...citations, guideEvent.citation] };
             }));
           } else if (guideEvent.type === "proposal") {
-            receivedProposal = true;
+            receivedProposal = "globe";
             setProposal(guideEvent.proposal);
           } else if (guideEvent.type === "studio_proposal") {
-            receivedProposal = true;
+            receivedProposal = guideEvent.proposal.action === "prepare_image" ? "image" : "document";
             setStudioProposal(guideEvent.proposal);
           } else if (guideEvent.type === "usage") {
             setUsage({ input: guideEvent.inputTokens, output: guideEvent.outputTokens });
@@ -230,7 +226,7 @@ export function GlobalGuide({
       setMessages((current) => current.map((message) => {
         if (message.id !== assistantId) return message;
         if (receivedText || message.content) return { ...message, pending: false };
-        if (receivedProposal) return { ...message, content: "I prepared a globe suggestion for your review.", pending: false };
+        if (receivedProposal) return { ...message, content: proposalFallback(receivedProposal), pending: false };
         return { ...message, content: "I completed the request without a text response. Please try rephrasing it.", pending: false };
       }));
     } catch (error) {
@@ -271,46 +267,6 @@ export function GlobalGuide({
     }
   }
 
-  function savePrivateBridgeUrl() {
-    const normalized = privateBridgeUrl.trim().replace(/\/$/, "");
-    setPrivateBridgeUrl(normalized);
-    window.localStorage.setItem("svobodex-private-image-bridge", normalized);
-    setStudioResult(normalized ? "Private generator saved on this device." : "Private generator address cleared from this device.");
-  }
-
-  async function generateWithPrivateBridge() {
-    if (!studioProposal || studioProposal.action !== "prepare_image") return;
-    const bridge = privateBridgeUrl.trim().replace(/\/$/, "");
-    if (!bridge) {
-      setStudioResult("Paste and save your private Tailscale bridge address first.");
-      return;
-    }
-    setIsGeneratingImage(true);
-    setBridgeImage(null);
-    setStudioResult("Your laptop is generating one private image. This can take a while on CPU.");
-    try {
-      const response = await fetch(`${bridge}/generate`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: studioProposal.prompt,
-          negativePrompt: studioProposal.negativePrompt,
-          width: studioProposal.width,
-          height: studioProposal.height,
-          steps: studioProposal.steps,
-          cfgScale: 6,
-        }),
-      });
-      const payload = await response.json().catch(() => null) as { image?: string; error?: string } | null;
-      if (!response.ok || !payload?.image) throw new Error(payload?.error ?? "The private generator did not return an image.");
-      setBridgeImage(`data:image/png;base64,${payload.image}`);
-      setStudioResult("Private image complete. It stayed on your laptop and this device.");
-    } catch (error) {
-      setStudioResult(error instanceof Error ? error.message : "The private generator could not be reached.");
-    } finally {
-      setIsGeneratingImage(false);
-    }
-  }
 
   return (
     <>
@@ -406,7 +362,7 @@ export function GlobalGuide({
 
           {studioProposal ? (
             <section className="guide-studio-proposal" aria-label="Reviewed creation proposal">
-              <span>{studioProposal.action === "prepare_document" ? "DOCUMENT STUDIO · REVIEW BEFORE CREATE" : "IMAGE STUDIO · REVIEW BEFORE GENERATE"}</span>
+              <span>{studioProposal.action === "prepare_document" ? "DOCUMENT STUDIO · REVIEW BEFORE CREATE" : "IMAGE PROMPT · FOR IMAGE RESONANCE"}</span>
               <strong>{studioProposal.title}</strong>
               {studioProposal.action === "prepare_document" ? (
                 <>
@@ -421,12 +377,8 @@ export function GlobalGuide({
                 <>
                   <p><b>Prompt:</b> {studioProposal.prompt}</p>
                   <p><b>Avoid:</b> {studioProposal.negativePrompt}</p>
-                  <small>{studioProposal.width} × {studioProposal.height} · {studioProposal.steps} steps · This sends one approved request to Boda's private laptop generator.</small>
-                  <label className="private-bridge-field"><span>Private generator address</span><input value={privateBridgeUrl} onChange={(event) => setPrivateBridgeUrl(event.target.value)} placeholder="https://your-laptop.tailnet.ts.net" inputMode="url" /></label>
-                  <small>Available only while the laptop, Stable Diffusion, and the private family network are on.</small>
-                  <div><button type="button" onClick={savePrivateBridgeUrl}>Save bridge</button><button type="button" onClick={generateWithPrivateBridge} disabled={isGeneratingImage}>{isGeneratingImage ? "Generating…" : "Generate privately"}</button></div>
-                  <div><button type="button" onClick={() => navigator.clipboard?.writeText(studioProposal.prompt)}>Copy prompt</button><button type="button" onClick={() => { setStudioProposal(null); setStudioResult(null); setBridgeImage(null); }}>Discard</button></div>
-                  {bridgeImage ? <img className="private-bridge-image" src={bridgeImage} alt="Image generated by Boda's private local Stable Diffusion server" /> : null}
+                  <small>{studioProposal.width} × {studioProposal.height} · {studioProposal.steps} suggested steps · Prompt preparation only. Generate the image in Image Resonance.</small>
+                  <div><button type="button" onClick={() => navigator.clipboard?.writeText(studioProposal.prompt)}>Copy prompt</button><button type="button" onClick={() => { setStudioProposal(null); setStudioResult(null); }}>Discard</button></div>
                 </>
               )}
               {studioResult ? <em>{studioResult}</em> : null}

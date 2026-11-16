@@ -1,0 +1,375 @@
+{
+  "schema": "svobodaverse-mineral-expansion-review/1",
+  "date": "2026-11-10 America/Phoenix",
+  "status": "proposal-review-only;not-runtime-catalog;not-canon-activation",
+  "sourceBaseline": "b0b9050ce2ae391016fd751070ed6dd0cd526706",
+  "sources": [
+    {
+      "filename": "LAPIDIS_1008_Master_Mineral_Temple_Catalog_and_Family_Architectures.docx",
+      "bytes": 108802,
+      "sha256": "1a1455b73db62fc67305b8497b5d820bdb975743ec4e12839fe819652999c99a",
+      "libraryUrl": "https://chatgpt.com/library?file_id=libfile_ec8ef50bc0408191a070819fe0ce4247&account_id=personal",
+      "status": "user-supplied-review-only;original-unchanged"
+    },
+    {
+      "filename": "Oxygen_Element_008_Periodic_Temple_v3.docx",
+      "bytes": 63393,
+      "sha256": "a476697e6dfb8708d5c8a12591ca37cb4de96650892cd18518e94d076ec6ae94",
+      "libraryUrl": "https://chatgpt.com/library?file_id=libfile_187d6113391c81918ed48eca7104f75a&account_id=personal",
+      "status": "user-supplied-review-only;original-unchanged"
+    },
+    {
+      "filename": "Silicon_Element_014_Periodic_Temple_v3.docx",
+      "bytes": 65633,
+      "sha256": "03ce5a89101579fce50d1daf6ee81c371525ec6777aef81341be4b3567693bcf",
+      "libraryUrl": "https://chatgpt.com/library?file_id=libfile_b55b8ed37c04819196a9c99aebe964ec&account_id=personal",
+      "status": "user-supplied-review-only;original-unchanged"
+    },
+    {
+      "filename": "mineral_temple_1008.txt",
+      "bytes": 9365,
+      "sha256": "fd8e9edc43c29da4411c3d7bf8f132704ed4b16f550798ee56845766ee98b471",
+      "libraryUrl": "https://chatgpt.com/library?file_id=libfile_19af319d36ac81919d76deeaf382787e&account_id=personal",
+      "status": "user-supplied-review-only;original-unchanged"
+    }
+  ],
+  "counts": {
+    "proposedCount": 1008,
+    "missingIds": [],
+    "duplicatesIds": [],
+    "foundationOrdinalMismatches": 0,
+    "firstMismatches": [],
+    "exactNameDuplicateGroups": {},
+    "baseNameDuplicateGroups": {
+      "dumortierite": [
+        68,
+        743
+      ]
+    },
+    "foundationExactCurrentMatches": 450,
+    "newExactCurrentMatches": 0,
+    "newBaseCurrentMatches": 7,
+    "newBaseExamples": [
+      {
+        "id": 663,
+        "name": "Spectrolite (Full-Spectrum Finnish Labradorite)",
+        "matches": [
+          {
+            "id": "labradorite",
+            "name": "Labradorite",
+            "currentOrdinal": 20
+          }
+        ]
+      },
+      {
+        "id": 701,
+        "name": "Chrome Diopside (Siberian Emerald Pyroxene)",
+        "matches": [
+          {
+            "id": "diopside",
+            "name": "Diopside",
+            "currentOrdinal": 63
+          }
+        ]
+      },
+      {
+        "id": 734,
+        "name": "Fibrolite (Cat's-Eye Gem Sillimanite)",
+        "matches": [
+          {
+            "id": "sillimanite",
+            "name": "Sillimanite",
+            "currentOrdinal": 272
+          }
+        ]
+      },
+      {
+        "id": 735,
+        "name": "Chiastolite (Cruciform Carbon-Cross Andalusite)",
+        "matches": [
+          {
+            "id": "andalusite",
+            "name": "Andalusite",
+            "currentOrdinal": 67
+          }
+        ]
+      },
+      {
+        "id": 743,
+        "name": "Dumortierite (Royal Violet-Blue Borosilicate)",
+        "matches": [
+          {
+            "id": "dumortierite",
+            "name": "Dumortierite",
+            "currentOrdinal": 68
+          }
+        ]
+      },
+      {
+        "id": 800,
+        "name": "Wernerite (Intense Yellow-UV Fluorescent Scapolite)",
+        "matches": [
+          {
+            "id": "scapolite",
+            "name": "Scapolite",
+            "currentOrdinal": 72
+          }
+        ]
+      },
+      {
+        "id": 801,
+        "name": "Iceland Spar (Optical Double-Refracting Calcite)",
+        "matches": [
+          {
+            "id": "calcite",
+            "name": "Calcite",
+            "currentOrdinal": 23
+          }
+        ]
+      }
+    ],
+    "familyRowsActual": {
+      "F01": 58,
+      "F10": 56,
+      "F03": 101,
+      "F04": 83,
+      "F02": 76,
+      "F12": 49,
+      "F11": 50,
+      "F13": 58,
+      "F07": 61,
+      "F15": 78,
+      "F06": 99,
+      "F09": 63,
+      "F05": 60,
+      "F16": 47,
+      "F08": 45,
+      "F14": 24
+    },
+    "roomRowsActual": {
+      "R01": 24,
+      "R15": 23,
+      "R04": 70,
+      "R06": 51,
+      "R03": 53,
+      "R18": 49,
+      "R17": 49,
+      "R20": 49,
+      "R11": 52,
+      "R23": 75,
+      "R10": 77,
+      "R14": 59,
+      "R08": 58,
+      "R09": 48,
+      "R19": 21,
+      "R12": 53,
+      "R22": 23,
+      "R02": 30,
+      "R05": 38,
+      "R07": 32,
+      "R16": 33,
+      "R21": 15,
+      "R13": 18,
+      "R24": 8
+    }
+  },
+  "correspondenceGaps": {
+    "resources": {
+      "allRowCount": 968,
+      "mineralIds": 400,
+      "missingCurrentMineralIds": [
+        "hercynite",
+        "gahnite",
+        "galaxite",
+        "jacobsite",
+        "magnesioferrite",
+        "magnesiochromite",
+        "trevorite",
+        "coulsonite",
+        "ulvospinel",
+        "hausmannite",
+        "cochromite",
+        "manganochromite",
+        "zincochromite",
+        "magnesiocoulsonite",
+        "vuorelainenite",
+        "cuprospinel",
+        "qandilite",
+        "brunogeierite",
+        "hetaerolite",
+        "maghemite",
+        "linnaeite",
+        "polydymite",
+        "siegenite",
+        "violarite",
+        "greigite",
+        "carrollite",
+        "fletcherite",
+        "indite",
+        "kalininite",
+        "tyrrellite",
+        "cadmoindite",
+        "cuproiridsite",
+        "cuprorhodsite",
+        "malanite",
+        "florensovite",
+        "cuprokalininite",
+        "rhodostannite",
+        "toyohaite",
+        "joegoldsteinite",
+        "trustedtite",
+        "ahrensite",
+        "filipstadite",
+        "tegengrenite",
+        "chihmingite",
+        "guite",
+        "dellagiustaite",
+        "deltalumite",
+        "chukochenite",
+        "thermaerogenite",
+        "titanomaghemite"
+      ]
+    },
+    "resource-elements": {
+      "allRowCount": 606,
+      "mineralIds": 400,
+      "missingCurrentMineralIds": [
+        "hercynite",
+        "gahnite",
+        "galaxite",
+        "jacobsite",
+        "magnesioferrite",
+        "magnesiochromite",
+        "trevorite",
+        "coulsonite",
+        "ulvospinel",
+        "hausmannite",
+        "cochromite",
+        "manganochromite",
+        "zincochromite",
+        "magnesiocoulsonite",
+        "vuorelainenite",
+        "cuprospinel",
+        "qandilite",
+        "brunogeierite",
+        "hetaerolite",
+        "maghemite",
+        "linnaeite",
+        "polydymite",
+        "siegenite",
+        "violarite",
+        "greigite",
+        "carrollite",
+        "fletcherite",
+        "indite",
+        "kalininite",
+        "tyrrellite",
+        "cadmoindite",
+        "cuproiridsite",
+        "cuprorhodsite",
+        "malanite",
+        "florensovite",
+        "cuprokalininite",
+        "rhodostannite",
+        "toyohaite",
+        "joegoldsteinite",
+        "trustedtite",
+        "ahrensite",
+        "filipstadite",
+        "tegengrenite",
+        "chihmingite",
+        "guite",
+        "dellagiustaite",
+        "deltalumite",
+        "chukochenite",
+        "thermaerogenite",
+        "titanomaghemite"
+      ]
+    },
+    "resource-categories": {
+      "allRowCount": 1821,
+      "mineralIds": 400,
+      "missingCurrentMineralIds": [
+        "hercynite",
+        "gahnite",
+        "galaxite",
+        "jacobsite",
+        "magnesioferrite",
+        "magnesiochromite",
+        "trevorite",
+        "coulsonite",
+        "ulvospinel",
+        "hausmannite",
+        "cochromite",
+        "manganochromite",
+        "zincochromite",
+        "magnesiocoulsonite",
+        "vuorelainenite",
+        "cuprospinel",
+        "qandilite",
+        "brunogeierite",
+        "hetaerolite",
+        "maghemite",
+        "linnaeite",
+        "polydymite",
+        "siegenite",
+        "violarite",
+        "greigite",
+        "carrollite",
+        "fletcherite",
+        "indite",
+        "kalininite",
+        "tyrrellite",
+        "cadmoindite",
+        "cuproiridsite",
+        "cuprorhodsite",
+        "malanite",
+        "florensovite",
+        "cuprokalininite",
+        "rhodostannite",
+        "toyohaite",
+        "joegoldsteinite",
+        "trustedtite",
+        "ahrensite",
+        "filipstadite",
+        "tegengrenite",
+        "chihmingite",
+        "guite",
+        "dellagiustaite",
+        "deltalumite",
+        "chukochenite",
+        "thermaerogenite",
+        "titanomaghemite"
+      ]
+    }
+  },
+  "boundary": "Source ordinal is not a runtime ID. Matching a label is not species verification or full-profile equality. These records do not register new minerals, overwrite existing450, create Body placements, validate sources, or promote sacred/family correspondences. Candidate species/variety/locality/material type and parent IDs require review. Later in the same turn, Boda explicitly authorized the separate Pectolite pilot; this baseline reconciliation still describes the original450.",
+  "recommendation": {
+    "navigation": "16 themed families as first browsing lens; preserve existing batch lens; optional24 study rooms later",
+    "independentFacets": [
+      "chemical-class",
+      "mineral-species-or-material-kind",
+      "crystal-system",
+      "structural-order",
+      "locality",
+      "batch",
+      "theme-family",
+      "study-room",
+      "authored-wu-xing",
+      "authored-global-state"
+    ],
+    "initialPilot": 10,
+    "routineBatchAfterPilot": [
+      25,
+      50
+    ],
+    "optionalCrownSeparate": true,
+    "nativeEntryAdditionsThisTurn": 1,
+    "pilotEntry": {
+      "id": "pectolite",
+      "draftOrdinal": 583,
+      "status": "authorized one-entry pilot; all other candidates remain review-only"
+    }
+  },
+  "version": "mineral-expansion-review/3f1e17d4d249a7ec"
+}

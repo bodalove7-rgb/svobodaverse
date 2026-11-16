@@ -1,0 +1,135 @@
+{
+  "headers": [
+    "Hearth",
+    "Order",
+    "Family",
+    "Capabilities",
+    "How to use",
+    "Boundary / return",
+    "App route",
+    "Evidence"
+  ],
+  "rows": [
+    [
+      "Home & Governance",
+      1,
+      "Blue",
+      "Project dashboard, Matrix, document importer and audit trail",
+      "Start with current projects; open details, sources or the editable grid",
+      "Save table edits explicitly; export and re-import for Excel changes",
+      "#matrix",
+      "Current request / existing route"
+    ],
+    [
+      "Sacred-Scientific Classrooms",
+      2,
+      "Yellow",
+      "23 existing chamber routes and room-specific instruments",
+      "Choose a classroom; read its orientation and evidence; open instruments",
+      "Use return-to-chambers control; exact instruments vary by room",
+      "#classroom",
+      "Prior source + current screenshots"
+    ],
+    [
+      "144 Heart-Field Atlas",
+      3,
+      "Pink",
+      "144 cells, 78 unique Pulse identities, authored readings",
+      "Select a cell or pulse; distinguish identity inventory from prose completion",
+      "Mirrored relationships do not double the 78 identities",
+      "#heartfield",
+      "Protected Atlas identity model"
+    ],
+    [
+      "First Breath",
+      4,
+      "White",
+      "Daily entry and memory doorway; standalone ten-step journey",
+      "Use Daily Breath for ordinary journaling or open standalone ritual",
+      "Guide output and original user words remain separate",
+      "#firstbreath",
+      "Current Boda purpose"
+    ],
+    [
+      "Plant Kingdom",
+      5,
+      "Green",
+      "Botanical and study cards",
+      "Search/select a plant; inspect sources and correspondence labels",
+      "Study references are not diagnostic instructions",
+      "#plants",
+      "Route and content require final UI check"
+    ],
+    [
+      "Meridians & Five Elements",
+      6,
+      "Purple",
+      "Traditional channel and Five Phase studies",
+      "Choose a channel or Element and inspect attributed study links",
+      "Keep traditional mapping separate from anatomical geometry",
+      "#meridians",
+      "Existing study scope"
+    ],
+    [
+      "Chakra Room",
+      7,
+      "Violet",
+      "Attributed center and symbolic light studies",
+      "Choose a source profile, then inspect center-specific content",
+      "Do not replace anatomy points with symbolic centers",
+      "#chakras",
+      "Protected identity distinctions"
+    ],
+    [
+      "Cosmic Clock",
+      8,
+      "Crystalline",
+      "Clock, calendar and color/effects controls",
+      "Inspect the time scale and profile before reading associations",
+      "Clock numbering, twelve breaths and navigation order remain distinct",
+      "#cosmic-clock",
+      "Current screenshots and source rules"
+    ],
+    [
+      "Holy Oil Room",
+      9,
+      "Peach",
+      "Oil and aromatic study references",
+      "Select an oil; read evidence and use limits",
+      "No therapeutic outcome inferred from color or correspondences",
+      "#oils",
+      "Current hearth-map.js source"
+    ],
+    [
+      "HeartStone Body",
+      10,
+      "Ruby Palm",
+      "3D anatomy, layers, independent study viewer, elbow/forearm lab",
+      "Begin in 3D; use Camera, Anatomy, Points, Sections and study controls",
+      "2D remains selectable; point/source registration differs from physiology",
+      "#body",
+      "Prior v34 UI/source check"
+    ],
+    [
+      "LAPIDIS & Mineral Earth",
+      11,
+      "Seafoam",
+      "Minerals, temples and Earth studies",
+      "Select mineral or instrument; use card/tile/page modes where offered",
+      "Family skin decorates UI; specimen pixels and factual swatches retain identity",
+      "#lapidis",
+      "Boda seafoam approval"
+    ],
+    [
+      "Find & Connect",
+      12,
+      "Turquoise",
+      "Master Index, Viewer Directory, Rainbow Bridge and Svobodasearch",
+      "Search or select a viewer; follow a study and return to origin",
+      "Suggested links stay reviewable; personal journal context stays scoped",
+      "#master-index",
+      "Current twelve-hearth planning"
+    ]
+  ],
+  "note": "Current dated working register. Workbook and app edits require explicit export/re-import for synchronization."
+}

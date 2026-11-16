@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brightfield movement studies · HeartStone</title>
+  <link rel="stylesheet" href="/study-memory/style.css">
+  <link rel="stylesheet" href="./wrist-study.css">
+  <script type="module" src="./brightfield-study.mjs"></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Movement study links">
+    <a href="/#body">HeartStone Body</a>
+    <a href="./forearm-review.html">Elbow construction review</a>
+  </nav>
+  <header>
+    <h1>Brightfield movement studies</h1>
+    <p>Study Lotus, Downward Dog, Crocodile and Cloud Hands on the HeartStone skeleton. The original Brightfield bone placements are prepared in advance so you can switch poses and move through the Cloud Hands loop.</p>
+  </header>
+  <section class="wrist-card" aria-label="Brightfield movement viewer">
+    <div class="wrist-actions">
+      <button id="start" type="button">Start movement viewer</button>
+      <button id="stop" type="button" hidden>Close movement viewer</button>
+      <p id="status" role="status">The skeleton loads when you start the viewer.</p>
+    </div>
+    <div id="workspace" class="wrist-workspace" hidden>
+      <div class="wrist-display">
+        <div id="stage" class="wrist-stage"></div>
+        <div class="wrist-actions" aria-label="Camera views" role="group">
+          <button type="button" data-camera="anterior">Front</button>
+          <button type="button" data-camera="posterior">Back</button>
+          <button type="button" data-camera="lateral">Side</button>
+          <button type="button" data-camera="oblique">Oblique</button>
+          <button type="button" data-camera="fit">Fit view</button>
+        </div>
+      </div>
+      <div class="wrist-controls">
+        <label>Movement
+          <select id="movement"><option value="standing">Reference standing</option></select>
+        </label>
+        <p id="description">Exported HeartStone standing pose.</p>
+        <div id="playback" hidden>
+          <label>Loop position
+            <input type="range" id="phase" min="0" max="1000" value="0">
+          </label>
+          <label>Playback speed
+            <select id="speed">
+              <option value=".25">¼ speed</option>
+              <option value=".5" selected>½ speed</option>
+              <option value="1">Original timing</option>
+            </select>
+          </label>
+          <button type="button" id="play">Play Cloud Hands</button>
+        </div>
+        <button type="button" id="reset">Reset to standing</button>
+      </div>
+    </div>
+  </section>
+  <details>
+    <summary>What this viewer shows</summary>
+    <p>The three yoga studies are still poses. Cloud Hands is a repeating standing motif with no steps. This educational viewer shows bones only. Skin, muscles, meridians and surface points remain in the standing Body and in their existing study viewers.</p>
+    <p><a href="./ATTRIBUTION.html">Anatomy source attribution</a></p>
+  </details>
+</main>
+</body>
+</html>

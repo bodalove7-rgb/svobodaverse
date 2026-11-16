@@ -1,0 +1,257 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "rows": [
+    [
+      "Imported record identity map",
+      null,
+      null,
+      null
+    ],
+    [
+      "Existing V0.4 IDs are unchanged. Only imported October review IDs are translated here.",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Original lineage",
+      "Original ID",
+      "Current V0.4 ID",
+      "Meaning"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-019",
+      "SRC-024",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-020",
+      "SRC-025",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-021",
+      "SRC-026",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-022",
+      "SRC-027",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-023",
+      "SRC-028",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-024",
+      "SRC-029",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-025",
+      "SRC-030",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-026",
+      "SRC-031",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-027",
+      "SRC-032",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "SRC-028",
+      "SRC-033",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "DG-006",
+      "DG-007",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CW-006",
+      "CW-006",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CW-007",
+      "CW-007",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CW-008",
+      "CW-008",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "PR-008",
+      "PR-016",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CL-004",
+      "CL-004",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CL-005",
+      "CL-005",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-004",
+      "CS-008",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-005",
+      "CS-009",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-006",
+      "CS-010",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-007",
+      "CS-011",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-008",
+      "CS-012",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-009",
+      "CS-013",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-010",
+      "CS-014",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-011",
+      "CS-015",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-012",
+      "CS-016",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "CS-013",
+      "CS-017",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-004",
+      "GB-006",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-005",
+      "GB-007",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-006",
+      "GB-008",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-007",
+      "GB-009",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-008",
+      "GB-010",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-009",
+      "GB-011",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-010",
+      "GB-012",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "GB-011",
+      "GB-013",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "HO-004",
+      "HO-011",
+      "Same imported record; V0.4 existing IDs kept"
+    ],
+    [
+      "October V0.2.3 review",
+      "HO-005",
+      "HO-012",
+      "Same imported record; V0.4 existing IDs kept"
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

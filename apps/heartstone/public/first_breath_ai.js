@@ -8,6 +8,12 @@
     return typeof value === "string" ? value.trim().slice(0, maxLength) : "";
   }
 
+  function optionalNumber(value, minimum, maximum) {
+    if (value === null || value === undefined || (typeof value === "string" && !value.trim())) return null;
+    const number = Number(value);
+    return Number.isFinite(number) ? Math.max(minimum, Math.min(maximum, number)) : null;
+  }
+
   function buildContext(entry, includeBodySignal = false, atlasContext = null) {
     const source = entry && typeof entry === "object" ? entry : {};
     const blessing = source.generatedBlessing && typeof source.generatedBlessing === "object"
@@ -24,9 +30,7 @@
         name: text(source.globalStateName, 80)
       },
       subState: text(source.subStateName || source.subState, 100),
-      energyLevel: Number.isFinite(Number(source.energyLevel))
-        ? Math.max(1, Math.min(10, Number(source.energyLevel)))
-        : null,
+      energyLevel: optionalNumber(source.energyLevel, 1, 10),
       moodTags: Array.isArray(source.moodTags)
         ? source.moodTags.slice(0, 12).map((item) => text(item, 60)).filter(Boolean)
         : [],
@@ -35,7 +39,8 @@
       freeReflection: text(source.freeReflection, 5000),
       cosmicClockPosition: text(source.cosmicClockPosition, 300),
       spiralPosition: text(source.spiralPosition, 120),
-      ascensionSpiralNote: text(source.ascensionSpiralNote, 1200),
+      ascensionSpiralNote: text(source.ascensionSpiralNote, 4000),
+      ascensionReflection: window.SVO_ASCENSION_JOURNAL?.project(source.ascensionReflection) || source.ascensionReflection || null,
       rayDay: {
         day: text(ray.day || ray.weekday || source.rayDay, 40),
         ray: text(ray.ray || ray.name || source.rayName, 80)
@@ -46,9 +51,7 @@
         love: text(blessing.love, 1200)
       },
       resonanceFeedback: {
-        score: Number.isFinite(Number(resonance.score))
-          ? Math.max(0, Math.min(10, Number(resonance.score)))
-          : null,
+        score: optionalNumber(resonance.score, 0, 10),
         category: text(resonance.category, 80),
         note: text(resonance.note, 800)
       }
@@ -69,7 +72,7 @@
     return `The First Breath Guide connection stopped (${response.status}).`;
   }
 
-  function emitBlock(block, onEvent) {
+  function emitBlock(block, onEvent, sourceId = "") {
     const data = block
       .split("\n")
       .filter((line) => line.startsWith("data:"))
@@ -78,13 +81,13 @@
       .trim();
     if (!data || data === "[DONE]") return;
     try {
-      onEvent(JSON.parse(data));
+      const event = JSON.parse(data); if(event.type === "meta") { window.SVO_TERRA_STUDY?.publish(event.bodyStudy, sourceId); window.SVO_PERSONAL_STUDY?.publish(event.personalMemory); } onEvent(event);
     } catch {
       // A malformed stream event is ignored; the final status still arrives.
     }
   }
 
-  async function ask({ entry, mode = "simple", includeBodySignal = false, atlasContext = null, onEvent = () => {} }) {
+  async function ask({ entry, mode = "simple", includeBodySignal = false, includeJournalHistory = false, includePulseStudy = false, includeCorrespondence = false, includeBodyStudy = false, includePersonalMemory = false, atlasContext = null, onEvent = () => {} }) {
     stop();
     const controller = new AbortController();
     activeController = controller;
@@ -101,6 +104,12 @@
         body: JSON.stringify({
           mode: mode === "deep" ? "deep" : "simple",
           includeBodySignal: Boolean(includeBodySignal),
+          includeJournalHistory: includeJournalHistory === true,
+          includePulseStudy: includePulseStudy === true,
+          includeCorrespondence: includeCorrespondence === true,
+          includeBodyStudy: includeBodyStudy === true,
+          includePersonalMemory: includePersonalMemory === true,
+          sourceEntryId: typeof entry?.id === "string" ? entry.id : "",
           atlasContext,
           context: buildContext(entry, includeBodySignal, atlasContext)
         }),
@@ -120,13 +129,13 @@
         buffer = buffer.replace(/\r\n/g, "\n");
         let boundary = buffer.indexOf("\n\n");
         while (boundary >= 0) {
-          emitBlock(buffer.slice(0, boundary), onEvent);
+          emitBlock(buffer.slice(0, boundary), onEvent, entry?.id || "");
           buffer = buffer.slice(boundary + 2);
           boundary = buffer.indexOf("\n\n");
         }
         if (done) break;
       }
-      if (buffer.trim()) emitBlock(buffer, onEvent);
+      if (buffer.trim()) emitBlock(buffer, onEvent, entry?.id || "");
     } finally {
       if (activeController === controller) activeController = null;
     }

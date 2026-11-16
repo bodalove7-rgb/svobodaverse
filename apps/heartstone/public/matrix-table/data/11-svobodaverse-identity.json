@@ -1,0 +1,125 @@
+{
+  "headers": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "rows": [
+    [
+      "SVOBODAVERSE IDENTITY",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Orientation layer for concise statements of purpose, practice, and operating reality. Each statement retains a source and review posture.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Identity ID",
+      "Orientation statement",
+      "Primary source",
+      "Domain",
+      "Authority posture",
+      "Review state",
+      "Use in Matrix",
+      "Next action",
+      "Notes",
+      null
+    ],
+    [
+      "SV-ID-001",
+      "Svobodaverse is a living, layered personal-study environment linking reflection, correspondence, and practical navigation without collapsing distinct knowledge systems into one claim.",
+      "What_Is_Svobodaverse; Complete Orientation and Operating Reality",
+      "Purpose",
+      "candidate",
+      "source text intake pending",
+      "Orientation and claims review",
+      "Verify exact source phrasing during formal source review",
+      "Initial concise synthesis only; not a quotation or a canon declaration.",
+      null
+    ],
+    [
+      "SV-ID-002",
+      "First Breath and HeartStone Atlas are related but distinct build surfaces: the former supports experiential practice and the latter supports reference, correspondence, and navigation.",
+      "Octablets; HeartStone architecture references",
+      "Architecture",
+      "pre-canon",
+      "reviewed in matrix context",
+      "Current-state and crosswalk planning",
+      "Refresh against current repositories before app work",
+      "A relationship statement, not merge authorization.",
+      null
+    ],
+    [
+      "SV-ID-003",
+      "The project keeps scientific, traditional, symbolic, reflective, and Boda-created material visibly distinct through source and evidence labels.",
+      "Shared evidence and status approach; governance sources",
+      "Epistemic practice",
+      "pre-canon",
+      "reviewed in matrix context",
+      "Claims and evidence register",
+      "Confirm controlled vocabulary during formal schema review",
+      "No source label alone grants canon or build authority.",
+      null
+    ],
+    [
+      "SV-ID-004",
+      "Build the Breath, not the Universe: evolution proceeds through the smallest complete, reviewable step that preserves the living whole.",
+      "TriBodas operating law; historical First Breath sources",
+      "Operating law",
+      "canon",
+      "approved for continuity use",
+      "Decision-gate restraint",
+      "Keep visible in future project and change records",
+      "Used as current governance context; this is not a new canon declaration.",
+      null
+    ],
+    [
+      "SV-ID-005",
+      "The project is governed through distinct roles: TriLens advises; TriBodas makes the final integrated decision; implementation requires explicit authorization.",
+      "TriBodasLens sources; recovery-passkey intake",
+      "Governance",
+      "pre-canon",
+      "reviewed in matrix context",
+      "Identity, passkey, and decision-gate review",
+      "Formalize after BodaLantern review of the identity source set",
+      "Role language must stay aligned with actual current practice.",
+      null
+    ]
+  ],
+  "note": "Preserved source worksheet rows, including titles and headers. Earlier statuses are dated history; use 23_LIVE_PROJECTS for current coordination. Formula cells display values here; original formulas remain in the reviewed XLSX."
+}

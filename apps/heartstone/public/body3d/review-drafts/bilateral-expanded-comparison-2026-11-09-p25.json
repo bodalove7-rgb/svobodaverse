@@ -1,0 +1,528 @@
+{
+  "schema": "svobodaverse-forearm-annotation-packet/1",
+  "source": {
+    "asset": "body3d/models/skeleton.glb",
+    "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+    "frame": "Source coordinates in metres: +Y superior, +Z anterior, -X anatomical right; node-local transforms absent for these four meshes.",
+    "ancestry": {
+      "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+      "version": 20,
+      "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+      "skinVersion": "skin-v1-registration-2",
+      "units": "metres",
+      "clearance": 0.0008,
+      "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right."
+    },
+    "units": "metres"
+  },
+  "anatomicallyAccepted": false,
+  "instructions": "Complete the six anatomical annotation types on both sides using reviewed source vertices, constructions and evidence. This template and completeness validator do not accept an axis. Each witness must specify exact node, matching mesh and vertex: e.g. {\"node\":\"Radius.r.001\",\"mesh\":\"Radius.001\",\"vertex\":0}. This example is a syntax example, NOT a landmark recommendation. Required bone categories are checked separately from anatomical acceptance.",
+  "sides": {
+    "right": {
+      "annotations": [
+        {
+          "id": "radial-head-articular-region",
+          "purpose": "Reviewed surface patch and center construction; not a single bounding-band vertex.",
+          "construction": "Expanded one source-adjacency ring around the previous inspection seed: 15 source vertices and 17 full source triangles. This comparison region is NOT an accepted articular patch or a center.",
+          "evidence": "Pinned source and deterministic one-ring expansion; see center-patch-sensitivity-2026-11-09-p25.json and Elbow_Center_Construction_2026-11-09_P25.md.",
+          "reviewNote": "Needs anatomical delimitation. The generated circle is a sensitivity diagnostic; blind region growth includes different surfaces and cannot qualify a joint center. No axis is applied.",
+          "witnesses": [
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 11
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 15
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 16
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 17
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 18
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 19
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 20
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 21
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 22
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 23
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 24
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 25
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 36
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 37
+            },
+            {
+              "node": "Radius.r.001",
+              "mesh": "Radius.001",
+              "vertex": 40
+            }
+          ]
+        },
+        {
+          "id": "ulnar-head-dome-region",
+          "purpose": "Separate head from styloid; record reviewed center construction.",
+          "construction": "Expanded one source-adjacency ring around the previous inspection seed: 16 source vertices and 19 full source triangles. This comparison region is NOT an accepted articular patch or a center.",
+          "evidence": "Pinned source and deterministic one-ring expansion; see center-patch-sensitivity-2026-11-09-p25.json and Elbow_Center_Construction_2026-11-09_P25.md.",
+          "reviewNote": "Needs anatomical delimitation. The generated circle is a sensitivity diagnostic; blind region growth includes different surfaces and cannot qualify a joint center. No axis is applied.",
+          "witnesses": [
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 59
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 60
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 61
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 62
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 64
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 65
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 72
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 73
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 74
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 75
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 76
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 87
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 88
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 89
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 98
+            },
+            {
+              "node": "Ulna.r.001",
+              "mesh": "Ulna.001",
+              "vertex": 99
+            }
+          ]
+        },
+        {
+          "id": "radial-and-ulnar-styloids",
+          "purpose": "Named surface witnesses distinct from head centers.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "humeral-epicondyles",
+          "purpose": "Review flexion axis/frame rather than adopting transverse world X.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "frame-plane-witnesses",
+          "purpose": "Non-collinear source witnesses with an attributed convention and side mapping.",
+          "construction": "Proposed reporting basis: ISB 2005 elbow sections 3.3\u20133.4. Do not mix wrist-section landmarks into that frame without an explicit separate profile.",
+          "evidence": "Wu et al. 2005, Journal of Biomechanics 38:981\u2013992, DOI 10.1016/j.jbiomech.2004.05.042, elbow body-segment/JCS sections 3.3\u20133.4.",
+          "reviewNote": "Needs source witnesses and a reviewed source-to-frame construction. No numeric frame is computed or applied. Source geometric orthogonality cannot establish anatomy.",
+          "witnesses": []
+        },
+        {
+          "id": "neutral-reference",
+          "purpose": "Record radius relative to ulna at chosen neutral pose; source anatomical pose is not automatically neutral.",
+          "construction": "Retain source pose as source pose. A chosen elbow-study reference must be recorded separately before calibrating any movement axis.",
+          "evidence": "ISB2005 elbow section 3.3 distinguishes the radius and ulna definitions and required reference postures; no source-pose calibration is supplied by the standard.",
+          "reviewNote": "Not acquired: the exported source posture is not certified to satisfy the selected reference. This record does not change the source or provide clinical neutral.",
+          "witnesses": [],
+          "relativeRadiusUlnaConvention": "Proposed ISB2005 elbow-section reporting basis: radius reference requires neutral forearm at 90-degree sagittal elbow flexion; source reset alone does not establish that reference."
+        }
+      ]
+    },
+    "left": {
+      "annotations": [
+        {
+          "id": "radial-head-articular-region",
+          "purpose": "Reviewed surface patch and center construction; not a single bounding-band vertex.",
+          "construction": "Expanded one source-adjacency ring around the previous inspection seed: 15 source vertices and 17 full source triangles. This comparison region is NOT an accepted articular patch or a center.",
+          "evidence": "Pinned source and deterministic one-ring expansion; see center-patch-sensitivity-2026-11-09-p25.json and Elbow_Center_Construction_2026-11-09_P25.md.",
+          "reviewNote": "Needs anatomical delimitation. The generated circle is a sensitivity diagnostic; blind region growth includes different surfaces and cannot qualify a joint center. No axis is applied.",
+          "witnesses": [
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 14
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 15
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 16
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 17
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 18
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 19
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 20
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 21
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 30
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 31
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 32
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 33
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 34
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 35
+            },
+            {
+              "node": "Radius.l.001",
+              "mesh": "Radius.002",
+              "vertex": 50
+            }
+          ]
+        },
+        {
+          "id": "ulnar-head-dome-region",
+          "purpose": "Separate head from styloid; record reviewed center construction.",
+          "construction": "Expanded one source-adjacency ring around the previous inspection seed: 16 source vertices and 19 full source triangles. This comparison region is NOT an accepted articular patch or a center.",
+          "evidence": "Pinned source and deterministic one-ring expansion; see center-patch-sensitivity-2026-11-09-p25.json and Elbow_Center_Construction_2026-11-09_P25.md.",
+          "reviewNote": "Needs anatomical delimitation. The generated circle is a sensitivity diagnostic; blind region growth includes different surfaces and cannot qualify a joint center. No axis is applied.",
+          "witnesses": [
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 0
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 1
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 2
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 3
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 5
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 6
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 7
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 10
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 11
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 16
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 17
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 22
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 23
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 24
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 36
+            },
+            {
+              "node": "Ulna.l.001",
+              "mesh": "Ulna.002",
+              "vertex": 37
+            }
+          ]
+        },
+        {
+          "id": "radial-and-ulnar-styloids",
+          "purpose": "Named surface witnesses distinct from head centers.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "humeral-epicondyles",
+          "purpose": "Review flexion axis/frame rather than adopting transverse world X.",
+          "construction": "",
+          "evidence": "",
+          "reviewNote": "",
+          "witnesses": []
+        },
+        {
+          "id": "frame-plane-witnesses",
+          "purpose": "Non-collinear source witnesses with an attributed convention and side mapping.",
+          "construction": "Proposed reporting basis: ISB 2005 elbow sections 3.3\u20133.4. Do not mix wrist-section landmarks into that frame without an explicit separate profile.",
+          "evidence": "Wu et al. 2005, Journal of Biomechanics 38:981\u2013992, DOI 10.1016/j.jbiomech.2004.05.042, elbow body-segment/JCS sections 3.3\u20133.4.",
+          "reviewNote": "Needs source witnesses and a reviewed source-to-frame construction. No numeric frame is computed or applied. Source geometric orthogonality cannot establish anatomy.",
+          "witnesses": []
+        },
+        {
+          "id": "neutral-reference",
+          "purpose": "Record radius relative to ulna at chosen neutral pose; source anatomical pose is not automatically neutral.",
+          "construction": "Retain source pose as source pose. A chosen elbow-study reference must be recorded separately before calibrating any movement axis.",
+          "evidence": "ISB2005 elbow section 3.3 distinguishes the radius and ulna definitions and required reference postures; no source-pose calibration is supplied by the standard.",
+          "reviewNote": "Not acquired: the exported source posture is not certified to satisfy the selected reference. This record does not change the source or provide clinical neutral.",
+          "witnesses": [],
+          "relativeRadiusUlnaConvention": "Proposed ISB2005 elbow-section reporting basis: radius reference requires neutral forearm at 90-degree sagittal elbow flexion; source reset alone does not establish that reference."
+        }
+      ]
+    }
+  },
+  "sourceManifest": "/body3d/forearm-source-manifest.json",
+  "axisApplied": false,
+  "reviewSummary": {
+    "schema": "svobodaverse-bilateral-source-review/1",
+    "reviewedAt": "2026-11-09 America/Phoenix",
+    "baselineCommit": "f6e17c81679bf407d46ed216e4fcab6a876a485e",
+    "status": "Expanded one-ring source comparison; anatomical labels and all centers remain unaccepted",
+    "requiredAnnotationTypes": 6,
+    "requiredSides": 2,
+    "candidatePatches": 4,
+    "acceptedAnatomicalRequirements": 0,
+    "sourceGeometryModified": false,
+    "frameProposal": {
+      "id": "proposal:isb2005-elbow-3.3-3.4",
+      "status": "proposed-reporting-convention-not-applied",
+      "referenceURL": "https://media.isbweb.org/images/documents/standards/isb_jcs_part_ii.pdf",
+      "wristConvention": "Separate later profile; do not silently merge section4.3 definitions."
+    },
+    "geometryEvidence": [],
+    "distalUlnaProtrusionComparators": [
+      {
+        "side": "right",
+        "node": "Ulna.r.001",
+        "mesh": "Ulna.001",
+        "vertices": [
+          70,
+          71,
+          84,
+          85,
+          86,
+          96
+        ]
+      },
+      {
+        "side": "left",
+        "node": "Ulna.l.001",
+        "mesh": "Ulna.002",
+        "vertices": [
+          12,
+          13,
+          27,
+          26,
+          25,
+          39
+        ]
+      }
+    ],
+    "comparatorBoundary": "These identify a distinct distal source protrusion for comparison only. They are not accepted styloid tips and are not placed in the paired-styloids annotation.",
+    "remainingRequirements": [
+      "Refine and review candidate articular surfaces on both sides.",
+      "Identify radius and ulna styloids separately with their source bones and uncertainty.",
+      "Review humeral epicondyles and source-to-frame construction.",
+      "Acquire/define named reference posture before numerical frame adoption."
+    ],
+    "movementMeaning": {
+      "authority": "authored Svobodaverse reflective proposal, optional and not anatomical evidence",
+      "functionalStudy": "Elbow bend changes reach distance; forearm rotation reorients the hand in coordination with other joints.",
+      "reflection": "I may notice how I draw something near, make room, offer, or receive. This meaning is chosen by Boda; no movement reveals an emotion or spiritual condition."
+    },
+    "existingMovementReferences": [
+      {
+        "id": "movement:elbow",
+        "pointIds": [
+          "body:classical:LU5",
+          "body:classical:LI11",
+          "body:classical:HT3",
+          "body:classical:SI8",
+          "body:classical:PC3",
+          "body:classical:TE10"
+        ],
+        "authority": "existing authored movement atlas; no new clinical or tissue ownership claim"
+      },
+      {
+        "id": "movement:forearm",
+        "pointIds": [
+          "body:classical:PC6",
+          "body:classical:TE5",
+          "body:classical:LU5",
+          "body:classical:LI11"
+        ],
+        "authority": "existing authored movement atlas; no new clinical or tissue ownership claim"
+      }
+    ],
+    "expansionExperiment": "body3d/review-drafts/center-patch-sensitivity-2026-11-09-p25.json",
+    "geometryEvidenceBoundary": "Original detailed seed evidence remains in the preserved original packet. This packet replaces four witness arrays with their one-ring comparison sets; source identity and remaining empty rows are unchanged."
+  }
+}

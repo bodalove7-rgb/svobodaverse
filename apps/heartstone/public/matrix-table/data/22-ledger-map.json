@@ -1,0 +1,86 @@
+{
+  "headers": [
+    "Entry",
+    "Writer",
+    "Record kind",
+    "Storage",
+    "Reader",
+    "Status",
+    "Contract / limit"
+  ],
+  "rows": [
+    [
+      "daily entry",
+      "HeartStone First Breath",
+      "first-breath-session",
+      "Hosted connected store and device mirror",
+      "Private Connections timeline and compatible hosted readers",
+      "New Daily Breath metadata/text retained; actual Guide projections preserve null ratings; all-app parity open",
+      "Extension JSON preserved; core normalization/clamps remain; existing records untouched; standalone writer separate"
+    ],
+    [
+      "ritual session",
+      "Standalone hosted First Breath",
+      "first-breath-session",
+      "Hosted connected store and device mirror",
+      "Private Connections timeline and compatible hosted readers",
+      "Existing shared paths; timeline preserves raw records; all-app parity open",
+      "Verify metadata preservation and idempotent imports"
+    ],
+    [
+      "body study",
+      "HeartStone Body / explicit forearm-lab Save",
+      "body-study; movement-study (distinct records)",
+      "Hosted connected store",
+      "Connections timeline; saved body views restore, movement observations open Body reference",
+      "Implemented source; candidate-axis and physiological-motion limits retained",
+      "Movement source/side/finite snapshot checked; explicit save; no automatic lab-pose restore; movement excluded from laptop feed"
+    ],
+    [
+      "image study",
+      "Hosted Image Resonance",
+      "image-study",
+      "Hosted connected store",
+      "Connections timeline and retained-image link",
+      "Explicit Keep option; not sent by current laptop connector",
+      "User choice to retain; no generated suggestion as independent personal observation"
+    ],
+    [
+      "correspondence sheet",
+      "Governance table",
+      "correspondence-sheet",
+      "Hosted private overlay",
+      "Governance grid",
+      "64KB edit record cap; no laptop connector transfer",
+      "Workbook snapshot preserved separately; per-sheet version conflicts"
+    ],
+    [
+      "Matrix sheet",
+      "New Governance Matrix view",
+      "matrix-sheet",
+      "Hosted private per-sheet overlay",
+      "Matrix grid and live project dashboard",
+      "Implemented; explicit Excel working export/import",
+      "64 KB per-sheet edits, revision conflicts; original workbook retained"
+    ],
+    [
+      "SvobodeX guide",
+      "Separate SvobodeX app",
+      "integration not verified",
+      "Separate app scope",
+      "Not established",
+      "Parked app-facing integration",
+      "No automatic transcript/context merge"
+    ],
+    [
+      "laptop connector",
+      "Paired original suite",
+      "supported sessions/completions/transcripts/body studies",
+      "Installed local suite and paired bridge",
+      "Selected hosted records",
+      "No live laptop sync verified in this workbook update",
+      "Unsupported image/sheet/Field Lens kinds excluded from laptop feed"
+    ]
+  ],
+  "note": "Updated November 7, 2026 for the current ledger/movement increment. Read the latest Build & Audit Trail entry for test and deployment evidence. Working Excel export includes current table data and private edits."
+}

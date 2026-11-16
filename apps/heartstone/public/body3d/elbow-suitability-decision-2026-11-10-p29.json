@@ -1,0 +1,779 @@
+{
+  "schema": "svobodaverse-elbow-suitability-decision/1",
+  "id": "elbow-source-relative-proxy/2026-11-10.1",
+  "date": "2026-11-10",
+  "disposition": {
+    "educational": "sufficient",
+    "anatomical": "unresolved",
+    "decision": "Freeze the existing source-relative educational proxy; stop blind patch expansion.",
+    "basis": [
+      "Source identities, bilateral signs, construction parameters and reversible software transforms are reproducible.",
+      "Four candidate witness rows exist; eight annotation rows and anatomical neutral remain incomplete.",
+      "P25 fit sensitivity and P26 eighteen-pose spread do not identify articular boundaries or validate anatomical centers.",
+      "Unresolved means the present evidence is insufficient for calibration; it does not prove that vertex count alone makes the mesh unusable."
+    ],
+    "annotationCoverage": [
+      {
+        "side": "right",
+        "candidateWitnessRows": 2,
+        "missingWitnessRows": [
+          "radial-and-ulnar-styloids",
+          "humeral-epicondyles",
+          "frame-plane-witnesses",
+          "neutral-reference"
+        ],
+        "acceptedAnatomicalRows": 0
+      },
+      {
+        "side": "left",
+        "candidateWitnessRows": 2,
+        "missingWitnessRows": [
+          "radial-and-ulnar-styloids",
+          "humeral-epicondyles",
+          "frame-plane-witnesses",
+          "neutral-reference"
+        ],
+        "acceptedAnatomicalRows": 0
+      }
+    ]
+  },
+  "source": {
+    "asset": "body3d/models/skeleton.glb",
+    "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+    "frame": "Source world coordinates: +Y superior, +Z anterior, -X anatomical right.",
+    "units": "metres",
+    "manifestPath": "/body3d/forearm-source-manifest.json",
+    "manifestSha256": "9ab25a7aad6d21be648689ee614ef3450aca7474278865308bc29e6a631bd326"
+  },
+  "constructionProfile": {
+    "id": "existing-source-relative-proxy/1",
+    "referencePosture": "Exported source pose at0/0; not established anatomical neutral.",
+    "elbow": "Bounding-box center of distal40mm source humerus; existing side-specific transverse manifest axis.",
+    "forearm": "8mm superior-radius/inferior-ulna bounding-band centers; separate radius-only trial.",
+    "profiles": [
+      {
+        "side": "right",
+        "hingePivotSourceMetres": [
+          -0.21620512753725052,
+          1.1068252921104431,
+          -0.03687011078000069
+        ],
+        "hingeAxis": [
+          -1,
+          0,
+          0
+        ],
+        "hingeBandMetres": 0.04,
+        "turnBandMetres": 0.008,
+        "turnAxisStartSourceMetres": [
+          -0.2383929267525673,
+          1.0895167589187622,
+          -0.031129023991525173
+        ],
+        "turnAxisEndSourceMetres": [
+          -0.247849240899086,
+          0.859549880027771,
+          0.012907315045595169
+        ],
+        "turnAxis": [
+          -0.040353645828459926,
+          -0.9813550860574762,
+          0.18791960604863592
+        ],
+        "turnSign": 1,
+        "sourceSkinMarkerIds": [
+          "LU6:right",
+          "LU7:right",
+          "LU8:right",
+          "LU9:right",
+          "LU10:right",
+          "LU11:right",
+          "LI2:right",
+          "LI3:right",
+          "LI4:right",
+          "LI6:right",
+          "LI7:right",
+          "LI8:right",
+          "LI9:right",
+          "LI10:right",
+          "HT4:right",
+          "HT5:right",
+          "HT6:right",
+          "HT7:right",
+          "HT8:right",
+          "HT9:right",
+          "SI2:right",
+          "SI3:right",
+          "SI4:right",
+          "SI5:right",
+          "SI6:right",
+          "SI7:right",
+          "PC4:right",
+          "PC5:right",
+          "PC6:right",
+          "PC7:right",
+          "PC8:right",
+          "PC9:right",
+          "TE2:right",
+          "TE3:right",
+          "TE4:right",
+          "TE5:right",
+          "TE6:right",
+          "TE7:right",
+          "TE8:right",
+          "TE9:right"
+        ],
+        "boneProbeIds": [
+          "Radius.r:vertex:16",
+          "Radius.r:vertex:86",
+          "Radius.r:vertex:159"
+        ]
+      },
+      {
+        "side": "left",
+        "hingePivotSourceMetres": [
+          0.2161995992064476,
+          1.1068252921104431,
+          -0.03687010519206524
+        ],
+        "hingeAxis": [
+          1,
+          0,
+          0
+        ],
+        "hingeBandMetres": 0.04,
+        "turnBandMetres": 0.008,
+        "turnAxisStartSourceMetres": [
+          0.23839150369167328,
+          1.0895167589187622,
+          -0.031129023991525173
+        ],
+        "turnAxisEndSourceMetres": [
+          0.24784908443689346,
+          0.859549880027771,
+          0.012907315045595169
+        ],
+        "turnAxis": [
+          0.04035904207762071,
+          -0.9813548719963417,
+          0.18791956505808657
+        ],
+        "turnSign": -1,
+        "sourceSkinMarkerIds": [
+          "LU6:left",
+          "LU7:left",
+          "LU8:left",
+          "LU9:left",
+          "LU10:left",
+          "LU11:left",
+          "LI2:left",
+          "LI3:left",
+          "LI4:left",
+          "LI6:left",
+          "LI7:left",
+          "LI8:left",
+          "LI9:left",
+          "LI10:left",
+          "HT4:left",
+          "HT5:left",
+          "HT6:left",
+          "HT7:left",
+          "HT8:left",
+          "HT9:left",
+          "SI2:left",
+          "SI3:left",
+          "SI4:left",
+          "SI5:left",
+          "SI6:left",
+          "SI7:left",
+          "PC4:left",
+          "PC5:left",
+          "PC6:left",
+          "PC7:left",
+          "PC8:left",
+          "PC9:left",
+          "TE2:left",
+          "TE3:left",
+          "TE4:left",
+          "TE5:left",
+          "TE6:left",
+          "TE7:left",
+          "TE8:left",
+          "TE9:left"
+        ],
+        "boneProbeIds": [
+          "Radius.l:vertex:16",
+          "Radius.l:vertex:79",
+          "Radius.l:vertex:160"
+        ]
+      }
+    ],
+    "appliedToStandingBody": false
+  },
+  "gates": [
+    {
+      "id": "source-identity",
+      "title": "Exact source and frozen educational parameters",
+      "status": "passed",
+      "evidence": "Pinned source hashes and bilateral construction guards passed."
+    },
+    {
+      "id": "educational-attachment",
+      "title": "Representative source-skin and separate bone-probe arithmetic",
+      "status": "passed",
+      "evidence": "18poses;80unique skin markers,6unique bone probes;720skin and54bone evaluations; source inputs unchanged."
+    },
+    {
+      "id": "anatomical-calibration",
+      "title": "Anatomical landmarks, axes and neutral reference",
+      "status": "blocked",
+      "evidence": "Four candidate rows are unaccepted; eight witness rows remain missing."
+    },
+    {
+      "id": "soft-tissue",
+      "title": "Physiological tissue following and elbow seam",
+      "status": "open",
+      "evidence": "Rigid source copies do not establish skin sliding, muscle deformation or tendon wrapping."
+    },
+    {
+      "id": "live-release",
+      "title": "Bounded live educational UI and reset/return review",
+      "status": "passed-live",
+      "evidence": "Dated connected-browser observations: both40-marker labs, elbow0→45→0, forearm0→+60→0, retained LU9 clearance, stale-report invalidation, dialog disposal and unchanged return. Scope is educational UI only."
+    }
+  ],
+  "protectedStates": {
+    "anatomicalLandmarksAccepted": false,
+    "anatomicalAxisApplied": false,
+    "softTissueModelValidated": false,
+    "standingBodyModified": false,
+    "privateRecordsModified": false
+  },
+  "limits": [
+    "Engineering tolerance1e-10m checks arithmetic only; it is not anatomical or clinical accuracy.",
+    "Source skin follows its existing rigid parent only. Optional radius-follow ghosts remain hypotheses, never adopted marker locations.",
+    "Muscle, tendon and ligament meshes are absent from this lab; their movement is not established.",
+    "The elbow skin boundary can open under rigid flexion; no seamless deformation is claimed.",
+    "A source-relative teaching release can be reviewed separately, while the original anatomical completion checklist stays6/12."
+  ],
+  "nextActions": [
+    "Keep the educational proxy increment closed with this exact construction and its published limitations; source or motion implementation changes invalidate this live receipt.",
+    "Reopen anatomical calibration only for a specific complete feature/frame packet or explicitly registered compatible source; do not repeat arbitrary triangle growth.",
+    "Begin wrist-specific planning using the ownership/frame/reset contract; define wrist flexion/extension and radial/ulnar deviation separately from forearm rotation."
+  ],
+  "evidence": [
+    {
+      "path": "/body3d/forearm-source-manifest.json",
+      "sha256": "9ab25a7aad6d21be648689ee614ef3450aca7474278865308bc29e6a631bd326",
+      "role": "exact source identity, frame or ownership evidence"
+    },
+    {
+      "path": "/body3d/regional-rig.json",
+      "sha256": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9",
+      "role": "exact source identity, frame or ownership evidence"
+    },
+    {
+      "path": "/body3d/regional-rig-left.json",
+      "sha256": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79",
+      "role": "exact source identity, frame or ownership evidence"
+    },
+    {
+      "path": "/body3d/registration.json",
+      "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff",
+      "role": "exact source identity, frame or ownership evidence"
+    },
+    {
+      "path": "/body3d/forearm-frame-review.json",
+      "sha256": "bf5f5796dea8d0c13d9692ab21e7426a546887963819deef159e7b6d10b04c66",
+      "role": "exact source identity, frame or ownership evidence"
+    },
+    {
+      "path": "/body3d/forearm-ownership-review.json",
+      "sha256": "58bc6238699ed3b1dad472156a63a6d9393392a983b07d648182423bd5c92b42",
+      "role": "exact source identity, frame or ownership evidence"
+    },
+    {
+      "path": "/body3d/review-drafts/bilateral-expanded-comparison-2026-11-09-p25.json",
+      "sha256": "2b61f9ed7c97562afe4846dcc2ad5015abe4c906b29cf4302e3b8a5f64b63f48",
+      "role": "candidate annotations, not accepted anatomy"
+    },
+    {
+      "path": "/body3d/review-drafts/center-patch-sensitivity-2026-11-09-p25.json",
+      "sha256": "0bfdd07fd7f6677ae212edf92e6946a943d8b8dcd44e4d198a48cbb1c931c544",
+      "role": "previous unaccepted construction sensitivity"
+    },
+    {
+      "path": "/body3d/review-drafts/construction-pose-sensitivity-2026-11-09-p26.json",
+      "sha256": "5a90ddeaecd023e044272d284663b3f4e7af2fb8784e7a457cca85c849b13097",
+      "role": "previous unaccepted construction sensitivity"
+    },
+    {
+      "path": "/body3d/review-drafts/elbow-live-acceptance-2026-11-10-p29.json",
+      "sha256": "2938c220ba71dfa13f85c5142ec68bfed52a07981649c9ee7ccbdc7be927c357",
+      "role": "Dated source-pinned scoped UI observation; not anatomical validation."
+    }
+  ],
+  "references": [
+    {
+      "id": "ISB2005",
+      "url": "https://media.isbweb.org/images/documents/standards/Wu%20et%20al%20J%20Biomech%2038%20(2005)%20981%E2%80%93992.pdf",
+      "location": "Sections3.3–3.4, especially3.4",
+      "support": "High for explicit coordinate conventions and disclosed simplification; does not validate this mesh’s axis."
+    },
+    {
+      "id": "DESCHRIJVER2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545526/",
+      "location": "Methods and figures1–5",
+      "support": "High for the need to define a selected articular feature and neutral convention in that CT method; indirect for this educational asset, no local vertices supplied."
+    }
+  ],
+  "ownershipReceipt": {
+    "schema": "svobodaverse-educational-attachment-check/1",
+    "poseCount": 18,
+    "uniqueSkinMarkerCount": 80,
+    "uniqueBoneProbeCount": 6,
+    "skinEvaluations": 720,
+    "boneProbeEvaluations": 54,
+    "fixedContextMarkers": 32,
+    "softwareToleranceMetres": 1e-10,
+    "maxima": {
+      "maxSkinAttachmentResidualMetres": 4.652682298944613e-16,
+      "maxSkinResetResidualMetres": 4.861313004101529e-16,
+      "maxRetainedOffsetChangeMetres": 3.5171518475429764e-16,
+      "maxBoneCompositionResidualMetres": 2.37549462997806e-16,
+      "maxBoneResetResidualMetres": 4.871083751574258e-16,
+      "maxRoundedBarycentricAffineDriftMetres": 1.2704021061188544e-8
+    },
+    "sourceInputsUnchanged": true,
+    "skinOwnershipReassigned": false,
+    "physiologicalMotionValidated": false,
+    "poses": [
+      {
+        "side": "right",
+        "flexionDegrees": 0,
+        "turnDegrees": -60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 0,
+        "maxSkinResetResidualMetres": 0,
+        "maxRetainedOffsetChangeMetres": 0,
+        "maxBoneCompositionResidualMetres": 1.2719202621569003e-16,
+        "maxBoneResetResidualMetres": 2.220446049250313e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 0,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 0,
+        "turnDegrees": 0,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 0,
+        "maxSkinResetResidualMetres": 0,
+        "maxRetainedOffsetChangeMetres": 0,
+        "maxBoneCompositionResidualMetres": 0,
+        "maxBoneResetResidualMetres": 0,
+        "maxRoundedBarycentricAffineDriftMetres": 0,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 0,
+        "turnDegrees": 60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 0,
+        "maxSkinResetResidualMetres": 0,
+        "maxRetainedOffsetChangeMetres": 0,
+        "maxBoneCompositionResidualMetres": 2.3099847731463266e-16,
+        "maxBoneResetResidualMetres": 1.2412670766236366e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 0,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 35,
+        "turnDegrees": -60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 2.2887833992611187e-16,
+        "maxSkinResetResidualMetres": 3.091508911360544e-16,
+        "maxRetainedOffsetChangeMetres": 2.2985086056692694e-16,
+        "maxBoneCompositionResidualMetres": 2.3055512673781017e-16,
+        "maxBoneResetResidualMetres": 3.1432500083045447e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 6.660267897760439e-9,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 35,
+        "turnDegrees": 0,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 2.2887833992611187e-16,
+        "maxSkinResetResidualMetres": 3.091508911360544e-16,
+        "maxRetainedOffsetChangeMetres": 2.2985086056692694e-16,
+        "maxBoneCompositionResidualMetres": 2.220717083251841e-16,
+        "maxBoneResetResidualMetres": 3.1401849173675503e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 6.660267897760439e-9,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 35,
+        "turnDegrees": 60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 2.2887833992611187e-16,
+        "maxSkinResetResidualMetres": 3.091508911360544e-16,
+        "maxRetainedOffsetChangeMetres": 2.2985086056692694e-16,
+        "maxBoneCompositionResidualMetres": 2.2929868617541516e-16,
+        "maxBoneResetResidualMetres": 1.6653345369377348e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 6.660267897760439e-9,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 70,
+        "turnDegrees": -60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 2.498242727604723e-16,
+        "maxSkinResetResidualMetres": 3.8163916471489756e-16,
+        "maxRetainedOffsetChangeMetres": 2.7538735181131813e-16,
+        "maxBoneCompositionResidualMetres": 7.850462293418876e-17,
+        "maxBoneResetResidualMetres": 3.188872858294072e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 1.270402078123678e-8,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 70,
+        "turnDegrees": 0,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 2.498242727604723e-16,
+        "maxSkinResetResidualMetres": 3.8163916471489756e-16,
+        "maxRetainedOffsetChangeMetres": 2.7538735181131813e-16,
+        "maxBoneCompositionResidualMetres": 1.1449174941446927e-16,
+        "maxBoneResetResidualMetres": 2.220446049250313e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 1.270402078123678e-8,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "right",
+        "flexionDegrees": 70,
+        "turnDegrees": 60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 2.498242727604723e-16,
+        "maxSkinResetResidualMetres": 3.8163916471489756e-16,
+        "maxRetainedOffsetChangeMetres": 2.7538735181131813e-16,
+        "maxBoneCompositionResidualMetres": 2.3551386880256624e-16,
+        "maxBoneResetResidualMetres": 2.482534153247273e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 1.270402078123678e-8,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 0,
+        "turnDegrees": -60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 0,
+        "maxSkinResetResidualMetres": 0,
+        "maxRetainedOffsetChangeMetres": 0,
+        "maxBoneCompositionResidualMetres": 2.2929868617541516e-16,
+        "maxBoneResetResidualMetres": 2.3551386880256624e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 0,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 0,
+        "turnDegrees": 0,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 0,
+        "maxSkinResetResidualMetres": 0,
+        "maxRetainedOffsetChangeMetres": 0,
+        "maxBoneCompositionResidualMetres": 0,
+        "maxBoneResetResidualMetres": 0,
+        "maxRoundedBarycentricAffineDriftMetres": 0,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 0,
+        "turnDegrees": 60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 0,
+        "maxSkinResetResidualMetres": 0,
+        "maxRetainedOffsetChangeMetres": 0,
+        "maxBoneCompositionResidualMetres": 2.2473876566261383e-16,
+        "maxBoneResetResidualMetres": 1.1102230246251565e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 0,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 35,
+        "turnDegrees": -60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 3.510833468576701e-16,
+        "maxSkinResetResidualMetres": 4.545902364027965e-16,
+        "maxRetainedOffsetChangeMetres": 1.496198998029996e-16,
+        "maxBoneCompositionResidualMetres": 1.7554167342883506e-16,
+        "maxBoneResetResidualMetres": 4.871083751574258e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 6.660268044529229e-9,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 35,
+        "turnDegrees": 0,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 3.510833468576701e-16,
+        "maxSkinResetResidualMetres": 4.545902364027965e-16,
+        "maxRetainedOffsetChangeMetres": 1.496198998029996e-16,
+        "maxBoneCompositionResidualMetres": 2.3263411494723067e-16,
+        "maxBoneResetResidualMetres": 4.577566798522237e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 6.660268044529229e-9,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 35,
+        "turnDegrees": 60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 3.510833468576701e-16,
+        "maxSkinResetResidualMetres": 4.545902364027965e-16,
+        "maxRetainedOffsetChangeMetres": 1.496198998029996e-16,
+        "maxBoneCompositionResidualMetres": 2.276126435504334e-16,
+        "maxBoneResetResidualMetres": 2.618455766672135e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 6.660268044529229e-9,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 70,
+        "turnDegrees": -60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 4.652682298944613e-16,
+        "maxSkinResetResidualMetres": 4.861313004101529e-16,
+        "maxRetainedOffsetChangeMetres": 3.5171518475429764e-16,
+        "maxBoneCompositionResidualMetres": 2.3551386880256624e-16,
+        "maxBoneResetResidualMetres": 3.015825618693614e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 1.2704021061188544e-8,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 70,
+        "turnDegrees": 0,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 4.652682298944613e-16,
+        "maxSkinResetResidualMetres": 4.861313004101529e-16,
+        "maxRetainedOffsetChangeMetres": 3.5171518475429764e-16,
+        "maxBoneCompositionResidualMetres": 2.220446049250313e-16,
+        "maxBoneResetResidualMetres": 4.440892098500626e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 1.2704021061188544e-8,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      },
+      {
+        "side": "left",
+        "flexionDegrees": 70,
+        "turnDegrees": 60,
+        "skinMarkerCount": 40,
+        "boneProbeCount": 3,
+        "maxSkinAttachmentResidualMetres": 4.652682298944613e-16,
+        "maxSkinResetResidualMetres": 4.861313004101529e-16,
+        "maxRetainedOffsetChangeMetres": 3.5171518475429764e-16,
+        "maxBoneCompositionResidualMetres": 2.37549462997806e-16,
+        "maxBoneResetResidualMetres": 2.5438405243138006e-16,
+        "maxRoundedBarycentricAffineDriftMetres": 1.2704021061188544e-8,
+        "skinRule": "Retained source-skin triangle and offset follow parent hinge only; no forearm-turn reassignment. Rounded weights remain unchanged; independent comparison accounts explicitly for their affine translation drift.",
+        "boneRule": "Separate radius-vertex trial follows forearm turn then parent hinge.",
+        "passed": true,
+        "physiologicalMotionValidated": false
+      }
+    ]
+  },
+  "liveAcceptance": {
+    "path": "/body3d/review-drafts/elbow-live-acceptance-2026-11-10-p29.json",
+    "sha256": "2938c220ba71dfa13f85c5142ec68bfed52a07981649c9ee7ccbdc7be927c357",
+    "schema": "svobodaverse-elbow-live-acceptance/1",
+    "id": "elbow-educational-live/2026-11-10-p29",
+    "date": "2026-11-10",
+    "observer": "Root connected Edge browser QA",
+    "classification": "dated-scoped-ui-observation;not-anatomical-validation",
+    "constructionProfileId": "existing-source-relative-proxy/1",
+    "result": "passed-scoped-ui",
+    "inputs": [
+      {
+        "path": "/body3d/models/skeleton.glb",
+        "sha256": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb"
+      },
+      {
+        "path": "/body3d/models/skin.glb",
+        "sha256": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639"
+      },
+      {
+        "path": "/body3d/registration.json",
+        "sha256": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff"
+      },
+      {
+        "path": "/body3d/regional-rig.json",
+        "sha256": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9"
+      },
+      {
+        "path": "/body3d/regional-rig-left.json",
+        "sha256": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79"
+      },
+      {
+        "path": "/body3d/forearm-source-manifest.json",
+        "sha256": "9ab25a7aad6d21be648689ee614ef3450aca7474278865308bc29e6a631bd326"
+      },
+      {
+        "path": "/body3d/elbow-lab.js",
+        "sha256": "da754ed29dccd1a1be5cd2102ce32c86f921c5d600c9e2939fabc5559d234edb"
+      },
+      {
+        "path": "/body3d/forearm-turn.js",
+        "sha256": "10ae2626edca5238ac98c505fb31edec9858294c052122fd57a6169e34ae33a5"
+      },
+      {
+        "path": "/body3d/rig-math.js",
+        "sha256": "3856f67e530850aeb925ed00212c4f424f590ecbb37655b90153ab03d2db119f"
+      },
+      {
+        "path": "/body3d/forearm-math.js",
+        "sha256": "cf86d6ff8850ca2c34e825f8b58f1ccf301ae5a3c7b2da6afcdb11ac1074c658"
+      }
+    ],
+    "sides": [
+      {
+        "side": "right",
+        "skinMarkerCount": 40,
+        "selectedPoint": "LU9",
+        "clearanceMillimetres": 0.8,
+        "elbowDegrees": [
+          0,
+          45,
+          0
+        ],
+        "selectedPointResidualMillimetres": [
+          null,
+          0.00002,
+          0.00002
+        ],
+        "forearmDegrees": [
+          0,
+          60,
+          0
+        ],
+        "turnProbeResidualMillimetres": 3.11e-14,
+        "turnReturnedToZero": true,
+        "closeReturnUnchanged": true,
+        "dialogDisposed": true,
+        "standingBodyActiveAfterReturn": true,
+        "residualNote": "Initial zero residual was not separately reported; the returned zero and45-degree readouts were both0.00002mm."
+      },
+      {
+        "side": "left",
+        "skinMarkerCount": 40,
+        "selectedPoint": "LU9",
+        "clearanceMillimetres": 0.8,
+        "elbowDegrees": [
+          0,
+          45,
+          0
+        ],
+        "selectedPointResidualMillimetres": [
+          0.00001,
+          0.00002,
+          0.00001
+        ],
+        "forearmDegrees": [
+          0,
+          60,
+          0
+        ],
+        "turnProbeResidualMillimetres": 9.81e-15,
+        "turnReturnedToZero": true,
+        "closeReturnUnchanged": true,
+        "dialogDisposed": true,
+        "standingBodyActiveAfterReturn": true
+      }
+    ],
+    "checks": {
+      "decisionManifestVerified": true,
+      "stalePacketReportInvalidated": true,
+      "finalSideRestored": "right"
+    },
+    "anatomicalAcceptance": false,
+    "physiologicalMotionValidated": false,
+    "limits": [
+      "Observed isolated educational labs and their controls only; no general GPU, all-body or clinical certification.",
+      "UI rounded values are copied as displayed in millimetres and are not precision measurements.",
+      "No source-specific anatomical neutral, accepted joint center, coupling or skin deformation is established."
+    ]
+  }
+}

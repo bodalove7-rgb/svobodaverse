@@ -1,0 +1,55 @@
+{
+  "schema": "svobodaverse-pulse-document-library/1",
+  "documents": [
+    {
+      "title": "Pulse Wave Status · original master record",
+      "originalName": "Pulse Wave Status.docx",
+      "path": "pulse-project/documents/pulse-wave-status.docx",
+      "bytes": 18374,
+      "sha256": "3d7938a0c38a862e19321eec0da9a351f2d76a8b5a114dcad0fdbbba95527bd2"
+    },
+    {
+      "title": "SvoBuilder Pulse 32 Integration · original",
+      "originalName": "Svobuilder Pulse32 Integration(1).docx",
+      "path": "pulse-project/documents/svobuilder-pulse32-integration.docx",
+      "bytes": 16923,
+      "sha256": "efb37189179415ada5a73a83f38be5780c6ca2c0aa2f89ba3fab0cd3afb1b00c"
+    },
+    {
+      "title": "Heart × Field Pulse 32 · recovered original full Word chapter",
+      "originalName": "Heart X Field Pulse 32(2).docx",
+      "path": "pulse-project/documents/heart-field-pulse32-original.docx",
+      "bytes": 26116,
+      "sha256": "1b1ce3fcfca9c8034b9ebaebd7ac0bb8246301e85fe64e5ed7f8fe307924ecf7"
+    },
+    {
+      "title": "Wave 1 Sections · original writing",
+      "originalName": "Wave1 Sections(3).docx",
+      "path": "pulse-project/documents/wave1-sections.docx",
+      "bytes": 38743,
+      "sha256": "e41ef8132649f68e7817ee40ab9a2bc49d7e2ce834f18e8c1708b85470f745dd"
+    },
+    {
+      "title": "Waves 2–3 Sections · original writing",
+      "originalName": "Wave23 Sections(4).docx",
+      "path": "pulse-project/documents/wave23-sections.docx",
+      "bytes": 48429,
+      "sha256": "e6cf660b4d1a6b12a5e4fd34744ffe2041ca49860357404ea3c8ce9becc819e2"
+    },
+    {
+      "title": "Researcher Wave 1 · original source packets",
+      "originalName": "Researcher_Wave-1_text.txt",
+      "path": "pulse-project/documents/researcher-wave1.txt",
+      "bytes": 51425,
+      "sha256": "70a44466a4e29ec73cc4c396575b2a15868829e9a95c7140c1b27bce9b0629cc"
+    },
+    {
+      "title": "Researcher Waves 2–3 · original source packets",
+      "originalName": "Resesarcher_Waves _2_3(1).txt",
+      "path": "pulse-project/documents/researcher-waves23.txt",
+      "bytes": 76978,
+      "sha256": "1e1b167f4d9b7b20b7ed972e24166bafe383f0877dafceb131049f7fb139895c",
+      "note": "This original text contains corrupt or unreadable spans. Byte verification preserves the supplied file; it does not certify complete readable text."
+    }
+  ]
+}

@@ -23,6 +23,7 @@ export type GuideRequest = {
   mode: GuideMode;
   engine: GuideEngine;
   webSearch: boolean;
+  reviewCards?: { documents: boolean; images: boolean };
   conversationId: string;
   history: GuideHistoryMessage[];
   context: GuideContext;

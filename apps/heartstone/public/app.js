@@ -124,14 +124,23 @@ const state = {
   firstBreathDailyOpen: false,
   firstBreathDailyMessage: "",
   firstBreathDailyLastEntry: null,
+  firstBreathDailySaving: false,
+  firstBreathAutoStatus: "",
+  firstBreathAutoResponse: "",
+  firstBreathAutoJobId: "",
   firstBreathGuideEnabled: false,
   firstBreathGuideMode: "simple",
-  firstBreathGuideIncludeBody: false,
+  firstBreathGuideIncludeBody: true,
   firstBreathGuideIncludeMeridian: false,
   firstBreathGuideIncludePulse: false,
   firstBreathGuideIncludePatterns: false,
+  firstBreathGuideIncludeHistory: true,
+  firstBreathGuideIncludeCorrespondence: true,
+  firstBreathGuideIncludeBodyStudy: true,
+  firstBreathGuideIncludePersonalMemory: true,
+  firstBreathGuideIncludePulseStudy: false,
   firstBreathGuideAtlasContext: null,
-  firstBreathGuideStatus: "The optional Guide is off. The local Triune Blessing is complete without AI.",
+  firstBreathGuideStatus: "The manual Guide is off. The local Triune Blessing is complete; any chosen after-save Svobo-Guide response is shown separately.",
   firstBreathGuideResponse: "",
   firstBreathGuideUsage: "",
   firstBreathGuideStreaming: false,
@@ -647,7 +656,7 @@ function renderFirstBreathGateway() {
     <div class="ray-day-content">${rayDayCrystal(ray, `${state.firstBreathMode}-${index}`)}<p class="ray-day-witness">I witness this moment</p><p class="ray-day-blessing">${escapeHtml(ray.blessing)}</p><div class="ray-day-name"><strong>${escapeHtml(ray.day)}</strong><span>${escapeHtml(ray.ray)} / ${escapeHtml(ray.energy)}</span></div>${celebration ? `<b class="ray-day-celebration">Celebration</b>` : ""}</div>
   </article>`).join("");
   $("#first-breath-phases").innerHTML = gateway.phases.map((phase) => `<article><span>${String(phase.number).padStart(2, "0")}</span><div><strong>${escapeHtml(phase.name)}</strong><p>${escapeHtml(phase.note)}</p></div></article>`).join("");
-  $("#first-breath-states").innerHTML = `<strong>Five Angel Realm states</strong>${gateway.states.map((item) => `<button type="button" data-first-breath-state="${item.id}" class="${state.firstBreathState === item.id ? "is-active" : ""}"><span>${escapeHtml(item.name)}</span></button>`).join("")}`;
+  $("#first-breath-states").innerHTML = `<strong>Five arrival states</strong>${gateway.states.map((item) => `<button type="button" data-first-breath-state="${item.id}" class="${state.firstBreathState === item.id ? "is-active" : ""}"><span>${escapeHtml(item.name)}</span></button>`).join("")}`;
   const activeState = gateway.states.find((item) => item.id === state.firstBreathState) || gateway.states[0];
   $("#first-breath-seal").innerHTML = `<div class="tribodas-seal-field">${heartSparkfield(72, ["#fffdf4", "#2f6bff", "#ffd84d", "#ff8fb7"], "ripple")}<div class="tribodas-seal-center"><p class="ray-day-witness">${escapeHtml(gateway.seal.witness)}</p>${triBodasCrystal()}<strong>TriBodas Crystal Center</strong><span>${escapeHtml(activeState.name)} state</span></div></div><div class="triune-blessings">${gateway.seal.facets.map((facet) => `<article style="--facet:${facet.color}"><p class="eyebrow">${escapeHtml(facet.name)} / ${escapeHtml(facet.seat)}</p><p>${escapeHtml(activeState.blessings[facet.id])}</p></article>`).join("")}<small>${escapeHtml(gateway.seal.crystalMeaning)}</small></div>`;
   $("#first-breath-boundary-copy").textContent = gateway.boundary;
@@ -737,7 +746,7 @@ function prepareFirstBreathGuideContext(entry) {
   }).then((payload) => payload.atlas_context || null);
 }
 
-function archiveFirstBreathGuideTranscript(entry, assistantResponse) {
+function archiveFirstBreathGuideTranscript(entry, assistantResponse, responseMeta = {}) {
   if (!assistantResponse) return Promise.resolve(null);
   return fetch(JOURNEY_LEDGER_TRANSCRIPT_ENDPOINT, {
     method: "POST",
@@ -746,7 +755,10 @@ function archiveFirstBreathGuideTranscript(entry, assistantResponse) {
       source_entry_id: entry?.id || "",
       mode: state.firstBreathGuideMode === "deep" ? "deep" : "simple",
       body_signal_included: Boolean(state.firstBreathGuideIncludeBody),
-      assistant_response: assistantResponse
+      assistant_response: assistantResponse,
+      responseCompletion: responseMeta.responseCompletion || null,
+      methodContext: responseMeta.methodContext || null,
+      sourceContext: responseMeta.sourceContext || null
     })
   }).then((response) => {
     if (!response.ok) throw new Error("The local Guide transcript archive is unavailable.");
@@ -767,16 +779,12 @@ function renderFirstBreathDailyPractice(currentRay) {
   mount.style.setProperty("--daily-state", dailyState.color);
   mount.style.setProperty("--daily-accent", dailyState.accent);
   const subStateOptions = dailyState.subStates.map((item) => `<option value="${escapeHtml(item.id)}">${escapeHtml(item.name)}</option>`).join("");
-  const moodButtons = daily.moodTags.map((tag) => `
-    <label class="daily-mood-chip">
-      <input type="checkbox" name="moodTags" value="${escapeHtml(tag)}">
-      <span>${escapeHtml(tag)}</span>
-    </label>`).join("");
   const spiralOptions = daily.spiralPositions.map(([id, label]) => `<option value="${escapeHtml(id)}">${escapeHtml(label)}</option>`).join("");
   const resonanceOptions = daily.resonanceCategories.map((item) => `<option value="${escapeHtml(item.id)}" ${lastEntry?.resonanceFeedback?.category === item.id ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join("");
   const resonanceScore = lastEntry?.resonanceFeedback?.score ?? 8;
+  const mentionsArm = /\b(?:arm|arms|forearm|forearms)\b/i.test([lastEntry?.mainEvent, lastEntry?.needPrayer, lastEntry?.freeReflection, lastEntry?.bodySignal].filter(Boolean).join(" "));
   const intro = !state.firstBreathDailyOpen
-    ? `<div class="daily-practice-intro"><p>Choose one Angel Realm state to open today's Daily Breath Entry. Your defined journey fields are saved locally here and synchronized to the local shared Journey Ledger for First Breath.</p><button type="button" data-first-breath-daily-open>Open ${escapeHtml(dailyState.name)} Entry</button></div>`
+    ? `<div class="daily-practice-intro"><p>Choose one arrival state to open today's Daily Breath Entry. Your defined journey fields are saved locally here and synchronized to the local shared Journey Ledger for First Breath.</p><button type="button" data-first-breath-daily-open>Open ${escapeHtml(dailyState.name)} Entry</button></div>`
     : "";
   const form = state.firstBreathDailyOpen ? `
     <form id="first-breath-daily-form" class="daily-practice-form">
@@ -784,10 +792,8 @@ function renderFirstBreathDailyPractice(currentRay) {
         <label><span>Sub-State</span><select name="subState">${subStateOptions}</select></label>
         <label><span>Energy Level <b id="daily-energy-readout">5</b></span><input type="range" name="energyLevel" min="1" max="10" value="5"></label>
       </div>
-      <fieldset class="daily-mood-field">
-        <legend>Mood / Emotion Tags</legend>
-        <div>${moodButtons}</div>
-      </fieldset>
+      <label>Realm <select name="realmId">${window.SVO_JOURNAL_FIELDS.realmOptions()}</select></label>
+      <journal-tag-picker></journal-tag-picker>
       <label><span>Main Event</span><input name="mainEvent" placeholder="What is the main thing in the field today?"></label>
       <label><span>Need / Prayer</span><input name="needPrayer" placeholder="What do you need from the field right now?"></label>
       <label><span>Free Reflection</span><textarea name="freeReflection" rows="4" placeholder="Let the breath speak in your own words."></textarea></label>
@@ -795,15 +801,32 @@ function renderFirstBreathDailyPractice(currentRay) {
         <summary>Advanced Fields</summary>
         <label><span>Body Signal</span><input name="bodySignal" placeholder="What is the body saying?"></label>
         <label><span>Cosmic Clock Position</span><input name="cosmicClockPosition" placeholder="Optional: season, ray, meridian, or timing note"></label>
-        <label><span>Spiral Position</span><select name="spiralPosition">${spiralOptions}</select></label>
-        <label><span>Ascension Spiral Note</span><textarea name="ascensionSpiralNote" rows="3" placeholder="Optional long-arc note"></textarea></label>
+
+      </details>
+      <ascension-journal-fields></ascension-journal-fields>
+      <details class="daily-advanced"><summary>Optional Svobo-Guide response after saving</summary>
+        <p>Choose this for one paid Svobo-Guide response after this entry is saved to the cloud. Closing or reopening the page never starts another request.</p>
+        <label><input type="checkbox" name="autoTerra"> Ask Svobo-Guide automatically after this cloud save</label>
+        <label><input type="checkbox" name="autoTerraHistory" checked> Search all accessible saved cloud journals</label>
+        <label><input type="checkbox" name="autoTerraCorrespondence" checked> Let Svobo-Guide retrieve relevant sourced rows from the correspondence table</label>
+        <label><input type="checkbox" name="autoTerraPersonalMemory" checked> Include confirmed personal notes &amp; kept studies</label>
+        <label><input type="checkbox" name="autoTerraBodyStudy" checked> Include named body and symbolic study references beside Svobo-Guide’s response</label>
+        <label><input type="checkbox" name="autoTerraPulseStudy"> Let Svobo-Guide use matching Pulse study titles, my saved Pulse choices and recent offers for this response</label>
+        <label><input type="checkbox" name="autoTerraBody" checked> Include this entry's and selected history's body-signal notes</label>
       </details>
       <button type="submit" class="daily-receive-button">Receive the Field's Response</button>
     </form>` : "";
+  const autoPanel = state.firstBreathAutoStatus ? `<section class="first-breath-guide" aria-label="Svobo-Guide response after saving"><h3>Svobo-Guide response · after saving</h3><p role="status" data-auto-terra-status>${escapeHtml(state.firstBreathAutoStatus)}</p><article data-auto-terra-response>${escapeHtml(state.firstBreathAutoResponse)}</article>${state.firstBreathAutoJobId ? '<a target="_blank" rel="noopener" href="/terra-chat/?sourceJob=' + escapeHtml(state.firstBreathAutoJobId) + '">Continue with Svobo-Guide</a><button type="button" data-auto-terra-recover>Check saved response status</button><terra-study-links job-id="' + escapeHtml(state.firstBreathAutoJobId) + '"></terra-study-links><personal-memory-receipt job-id="' + escapeHtml(state.firstBreathAutoJobId) + '"></personal-memory-receipt><div data-guide-feedback-host></div>' : ''}</section>` : "";
   const blessing = lastEntry ? `
     <article class="daily-blessing-card" style="--daily-state:${escapeHtml(daily.stateById(lastEntry.globalStateId).color)}">
-      <p class="eyebrow">${escapeHtml(lastEntry.globalStateCode)} / ${escapeHtml(lastEntry.globalStateName)} / ${escapeHtml(lastEntry.subStateName)}</p>
+      <p class="eyebrow">${escapeHtml(lastEntry.globalStateCode)} / ${escapeHtml(lastEntry.globalStateName)} / ${escapeHtml(lastEntry.subStateName)}${lastEntry.realmName ? " / " + escapeHtml(lastEntry.realmName) : ""}</p>
       <h3>Triune Blessing</h3>
+      ${mentionsArm ? `<div class="daily-body-bridge" aria-label="Explore a body area">
+        <p>Would you like to explore your arm in HeartStone Body?</p>
+        <button type="button" data-daily-body-arm="right">Explore right arm in 3D</button>
+        <button type="button" data-daily-body-arm="left">Explore left arm in 3D</button>
+        <small>Your journal words stay here; this opens a general study region without diagnosing or choosing treatment.</small>
+      </div>` : ""}
       <div class="daily-blessing-lines">
         <p><strong>Power</strong>${escapeHtml(lastEntry.generatedBlessing.power)}</p>
         <p><strong>Wisdom</strong>${escapeHtml(lastEntry.generatedBlessing.wisdom)}</p>
@@ -828,6 +851,7 @@ function renderFirstBreathDailyPractice(currentRay) {
       ${intro}
       ${form}
       ${blessing}
+      ${autoPanel}
       ${guide}
       <div class="daily-storage-panel">
         <div>
@@ -847,6 +871,8 @@ function renderFirstBreathDailyPractice(currentRay) {
       </section>
     </section>`;
   refreshFirstBreathDailyRecent();
+  const feedbackHost = mount.querySelector("[data-guide-feedback-host]");
+  if (feedbackHost && state.firstBreathAutoResponse) window.SVO_GUIDE_FEEDBACK?.mount(feedbackHost, state.firstBreathAutoJobId);
 }
 
 function renderFirstBreathGuide(lastEntry) {
@@ -854,7 +880,7 @@ function renderFirstBreathGuide(lastEntry) {
   const enabled = state.firstBreathGuideEnabled;
   const streaming = state.firstBreathGuideStreaming;
   const hasBodySignal = Boolean(lastEntry?.bodySignal?.trim());
-  const response = state.firstBreathGuideResponse || "No AI reflection has been requested. The deterministic blessing above is already complete.";
+  const response = state.firstBreathGuideResponse || "No manual Guide reflection has been requested. The blessing is complete; any after-save Svobo-Guide response is shown separately.";
   const bodyNote = hasBodySignal
     ? "Share the Body Signal for this request only. It remains temporary and is not remembered."
     : "No Body Signal was entered for this breath.";
@@ -864,16 +890,16 @@ function renderFirstBreathGuide(lastEntry) {
       <div class="first-breath-guide-heading">
         <div>
           <p class="eyebrow">Optional Companion / After the Triune Blessing</p>
-          <h3>First Breath Guide</h3>
+          <h3>First Breath Guide · manual request</h3>
           <p>Witness, one tentative pattern, one gentle next breath, and one reflective question.</p>
         </div>
-        <span>Offline preview / optional online Terra</span>
+        <span>Offline preview / optional online Svobo-Guide</span>
       </div>
       ${!enabled ? `
         <details class="first-breath-guide-practice">
           <summary>Open offline practice preview (scripted / no AI / no credits)</summary>
           <div class="first-breath-guide-practice-body">
-            <p class="eyebrow">Offline Practice Preview / Scripted Example / Not Terra</p>
+            <p class="eyebrow">Offline Practice Preview / Scripted Example / Not Svobo-Guide</p>
             <p>This generic example shows the four-part response shape. It does not read or interpret this Daily Breath entry.</p>
             <ol>
               <li><strong>Witness</strong>You paused to name what is present.</li>
@@ -885,8 +911,8 @@ function renderFirstBreathGuide(lastEntry) {
           </div>
         </details>
         <div class="first-breath-guide-off">
-          <p>The Terra connection is online and disabled by default. Enabling it sends nothing; only <strong>Ask the Guide</strong> can make a model request that may use API credits.</p>
-          <button type="button" data-first-breath-guide-enable ${moduleReady ? "" : "disabled"}>Enable online Terra pilot</button>
+          <p>This manual Svobo-Guide panel is off by default. Enabling it sends nothing; <strong>Ask the Guide</strong> sends a manual request that may use API credits. The separate after-save choice can also request Svobo-Guide when you save an entry.</p>
+          <button type="button" data-first-breath-guide-enable ${moduleReady ? "" : "disabled"}>Enable online Svobo-Guide pilot</button>
         </div>` : `
         <div class="first-breath-guide-controls">
           <div class="first-breath-guide-modes" role="group" aria-label="First Breath Guide depth">
@@ -894,12 +920,15 @@ function renderFirstBreathGuide(lastEntry) {
             <button type="button" data-first-breath-guide-mode="deep" aria-pressed="${String(state.firstBreathGuideMode === "deep")}" class="${state.firstBreathGuideMode === "deep" ? "is-active" : ""}" ${streaming ? "disabled" : ""}>Deep</button>
           </div>
           <label class="first-breath-guide-body">
-            <input type="checkbox" data-first-breath-guide-body ${state.firstBreathGuideIncludeBody && hasBodySignal ? "checked" : ""} ${!hasBodySignal || streaming ? "disabled" : ""}>
+            <input type="checkbox" data-first-breath-guide-body ${state.firstBreathGuideIncludeBody ? "checked" : ""} ${streaming ? "disabled" : ""}>
             <span>${escapeHtml(bodyNote)}</span>
           </label>
           <label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-meridian ${state.firstBreathGuideIncludeMeridian ? "checked" : ""} ${streaming ? "disabled" : ""}><span>Include the current Meridian study lens for this request.</span></label>
           <label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-pulse ${state.firstBreathGuideIncludePulse ? "checked" : ""} ${streaming ? "disabled" : ""}><span>Include one available HeartStone Pulse card for this request.</span></label>
           <label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-patterns ${state.firstBreathGuideIncludePatterns ? "checked" : ""} ${streaming ? "disabled" : ""}><span>Include 3, 7, 30, and 90-day recorded-entry patterns.</span></label>
+          <label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-history ${state.firstBreathGuideIncludeHistory ? "checked" : ""} ${streaming ? "disabled" : ""}><span>Search all accessible saved cloud journals; share up to five relevant excerpts and descriptive counts.</span></label>
+          <label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-pulse-study ${state.firstBreathGuideIncludePulseStudy ? "checked" : ""} ${streaming ? "disabled" : ""}><span>Let Svobo-Guide use matching Pulse study titles, my saved Pulse choices and recent offers for this response.</span></label>
+          <label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-body-study ${state.firstBreathGuideIncludeBodyStudy ? "checked" : ""}><span>Include named body and symbolic study references</span></label><terra-study-links manual></terra-study-links><label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-personal-memory ${state.firstBreathGuideIncludePersonalMemory ? "checked" : ""}><span>Include confirmed personal notes &amp; kept studies</span></label><personal-memory-receipt manual></personal-memory-receipt><label class="first-breath-guide-body"><input type="checkbox" data-first-breath-guide-correspondence ${state.firstBreathGuideIncludeCorrespondence ? "checked" : ""} ${streaming ? "disabled" : ""}><span>Let Svobo-Guide retrieve relevant sourced rows from the correspondence table for this response.</span></label>
           <div class="first-breath-guide-actions">
             <button type="button" data-first-breath-guide-ask ${streaming || !moduleReady ? "disabled" : ""}>Ask the Guide</button>
             <button type="button" class="is-stop" data-first-breath-guide-stop ${streaming ? "" : "disabled"}>Stop</button>
@@ -912,7 +941,7 @@ function renderFirstBreathGuide(lastEntry) {
         <small id="first-breath-guide-usage">${escapeHtml(state.firstBreathGuideUsage)}</small>
       </article>
       ${renderFirstBreathAtlasContext()}
-      <p class="first-breath-guide-boundary"><strong>The local ritual remains primary.</strong> The scripted preview is not AI and makes no request. Online Terra has no automatic memory, public web search, diagnosis, or power to change the Triune Blessing. OpenAI may retain API abuse-monitoring data under its account data controls even though a live request uses <code>store: false</code>.</p>
+      <p class="first-breath-guide-boundary"><strong>The local ritual remains primary.</strong> The scripted preview is not AI and makes no request. Manual and after-save requests use their selected context. Saved ledger records and response jobs remain separate from model training. This Guide does not search the public web, diagnose, or change the Triune Blessing. OpenAI may retain API abuse-monitoring data under its account data controls even though a live request uses <code>store: false</code>.</p>
     </section>`;
 }
 
@@ -939,7 +968,7 @@ function syncFirstBreathGuideDom() {
   if (panel) panel.setAttribute("aria-busy", String(state.firstBreathGuideStreaming));
   if (status?.isConnected) status.textContent = state.firstBreathGuideStatus;
   if (response?.isConnected) {
-    response.textContent = state.firstBreathGuideResponse || "No AI reflection has been requested. The deterministic blessing above is already complete.";
+    response.textContent = state.firstBreathGuideResponse || "No manual Guide reflection has been requested. The blessing is complete; any after-save Svobo-Guide response is shown separately.";
   }
   if (usage?.isConnected) usage.textContent = state.firstBreathGuideUsage;
   if (bodyConsent) bodyConsent.checked = state.firstBreathGuideIncludeBody;
@@ -954,16 +983,40 @@ function resetFirstBreathGuideReflection(message = "") {
   state.firstBreathGuideRequestToken += 1;
   state.firstBreathGuideStreaming = false;
   state.firstBreathGuideEntryId = "";
-  state.firstBreathGuideIncludeBody = false;
+  state.firstBreathGuideIncludeBody = true;
   state.firstBreathGuideIncludeMeridian = false;
   state.firstBreathGuideIncludePulse = false;
   state.firstBreathGuideIncludePatterns = false;
+  state.firstBreathGuideIncludeHistory = true;
+  state.firstBreathGuideIncludeCorrespondence = true;
+  state.firstBreathGuideIncludeBodyStudy = true;
+  state.firstBreathGuideIncludePersonalMemory = true;
+  state.firstBreathGuideIncludePulseStudy = false;
   state.firstBreathGuideAtlasContext = null;
   state.firstBreathGuideResponse = "";
   state.firstBreathGuideUsage = "";
   state.firstBreathGuideStatus = message || (state.firstBreathGuideEnabled
-    ? "Ready. Nothing is sent until you choose Ask the Guide."
-    : "The optional Guide is off. The local Triune Blessing is complete without AI.");
+    ? "Manual Guide ready. Ask the Guide sends this panel’s request. The after-save choice is separate."
+    : "The manual Guide is off. The local Triune Blessing is complete; any chosen after-save Svobo-Guide response is shown separately.");
+}
+
+function updateAutomaticTerraJob(job) {
+  state.firstBreathAutoJobId = job.id || state.firstBreathAutoJobId;
+  const messages = {queued:"Svobo-Guide response queued. Starting one request…",running:"Svobo-Guide is composing this saved entry's response.",complete:"Svobo-Guide response complete and saved with this journal entry.",partial:"Svobo-Guide partial reply saved. No automatic retry will run; ask a deliberate follow-up to continue.",uncertain:"The response outcome is uncertain. Check saved status; no automatic retry will run.",failed:"The response failed. Your journal remains saved."};
+  state.firstBreathAutoStatus = messages[job.state] || job.error || "Response status is available in the private ledger.";
+  if (job.pulseStudy?.enabled) state.firstBreathAutoStatus += ` Pulse study context: ${job.pulseStudy.count} matching titles; saved choices and recent offers considered.`;
+  if (job.correspondenceContext?.enabled) state.firstBreathAutoStatus += ` Correspondence references: ${job.correspondenceContext.count} matched rows from ${job.correspondenceContext.catalogRowCount} published rows.`;
+  if (job.error) state.firstBreathAutoStatus += " " + job.error;
+  if (typeof job.text === "string") state.firstBreathAutoResponse = job.text;
+  renderFirstBreathDailyPractice(window.FIRST_BREATH_DAILY.currentRay(window.FIRST_BREATH_GATEWAY));
+}
+async function startAutomaticTerraJob(entry, choices) {
+  state.firstBreathAutoStatus = "Journal saved to cloud. Preparing one Svobo-Guide response…";
+  state.firstBreathAutoResponse = "";
+  state.firstBreathAutoJobId = "";
+  renderFirstBreathDailyPractice(window.FIRST_BREATH_DAILY.currentRay(window.FIRST_BREATH_GATEWAY));
+  try { await window.FIRST_BREATH_AUTO.start(entry, choices, updateAutomaticTerraJob); }
+  catch (error) { state.firstBreathAutoStatus = error.message || "Response could not be confirmed; your journal is saved."; renderFirstBreathDailyPractice(window.FIRST_BREATH_DAILY.currentRay(window.FIRST_BREATH_GATEWAY)); }
 }
 
 async function askFirstBreathGuide() {
@@ -993,12 +1046,17 @@ async function askFirstBreathGuide() {
     entry,
     mode: state.firstBreathGuideMode,
     includeBodySignal: state.firstBreathGuideIncludeBody,
+    includeJournalHistory: state.firstBreathGuideIncludeHistory,
+    includeCorrespondence: state.firstBreathGuideIncludeCorrespondence,
+    includeBodyStudy: state.firstBreathGuideIncludeBodyStudy,
+    includePersonalMemory: state.firstBreathGuideIncludePersonalMemory,
+    includePulseStudy: state.firstBreathGuideIncludePulseStudy,
     atlasContext: state.firstBreathGuideAtlasContext,
     onEvent(event) {
       const currentEntryId = String(state.firstBreathDailyLastEntry?.id || "current-entry");
       if (state.firstBreathGuideRequestToken !== token || currentEntryId !== entryId) return;
       if (event.type === "meta") {
-        state.firstBreathGuideStatus = `${event.modelLabel || "Terra"} is reflecting in ${event.mode || state.firstBreathGuideMode} mode. Memory and web search are off.`;
+        state.firstBreathGuideStatus = `${event.modelLabel || "Svobo-Guide"} is reflecting in ${event.mode || state.firstBreathGuideMode} mode. ${event.journalHistory?.enabled ? `Selected journal history: ${event.journalHistory.count} entries.` : "Saved journal history is off."} ${event.pulseStudy?.enabled ? `Pulse study context: ${event.pulseStudy.count} matching titles; saved choices and recent offers considered.` : "Pulse study context is off."} ${event.correspondenceContext?.enabled ? `Correspondence references: ${event.correspondenceContext.count} matched rows.` : "Correspondence retrieval is off."} Public web search is off.`;
       } else if (event.type === "text" && typeof event.delta === "string") {
         state.firstBreathGuideResponse += event.delta;
       } else if (event.type === "usage") {
@@ -1010,16 +1068,17 @@ async function askFirstBreathGuide() {
       } else if (event.type === "done") {
         finished = true;
         state.firstBreathGuideStreaming = false;
-        state.firstBreathGuideStatus = "Reflection complete. Saving the verbatim response to the separate local transcript archive...";
-        archiveFirstBreathGuideTranscript(entry, state.firstBreathGuideResponse)
+        const partial = event.responseCompletion?.status === "incomplete";
+        state.firstBreathGuideStatus = partial ? "Partial reflection received. Saving its completion receipt; no automatic retry will run." : "Reflection complete. Saving the verbatim response to the separate local transcript archive...";
+        archiveFirstBreathGuideTranscript(entry, state.firstBreathGuideResponse, event)
           .then(() => {
             if (state.firstBreathGuideRequestToken !== token) return;
-            state.firstBreathGuideStatus = "Reflection complete. The verbatim response is in the local transcript archive; future shared AI context uses a linked summary, not the full transcript.";
+            state.firstBreathGuideStatus = partial ? "Partial reflection saved with its completion receipt. Ask a deliberate follow-up if you want to continue; no automatic retry ran." : "Reflection complete. The verbatim response is in the local transcript archive; future shared AI context uses a linked summary, not the full transcript.";
             syncFirstBreathGuideDom();
           })
           .catch(() => {
             if (state.firstBreathGuideRequestToken !== token) return;
-            state.firstBreathGuideStatus = "Reflection complete. The transcript archive is unavailable, so this response remains only on the current screen.";
+            state.firstBreathGuideStatus = partial ? "Partial reflection remains on this screen; the transcript archive is unavailable. No automatic retry ran." : "Reflection complete. The transcript archive is unavailable, so this response remains only on the current screen.";
             syncFirstBreathGuideDom();
           });
       }
@@ -1038,7 +1097,7 @@ async function askFirstBreathGuide() {
   }).finally(() => {
     if (state.firstBreathGuideRequestToken !== token) return;
     state.firstBreathGuideStreaming = false;
-    state.firstBreathGuideIncludeBody = false;
+    state.firstBreathGuideIncludeBody = true;
     if (!finished && !failed && !state.firstBreathGuideStatus.includes("stopped")) {
       state.firstBreathGuideStatus = "The reflection stream closed safely. Nothing was remembered.";
     }
@@ -1087,6 +1146,8 @@ function collectFirstBreathDailyForm(form) {
     globalStateId: state.firstBreathState,
     subState: data.get("subState"),
     energyLevel: data.get("energyLevel"),
+    realmId: data.get("realmId"),
+    journalTermIds: data.getAll("journalTermIds"),
     moodTags: data.getAll("moodTags"),
     bodySignal: data.get("bodySignal"),
     mainEvent: data.get("mainEvent"),
@@ -1095,7 +1156,8 @@ function collectFirstBreathDailyForm(form) {
     spiralPosition: data.get("spiralPosition"),
     freeReflection: data.get("freeReflection"),
     ascensionSpiralNote: data.get("ascensionSpiralNote"),
-    rayDay: daily.currentRay(gateway)
+    rayDay: daily.currentRay(gateway),
+    ...window.SVO_ASCENSION_JOURNAL?.read(form)
   }, gateway);
 }
 
@@ -4626,7 +4688,7 @@ document.addEventListener("click", (event) => {
 
   if (event.target.closest("[data-first-breath-guide-enable]")) {
     state.firstBreathGuideEnabled = true;
-    state.firstBreathGuideStatus = "Ready. Nothing is sent until you choose Ask the Guide.";
+    state.firstBreathGuideStatus = "Manual Guide ready. Ask the Guide sends this panel’s request. The after-save choice is separate.";
     renderFirstBreathGateway();
     return;
   }
@@ -4672,11 +4734,43 @@ document.addEventListener("click", (event) => {
     return;
   }
 
+  const firstBreathGuidePulseStudy = event.target.closest("[data-first-breath-guide-pulse-study]");
+  if (firstBreathGuidePulseStudy && !state.firstBreathGuideStreaming) {
+    state.firstBreathGuideIncludePulseStudy = Boolean(firstBreathGuidePulseStudy.checked);
+    state.firstBreathGuideStatus = "Pulse study context selection updated. Nothing has been sent.";
+    syncFirstBreathGuideDom();
+    return;
+  }
+
+  const personalMemoryChoice = event.target.closest("[data-first-breath-guide-personal-memory]");
+  if (personalMemoryChoice) { state.firstBreathGuideIncludePersonalMemory = personalMemoryChoice.checked; return; }
+  const bodyStudyChoice = event.target.closest("[data-first-breath-guide-body-study]");
+  if (bodyStudyChoice) { state.firstBreathGuideIncludeBodyStudy = bodyStudyChoice.checked; return; }
+  const firstBreathGuideCorrespondence = event.target.closest("[data-first-breath-guide-correspondence]");
+  if (firstBreathGuideCorrespondence && !state.firstBreathGuideStreaming) {
+    state.firstBreathGuideIncludeCorrespondence = Boolean(firstBreathGuideCorrespondence.checked);
+    state.firstBreathGuideStatus = "Correspondence lookup selection updated. Nothing has been sent.";
+    syncFirstBreathGuideDom();
+    return;
+  }
+  const firstBreathGuideHistory = event.target.closest("[data-first-breath-guide-history]");
+  if (firstBreathGuideHistory && !state.firstBreathGuideStreaming) {
+    state.firstBreathGuideIncludeHistory = Boolean(firstBreathGuideHistory.checked);
+    state.firstBreathGuideStatus = "Journal-history selection updated. Nothing has been sent.";
+    syncFirstBreathGuideDom();
+    return;
+  }
+
   const firstBreathGuidePatterns = event.target.closest("[data-first-breath-guide-patterns]");
   if (firstBreathGuidePatterns && !state.firstBreathGuideStreaming) {
     state.firstBreathGuideIncludePatterns = Boolean(firstBreathGuidePatterns.checked);
     state.firstBreathGuideStatus = "Pattern-window selection updated. Nothing has been sent.";
     syncFirstBreathGuideDom();
+    return;
+  }
+
+  if (event.target.closest("[data-auto-terra-recover]")) {
+    window.FIRST_BREATH_AUTO.recover(state.firstBreathAutoJobId).then(updateAutomaticTerraJob).catch(error => { state.firstBreathAutoStatus = error.message; renderFirstBreathDailyPractice(window.FIRST_BREATH_DAILY.currentRay(window.FIRST_BREATH_GATEWAY)); });
     return;
   }
 
@@ -4689,7 +4783,7 @@ document.addEventListener("click", (event) => {
     window.FIRST_BREATH_AI?.stop();
     state.firstBreathGuideRequestToken += 1;
     state.firstBreathGuideStreaming = false;
-    state.firstBreathGuideIncludeBody = false;
+    state.firstBreathGuideIncludeBody = true;
     state.firstBreathGuideStatus = "Reflection stopped. Any partial text remains temporary on this screen.";
     syncFirstBreathGuideDom();
     return;
@@ -4774,6 +4868,13 @@ document.addEventListener("click", (event) => {
         updateFirstBreathMemoryStatus(`Exported ${payload.memories.length} local memories as unencrypted JSON. No AI request was made.`);
       })
       .catch((error) => updateFirstBreathMemoryStatus(`Export stopped: ${error.message}`));
+    return;
+  }
+
+  const dailyArmBridge = event.target.closest("[data-daily-body-arm]");
+  if (dailyArmBridge) {
+    const side = dailyArmBridge.dataset.dailyBodyArm;
+    if (["right", "left"].includes(side)) window.SVO_BODY3D?.openStudy({kind:"region", id:"arm", side});
     return;
   }
 
@@ -5602,6 +5703,7 @@ document.addEventListener("submit", (event) => {
   }
   if (!event.target.matches("#first-breath-daily-form")) return;
   event.preventDefault();
+  if (state.firstBreathDailySaving) return;
   const daily = window.FIRST_BREATH_DAILY;
   if (!daily) {
     updateFirstBreathDailyMessage("Daily Practice module is unavailable.");
@@ -5614,20 +5716,32 @@ document.addEventListener("submit", (event) => {
     updateFirstBreathDailyMessage(`Entry stopped: ${error.message}`);
     return;
   }
+  const autoChoices = { enabled: event.target.elements.autoTerra?.checked === true, includeJournalHistory: event.target.elements.autoTerraHistory?.checked === true, includeBodySignal: event.target.elements.autoTerraBody?.checked === true, includeCorrespondence: event.target.elements.autoTerraCorrespondence?.checked === true, includeBodyStudy: event.target.elements.autoTerraBodyStudy?.checked === true, includePersonalMemory: event.target.elements.autoTerraPersonalMemory?.checked === true, includePulseStudy: event.target.elements.autoTerraPulseStudy?.checked === true, mode: "simple" };
+  let cloudConfirmed = false;
+  state.firstBreathDailySaving = true;
   daily.saveEntry(entry)
     .then((saved) => {
+      state.firstBreathAutoStatus = "";
+      state.firstBreathAutoResponse = "";
+      state.firstBreathAutoJobId = "";
       resetFirstBreathGuideReflection();
       state.firstBreathDailyLastEntry = saved;
       return syncFullFirstBreathJourneyEntry(saved)
         .then(() => {
+          cloudConfirmed = true;
           updateFirstBreathDailyMessage("Daily Breath entry saved locally and synchronized to the full local shared Journey Ledger. Triune blessing received.");
         })
         .catch(() => {
           updateFirstBreathDailyMessage("Daily Breath entry saved locally. The full local shared Journey Ledger is unavailable; Triune blessing received.");
         })
-        .then(() => renderFirstBreathDailyPractice(daily.currentRay(window.FIRST_BREATH_GATEWAY)));
+        .then(() => {
+          renderFirstBreathDailyPractice(daily.currentRay(window.FIRST_BREATH_GATEWAY));
+          if (autoChoices.enabled && cloudConfirmed) return startAutomaticTerraJob(saved, autoChoices);
+          if (autoChoices.enabled) { state.firstBreathAutoStatus = "Automatic Svobo-Guide request was not started because cloud save was not confirmed."; renderFirstBreathDailyPractice(daily.currentRay(window.FIRST_BREATH_GATEWAY)); }
+        });
     })
-    .catch((error) => updateFirstBreathDailyMessage(`Save stopped: ${error.message}`));
+    .catch((error) => updateFirstBreathDailyMessage(`Save stopped: ${error.message}`))
+    .finally(() => { state.firstBreathDailySaving = false; });
 });
 
 document.addEventListener("input", (event) => {

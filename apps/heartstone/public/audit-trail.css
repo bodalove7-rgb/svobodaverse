@@ -20,4 +20,69 @@
 #audit-trail-room :focus-visible { outline:3px solid #0866cf; outline-offset:4px; }
 .b3-native-regions { border-top:2px solid #5c72d4; margin-top:16px; padding-top:12px; }
 .b3-native-regions h4 { color:#18375a; }
+#audit-trail-room .audit-collection { margin:12px 0 24px; border:2px solid #4676bc; border-radius:14px; background:var(--audit-paper); overflow:hidden; }
+#audit-trail-room .audit-collection>summary { background:linear-gradient(110deg,#defaff,#fffdf4 55%,#f5e7ff); }
+#audit-trail-room .audit-collection-body { padding:clamp(10px,2vw,22px); }
+#audit-trail-room .audit-collection strong { overflow-wrap:anywhere; }
 @media(max-width:600px) { #audit-trail-room .audit-actions,#audit-trail-room .audit-filters { display:grid; grid-template-columns:1fr; } #audit-trail-room input { width:100%; } }
+#audit-trail-room .audit-filters>label { flex:1 1 220px; min-width:0; }
+#audit-trail-room .audit-filters>.audit-actions,#audit-trail-room [data-audit-status] { flex-basis:100%; }
+#audit-trail-room .audit-group { margin:12px 0; border:1px solid #678ac0; border-radius:14px; overflow:hidden; background:linear-gradient(135deg,#f5fcff,#faf8ff); }
+#audit-trail-room .audit-group>summary { display:flex; align-items:center; gap:12px; background:linear-gradient(115deg,#d9efff,#f6f9ff 60%,#ece8ff); border-left:5px solid #24598c; list-style:none; }
+#audit-trail-room .audit-group>summary strong { flex:1; margin:0; }
+#audit-trail-room .audit-group-body { padding:clamp(8px,1.6vw,18px); }
+#audit-trail-room .audit-group-month>summary { border-left-color:#5284ae; }
+#audit-trail-room .audit-group-week>summary { border-left-color:#7098b7; }
+#audit-trail-room .audit-group-day>summary { border-left-color:#8d6bd1; }
+#audit-trail-room .audit-toggle { display:inline-flex; align-items:center; justify-content:center; min-width:30px; min-height:30px; border:1px solid #49699b; border-radius:6px; font-weight:800; margin-left:auto; color:#16365b; }
+#audit-trail-room .audit-toggle::after { content:'+'; }
+#audit-trail-room details[open]>summary>.audit-toggle::after { content:'−'; }
+#audit-trail-room .audit-record>summary { position:relative; padding-right:58px; }
+#audit-trail-room .audit-record>summary>.audit-toggle { position:absolute; right:12px; top:18px; }
+#audit-trail-room .audit-group-guide { font-size:.9rem; }
+@media(max-width:600px){#audit-trail-room .audit-group-body{padding:6px}#audit-trail-room .audit-group>summary{gap:6px;padding:12px}#audit-trail-room .audit-group>summary small{max-width:75px}#audit-trail-room .audit-filters>.audit-actions{display:grid;grid-template-columns:1fr 1fr}}
+
+/* Governance hearth adapter: use its active Blue tokens, including both
+   Crystal Clarity and Vibrant Hue. Original navigation keeps the legacy skin. */
+body.hearth-profiles #audit-trail-room {
+ --audit-ink:var(--hearth-ink,#d0e8ff);
+ --audit-paper:var(--hearth-depth,#0a1d3f);
+ --audit-wash:color-mix(in srgb,var(--hearth-panel) 22%,var(--hearth-depth));
+ --audit-lift:color-mix(in srgb,var(--hearth-edge) 15%,var(--hearth-depth));
+ color:var(--audit-ink);
+}
+body.hearth-profiles #audit-trail-room .audit-shell {
+ background:radial-gradient(ellipse at 0 0,var(--audit-wash),transparent 65%),var(--audit-paper);
+ border-color:var(--hearth-edge);
+ box-shadow:inset 0 1px 0 var(--hearth-edge),0 0 26px color-mix(in srgb,var(--hearth-edge) 18%,transparent);
+}
+body.hearth-profiles #audit-trail-room .audit-hero {
+ background:linear-gradient(115deg,var(--audit-wash),var(--audit-paper) 72%);
+ color:var(--audit-ink);border-color:color-mix(in srgb,var(--hearth-edge) 55%,transparent);
+ border-inline-start:5px solid var(--hearth-edge);
+}
+body.hearth-profiles #audit-trail-room :is(h1,p,label,summary,summary strong,summary small,summary span,.audit-origin,code,pre) {
+ color:var(--audit-ink)!important;text-shadow:none;
+}
+body.hearth-profiles #audit-trail-room .audit-hero>span {color:var(--hearth-edge);text-shadow:0 0 15px color-mix(in srgb,var(--hearth-edge) 60%,transparent)}
+body.hearth-profiles #audit-trail-room :is(.audit-group,.audit-record,.audit-collection) {
+ background:linear-gradient(145deg,var(--audit-lift),var(--audit-paper) 60%)!important;
+ color:var(--audit-ink)!important;border-color:color-mix(in srgb,var(--hearth-edge) 45%,transparent)!important;
+ border-inline-start-color:var(--hearth-edge)!important;
+ box-shadow:inset 0 1px 0 color-mix(in srgb,var(--hearth-edge) 75%,transparent);
+}
+body.hearth-profiles #audit-trail-room :is(.audit-group,.audit-record,.audit-collection)>summary {
+ background:linear-gradient(105deg,var(--audit-wash),var(--audit-lift) 42%,var(--audit-paper) 88%)!important;
+ border-inline-start-color:var(--hearth-edge);color:var(--audit-ink)!important;
+}
+body.hearth-profiles #audit-trail-room .audit-group-month>summary {background:linear-gradient(155deg,var(--audit-paper),var(--audit-wash))!important}
+body.hearth-profiles #audit-trail-room .audit-group-week>summary {background:linear-gradient(90deg,var(--audit-lift),var(--audit-paper) 70%)!important}
+body.hearth-profiles #audit-trail-room .audit-group-day>summary {background:linear-gradient(0deg,var(--audit-wash),var(--audit-paper))!important}
+body.hearth-profiles #audit-trail-room :is(.audit-report,.audit-collection-body,.audit-group-body) {background:transparent;color:var(--audit-ink)}
+body.hearth-profiles #audit-trail-room pre {background:var(--audit-paper);padding:16px;border:1px solid color-mix(in srgb,var(--hearth-edge) 45%,transparent);border-radius:9px}
+body.hearth-profiles #audit-trail-room :is(input,select,button,.audit-download,.audit-toggle) {
+ background:var(--hearth-button,var(--audit-paper));color:var(--hearth-buttonInk,var(--audit-ink))!important;border-color:var(--hearth-edge);
+}
+body.hearth-profiles #audit-trail-room input::placeholder {color:var(--hearth-buttonInk,var(--audit-ink));opacity:.85}
+body.hearth-profiles #audit-trail-room :is(button,.audit-download,summary):hover {box-shadow:inset 0 0 0 1px var(--hearth-edge)}
+body.hearth-profiles #audit-trail-room :focus-visible {outline-color:var(--hearth-ink)}

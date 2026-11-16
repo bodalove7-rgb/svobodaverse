@@ -1,0 +1,19 @@
+# Svobo-Guide reply standard and HeartStone sky calendar
+
+14 November 2026 · America/Phoenix · hosted HeartStone and First Breath. Recovery source is HeartStone v98, commit `a1a0131527c34d60bb2903331fa212c116cc6646`. SvobodeX v36 component reference is `1c8c4f9123f50227df977a433fc7f3fe2fac4b53`.
+
+## Guide and orientation
+
+Boda approved two exact reply-standard passages. The shared Guide runner prepends both to its instructions for chat and First Breath. The same strings appear in Governance and in the Guide's Memory, identity & limits panel. They are included in the reviewed orientation packet. The existing HeartStone model configuration was retained. The recommended future GPT-6.1 Sol test uses HeartStone's existing Responses API gateway and the same owner-scoped First Breath, Body and clock contracts, with Terra retained as the reference. SvobodeX's independent Family Guide uses a separate runtime, context and record store. No Sol API call, model access check or setting change was performed.
+
+One agent-authored project consultation was saved by the existing Guide in [the sky calendar thread](/terra-chat/?thread=83790839-b2b3-404e-8a52-b13c9bd96646). It distinguished a noon reference, journal-entry-time sky and an externally reported flare, and identified planning record `source:matrix:14-future-ideas-parked:r11`. The Guide reported event time and timezone plus published lookup, with no live ephemeris or flare tool. The source quotation of FI-007 adds one record to the evidence registry and retains its in-review status, separate from acceptance of this calendar. The Guide's suggestion is design input. The astronomy implementation uses the published ephemeris, and the shareable flare data has an independent source.
+
+## Calendar and ledger
+
+HeartStone Home has a collapsible Arizona-time month calendar based on SvobodeX's month navigation, month-count selector and day-selection layout. Family notes link back to their owner surface in SvobodeX. The HeartStone and hosted First Breath rhythm docks use a compact live Sun/Moon readout. Its link opens the HeartStone calendar. Calendar dates derive repeatable noon snapshots; the journal-response and chat records keep exact event-time astronomical context with the Qi and four Ascension layers. Selected older journal context can be reconstructed from recorded dates. Original journal records and their hashes are retained.
+
+Astronomy Engine 2.1.19 supplies geocentric tropical longitude, lunar elongation and phase events, Northern Hemisphere season boundaries and global eclipse peaks. Tropical signs are a 12-sector convention. No local eclipse visibility or interpretation is inferred. Results use America/Phoenix. NOAA SWPC's recent GOES primary feed supplies reported flare peaks when available, with a rolling seven-day window and graceful unavailable state. No daily background job or indefinite flare archive is claimed. The calendar does not compute journal associations or infer that a celestial state caused an experience.
+
+## Verification and recovery
+
+Twenty-eight focused software tests passed for ephemeris date boundaries, archived event instants, preservation of original journal hashes, Guide instructions, NOAA projection, saved job recovery and clock lifecycle/navigation. The dock owns its existing single minute timer, cancels it while hidden, and removes it on disposal. The calendar only requests public flare observations when opened, and starts no paid model call. SvobodeX's calendar and Guide were inspected in source. HeartStone Body, Image Resonance and local Windows launchers were outside this change's interactive health coverage. The anatomical elbow remains paused. Published app material was regenerated from the inspected HeartStone and SvobodeX source trees. Runtime journals and connection secrets are outside the package. Live deployment and interaction checks are tracked separately from this source record.

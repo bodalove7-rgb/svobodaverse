@@ -1,0 +1,2949 @@
+{
+  "schema": "svobodaverse-wrist-source-frame/1",
+  "id": "wrist-source-frame/2026-11-10.p32",
+  "date": "2026-11-10",
+  "baseline": "633c04cdbb487d3e262945cfcb5ebfe0b4882b9a",
+  "status": "source-inspected;educational-construction-proposed;not-mounted",
+  "source": {
+    "project": "appgprj_6acefb0513f48191b274646f96dbdc7b",
+    "version": 20,
+    "commit": "a112f754abc3c049ad7e64c71f3c4856f10ff4ec",
+    "skinVersion": "skin-v1-registration-2",
+    "units": "metres",
+    "clearance": 0.0008,
+    "frame": "Source world transforms retained: +Y superior, +Z anterior, -X anatomical right.",
+    "paths": {
+      "skeleton": "/body3d/models/skeleton.glb",
+      "skin": "/body3d/models/skin.glb",
+      "registration": "/body3d/registration.json",
+      "catalog": "/body3d/structure-catalog.js"
+    },
+    "hashes": {
+      "registration": "b8f4fd864a46b86905cdd9bc600dc7e88f16da461e0b97c1b4e1efa57f44bbff",
+      "rightManifest": "1d22936422ac26af1d9b71a954494b8eecc0a737d662d42bddefa14cd56749b9",
+      "leftManifest": "c9057b8ea7b497cc7bc12b60824c358da53c46b5cdde2d88b74e5c57145b7c79",
+      "skinGLB": "829dc9d782b66c0d0cf40b07c70070b31e82d446507b1f52410705b508e2a639",
+      "skeletonGLB": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+      "structureCatalog": "ca406045cbcf09b80e397ca86ff27a7d53c20ac953ed9d9392aced0dbf66b8da"
+    },
+    "coordinateContract": "Original untransformed scene-root meshes decoded by the existing source helper; +Y superior, +Z anterior, -X anatomical right; metres."
+  },
+  "disposition": {
+    "educational": "sufficient-for-isolated-construction",
+    "anatomical": "unresolved",
+    "tissue": "refine-before-any-motion-adoption",
+    "decision": "Stop source-inventory expansion for this increment. Use the independently measured bilateral capitate/third-metacarpal source frame for one isolated educational hand-as-unit construction proposal. Do not substitute it for anatomical calibration.",
+    "basis": [
+      "All 22 requested bones exist as separate, finite, untransformed native source meshes.",
+      "Independent side coordinates and explicit frame construction are reproducible without altering the standing Body.",
+      "Source segmentation gives separate wrist/hand and forearm skin owners; it does not establish sliding, blending or a physiological wrist seam.",
+      "Bounding centers and low-Y inspection bands do not identify articular surfaces, ligament constraints or anatomical neutral."
+    ]
+  },
+  "sides": [
+    {
+      "side": "right",
+      "counts": {
+        "boneMeshes": 11,
+        "boneVertices": 2155,
+        "boneTriangles": 4266,
+        "wristAndHandSkinOwners": 7,
+        "forearmContextSkinOwners": 4,
+        "retainedWristAndHandPoints": 21,
+        "retainedForearmContextPoints": 20
+      },
+      "bones": [
+        {
+          "id": "mesh-skeleton-149",
+          "sourceName": "Radius.r",
+          "sourceVertexCount": 167,
+          "sourceTriangleCount": 330,
+          "minMetres": [
+            -0.28869155049324036,
+            0.8563357591629028,
+            -0.04190213233232498
+          ],
+          "maxMetres": [
+            -0.22677330672740936,
+            1.0934020280838013,
+            0.0266868993639946
+          ],
+          "extentMetres": [
+            0.061918243765830994,
+            0.23706626892089844,
+            0.06858903169631958
+          ],
+          "boundingCenterMetres": [
+            -0.25773242861032486,
+            0.974868893623352,
+            -0.007607616484165192
+          ]
+        },
+        {
+          "id": "mesh-skeleton-150",
+          "sourceName": "Ulna.r",
+          "sourceVertexCount": 192,
+          "sourceTriangleCount": 380,
+          "minMetres": [
+            -0.2556301951408386,
+            0.8555580377578735,
+            -0.06038803234696388
+          ],
+          "maxMetres": [
+            -0.203237384557724,
+            1.1110197305679321,
+            0.022847909480333328
+          ],
+          "extentMetres": [
+            0.052392810583114624,
+            0.2554616928100586,
+            0.08323594182729721
+          ],
+          "boundingCenterMetres": [
+            -0.2294337898492813,
+            0.9832888841629028,
+            -0.018770061433315277
+          ]
+        },
+        {
+          "id": "mesh-skeleton-143",
+          "sourceName": "Scaphoid bone.r",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            -0.28208836913108826,
+            0.8464998602867126,
+            0.010125587694346905
+          ],
+          "maxMetres": [
+            -0.25752878189086914,
+            0.8627080321311951,
+            0.02601443976163864
+          ],
+          "extentMetres": [
+            0.024559587240219116,
+            0.016208171844482422,
+            0.015888852067291737
+          ],
+          "boundingCenterMetres": [
+            -0.2698085755109787,
+            0.8546039462089539,
+            0.018070013727992773
+          ]
+        },
+        {
+          "id": "mesh-skeleton-141",
+          "sourceName": "Lunate bone.r",
+          "sourceVertexCount": 441,
+          "sourceTriangleCount": 878,
+          "minMetres": [
+            -0.26106128096580505,
+            0.8477818965911865,
+            0.0095093734562397
+          ],
+          "maxMetres": [
+            -0.24394835531711578,
+            0.8605212569236755,
+            0.026115691289305687
+          ],
+          "extentMetres": [
+            0.01711292564868927,
+            0.012739360332489014,
+            0.016606317833065987
+          ],
+          "boundingCenterMetres": [
+            -0.2525048181414604,
+            0.854151576757431,
+            0.017812532372772694
+          ]
+        },
+        {
+          "id": "mesh-skeleton-146",
+          "sourceName": "Triquetrum bone.r",
+          "sourceVertexCount": 90,
+          "sourceTriangleCount": 176,
+          "minMetres": [
+            -0.25079238414764404,
+            0.8388751745223999,
+            0.01343268621712923
+          ],
+          "maxMetres": [
+            -0.23969212174415588,
+            0.8531520962715149,
+            0.029362577944993973
+          ],
+          "extentMetres": [
+            0.01110026240348816,
+            0.01427692174911499,
+            0.015929891727864742
+          ],
+          "boundingCenterMetres": [
+            -0.24524225294589996,
+            0.8460136353969574,
+            0.0213976320810616
+          ]
+        },
+        {
+          "id": "mesh-skeleton-142",
+          "sourceName": "Pisiform bone.r",
+          "sourceVertexCount": 353,
+          "sourceTriangleCount": 702,
+          "minMetres": [
+            -0.24809637665748596,
+            0.8397783041000366,
+            0.026879344135522842
+          ],
+          "maxMetres": [
+            -0.23962292075157166,
+            0.8518759608268738,
+            0.03729633986949921
+          ],
+          "extentMetres": [
+            0.008473455905914307,
+            0.012097656726837158,
+            0.010416995733976364
+          ],
+          "boundingCenterMetres": [
+            -0.2438596487045288,
+            0.8458271324634552,
+            0.032087842002511024
+          ]
+        },
+        {
+          "id": "mesh-skeleton-144",
+          "sourceName": "Trapezium bone.r",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            -0.2910030484199524,
+            0.8356791734695435,
+            0.016677722334861755
+          ],
+          "maxMetres": [
+            -0.2733672857284546,
+            0.8564473390579224,
+            0.034232355654239655
+          ],
+          "extentMetres": [
+            0.017635762691497803,
+            0.020768165588378906,
+            0.0175546333193779
+          ],
+          "boundingCenterMetres": [
+            -0.2821851670742035,
+            0.8460632562637329,
+            0.025455038994550705
+          ]
+        },
+        {
+          "id": "mesh-skeleton-145",
+          "sourceName": "Trapezoid bone.r",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            -0.2823716998100281,
+            0.8325560688972473,
+            0.012277450412511826
+          ],
+          "maxMetres": [
+            -0.2706575095653534,
+            0.8456915616989136,
+            0.027822034433484077
+          ],
+          "extentMetres": [
+            0.011714190244674683,
+            0.01313549280166626,
+            0.015544584020972252
+          ],
+          "boundingCenterMetres": [
+            -0.27651460468769073,
+            0.8391238152980804,
+            0.02004974242299795
+          ]
+        },
+        {
+          "id": "mesh-skeleton-139",
+          "sourceName": "Capitate bone.r",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            -0.2731603980064392,
+            0.8318798542022705,
+            0.008971390314400196
+          ],
+          "maxMetres": [
+            -0.25654929876327515,
+            0.8552896976470947,
+            0.026944227516651154
+          ],
+          "extentMetres": [
+            0.016611099243164062,
+            0.02340984344482422,
+            0.017972837202250957
+          ],
+          "boundingCenterMetres": [
+            -0.2648548483848572,
+            0.8435847759246826,
+            0.017957808915525675
+          ]
+        },
+        {
+          "id": "mesh-skeleton-140",
+          "sourceName": "Hamate bone.r",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            -0.2603338062763214,
+            0.8308927416801453,
+            0.010036611929535866
+          ],
+          "maxMetres": [
+            -0.24423322081565857,
+            0.8511568307876587,
+            0.033460456877946854
+          ],
+          "extentMetres": [
+            0.016100585460662842,
+            0.020264089107513428,
+            0.023423844948410988
+          ],
+          "boundingCenterMetres": [
+            -0.25228351354599,
+            0.841024786233902,
+            0.02174853440374136
+          ]
+        },
+        {
+          "id": "mesh-skeleton-136",
+          "sourceName": "Third metacarpal bone.r",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            -0.2814122438430786,
+            0.7685869932174683,
+            0.01097425539046526
+          ],
+          "maxMetres": [
+            -0.26062217354774475,
+            0.835437536239624,
+            0.042720407247543335
+          ],
+          "extentMetres": [
+            0.020790070295333862,
+            0.06685054302215576,
+            0.031746151857078075
+          ],
+          "boundingCenterMetres": [
+            -0.2710172086954117,
+            0.8020122647285461,
+            0.026847331319004297
+          ]
+        }
+      ],
+      "geometricBands": [
+        {
+          "sourceName": "Radius.r",
+          "selection": "source Y <= minimum source Y + 0.008 m",
+          "bandMetres": 0.008,
+          "sourceVertexCount": 28,
+          "minMetres": [
+            -0.28869155049324036,
+            0.8563357591629028,
+            0.0022176913917064667
+          ],
+          "maxMetres": [
+            -0.25692933797836304,
+            0.8638458251953125,
+            0.021506547927856445
+          ],
+          "extentMetres": [
+            0.03176221251487732,
+            0.007510066032409668,
+            0.01928885653614998
+          ],
+          "boundingCenterMetres": [
+            -0.2728104442358017,
+            0.8600907921791077,
+            0.011862119659781456
+          ],
+          "anatomicalLandmarkAccepted": false,
+          "role": "Low-Y inspection band only; no articular-face or joint-center identification."
+        },
+        {
+          "sourceName": "Ulna.r",
+          "selection": "source Y <= minimum source Y + 0.008 m",
+          "bandMetres": 0.008,
+          "sourceVertexCount": 19,
+          "minMetres": [
+            -0.2545698583126068,
+            0.8555580377578735,
+            0.00635041669011116
+          ],
+          "maxMetres": [
+            -0.24112862348556519,
+            0.8635417222976685,
+            0.019464213401079178
+          ],
+          "extentMetres": [
+            0.013441234827041626,
+            0.007983684539794922,
+            0.013113796710968018
+          ],
+          "boundingCenterMetres": [
+            -0.247849240899086,
+            0.859549880027771,
+            0.012907315045595169
+          ],
+          "anatomicalLandmarkAccepted": false,
+          "role": "Low-Y inspection band only; no articular-face or joint-center identification."
+        }
+      ],
+      "skinOwners": [
+        {
+          "id": "mesh-skin-152",
+          "sourceName": "Anterior region of wrist.r",
+          "sourceVertexCount": 168,
+          "sourceTriangleCount": 212,
+          "minMetres": [
+            -0.3113829493522644,
+            0.8298681378364563,
+            0.01787089742720127
+          ],
+          "maxMetres": [
+            -0.2291109263896942,
+            0.862765908241272,
+            0.053314708173274994
+          ],
+          "extentMetres": [
+            0.08227202296257019,
+            0.032897770404815674,
+            0.03544381074607372
+          ],
+          "boundingCenterMetres": [
+            -0.2702469378709793,
+            0.8463170230388641,
+            0.03559280280023813
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU8:right",
+              "code": "LU8",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of wrist.r",
+              "sourceMeshId": "mesh-skin-152",
+              "faceIndex": 146,
+              "barycentric": [
+                0.23467366,
+                0.65816372,
+                0.10716262
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.6510703348930375e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LU9:right",
+              "code": "LU9",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of wrist.r",
+              "sourceMeshId": "mesh-skin-152",
+              "faceIndex": 164,
+              "barycentric": [
+                0.23911734,
+                0.52188264,
+                0.23900002
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.60193968190431e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT7:right",
+              "code": "HT7",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of wrist.r",
+              "sourceMeshId": "mesh-skin-152",
+              "faceIndex": 198,
+              "barycentric": [
+                0.04954077,
+                0.80660153,
+                0.1438577
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.342278455724715e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC7:right",
+              "code": "PC7",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of wrist.r",
+              "sourceMeshId": "mesh-skin-152",
+              "faceIndex": 202,
+              "barycentric": [
+                0.26244043,
+                0.00795754,
+                0.72960204
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0005038851694985e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-153",
+          "sourceName": "Posterior region of wrist.r",
+          "sourceVertexCount": 204,
+          "sourceTriangleCount": 240,
+          "minMetres": [
+            -0.3115033805370331,
+            0.8275595903396606,
+            -0.0022981856018304825
+          ],
+          "maxMetres": [
+            -0.2291891872882843,
+            0.860037088394165,
+            0.03386218100786209
+          ],
+          "extentMetres": [
+            0.08231419324874878,
+            0.032477498054504395,
+            0.036160366609692574
+          ],
+          "boundingCenterMetres": [
+            -0.2703462839126587,
+            0.8437983393669128,
+            0.015781997703015804
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "SI5:right",
+              "code": "SI5",
+              "channel": "SI",
+              "sourceSkinName": "Posterior region of wrist.r",
+              "sourceMeshId": "mesh-skin-153",
+              "faceIndex": 173,
+              "barycentric": [
+                0.32003272,
+                0.24384884,
+                0.43611844
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.7617744146341204e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE4:right",
+              "code": "TE4",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of wrist.r",
+              "sourceMeshId": "mesh-skin-153",
+              "faceIndex": 188,
+              "barycentric": [
+                0.09654129,
+                0.78050872,
+                0.12294999
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.4978219973057173e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-154",
+          "sourceName": "Radial foveola.r",
+          "sourceVertexCount": 54,
+          "sourceTriangleCount": 56,
+          "minMetres": [
+            -0.3115033805370331,
+            0.8322301506996155,
+            0.0041916221380233765
+          ],
+          "maxMetres": [
+            -0.28404203057289124,
+            0.8586740493774414,
+            0.02887549251317978
+          ],
+          "extentMetres": [
+            0.027461349964141846,
+            0.026443898677825928,
+            0.024683870375156403
+          ],
+          "boundingCenterMetres": [
+            -0.29777270555496216,
+            0.8454521000385284,
+            0.016533557325601578
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LI5:right",
+              "code": "LI5",
+              "channel": "LI",
+              "sourceSkinName": "Radial foveola.r",
+              "sourceMeshId": "mesh-skin-154",
+              "faceIndex": 47,
+              "barycentric": [
+                0.06295655,
+                0.81098785,
+                0.1260556
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.5428904113325864e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-158",
+          "sourceName": "Palm.r",
+          "sourceVertexCount": 396,
+          "sourceTriangleCount": 592,
+          "minMetres": [
+            -0.3173525631427765,
+            0.769365131855011,
+            0.02764035016298294
+          ],
+          "maxMetres": [
+            -0.22500213980674744,
+            0.8412477374076843,
+            0.06057151034474373
+          ],
+          "extentMetres": [
+            0.09235042333602905,
+            0.07188260555267334,
+            0.03293116018176079
+          ],
+          "boundingCenterMetres": [
+            -0.27117735147476196,
+            0.8053064346313477,
+            0.044105930253863335
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "HT8:right",
+              "code": "HT8",
+              "channel": "HT",
+              "sourceSkinName": "Palm.r",
+              "sourceMeshId": "mesh-skin-158",
+              "faceIndex": 560,
+              "barycentric": [
+                0.71561219,
+                0.20347265,
+                0.08091516
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.045847975273964e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC8:right",
+              "code": "PC8",
+              "channel": "PC",
+              "sourceSkinName": "Palm.r",
+              "sourceMeshId": "mesh-skin-158",
+              "faceIndex": 388,
+              "barycentric": [
+                0.7349982,
+                0.00500589,
+                0.25999591
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.6071643774610327e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-160",
+          "sourceName": "Palmar surfaces of digits of hand.r",
+          "sourceVertexCount": 2370,
+          "sourceTriangleCount": 3836,
+          "minMetres": [
+            -0.3360469341278076,
+            0.6999779939651489,
+            0.039134681224823
+          ],
+          "maxMetres": [
+            -0.22437527775764465,
+            0.820475697517395,
+            0.10000503063201904
+          ],
+          "extentMetres": [
+            0.11167165637016296,
+            0.1204977035522461,
+            0.060870349407196045
+          ],
+          "boundingCenterMetres": [
+            -0.28021110594272614,
+            0.760226845741272,
+            0.06956985592842102
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU10:right",
+              "code": "LU10",
+              "channel": "LU",
+              "sourceSkinName": "Palmar surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-160",
+              "faceIndex": 2259,
+              "barycentric": [
+                0.31277338,
+                0.27440346,
+                0.41282316
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.3271680553532637e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT9:right",
+              "code": "HT9",
+              "channel": "HT",
+              "sourceSkinName": "Palmar surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-160",
+              "faceIndex": 315,
+              "barycentric": [
+                0,
+                0,
+                1
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.768604014747415e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-161",
+          "sourceName": "Dorsal surfaces of digits of hand.r",
+          "sourceVertexCount": 2588,
+          "sourceTriangleCount": 4260,
+          "minMetres": [
+            -0.33999302983283997,
+            0.6984710693359375,
+            0.024042371660470963
+          ],
+          "maxMetres": [
+            -0.22361090779304504,
+            0.820475697517395,
+            0.10000203549861908
+          ],
+          "extentMetres": [
+            0.11638212203979492,
+            0.12200462818145752,
+            0.07595966383814812
+          ],
+          "boundingCenterMetres": [
+            -0.2818019688129425,
+            0.7594733834266663,
+            0.06202220357954502
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU11:right",
+              "code": "LU11",
+              "channel": "LU",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-161",
+              "faceIndex": 835,
+              "barycentric": [
+                0.03904113,
+                0.84783243,
+                0.11312644
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.504855901384523e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI2:right",
+              "code": "LI2",
+              "channel": "LI",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-161",
+              "faceIndex": 1669,
+              "barycentric": [
+                0.22010812,
+                0.13658934,
+                0.64330254
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.319143570948016e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI3:right",
+              "code": "LI3",
+              "channel": "LI",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-161",
+              "faceIndex": 4240,
+              "barycentric": [
+                0.51841846,
+                0.23546843,
+                0.24611311
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.0416372247385913e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI2:right",
+              "code": "SI2",
+              "channel": "SI",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-161",
+              "faceIndex": 1601,
+              "barycentric": [
+                0.15574271,
+                0.02736837,
+                0.81688892
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.421910934245539e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC9:right",
+              "code": "PC9",
+              "channel": "PC",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-161",
+              "faceIndex": 1203,
+              "barycentric": [
+                0.88767167,
+                0,
+                0.11232833
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.0785227766666094e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE2:right",
+              "code": "TE2",
+              "channel": "TE",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.r",
+              "sourceMeshId": "mesh-skin-161",
+              "faceIndex": 1629,
+              "barycentric": [
+                0.11022234,
+                0.37844484,
+                0.51133282
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.107082406134845e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-164",
+          "sourceName": "Dorsum of hand.r",
+          "sourceVertexCount": 468,
+          "sourceTriangleCount": 712,
+          "minMetres": [
+            -0.32394465804100037,
+            0.7630791068077087,
+            0.005044681951403618
+          ],
+          "maxMetres": [
+            -0.22500213980674744,
+            0.8380816578865051,
+            0.05733329802751541
+          ],
+          "extentMetres": [
+            0.09894251823425293,
+            0.07500255107879639,
+            0.052288616076111794
+          ],
+          "boundingCenterMetres": [
+            -0.2744733989238739,
+            0.8005803823471069,
+            0.031188989989459515
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LI4:right",
+              "code": "LI4",
+              "channel": "LI",
+              "sourceSkinName": "Dorsum of hand.r",
+              "sourceMeshId": "mesh-skin-164",
+              "faceIndex": 530,
+              "barycentric": [
+                0.1632446,
+                0.81082288,
+                0.02593252
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.0891300602660775e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI3:right",
+              "code": "SI3",
+              "channel": "SI",
+              "sourceSkinName": "Dorsum of hand.r",
+              "sourceMeshId": "mesh-skin-164",
+              "faceIndex": 585,
+              "barycentric": [
+                0.35824766,
+                0.54473066,
+                0.09702168
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.892682237089563e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI4:right",
+              "code": "SI4",
+              "channel": "SI",
+              "sourceSkinName": "Dorsum of hand.r",
+              "sourceMeshId": "mesh-skin-164",
+              "faceIndex": 710,
+              "barycentric": [
+                0.25458193,
+                0.00121877,
+                0.7441993
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.69063140456515e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE3:right",
+              "code": "TE3",
+              "channel": "TE",
+              "sourceSkinName": "Dorsum of hand.r",
+              "sourceMeshId": "mesh-skin-164",
+              "faceIndex": 562,
+              "barycentric": [
+                0.01185718,
+                0.5236841,
+                0.46445871
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.675881967658673e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-147",
+          "sourceName": "Anterior region of forearm.r",
+          "sourceVertexCount": 714,
+          "sourceTriangleCount": 1168,
+          "minMetres": [
+            -0.2956176698207855,
+            0.8525670766830444,
+            -0.026130881160497665
+          ],
+          "maxMetres": [
+            -0.1803053319454193,
+            1.088653326034546,
+            0.03867286816239357
+          ],
+          "extentMetres": [
+            0.11531233787536621,
+            0.23608624935150146,
+            0.06480374932289124
+          ],
+          "boundingCenterMetres": [
+            -0.23796150088310242,
+            0.9706102013587952,
+            0.006270993500947952
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU6:right",
+              "code": "LU6",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 805,
+              "barycentric": [
+                0.02037955,
+                0.03462031,
+                0.94500013
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0507577156635533e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LU7:right",
+              "code": "LU7",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 986,
+              "barycentric": [
+                0.07120464,
+                0.32065318,
+                0.60814218
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.810323392189072e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI8:right",
+              "code": "LI8",
+              "channel": "LI",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 1005,
+              "barycentric": [
+                0.39810206,
+                0.56986623,
+                0.03203171
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.4390443592336376e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI9:right",
+              "code": "LI9",
+              "channel": "LI",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 905,
+              "barycentric": [
+                0.23449922,
+                0.27699028,
+                0.48851051
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0657179280469574e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI10:right",
+              "code": "LI10",
+              "channel": "LI",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 911,
+              "barycentric": [
+                0.03147667,
+                0.84201414,
+                0.12650919
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.921928884411249e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT4:right",
+              "code": "HT4",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 874,
+              "barycentric": [
+                0.6586054,
+                0.34002962,
+                0.00136498
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.935652431098664e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT5:right",
+              "code": "HT5",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 975,
+              "barycentric": [
+                0.38920092,
+                0.41978149,
+                0.19101759
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.534778690985397e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT6:right",
+              "code": "HT6",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 1093,
+              "barycentric": [
+                0.22689786,
+                0.57787646,
+                0.19522568
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.53337002888077e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC4:right",
+              "code": "PC4",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 737,
+              "barycentric": [
+                0.04365586,
+                0.88093282,
+                0.07541133
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0171673286043217e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC5:right",
+              "code": "PC5",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 727,
+              "barycentric": [
+                0.53399593,
+                0.22937253,
+                0.23663154
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.2535437943048313e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC6:right",
+              "code": "PC6",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-147",
+              "faceIndex": 879,
+              "barycentric": [
+                0.37080194,
+                0.01339911,
+                0.61579895
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0778396335359393e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-144",
+          "sourceName": "Posterior region of forearm.r",
+          "sourceVertexCount": 812,
+          "sourceTriangleCount": 1332,
+          "minMetres": [
+            -0.2958509922027588,
+            0.851584792137146,
+            -0.07473620772361755
+          ],
+          "maxMetres": [
+            -0.18131650984287262,
+            1.087998867034912,
+            0.02369389683008194
+          ],
+          "extentMetres": [
+            0.11453448235988617,
+            0.2364140748977661,
+            0.0984301045536995
+          ],
+          "boundingCenterMetres": [
+            -0.2385837510228157,
+            0.969791829586029,
+            -0.025521155446767807
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LI6:right",
+              "code": "LI6",
+              "channel": "LI",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 1322,
+              "barycentric": [
+                0.41699983,
+                0.30174455,
+                0.28125562
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 7.076891567022835e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI7:right",
+              "code": "LI7",
+              "channel": "LI",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 1188,
+              "barycentric": [
+                0.16807849,
+                0.44844414,
+                0.38347737
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.0441414734100996e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI6:right",
+              "code": "SI6",
+              "channel": "SI",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 1159,
+              "barycentric": [
+                0.56917668,
+                0.00091125,
+                0.42991207
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.7953233956954727e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI7:right",
+              "code": "SI7",
+              "channel": "SI",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 875,
+              "barycentric": [
+                0.20052146,
+                0.51909056,
+                0.28038798
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.9841638595074655e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE5:right",
+              "code": "TE5",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 968,
+              "barycentric": [
+                0.22683693,
+                0.45159256,
+                0.32157051
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.662561700726347e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE6:right",
+              "code": "TE6",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 825,
+              "barycentric": [
+                0.25144367,
+                0.50298819,
+                0.24556814
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.6012339104909825e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE7:right",
+              "code": "TE7",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 822,
+              "barycentric": [
+                0.10696968,
+                0.29383995,
+                0.59919037
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.789076375042886e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE8:right",
+              "code": "TE8",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 744,
+              "barycentric": [
+                0.0302774,
+                0.16949566,
+                0.80022694
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.9123442459612924e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE9:right",
+              "code": "TE9",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.r",
+              "sourceMeshId": "mesh-skin-144",
+              "faceIndex": 1007,
+              "barycentric": [
+                0.54113115,
+                0.23477256,
+                0.22409629
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.818791341720275e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-145",
+          "sourceName": "Lateral border of forearm.r",
+          "sourceVertexCount": 160,
+          "sourceTriangleCount": 156,
+          "minMetres": [
+            -0.2933197319507599,
+            0.868324875831604,
+            -0.030588310211896896
+          ],
+          "maxMetres": [
+            -0.27130645513534546,
+            1.0884981155395508,
+            0.021098576486110687
+          ],
+          "extentMetres": [
+            0.02201327681541443,
+            0.22017323970794678,
+            0.051686886698007584
+          ],
+          "boundingCenterMetres": [
+            -0.2823130935430527,
+            0.9784114956855774,
+            -0.0047448668628931046
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": []
+        },
+        {
+          "id": "mesh-skin-146",
+          "sourceName": "Medial border of forearm.r",
+          "sourceVertexCount": 160,
+          "sourceTriangleCount": 156,
+          "minMetres": [
+            -0.23560985922813416,
+            0.8600050806999207,
+            -0.03347356617450714
+          ],
+          "maxMetres": [
+            -0.18031013011932373,
+            1.075610876083374,
+            0.01740429550409317
+          ],
+          "extentMetres": [
+            0.055299729108810425,
+            0.21560579538345337,
+            0.05087786167860031
+          ],
+          "boundingCenterMetres": [
+            -0.20795999467372894,
+            0.9678079783916473,
+            -0.008034635335206985
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": []
+        }
+      ],
+      "educationalFrame": {
+        "id": "wrist-hand-as-unit-source-frame/right/1",
+        "status": "construction-proposal-not-applied",
+        "units": "metres",
+        "originMetres": [
+          -0.264854848384857,
+          0.843584775924683,
+          0.0179578089155257
+        ],
+        "originMethod": "Exact source capitate bounding-box center; an inspection proxy, not an accepted anatomical joint center.",
+        "distalAxis": [
+          -0.143455397809676,
+          -0.967778713194446,
+          0.206941806136341
+        ],
+        "distalMethod": "Unit vector from capitate bounding-box center to third-metacarpal bounding-box center.",
+        "anteriorAxis": [
+          0.0303437628615556,
+          0.204705073660553,
+          0.978353253622141
+        ],
+        "anteriorMethod": "Source +Z projected perpendicular to distalAxis, then normalized.",
+        "transverseAxis": [
+          -0.989191490508622,
+          0.146629448288298,
+          0
+        ],
+        "transverseMethod": "cross(distalAxis, anteriorAxis); not labeled a radial direction on either side.",
+        "matrixColumnOrder": [
+          "transverseAxis",
+          "distalAxis",
+          "anteriorAxis"
+        ],
+        "determinant": 0.9999999999999999,
+        "proposedMotionConstruction": "Future isolated hand-as-unit trial: flexion/extension about transverseAxis and radial/ulnar deviation about anteriorAxis, with explicit side/sign review. These are educational construction axes, not accepted anatomical axes.",
+        "zeroPosture": "Exact exported source geometry with no wrist rotation; anatomical neutral unresolved.",
+        "anatomicalCenterAccepted": false,
+        "anatomicalAxisAccepted": false,
+        "applied": false
+      }
+    },
+    {
+      "side": "left",
+      "counts": {
+        "boneMeshes": 11,
+        "boneVertices": 2155,
+        "boneTriangles": 4266,
+        "wristAndHandSkinOwners": 7,
+        "forearmContextSkinOwners": 4,
+        "retainedWristAndHandPoints": 21,
+        "retainedForearmContextPoints": 20
+      },
+      "bones": [
+        {
+          "id": "mesh-skeleton-264",
+          "sourceName": "Radius.l",
+          "sourceVertexCount": 167,
+          "sourceTriangleCount": 330,
+          "minMetres": [
+            0.22677189111709595,
+            0.8563357591629028,
+            -0.04190213233232498
+          ],
+          "maxMetres": [
+            0.28869014978408813,
+            1.0934020280838013,
+            0.0266868993639946
+          ],
+          "extentMetres": [
+            0.06191825866699219,
+            0.23706626892089844,
+            0.06858903169631958
+          ],
+          "boundingCenterMetres": [
+            0.25773102045059204,
+            0.974868893623352,
+            -0.007607616484165192
+          ]
+        },
+        {
+          "id": "mesh-skeleton-265",
+          "sourceName": "Ulna.l",
+          "sourceVertexCount": 192,
+          "sourceTriangleCount": 380,
+          "minMetres": [
+            0.20323723554611206,
+            0.8555580377578735,
+            -0.06038803234696388
+          ],
+          "maxMetres": [
+            0.2556300461292267,
+            1.1110197305679321,
+            0.022847909480333328
+          ],
+          "extentMetres": [
+            0.052392810583114624,
+            0.2554616928100586,
+            0.08323594182729721
+          ],
+          "boundingCenterMetres": [
+            0.22943364083766937,
+            0.9832888841629028,
+            -0.018770061433315277
+          ]
+        },
+        {
+          "id": "mesh-skeleton-259",
+          "sourceName": "Scaphoid bone.l",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            0.25752878189086914,
+            0.8464998602867126,
+            0.010125587694346905
+          ],
+          "maxMetres": [
+            0.28208836913108826,
+            0.8627080321311951,
+            0.02601443976163864
+          ],
+          "extentMetres": [
+            0.024559587240219116,
+            0.016208171844482422,
+            0.015888852067291737
+          ],
+          "boundingCenterMetres": [
+            0.2698085755109787,
+            0.8546039462089539,
+            0.018070013727992773
+          ]
+        },
+        {
+          "id": "mesh-skeleton-257",
+          "sourceName": "Lunate bone.l",
+          "sourceVertexCount": 441,
+          "sourceTriangleCount": 878,
+          "minMetres": [
+            0.2439449578523636,
+            0.8477712869644165,
+            0.0095093734562397
+          ],
+          "maxMetres": [
+            0.2610606551170349,
+            0.8605210781097412,
+            0.02611629106104374
+          ],
+          "extentMetres": [
+            0.017115697264671326,
+            0.012749791145324707,
+            0.01660691760480404
+          ],
+          "boundingCenterMetres": [
+            0.25250280648469925,
+            0.8541461825370789,
+            0.01781283225864172
+          ]
+        },
+        {
+          "id": "mesh-skeleton-262",
+          "sourceName": "Triquetrum bone.l",
+          "sourceVertexCount": 90,
+          "sourceTriangleCount": 176,
+          "minMetres": [
+            0.2396918088197708,
+            0.8388751745223999,
+            0.01343268621712923
+          ],
+          "maxMetres": [
+            0.25079208612442017,
+            0.8531520962715149,
+            0.029362577944993973
+          ],
+          "extentMetres": [
+            0.011100277304649353,
+            0.01427692174911499,
+            0.015929891727864742
+          ],
+          "boundingCenterMetres": [
+            0.2452419474720955,
+            0.8460136353969574,
+            0.0213976320810616
+          ]
+        },
+        {
+          "id": "mesh-skeleton-258",
+          "sourceName": "Pisiform bone.l",
+          "sourceVertexCount": 353,
+          "sourceTriangleCount": 702,
+          "minMetres": [
+            0.23962296545505524,
+            0.8397851586341858,
+            0.026879344135522842
+          ],
+          "maxMetres": [
+            0.2480955868959427,
+            0.8518753051757812,
+            0.037297990173101425
+          ],
+          "extentMetres": [
+            0.008472621440887451,
+            0.012090146541595459,
+            0.010418646037578583
+          ],
+          "boundingCenterMetres": [
+            0.24385927617549896,
+            0.8458302319049835,
+            0.032088667154312134
+          ]
+        },
+        {
+          "id": "mesh-skeleton-260",
+          "sourceName": "Trapezium bone.l",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            0.27336743474006653,
+            0.8356791734695435,
+            0.016677724197506905
+          ],
+          "maxMetres": [
+            0.29100319743156433,
+            0.8564473390579224,
+            0.034232355654239655
+          ],
+          "extentMetres": [
+            0.017635762691497803,
+            0.020768165588378906,
+            0.01755463145673275
+          ],
+          "boundingCenterMetres": [
+            0.28218531608581543,
+            0.8460632562637329,
+            0.02545503992587328
+          ]
+        },
+        {
+          "id": "mesh-skeleton-261",
+          "sourceName": "Trapezoid bone.l",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            0.270657479763031,
+            0.8325560688972473,
+            0.012277450412511826
+          ],
+          "maxMetres": [
+            0.2823716700077057,
+            0.8456915616989136,
+            0.027822034433484077
+          ],
+          "extentMetres": [
+            0.011714190244674683,
+            0.01313549280166626,
+            0.015544584020972252
+          ],
+          "boundingCenterMetres": [
+            0.27651457488536835,
+            0.8391238152980804,
+            0.02004974242299795
+          ]
+        },
+        {
+          "id": "mesh-skeleton-255",
+          "sourceName": "Capitate bone.l",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            0.25654876232147217,
+            0.8318798542022705,
+            0.008971390314400196
+          ],
+          "maxMetres": [
+            0.27315986156463623,
+            0.8552896976470947,
+            0.026944227516651154
+          ],
+          "extentMetres": [
+            0.016611099243164062,
+            0.02340984344482422,
+            0.017972837202250957
+          ],
+          "boundingCenterMetres": [
+            0.2648543119430542,
+            0.8435847759246826,
+            0.017957808915525675
+          ]
+        },
+        {
+          "id": "mesh-skeleton-256",
+          "sourceName": "Hamate bone.l",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            0.2442331165075302,
+            0.8308927416801453,
+            0.010036608204245567
+          ],
+          "maxMetres": [
+            0.26033371686935425,
+            0.8511568307876587,
+            0.03346046060323715
+          ],
+          "extentMetres": [
+            0.016100600361824036,
+            0.020264089107513428,
+            0.023423852398991585
+          ],
+          "boundingCenterMetres": [
+            0.25228341668844223,
+            0.841024786233902,
+            0.02174853440374136
+          ]
+        },
+        {
+          "id": "mesh-skeleton-252",
+          "sourceName": "Third metacarpal bone.l",
+          "sourceVertexCount": 152,
+          "sourceTriangleCount": 300,
+          "minMetres": [
+            0.26062309741973877,
+            0.7685869932174683,
+            0.010974250733852386
+          ],
+          "maxMetres": [
+            0.28141316771507263,
+            0.835437536239624,
+            0.042720403522253036
+          ],
+          "extentMetres": [
+            0.020790070295333862,
+            0.06685054302215576,
+            0.03174615278840065
+          ],
+          "boundingCenterMetres": [
+            0.2710181325674057,
+            0.8020122647285461,
+            0.02684732712805271
+          ]
+        }
+      ],
+      "geometricBands": [
+        {
+          "sourceName": "Radius.l",
+          "selection": "source Y <= minimum source Y + 0.008 m",
+          "bandMetres": 0.008,
+          "sourceVertexCount": 28,
+          "minMetres": [
+            0.2569279074668884,
+            0.8563357591629028,
+            0.0022176913917064667
+          ],
+          "maxMetres": [
+            0.28869014978408813,
+            0.8638458251953125,
+            0.021506547927856445
+          ],
+          "extentMetres": [
+            0.03176224231719971,
+            0.007510066032409668,
+            0.01928885653614998
+          ],
+          "boundingCenterMetres": [
+            0.2728090286254883,
+            0.8600907921791077,
+            0.011862119659781456
+          ],
+          "anatomicalLandmarkAccepted": false,
+          "role": "Low-Y inspection band only; no articular-face or joint-center identification."
+        },
+        {
+          "sourceName": "Ulna.l",
+          "selection": "source Y <= minimum source Y + 0.008 m",
+          "bandMetres": 0.008,
+          "sourceVertexCount": 19,
+          "minMetres": [
+            0.24112845957279205,
+            0.8555580377578735,
+            0.00635041669011116
+          ],
+          "maxMetres": [
+            0.2545697093009949,
+            0.8635417222976685,
+            0.019464213401079178
+          ],
+          "extentMetres": [
+            0.01344124972820282,
+            0.007983684539794922,
+            0.013113796710968018
+          ],
+          "boundingCenterMetres": [
+            0.24784908443689346,
+            0.859549880027771,
+            0.012907315045595169
+          ],
+          "anatomicalLandmarkAccepted": false,
+          "role": "Low-Y inspection band only; no articular-face or joint-center identification."
+        }
+      ],
+      "skinOwners": [
+        {
+          "id": "mesh-skin-155",
+          "sourceName": "Anterior region of wrist.l",
+          "sourceVertexCount": 168,
+          "sourceTriangleCount": 212,
+          "minMetres": [
+            0.2291109263896942,
+            0.8298681378364563,
+            0.01787089742720127
+          ],
+          "maxMetres": [
+            0.3113829493522644,
+            0.862765908241272,
+            0.053314708173274994
+          ],
+          "extentMetres": [
+            0.08227202296257019,
+            0.032897770404815674,
+            0.03544381074607372
+          ],
+          "boundingCenterMetres": [
+            0.2702469378709793,
+            0.8463170230388641,
+            0.03559280280023813
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU8:left",
+              "code": "LU8",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of wrist.l",
+              "sourceMeshId": "mesh-skin-155",
+              "faceIndex": 146,
+              "barycentric": [
+                0.23467366,
+                0.65816372,
+                0.10716262
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.6510703348930375e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LU9:left",
+              "code": "LU9",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of wrist.l",
+              "sourceMeshId": "mesh-skin-155",
+              "faceIndex": 164,
+              "barycentric": [
+                0.23911734,
+                0.52188264,
+                0.23900002
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.60193968190431e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT7:left",
+              "code": "HT7",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of wrist.l",
+              "sourceMeshId": "mesh-skin-155",
+              "faceIndex": 198,
+              "barycentric": [
+                0.04954077,
+                0.80660153,
+                0.1438577
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.342278455724715e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC7:left",
+              "code": "PC7",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of wrist.l",
+              "sourceMeshId": "mesh-skin-155",
+              "faceIndex": 202,
+              "barycentric": [
+                0.26244043,
+                0.00795754,
+                0.72960204
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0005038851694985e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-156",
+          "sourceName": "Posterior region of wrist.l",
+          "sourceVertexCount": 204,
+          "sourceTriangleCount": 240,
+          "minMetres": [
+            0.2291891872882843,
+            0.8275595903396606,
+            -0.0022981856018304825
+          ],
+          "maxMetres": [
+            0.3115033805370331,
+            0.860037088394165,
+            0.03386218100786209
+          ],
+          "extentMetres": [
+            0.08231419324874878,
+            0.032477498054504395,
+            0.036160366609692574
+          ],
+          "boundingCenterMetres": [
+            0.2703462839126587,
+            0.8437983393669128,
+            0.015781997703015804
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "SI5:left",
+              "code": "SI5",
+              "channel": "SI",
+              "sourceSkinName": "Posterior region of wrist.l",
+              "sourceMeshId": "mesh-skin-156",
+              "faceIndex": 169,
+              "barycentric": [
+                0.32003272,
+                0.43611844,
+                0.24384884
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.7617744146341204e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE4:left",
+              "code": "TE4",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of wrist.l",
+              "sourceMeshId": "mesh-skin-156",
+              "faceIndex": 238,
+              "barycentric": [
+                0.78050872,
+                0.09654129,
+                0.12294999
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.4978219973057173e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-157",
+          "sourceName": "Radial foveola.l",
+          "sourceVertexCount": 54,
+          "sourceTriangleCount": 56,
+          "minMetres": [
+            0.28404203057289124,
+            0.8322301506996155,
+            0.0041916221380233765
+          ],
+          "maxMetres": [
+            0.3115033805370331,
+            0.8586740493774414,
+            0.02887549251317978
+          ],
+          "extentMetres": [
+            0.027461349964141846,
+            0.026443898677825928,
+            0.024683870375156403
+          ],
+          "boundingCenterMetres": [
+            0.29777270555496216,
+            0.8454521000385284,
+            0.016533557325601578
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LI5:left",
+              "code": "LI5",
+              "channel": "LI",
+              "sourceSkinName": "Radial foveola.l",
+              "sourceMeshId": "mesh-skin-157",
+              "faceIndex": 50,
+              "barycentric": [
+                0.1260556,
+                0.81098785,
+                0.06295655
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.5428904113325864e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-159",
+          "sourceName": "Palm.l",
+          "sourceVertexCount": 396,
+          "sourceTriangleCount": 592,
+          "minMetres": [
+            0.22500213980674744,
+            0.769365131855011,
+            0.02764035016298294
+          ],
+          "maxMetres": [
+            0.3173525631427765,
+            0.8412477374076843,
+            0.06057151034474373
+          ],
+          "extentMetres": [
+            0.09235042333602905,
+            0.07188260555267334,
+            0.03293116018176079
+          ],
+          "boundingCenterMetres": [
+            0.27117735147476196,
+            0.8053064346313477,
+            0.044105930253863335
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "HT8:left",
+              "code": "HT8",
+              "channel": "HT",
+              "sourceSkinName": "Palm.l",
+              "sourceMeshId": "mesh-skin-159",
+              "faceIndex": 574,
+              "barycentric": [
+                0.20347431,
+                0.71560857,
+                0.08091712
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.0981648317576486e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC8:left",
+              "code": "PC8",
+              "channel": "PC",
+              "sourceSkinName": "Palm.l",
+              "sourceMeshId": "mesh-skin-159",
+              "faceIndex": 393,
+              "barycentric": [
+                0.00500671,
+                0.73499492,
+                0.25999838
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 8.501441107428419e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-162",
+          "sourceName": "Palmar surfaces of digits of hand.l",
+          "sourceVertexCount": 2370,
+          "sourceTriangleCount": 3836,
+          "minMetres": [
+            0.22437269985675812,
+            0.6999779939651489,
+            0.039134681224823
+          ],
+          "maxMetres": [
+            0.3360443413257599,
+            0.820475697517395,
+            0.10000503063201904
+          ],
+          "extentMetres": [
+            0.11167164146900177,
+            0.1204977035522461,
+            0.060870349407196045
+          ],
+          "boundingCenterMetres": [
+            0.280208520591259,
+            0.760226845741272,
+            0.06956985592842102
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU10:left",
+              "code": "LU10",
+              "channel": "LU",
+              "sourceSkinName": "Palmar surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-162",
+              "faceIndex": 2217,
+              "barycentric": [
+                0.41303159,
+                0.27368188,
+                0.31328652
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0298617259179342e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-163",
+          "sourceName": "Dorsal surfaces of digits of hand.l",
+          "sourceVertexCount": 2588,
+          "sourceTriangleCount": 4260,
+          "minMetres": [
+            0.22361372411251068,
+            0.6984710693359375,
+            0.024042371660470963
+          ],
+          "maxMetres": [
+            0.3399958610534668,
+            0.820475697517395,
+            0.10000203549861908
+          ],
+          "extentMetres": [
+            0.11638213694095612,
+            0.12200462818145752,
+            0.07595966383814812
+          ],
+          "boundingCenterMetres": [
+            0.28180479258298874,
+            0.7594733834266663,
+            0.06202220357954502
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU11:left",
+              "code": "LU11",
+              "channel": "LU",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 830,
+              "barycentric": [
+                0.84795787,
+                0.04037179,
+                0.11167034
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.0822229694772375e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI2:left",
+              "code": "LI2",
+              "channel": "LI",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 994,
+              "barycentric": [
+                0.64080237,
+                0.13846501,
+                0.22073262
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.4588722154696103e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI3:left",
+              "code": "LI3",
+              "channel": "LI",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 2054,
+              "barycentric": [
+                0.23676665,
+                0.51739536,
+                0.24583799
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.759038917176747e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT9:left",
+              "code": "HT9",
+              "channel": "HT",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 3867,
+              "barycentric": [
+                0,
+                0,
+                1
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.878606060654966e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI2:left",
+              "code": "SI2",
+              "channel": "SI",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 1365,
+              "barycentric": [
+                0.81797668,
+                0.02593671,
+                0.15608661
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.4441158465922015e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC9:left",
+              "code": "PC9",
+              "channel": "PC",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 1931,
+              "barycentric": [
+                0.11353996,
+                0.88646004,
+                0
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 6.22321035848839e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE2:left",
+              "code": "TE2",
+              "channel": "TE",
+              "sourceSkinName": "Dorsal surfaces of digits of hand.l",
+              "sourceMeshId": "mesh-skin-163",
+              "faceIndex": 1243,
+              "barycentric": [
+                0.37752211,
+                0.11112912,
+                0.51134878
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 8.811558254281768e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-165",
+          "sourceName": "Dorsum of hand.l",
+          "sourceVertexCount": 468,
+          "sourceTriangleCount": 712,
+          "minMetres": [
+            0.22500213980674744,
+            0.7630791068077087,
+            0.005044681951403618
+          ],
+          "maxMetres": [
+            0.32394465804100037,
+            0.8380816578865051,
+            0.05733329802751541
+          ],
+          "extentMetres": [
+            0.09894251823425293,
+            0.07500255107879639,
+            0.052288616076111794
+          ],
+          "boundingCenterMetres": [
+            0.2744733989238739,
+            0.8005803823471069,
+            0.031188989989459515
+          ],
+          "scope": "wrist-and-hand source owner",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LI4:left",
+              "code": "LI4",
+              "channel": "LI",
+              "sourceSkinName": "Dorsum of hand.l",
+              "sourceMeshId": "mesh-skin-165",
+              "faceIndex": 558,
+              "barycentric": [
+                0.81082235,
+                0.16325008,
+                0.02592757
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.70000911041158e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI3:left",
+              "code": "SI3",
+              "channel": "SI",
+              "sourceSkinName": "Dorsum of hand.l",
+              "sourceMeshId": "mesh-skin-165",
+              "faceIndex": 503,
+              "barycentric": [
+                0.09702168,
+                0.54473066,
+                0.35824766
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.892682236689447e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI4:left",
+              "code": "SI4",
+              "channel": "SI",
+              "sourceSkinName": "Dorsum of hand.l",
+              "sourceMeshId": "mesh-skin-165",
+              "faceIndex": 709,
+              "barycentric": [
+                0.25458193,
+                0.7441993,
+                0.00121877
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.690579149680729e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE3:left",
+              "code": "TE3",
+              "channel": "TE",
+              "sourceSkinName": "Dorsum of hand.l",
+              "sourceMeshId": "mesh-skin-165",
+              "faceIndex": 526,
+              "barycentric": [
+                0.4644588,
+                0.52368409,
+                0.01185711
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.831266788299861e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-151",
+          "sourceName": "Anterior region of forearm.l",
+          "sourceVertexCount": 714,
+          "sourceTriangleCount": 1168,
+          "minMetres": [
+            0.1803036481142044,
+            0.8525670766830444,
+            -0.026130881160497665
+          ],
+          "maxMetres": [
+            0.2956160008907318,
+            1.088653326034546,
+            0.03867286816239357
+          ],
+          "extentMetres": [
+            0.1153123527765274,
+            0.23608624935150146,
+            0.06480374932289124
+          ],
+          "boundingCenterMetres": [
+            0.2379598245024681,
+            0.9706102013587952,
+            0.006270993500947952
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LU6:left",
+              "code": "LU6",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 789,
+              "barycentric": [
+                0.03462253,
+                0.02014612,
+                0.94523134
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0334510419513982e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LU7:left",
+              "code": "LU7",
+              "channel": "LU",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 989,
+              "barycentric": [
+                0.60544746,
+                0.32311599,
+                0.07143656
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.401506508210484e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI8:left",
+              "code": "LI8",
+              "channel": "LI",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 970,
+              "barycentric": [
+                0.56978641,
+                0.39900469,
+                0.03120891
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.0212962773967989e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI9:left",
+              "code": "LI9",
+              "channel": "LI",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 863,
+              "barycentric": [
+                0.48821385,
+                0.27727114,
+                0.23451501
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.3298308861626535e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI10:left",
+              "code": "LI10",
+              "channel": "LI",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 857,
+              "barycentric": [
+                0.12649328,
+                0.84202997,
+                0.03147675
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.7476331207723995e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT4:left",
+              "code": "HT4",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 893,
+              "barycentric": [
+                0.00021866,
+                0.34012092,
+                0.65966041
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.496718007913708e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT5:left",
+              "code": "HT5",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 1000,
+              "barycentric": [
+                0.41984223,
+                0.38977788,
+                0.19037989
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 2.7550205775772847e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "HT6:left",
+              "code": "HT6",
+              "channel": "HT",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 1119,
+              "barycentric": [
+                0.19545455,
+                0.57782771,
+                0.22671775
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.02503636893563e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC4:left",
+              "code": "PC4",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 720,
+              "barycentric": [
+                0.07560526,
+                0.88073841,
+                0.04365633
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.6456115296476416e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC5:left",
+              "code": "PC5",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 730,
+              "barycentric": [
+                0.23686058,
+                0.22914067,
+                0.53399875
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 3.4402084838897117e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "PC6:left",
+              "code": "PC6",
+              "channel": "PC",
+              "sourceSkinName": "Anterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-151",
+              "faceIndex": 888,
+              "barycentric": [
+                0.013637,
+                0.3705622,
+                0.6158008
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.165848471183153e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-148",
+          "sourceName": "Posterior region of forearm.l",
+          "sourceVertexCount": 812,
+          "sourceTriangleCount": 1332,
+          "minMetres": [
+            0.18130964040756226,
+            0.851584792137146,
+            -0.07473620772361755
+          ],
+          "maxMetres": [
+            0.2958441376686096,
+            1.087998867034912,
+            0.02369389683008194
+          ],
+          "extentMetres": [
+            0.11453449726104736,
+            0.2364140748977661,
+            0.0984301045536995
+          ],
+          "boundingCenterMetres": [
+            0.23857688903808594,
+            0.969791829586029,
+            -0.025521155446767807
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": [
+            {
+              "id": "LI6:left",
+              "code": "LI6",
+              "channel": "LI",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 1314,
+              "barycentric": [
+                0.29886275,
+                0.41728983,
+                0.28384741
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.2396856404160805e-8,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "LI7:left",
+              "code": "LI7",
+              "channel": "LI",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 1311,
+              "barycentric": [
+                0.38284406,
+                0.44323543,
+                0.17392051
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.5418656505095944e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI6:left",
+              "code": "SI6",
+              "channel": "SI",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 1090,
+              "barycentric": [
+                0.00057436,
+                0.56918054,
+                0.4302451
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 6.657245728766512e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "SI7:left",
+              "code": "SI7",
+              "channel": "SI",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 843,
+              "barycentric": [
+                0.28035044,
+                0.51957347,
+                0.20007609
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 4.358112685305066e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE5:left",
+              "code": "TE5",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 895,
+              "barycentric": [
+                0.32163044,
+                0.45159233,
+                0.22677723
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 1.7161863347861396e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE6:left",
+              "code": "TE6",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 778,
+              "barycentric": [
+                0.24611138,
+                0.50298008,
+                0.25090853
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.4933028771848e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE7:left",
+              "code": "TE7",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 781,
+              "barycentric": [
+                0.29264971,
+                0.10811654,
+                0.59923376
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.744910715321384e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE8:left",
+              "code": "TE8",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 775,
+              "barycentric": [
+                0.80019081,
+                0.17062938,
+                0.0291798
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.877929732931941e-9,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            },
+            {
+              "id": "TE9:left",
+              "code": "TE9",
+              "channel": "TE",
+              "sourceSkinName": "Posterior region of forearm.l",
+              "sourceMeshId": "mesh-skin-148",
+              "faceIndex": 1032,
+              "barycentric": [
+                0.23513585,
+                0.54070645,
+                0.2241577
+              ],
+              "clearanceMetres": 0.0008,
+              "restAnchorResidualMetres": 9.819785440065248e-10,
+              "attachmentOwner": "skin",
+              "anatomicalSiteAccepted": false
+            }
+          ]
+        },
+        {
+          "id": "mesh-skin-149",
+          "sourceName": "Lateral border of forearm.l",
+          "sourceVertexCount": 160,
+          "sourceTriangleCount": 156,
+          "minMetres": [
+            0.27131187915802,
+            0.868324875831604,
+            -0.030588310211896896
+          ],
+          "maxMetres": [
+            0.29332518577575684,
+            1.0884981155395508,
+            0.021098576486110687
+          ],
+          "extentMetres": [
+            0.022013306617736816,
+            0.22017323970794678,
+            0.051686886698007584
+          ],
+          "boundingCenterMetres": [
+            0.2823185324668884,
+            0.9784114956855774,
+            -0.0047448668628931046
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": []
+        },
+        {
+          "id": "mesh-skin-150",
+          "sourceName": "Medial border of forearm.l",
+          "sourceVertexCount": 160,
+          "sourceTriangleCount": 156,
+          "minMetres": [
+            0.1803036481142044,
+            0.8600050806999207,
+            -0.03347356617450714
+          ],
+          "maxMetres": [
+            0.23560337722301483,
+            1.075610876083374,
+            0.01740429550409317
+          ],
+          "extentMetres": [
+            0.055299729108810425,
+            0.21560579538345337,
+            0.05087786167860031
+          ],
+          "boundingCenterMetres": [
+            0.20795351266860962,
+            0.9678079783916473,
+            -0.008034635335206985
+          ],
+          "scope": "forearm seam context only",
+          "futureMotionRule": "Unassigned; preserve source owner, face, weights and clearance.",
+          "registeredPoints": []
+        }
+      ],
+      "educationalFrame": {
+        "id": "wrist-hand-as-unit-source-frame/left/1",
+        "status": "construction-proposal-not-applied",
+        "units": "metres",
+        "originMetres": [
+          0.264854311943054,
+          0.843584775924683,
+          0.0179578089155257
+        ],
+        "originMethod": "Exact source capitate bounding-box center; an inspection proxy, not an accepted anatomical joint center.",
+        "distalAxis": [
+          0.143488695937404,
+          -0.967774012567792,
+          0.206940703431244
+        ],
+        "distalMethod": "Unit vector from capitate bounding-box center to third-metacarpal bounding-box center.",
+        "anteriorAxis": [
+          -0.0303506371371243,
+          0.20470293979811,
+          0.978353486866267
+        ],
+        "anteriorMethod": "Source +Z projected perpendicular to distalAxis, then normalized.",
+        "transverseAxis": [
+          -0.989186450050522,
+          -0.146663448194996,
+          0
+        ],
+        "transverseMethod": "cross(distalAxis, anteriorAxis); not labeled a radial direction on either side.",
+        "matrixColumnOrder": [
+          "transverseAxis",
+          "distalAxis",
+          "anteriorAxis"
+        ],
+        "determinant": 1.0000000000000002,
+        "proposedMotionConstruction": "Future isolated hand-as-unit trial: flexion/extension about transverseAxis and radial/ulnar deviation about anteriorAxis, with explicit side/sign review. These are educational construction axes, not accepted anatomical axes.",
+        "zeroPosture": "Exact exported source geometry with no wrist rotation; anatomical neutral unresolved.",
+        "anatomicalCenterAccepted": false,
+        "anatomicalAxisAccepted": false,
+        "applied": false
+      }
+    }
+  ],
+  "ownership": {
+    "pointCount": 82,
+    "retainedSourceOwnersDigest": "c97661ec1c17450d635b964d110986c942690e73d21ac4d661b90ba44a2e3aa4",
+    "maxRestAnchorResidualMetres": 1.2396856404160805e-8,
+    "admissionBoundMetres": 0.0001,
+    "sourceInputsUnchanged": true,
+    "skinOwnershipReassigned": false,
+    "pointCoordinatesChanged": false
+  },
+  "protectedStates": {
+    "standingBodyModified": false,
+    "sourceGLBsChanged": false,
+    "registrationChanged": false,
+    "regionalRigChanged": false,
+    "elbowAnatomicalCount": "6/12 unchanged",
+    "anatomicalLandmarksAccepted": false,
+    "anatomicalAxesAccepted": false,
+    "softTissueValidated": false
+  },
+  "nextGate": {
+    "id": "isolated-wrist-hand-as-unit-construction",
+    "scope": "One reversible educational construction; no new viewer requested or created in this increment.",
+    "required": [
+      "Declare the moving hand-bone scope explicitly; hold Radius/Ulna as forearm context for wrist-only motion.",
+      "Declare an explicit seam/visibility rule for the wrist skin; do not silently assign a shared wrist owner to radius or hand.",
+      "Compose wrist flexion/extension and deviation separately from parent forearm pronation/supination.",
+      "Retain every source skin face, barycentric weight and clearance; any copied skin motion remains a disclosed rigid illustration.",
+      "Run bilateral direction, two-axis composition, zero/reset and owner-preservation checks before a UI review."
+    ],
+    "exclusions": [
+      "No anatomical-center/axis acceptance from these bounding boxes.",
+      "No adopted skin deformation or individual carpal kinematics.",
+      "No original elbow completion increase and no source model replacement."
+    ]
+  },
+  "references": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7376386/",
+      "doi": "10.1002/jor.24435",
+      "title": "Predicting Carpal Bone Kinematics Using an Expanded Digital Database of Wrist Carpal Bone Anatomy and Kinematics",
+      "support": "The study declares anatomical coordinate frames and neutral poses and models individual carpal motion. It supports separating a two-axis educational hand proxy from validated multi-bone kinematics; it does not calibrate this app asset."
+    }
+  ],
+  "optionalAuthoredMeaning": {
+    "status": "proposal;not-anatomical-evidence;not-canon",
+    "text": "A wrist can be studied as the meeting of reach and precise orientation: the forearm brings the hand toward a task, while the hand changes its angle for touch, work and care. This reflection gives no emotion, diagnosis or spiritual state to a joint axis."
+  },
+  "limits": [
+    "Native mesh names and source coordinates support software inventory only. No CT subject registration or compatible anatomical landmark packet was supplied.",
+    "A rigid hand-as-unit illustration does not reproduce carpal-row motion, contact, ligaments, tendon wrapping, skin sliding or pain-free human range.",
+    "The candidate frame and the 8 mm low-Y inspection bands are construction aids, not physiological measurements.",
+    "Exported zero is reproducible; anatomical neutral is still unresolved.",
+    "No wrist pose grid, live controls, mounting or release acceptance was performed in this source-review increment."
+  ]
+}

@@ -10,3 +10,6 @@
 body:has([data-fb-stage]) .sl-badge{top:10px!important;bottom:auto!important;right:14px!important;max-width:calc(100vw - 140px)}
 body:has([data-fb-stage]) [class*="_libraryShortcut_"]{top:58px!important;right:14px!important}
 @media(max-width:600px){body:has([data-fb-stage]) .sl-badge{font-size:11px!important;padding:6px 9px!important}}
+
+/* Typed private-ledger filters remain readable in both hosted app shells. */
+.sl-dialog [data-ledger-timeline] select{max-width:100%;min-height:36px;padding:7px 10px;border:1px solid #8ad6ff;border-radius:8px;background:#091326;color:#f6fbff;font:inherit}.sl-dialog [data-ledger-timeline] select:focus-visible{outline:3px solid #ffe86a;outline-offset:3px}

@@ -1,0 +1,951 @@
+{
+  "schema": "svobodaverse-hearth1-acceptance-checklist/1",
+  "phase": "P32",
+  "reviewedOn": "2026-11-10 America/Phoenix",
+  "ownerRole": "SvoBuilder",
+  "baselineSource": "633c04cdbb487d3e262945cfcb5ebfe0b4882b9a",
+  "edition": "owner-private hosted HeartStone",
+  "scope": "Named acceptance inventory for the inherited remaining Hearth 1 Governance/deck/library/table/memory/method/Audit groups. It is not a percentage or a replacement for status.json.",
+  "paused": [
+    "Mineral Temple expansion",
+    "Periodic Temple expansion"
+  ],
+  "rules": [
+    "Hearth 1 remains in progress; Hearths 2–12 remain queued in numerical order.",
+    "Source review and isolated tests do not establish live appearance acceptance.",
+    "P26–P31 evidence remains bounded; P32 root observations are listed separately by exact viewport and state.",
+    "Fixed standalone Blue documents do not inherit the SPA appearance toggle; check their actual independent theme once at normal and narrow widths.",
+    "Stateful errors use synthetic tests or deliberately isolated fixtures; do not alter Boda records just to populate visual states.",
+    "A live check closes only its named route, member, appearance, viewport and state; absent data stays unobserved."
+  ],
+  "sourceCounts": {
+    "governanceSheetSummaries": 22,
+    "packagedDocumentReaders": 4,
+    "projectPlans": 7,
+    "methodCards": 14,
+    "referenceCards": 17,
+    "methodOriginalSourceLocators": 18,
+    "matrixTableSheets": 26,
+    "correspondenceTableSheets": 40
+  },
+  "groups": [
+    {
+      "id": "H1-GOV-PLANNERS",
+      "route": "/#matrix",
+      "component": "Project finish lines & working checklists",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "index.html",
+        "project-plans/project-plans.js",
+        "project-plans/plans.json"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open Goal, finish line and resume notes; one Evidence and notes disclosure; Source baseline and plan history for each plan",
+        "Check open/blocked/completed status meaning, source guidance and unsaved/private plan separation",
+        "Do not toggle a step or press Save as a layout check"
+      ],
+      "members": [
+        {
+          "id": "elbow-forearm",
+          "title": "Elbow & forearm movement",
+          "sourceStepCount": 12
+        },
+        {
+          "id": "wrist-hand",
+          "title": "Wrist → hand movement foundation",
+          "sourceStepCount": 8
+        },
+        {
+          "id": "terra-ledger",
+          "title": "Terra · Svoboda-ledger & journal response",
+          "sourceStepCount": 20
+        },
+        {
+          "id": "ascension-spiral",
+          "title": "Ascension Spiral · journal, clock & Terra",
+          "sourceStepCount": 14
+        },
+        {
+          "id": "terra-methods-tools",
+          "title": "Svobo-Guide methods, knowledge & controlled tools",
+          "sourceStepCount": 12
+        },
+        {
+          "id": "hearth-color-sweep",
+          "title": "Twelve-hearth reading surfaces & contrast sweep",
+          "sourceStepCount": 12
+        },
+        {
+          "id": "boda-vibe-rhythms",
+          "title": "Boda Vibe, rhythms & source-aware Guide",
+          "sourceStepCount": 10
+        }
+      ],
+      "priorEvidence": "P26 bounded live planner surfaces; P29 source/private resume separation; P32 isolated tests"
+    },
+    {
+      "id": "H1-GOV-ORIENTATION",
+      "route": "/#matrix",
+      "component": "Terra orientation & scoped app checks; evidence-memory and conversation doorways",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "index.html",
+        "terra-orientation.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open all three doorway disclosures; verify limits and destination links",
+        "Read-only orientation check statuses are timestamped and must not imply unchecked apps passed"
+      ]
+    },
+    {
+      "id": "H1-GOV-DASHBOARD",
+      "route": "/#matrix",
+      "component": "Svobodaverse live dashboard",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "governance-dashboard.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Use Find a project and Show filters; clear query; refresh",
+        "A failed refresh retains the previous successfully loaded private revision and reports unavailable",
+        "Open study and Edit project table links stay distinguishable"
+      ],
+      "priorEvidence": "P32 dashboard saved revision/filter/error behavior passed in isolated DOM test"
+    },
+    {
+      "id": "H1-GOV-BODY-MAP",
+      "route": "/#matrix",
+      "component": "Body & language map",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "matrix-overview.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "The four-row table keeps local horizontal scrolling instead of widening the page",
+        "Open editable master correspondence table points to the independent table document"
+      ]
+    },
+    {
+      "id": "H1-GOV-HISTORY",
+      "route": "/#matrix",
+      "component": "Historical current-reality review · October 27, 2026",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "matrix-overview.js",
+        "svobodaverse_matrix_registry.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open historical disclosure and every nested reading card",
+        "Retain the dated heading and historical status; old 400-mineral/runtime statements must not become current claims"
+      ],
+      "members": [
+        {
+          "title": "Classroom and runtime"
+        },
+        {
+          "title": "Lightning, rain and readability"
+        },
+        {
+          "title": "Sri Yantra and preserved history"
+        },
+        {
+          "title": "First Breath and shared ledger"
+        },
+        {
+          "title": "SvobodeX astronomy and Gaia Sky"
+        },
+        {
+          "title": "HeartStone body and builder handoff"
+        }
+      ]
+    },
+    {
+      "id": "H1-GOV-SEATS-LAWS",
+      "route": "/#matrix",
+      "component": "TriLens advises. TriBodas decides.; three seats; 14 laws",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "matrix-overview.js",
+        "classroom-governance.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Read all three seat cards and all fourteen laws with their source-status text",
+        "Preserve the distinct Dreamer/Builder/Lantern identity colors while keeping reading ink legible"
+      ],
+      "memberCount": {
+        "seats": 3,
+        "laws": 14
+      }
+    },
+    {
+      "id": "H1-GOV-SOURCE-HISTORY",
+      "route": "/#matrix",
+      "component": "Source-review record; Dated planning history",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "matrix-overview.js",
+        "svobodaverse_matrix_registry.js",
+        "classroom-governance.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open both source/history disclosures and inspect each source status/link",
+        "Earlier OpenSpace trial stays explicitly historical; OneDrive authentication failures remain separate from app health"
+      ]
+    },
+    {
+      "id": "H1-GOV-DECK",
+      "route": "/#matrix",
+      "component": "22 preserved Matrix sheet summaries",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "matrix-overview.js",
+        "svobodaverse_matrix_registry.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open every listed sheet summary, its historical summary and Current orientation · November 7 block",
+        "For Twelvefold Grand Plan inspect all twelve lane rows",
+        "All Open editable Matrix destinations remain readable; no private cells are changed"
+      ],
+      "members": [
+        {
+          "id": "00_README",
+          "title": "Matrix orientation",
+          "order": 1
+        },
+        {
+          "id": "01_DASHBOARD",
+          "title": "Live dashboard",
+          "order": 2
+        },
+        {
+          "id": "02_SOURCE_MATRIX",
+          "title": "Source register",
+          "order": 3
+        },
+        {
+          "id": "03_DECISION_GATES",
+          "title": "Decision gates",
+          "order": 4
+        },
+        {
+          "id": "04_CROSSWALKS",
+          "title": "Crosswalks",
+          "order": 5
+        },
+        {
+          "id": "05_PROJECTS_PHASES",
+          "title": "Projects and phases",
+          "order": 6
+        },
+        {
+          "id": "06_GOVERNANCE",
+          "title": "Governance",
+          "order": 7
+        },
+        {
+          "id": "07_CHANGELOG",
+          "title": "Matrix changelog",
+          "order": 8
+        },
+        {
+          "id": "08_OCTABLETS_REGISTER",
+          "title": "Octablets register",
+          "order": 9
+        },
+        {
+          "id": "09_RECOVERY_PASSKEYS",
+          "title": "Recovery passkeys",
+          "order": 10
+        },
+        {
+          "id": "10_TRIBODASLENS_IDENTITY",
+          "title": "TriBodasLens identity",
+          "order": 11
+        },
+        {
+          "id": "11_SVOBODAVERSE_IDENTITY",
+          "title": "Svobodaverse identity",
+          "order": 12
+        },
+        {
+          "id": "12_CLAIMS_EVIDENCE",
+          "title": "Claims and evidence",
+          "order": 13
+        },
+        {
+          "id": "13_CURRENT_STATE",
+          "title": "Current state",
+          "order": 14
+        },
+        {
+          "id": "14_FUTURE_IDEAS_PARKED",
+          "title": "Future ideas",
+          "order": 15
+        },
+        {
+          "id": "15_GIT_AND_BUILD_STATUS",
+          "title": "Git and build status",
+          "order": 16
+        },
+        {
+          "id": "00_MATRIX_CONTROL",
+          "title": "Matrix control",
+          "order": 17
+        },
+        {
+          "id": "00_CONTROLLED_VOCABULARY",
+          "title": "Controlled vocabulary",
+          "order": 18
+        },
+        {
+          "id": "16_DEPENDENCIES_AND_HANDOFFS",
+          "title": "Dependencies and handoffs",
+          "order": 19
+        },
+        {
+          "id": "17_GRAND_PLAN",
+          "title": "Twelvefold Grand Plan",
+          "order": 20
+        },
+        {
+          "id": "18_FILE_LINKS",
+          "title": "File and folder directory",
+          "order": 21
+        },
+        {
+          "id": "19_ID_RECONCILIATION",
+          "title": "Preserved record identities",
+          "order": 22
+        }
+      ],
+      "memberCount": 22
+    },
+    {
+      "id": "H1-GOV-DOCUMENT-READERS",
+      "route": "/#matrix",
+      "component": "Governance documents · four packaged originals",
+      "sourceReview": "reviewed P32",
+      "liveReview": "P32 root observed only exact cases in liveObservationsP32; other acceptance states remain open",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "governance-library/governance-library.mjs",
+        "governance-library/governance-library.css",
+        "governance-library/provided-documents.json"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open each supplied reader; inspect title, status, note, source-verbatim text, original/text download actions and SHA-256",
+        "Use Show archived without assuming a packaged document can itself be archived",
+        "Reader scroll area retains keyboard access and line wrapping; no source prose becomes executing markup"
+      ],
+      "members": [
+        {
+          "id": "eeb2070b358eee46d6a4a78326696a4084cf33f4ef14f10dce65ba7161d71646",
+          "name": "#05_PASSKEY_INTAKE_LOG.docx",
+          "originalPath": "originals/01-05_PASSKEY_INTAKE_LOG.docx"
+        },
+        {
+          "id": "8d43f62573362a0ea4df15ce0a780993623bdf8ebe009e4c9c9a1de20c095eb1",
+          "name": "#TRIBODAS_DURABLE_ONBOARDING_RECORD_2026-06-21.md",
+          "originalPath": "originals/02-TRIBODAS_DURABLE_ONBOARDING_RECORD_2026-06-21.md"
+        },
+        {
+          "id": "a68926274f3dc3cf88b01ecc6a3cecec3659b865fa3a3beb80738fe57e9ee69c",
+          "name": "#BODA_COLLABORATION_PREFERENCES.md",
+          "originalPath": "originals/03-BODA_COLLABORATION_PREFERENCES.md"
+        },
+        {
+          "id": "df2b078c948359a9a66207af898f7d029b78d4479e9ce3ff43ca9c84dc681b2b",
+          "name": "Svoarchitect Prompt Style Guide(4).docx",
+          "originalPath": "originals/04-Svoarchitect_Prompt_Style_Guide(4).docx"
+        }
+      ],
+      "memberCount": 4,
+      "sourceValidation": "P32: all four original sizes and hashes match; all four text extractions exactly match shipped reader text"
+    },
+    {
+      "id": "H1-GOV-DOCUMENT-CONTROLS",
+      "route": "/#matrix",
+      "component": "Import documents; Export document archive; Restore exported archive; Show archived",
+      "sourceReview": "reviewed P32",
+      "liveReview": "P32 root observed only exact cases in liveObservationsP32; other acceptance states remain open",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "governance-library/governance-library.mjs",
+        "governance-library/document-reader.mjs",
+        "governance-library/governance-library.css"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Inspect import/restore file labels, status and disabled/busy behavior",
+        "Existing local imported document, if one exists: inspect Archive document / Restore to library without activating it",
+        "Existing archived local reader, if present: inspect it with Show archived; if absent report absent instead of inventing a live pass",
+        "File rejection and storage failure must retain original bytes and display readable errors"
+      ],
+      "errorCases": [
+        "unsupported extension",
+        "file larger than 10 MB",
+        "damaged DOCX",
+        "batch larger than 20 documents",
+        "duplicate original retained once",
+        "IndexedDB unavailable or quota failure",
+        "archive checksum/shape mismatch"
+      ],
+      "sourceValidation": "P32 source-reader smoke rejects unsupported extension, >10 MB and damaged DOCX; remaining error branches reviewed in source, not injected live"
+    },
+    {
+      "id": "H1-TABLE-MATRIX-NARROW",
+      "route": "/matrix-table/index.html",
+      "component": "Sheet controls, own scrolling grid and cell dialog",
+      "sourceReview": "reviewed P32",
+      "liveReview": "P32 root observed only exact cases in liveObservationsP32; other acceptance states remain open",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "matrix-table/index.html",
+        "matrix-table/grid.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Select longest label: 16_DEPENDENCIES_AND_HANDOFFS",
+        "Document scrollWidth must fit clientWidth; only .grid owns horizontal table overflow",
+        "Open one existing cell without editing; inspect Cell textarea, Cancel and Save cell; cancel",
+        "Check empty search result and pagination control states"
+      ],
+      "readOnlyGate": "No Add row, Save cell or import Apply action in a layout-only review"
+    },
+    {
+      "id": "H1-TABLE-MATRIX-IMPORT",
+      "route": "/matrix-table/index.html",
+      "component": "Excel round trip · preview before applying",
+      "sourceReview": "reviewed P32",
+      "liveReview": "P32 root observed only exact cases in liveObservationsP32; other acceptance states remain open",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "matrix-table/index.html",
+        "spreadsheet-import.mjs",
+        "spreadsheet-export.mjs"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open Excel disclosure with no selected file; Working Excel file is visible and Preview Excel import / Apply reviewed changes are disabled",
+        "Preview is read-only; file change invalidates stale preview; apply is explicit",
+        "Invalid source workbook, changed headers/order, >12 MB, uncached formula and CAS conflict errors remain readable",
+        "Conflict status names completed and unfinished sheets; earlier successful sheet writes are not described as automatically rolled back"
+      ],
+      "priorEvidence": "P32 seven table contract tests passed: bounds, owner/CAS, safe export, all-sheet export failure, preview/row identities, formulas, partial-save conflict"
+    },
+    {
+      "id": "H1-TABLE-CORRESPONDENCE-NARROW",
+      "route": "/correspondence/index.html",
+      "component": "Sheet controls, own scrolling grid and cell dialog",
+      "sourceReview": "reviewed P32",
+      "liveReview": "P32 root observed only exact cases in liveObservationsP32; other acceptance states remain open",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "correspondence/index.html",
+        "correspondence/grid.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Select longest label: Integrated Study Examples",
+        "Document scrollWidth must fit clientWidth; only .grid owns horizontal table overflow",
+        "Open one existing cell without editing; inspect Cell textarea, Cancel and Save cell; cancel",
+        "Check empty search result and pagination control states"
+      ],
+      "readOnlyGate": "No Add row, Save cell or import Apply action in a layout-only review"
+    },
+    {
+      "id": "H1-TABLE-CORRESPONDENCE-IMPORT",
+      "route": "/correspondence/index.html",
+      "component": "Excel round trip · preview before applying",
+      "sourceReview": "reviewed P32",
+      "liveReview": "P32 root observed only exact cases in liveObservationsP32; other acceptance states remain open",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "correspondence/index.html",
+        "spreadsheet-import.mjs",
+        "spreadsheet-export.mjs"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open Excel disclosure with no selected file; Working Excel file is visible and Preview Excel import / Apply reviewed changes are disabled",
+        "Preview is read-only; file change invalidates stale preview; apply is explicit",
+        "Invalid source workbook, changed headers/order, >12 MB, uncached formula and CAS conflict errors remain readable",
+        "Conflict status names completed and unfinished sheets; earlier successful sheet writes are not described as automatically rolled back"
+      ],
+      "priorEvidence": "P32 seven table contract tests passed: bounds, owner/CAS, safe export, all-sheet export failure, preview/row identities, formulas, partial-save conflict"
+    },
+    {
+      "id": "H1-MEMORY-REVIEW",
+      "route": "/study-memory/index.html",
+      "component": "Source catalogue, relationship table and source links",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "study-memory/index.html",
+        "study-memory/desk.js",
+        "study-memory/style.css"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Review source catalogue finish-line counts and unavailable-count fallback",
+        "Search LU5 and a no-result term; inspect relationship status, source hash and table link",
+        "Check previous/next states without assuming every source row is accepted anatomy"
+      ],
+      "priorEvidence": "P31 live LU5 readout and 390 × 844 view; remaining queries/status variants pending"
+    },
+    {
+      "id": "H1-MEMORY-CORRECTION",
+      "route": "/study-memory/index.html",
+      "component": "Confirm a correction or personal meaning",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "study-memory/index.html",
+        "study-memory/desk.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Inspect all three Note type options, selected relationship label, statement field and status text",
+        "Choose no-source submit error can be tested without a save; do not confirm a private fixture merely for visual coverage",
+        "Conflict/request errors must preserve typed draft and readable message"
+      ],
+      "priorEvidence": "P31 opened correction form without private write; saved/error appearance variants pending"
+    },
+    {
+      "id": "H1-MEMORY-PRIVATE-HISTORY",
+      "route": "/study-memory/index.html",
+      "component": "My confirmed notes & dated studies; What Terra remembers",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "study-memory/index.html",
+        "study-memory/desk.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Inspect existing current/withdrawn note and kept-study cards only if present",
+        "Review revision/source-version labels, edit/withdraw/reopen actions without activation",
+        "Empty/unavailable private memory states and What Terra remembers retain explicit limits"
+      ],
+      "priorEvidence": "P31 live withdrawn fixture history and What Terra remembers; other present/private states pending"
+    },
+    {
+      "id": "H1-METHOD-CARDS",
+      "route": "/terra-methods/",
+      "component": "Available reviewed working methods",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "terra-methods/index.html",
+        "terra-methods/library.js",
+        "terra-methods/library.json",
+        "study-memory/style.css"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open each method listed here; long preformatted guidance must wrap or own its scroll",
+        "Filter by role, palette and a no-result term; clear filter"
+      ],
+      "members": [
+        {
+          "id": "svobodaverse",
+          "title": "Svobodaverse working foundation"
+        },
+        {
+          "id": "tribodaslens",
+          "title": "TriBodasLens coordination"
+        },
+        {
+          "id": "role-analyst",
+          "title": "Analyst"
+        },
+        {
+          "id": "role-researcher",
+          "title": "Researcher"
+        },
+        {
+          "id": "role-svoarchitect",
+          "title": "SvoArchitect"
+        },
+        {
+          "id": "role-bodalantern",
+          "title": "BodaLantern"
+        },
+        {
+          "id": "role-svobuilder",
+          "title": "SvoBuilder"
+        },
+        {
+          "id": "threefold",
+          "title": "Threefold / Twelvefold integration"
+        },
+        {
+          "id": "brightfield-suite",
+          "title": "Brightfield specialty coordination"
+        },
+        {
+          "id": "color-ledger",
+          "title": "Exact twelvefold color identities"
+        },
+        {
+          "id": "brightfield-visual",
+          "title": "Brightfield World-Gate language"
+        },
+        {
+          "id": "radiant",
+          "title": "Radiant whole field"
+        },
+        {
+          "id": "color-skin",
+          "title": "Svobodavibrancy appearance"
+        },
+        {
+          "id": "tribodas-vibrancy",
+          "title": "TriBodas identity accents"
+        }
+      ],
+      "memberCount": 14
+    },
+    {
+      "id": "H1-REFERENCE-CARDS",
+      "route": "/terra-methods/",
+      "component": "References Terra may request by ID",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "terra-methods/library.js",
+        "terra-methods/library.json"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open every listed exact-ID reference and inspect source hash/class/protected status",
+        "Palette JSON is textual source data and retains exact identity numbers and colors"
+      ],
+      "members": [
+        {
+          "id": "svobodaverse-foundation",
+          "title": "Purpose, truth and useful completion"
+        },
+        {
+          "id": "tribodaslens-roles",
+          "title": "The five working roles and Boda’s authority"
+        },
+        {
+          "id": "role-analyst",
+          "title": "Analyst working method"
+        },
+        {
+          "id": "role-researcher",
+          "title": "Researcher working method"
+        },
+        {
+          "id": "role-svoarchitect",
+          "title": "SvoArchitect working method"
+        },
+        {
+          "id": "role-bodalantern",
+          "title": "BodaLantern working method"
+        },
+        {
+          "id": "role-svobuilder",
+          "title": "SvoBuilder working method"
+        },
+        {
+          "id": "threefold-identity-and-memory",
+          "title": "Form, Motion, Meaning and typed correspondence"
+        },
+        {
+          "id": "brightfield-suite-routing",
+          "title": "Brightfield specialty routing and protected content"
+        },
+        {
+          "id": "color-ledger-profile-rules",
+          "title": "Twelve Brightfield families and two preserved profiles"
+        },
+        {
+          "id": "palette-ledger-v1.1",
+          "title": "Exact palette data · ledger-v1.1"
+        },
+        {
+          "id": "palette-uploaded-2026-10-25",
+          "title": "Exact palette data · uploaded-2026-10-25"
+        },
+        {
+          "id": "brightfield-world-gate",
+          "title": "Brightfield World-Gate art direction and geometry limits"
+        },
+        {
+          "id": "radiant-whole-field",
+          "title": "Radiant whole-field identity"
+        },
+        {
+          "id": "hearth-vibrancy",
+          "title": "Memory Hearth appearance versus twelvefold identity"
+        },
+        {
+          "id": "tribodas-seat-identity",
+          "title": "TriBodas seat identities"
+        },
+        {
+          "id": "elbow-source-contract",
+          "title": "Elbow source identities and acceptance boundary"
+        }
+      ],
+      "memberCount": 17,
+      "priorEvidence": "P31 live elbow-source-contract only; other reference cards pending"
+    },
+    {
+      "id": "H1-METHOD-PROVENANCE-SEARCH",
+      "route": "/terra-methods/",
+      "component": "Coverage and exact-source provenance; Search the published table foundation",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Fixed standalone Blue reading theme; main-app appearance controls do not recolor this independent document"
+      ],
+      "sourceFiles": [
+        "terra-methods/index.html",
+        "terra-methods/library.js"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Open coverage and inspect all source ID/hash/locator rows",
+        "Search LU5 and a no-match query; inspect excerpt cells, omitted-column note and Open source table",
+        "Unavailable search reports no records changed; source IDs and paths wrap at narrow width"
+      ],
+      "memberCount": {
+        "sourceRecords": 18
+      },
+      "priorEvidence": "P31 live LU5 source excerpt and narrow view; no-result/error/provenance variants remain pending"
+    },
+    {
+      "id": "H1-AUDIT-NESTED",
+      "route": "/#audit-trail",
+      "component": "Calendar hierarchy, major-subject view, ZIP collection and original readers",
+      "sourceReview": "reviewed P32",
+      "liveReview": "pending; inherited bounded observations do not close this group",
+      "appearance": [
+        "Crystal Clarity",
+        "Vibrant Hue",
+        "Original/reset retained"
+      ],
+      "sourceFiles": [
+        "audit-trail.js",
+        "audit-trail.css"
+      ],
+      "acceptance": [
+        "Open and close with pointer and keyboard",
+        "Check summary, body, links, muted metadata and focus ink",
+        "Check normal viewport and 390 × 844 narrow layout",
+        "Do not save private edits or import documents merely to inspect appearance",
+        "Expand year → month → clipped week → day → original; then use subject grouping and query",
+        "Open one supplied ZIP-file reader and a dated original; source hash/status remains visible",
+        "Leaving route aborts pending reads; return can retry; errors remain readable",
+        "Existing originals are one record regardless of cross-topic membership"
+      ],
+      "priorEvidence": "Prior top-level Audit live checks retained; P32 eleven isolated collection/grouping/lazy retry tests passed; all original texts are not reopened live by this report"
+    }
+  ],
+  "liveObservationsP32": [
+    {
+      "caseIds": [
+        "H1-TABLE-MATRIX-NARROW",
+        "H1-TABLE-MATRIX-IMPORT"
+      ],
+      "route": "/matrix-table/index.html",
+      "viewport": "390x844 override; document375px",
+      "result": "Observed loaded16_DEPENDENCIES_AND_HANDOFFS,250matchingrows/page1of10, open empty Excel disclosure. Document client/scroll375/375; grid336/1664 owns horizontal scroll. Preview/Apply disabled; no file/upload/private save."
+    },
+    {
+      "caseIds": [
+        "H1-TABLE-CORRESPONDENCE-NARROW",
+        "H1-TABLE-CORRESPONDENCE-IMPORT"
+      ],
+      "route": "/correspondence/index.html",
+      "viewport": "390x844 override; document375px",
+      "result": "Observed loaded Integrated Study Examples12rows, open empty Excel disclosure. Document client/scroll375/375; grid336/1024 owns horizontal scroll. Preview/Apply disabled. Earlier Support Target Review empty disclosure also observed; no file/private save."
+    },
+    {
+      "caseIds": [
+        "H1-GOV-DOCUMENT-READERS",
+        "H1-GOV-DOCUMENT-CONTROLS"
+      ],
+      "route": "/#matrix",
+      "viewport": "normal",
+      "result": "Opened all4 provided source readers, showed archived toggle, inspected original/text actions and source text in Crystal Clarity and Vibrant Hue. Reader ink rgb225,234,245 on rgb12,28,48 in both. Original/reset selected afterward. No new white reading backplate found. Archived private document state absent, not passed; importer/restore/error/narrow variants remain."
+    }
+  ],
+  "nextBoundedGate": [
+    {
+      "id": "P33-LIVE-1",
+      "route": "/#matrix",
+      "caseIds": [
+        "H1-GOV-DECK"
+      ],
+      "state": "Open the22 preserved sheet summaries in both appearances, then targeted narrow checks; no private writes"
+    },
+    {
+      "id": "P33-LIVE-2",
+      "route": "/terra-methods/",
+      "caseIds": [
+        "H1-METHOD-CARDS",
+        "H1-REFERENCE-CARDS"
+      ],
+      "state": "Open listed14 methods and17 references, record exact named members; source text and hashes remain readable"
+    }
+  ],
+  "outsideThisFiniteInventory": [
+    "New P32 Guide welcome changes and live consultation are owned by root/SvoArchitect.",
+    "Full per-file App Knowledge download acceptance, including previous timeout, remains its own linked-document gate.",
+    "Forearm review/witness are linked Body study documents, not proof of Hearth 10 sweep completion.",
+    "Home realm keys and Audit top-level prior observations remain recorded in status.json; no new whole-route completion is inferred."
+  ]
+}

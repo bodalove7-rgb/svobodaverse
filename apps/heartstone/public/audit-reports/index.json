@@ -1,7 +1,1699 @@
 {
   "schema": "svobodaverse-audit-trail/1",
-  "asOf": "2026-11-01 America/Phoenix",
+  "asOf": "2026-11-14 America/Phoenix",
   "reports": [
+    {
+      "id": "svobo-sol-image-acceptance-2026-11-14",
+      "title": "Svobo-Sol · Live image-prompt acceptance",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "governance",
+        "images"
+      ],
+      "filename": "Svobo_Sol_Image_Acceptance_2026-11-14.md",
+      "path": "audit-reports/Svobo_Sol_Image_Acceptance_2026-11-14.md",
+      "bytes": 1854,
+      "sha256": "e2e32342327089fdc24044e9d9645d1b99e1ba2383597999fdb14d54e76e4ed2"
+    },
+    {
+      "id": "svobo-sol-heartstone-trial-2026-11-14",
+      "title": "Svobo-Sol · HeartStone trial",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "governance",
+        "images",
+        "first-breath"
+      ],
+      "filename": "Svobo_Sol_HeartStone_Trial_2026-11-14.md",
+      "path": "audit-reports/Svobo_Sol_HeartStone_Trial_2026-11-14.md",
+      "bytes": 2975,
+      "sha256": "74c746a786a4519d8887d1aa83989d5faba89b9021570088558620762cf98c30"
+    },
+    {
+      "id": "guide-reply-standard-sky-calendar-2026-11-14",
+      "title": "Svobo-Guide reply standard and HeartStone sky calendar",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "cosmic-clock",
+        "governance",
+        "first-breath"
+      ],
+      "filename": "Guide_Reply_Standard_and_Sky_Calendar_2026-11-14.md",
+      "path": "audit-reports/Guide_Reply_Standard_and_Sky_Calendar_2026-11-14.md",
+      "bytes": 3931,
+      "sha256": "915fa50e6e99d39d52b57547ad71abd0dc4fa864f02f2f42329254493eee4787"
+    },
+    {
+      "id": "guide-mode-lung-labels-2026-11-14",
+      "title": "Guide Mode · Lung group live check and labels",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "body",
+        "governance"
+      ],
+      "filename": "Guide_Mode_Lung_Labels_2026-11-14.md",
+      "path": "audit-reports/Guide_Mode_Lung_Labels_2026-11-14.md",
+      "bytes": 2344,
+      "sha256": "91c4f6c5e6aebd45458d4a15ccaf66abec79918bf163e59e86527906a6bbd622"
+    },
+    {
+      "id": "guide-mode-multiple-points-2026-11-14",
+      "title": "Guide Mode · Multiple Body points and memory continuity",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "body",
+        "governance"
+      ],
+      "filename": "Guide_Mode_Multiple_Points_2026-11-14.md",
+      "path": "audit-reports/Guide_Mode_Multiple_Points_2026-11-14.md",
+      "bytes": 4298,
+      "sha256": "03e0cc3cbc19ede346bf0c8f8ec92087f7b632b1defd033ded313a25ac557ed1"
+    },
+    {
+      "id": "guide-mode-body-2026-11-14",
+      "title": "Guide Mode · Body point and conversation organization",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "body",
+        "governance"
+      ],
+      "filename": "Guide_Mode_Body_2026-11-14.md",
+      "path": "audit-reports/Guide_Mode_Body_2026-11-14.md",
+      "bytes": 3886,
+      "sha256": "00985c800965fbcb9b44bdde3c9c262ec5c64e0e2ee4e931f8910e5a0c3c3a9f"
+    },
+    {
+      "id": "guide-mode-clock-2026-11-14",
+      "title": "Guide Mode · Cosmic Clock and response context",
+      "kind": "audit",
+      "date": "2026-11-14",
+      "tags": [
+        "terra",
+        "governance",
+        "body"
+      ],
+      "filename": "Guide_Mode_Clock_2026-11-14.md",
+      "path": "audit-reports/Guide_Mode_Clock_2026-11-14.md",
+      "bytes": 3162,
+      "sha256": "04bd021de3b117bde90fdc47cbf82d27dc4102e5b087997ff93708b7e330001d"
+    },
+    {
+      "id": "phase6-35-brightfield-movement-2026-11-12",
+      "title": "Phase6 build35 · Brightfield movement transfer",
+      "kind": "audit",
+      "date": "2026-11-12",
+      "tags": [
+        "movement",
+        "body",
+        "health",
+        "terra"
+      ],
+      "filename": "Brightfield_Movement_Transfer_2026-11-12_P35.md",
+      "path": "audit-reports/Brightfield_Movement_Transfer_2026-11-12_P35.md",
+      "bytes": 4959,
+      "sha256": "4af5cc7c4c99c3cc2d8dad84f1b46a623357a2faef2018864919a32008b95d5e"
+    },
+    {
+      "id": "phase6-34-wrist-live-2026-11-11",
+      "title": "Phase6 build34 · Wrist live teaching acceptance",
+      "kind": "audit",
+      "date": "2026-11-11",
+      "tags": [
+        "movement",
+        "body",
+        "health"
+      ],
+      "filename": "Wrist_Live_Acceptance_2026-11-11_P34.md",
+      "path": "audit-reports/Wrist_Live_Acceptance_2026-11-11_P34.md",
+      "bytes": 4233,
+      "sha256": "7ef42c4bfa2cf4c82364dc0e9aca1336000a9f85b492429988ed102815ba0b30"
+    },
+    {
+      "id": "phase6-34-wrist-2026-11-11",
+      "title": "Phase6 build34 · Isolated educational wrist viewer",
+      "kind": "audit",
+      "date": "2026-11-11",
+      "tags": [
+        "movement",
+        "body",
+        "health",
+        "terra"
+      ],
+      "filename": "Wrist_Viewer_2026-11-11_P34.md",
+      "path": "audit-reports/Wrist_Viewer_2026-11-11_P34.md",
+      "bytes": 4658,
+      "sha256": "b690ec57e3f250bf5c4c73fe93f055405ba7521a96fa9bb60daea9b0775c3581"
+    },
+    {
+      "id": "phase6-33-live-2026-11-11",
+      "title": "Phase6 build33 live acceptance — saved original, Resume and Image adapter",
+      "kind": "audit",
+      "date": "2026-11-11",
+      "tags": [
+        "terra",
+        "ledger",
+        "image",
+        "movement",
+        "health"
+      ],
+      "filename": "Phase6_33_Live_Acceptance_2026-11-11.md",
+      "path": "audit-reports/Phase6_33_Live_Acceptance_2026-11-11.md",
+      "bytes": 4656,
+      "sha256": "6f4e186df98645f2a9a7b1bf5497edf111bee7d0f50c1a12b2448884a3b46413"
+    },
+    {
+      "id": "phase6-33-2026-11-10",
+      "title": "Phase6 build33 — Resume, saved-original response and wrist specification",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "terra",
+        "body",
+        "movement",
+        "governance",
+        "health"
+      ],
+      "filename": "Phase6_33_2026-11-10.md",
+      "path": "audit-reports/Phase6_33_2026-11-10.md",
+      "bytes": 10345,
+      "sha256": "a6b0dbdf123def1363105321b90b6eed59ce5d6b53f2b8bba95581dbc6525e03"
+    },
+    {
+      "id": "guide-resume-p33",
+      "title": "Svobo-Guide — Resume/Why and original journal response doorway",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "terra",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Svobo_Guide_Resume_2026-11-10_P33.md",
+      "path": "audit-reports/Svobo_Guide_Resume_2026-11-10_P33.md",
+      "bytes": 12453,
+      "sha256": "2a582bb37d3faa117381dfa0234d385487b093e051127dc172f5f8f4626b0de0"
+    },
+    {
+      "id": "wrist-coupling-p33",
+      "title": "Wrist — executable ownership, seams and coupling specification",
+      "kind": "proposal",
+      "date": "2026-11-10",
+      "tags": [
+        "body",
+        "movement"
+      ],
+      "filename": "Wrist_Ownership_Coupling_2026-11-10_P33.md",
+      "path": "audit-reports/Wrist_Ownership_Coupling_2026-11-10_P33.md",
+      "bytes": 13089,
+      "sha256": "5b8ee5c8bdc181e43d58c896affb3c3e6718dd1893d5a5ab26be110760778cf8"
+    },
+    {
+      "id": "relationships-p33",
+      "title": "Relationship continuity —36 native hand source rows",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "correspondence",
+        "body",
+        "terra"
+      ],
+      "filename": "Relationship_Continuity_2026-11-10_P33.md",
+      "path": "audit-reports/Relationship_Continuity_2026-11-10_P33.md",
+      "bytes": 11315,
+      "sha256": "4d0097d798aebf73eddc3ee9e53981d14d765775e05d26fbd6d95680b843836c"
+    },
+    {
+      "id": "app-health-p33",
+      "title": "App health —53-member Hearth1 continuation cohort",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "health",
+        "governance"
+      ],
+      "filename": "App_Health_2026-11-10_P33.md",
+      "path": "audit-reports/App_Health_2026-11-10_P33.md",
+      "bytes": 10536,
+      "sha256": "91973c60c2ac3a02d2fcad3c0dab70bb48485e0126a1f411c6ac54d934cc847b"
+    },
+    {
+      "id": "phase6-32-2026-11-10",
+      "title": "Phase6 build32 — Guide companion, exact sources and wrist frame gate",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "terra",
+        "body",
+        "movement",
+        "governance",
+        "health"
+      ],
+      "filename": "Phase6_32_2026-11-10.md",
+      "path": "audit-reports/Phase6_32_2026-11-10.md",
+      "bytes": 8836,
+      "sha256": "53ed2971444c57a5b9afcd11c4f732f724d59f7d4263fccaeb8f0ac09ec78e00"
+    },
+    {
+      "id": "svobo-guide-companion-p32",
+      "title": "Svobo-Guide — quiet welcome, page help and finite growth plan",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "terra",
+        "governance",
+        "health"
+      ],
+      "filename": "Svobo_Guide_Companion_2026-11-10_P32.md",
+      "path": "audit-reports/Svobo_Guide_Companion_2026-11-10_P32.md",
+      "bytes": 8705,
+      "sha256": "d2fcb3a5f6bfbd1889e244ab62717d4eea59297dc4f8a1bb9c00a8ede31bede2"
+    },
+    {
+      "id": "wrist-source-frame-p32",
+      "title": "Wrist — bilateral source/frame review and retained point owners",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "body",
+        "movement"
+      ],
+      "filename": "Wrist_Source_Frame_2026-11-10_P32.md",
+      "path": "audit-reports/Wrist_Source_Frame_2026-11-10_P32.md",
+      "bytes": 11063,
+      "sha256": "fbb824ca5cb02db4e258d155dce4f44761a4af6df61137f346ebf524c795b1de"
+    },
+    {
+      "id": "relationship-continuity-p32",
+      "title": "Relationship continuity —18 exact wrist source rows",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "correspondence",
+        "body",
+        "terra"
+      ],
+      "filename": "Relationship_Continuity_2026-11-10_P32.md",
+      "path": "audit-reports/Relationship_Continuity_2026-11-10_P32.md",
+      "bytes": 7608,
+      "sha256": "b2f8e6c8a90fc3544ab6eaceb20b4fd960c88f35204b3db4251d42b5d445fef9"
+    },
+    {
+      "id": "app-health-p32",
+      "title": "App health — finite Hearth1 acceptance inventory",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "health",
+        "governance",
+        "terra"
+      ],
+      "filename": "App_Health_2026-11-10_P32.md",
+      "path": "audit-reports/App_Health_2026-11-10_P32.md",
+      "bytes": 12785,
+      "sha256": "758163915520ccac7409d50878c3b541e19d64fced8f355940a524609ca6ad7e"
+    },
+    {
+      "id": "phase6-31-2026-11-10",
+      "title": "Phase 6 build31 — Wrist foundation, Guide follow-up and Hearth1",
+      "kind": "audit",
+      "date": "2026-11-10",
+      "tags": [
+        "body",
+        "movement",
+        "terra",
+        "health",
+        "governance"
+      ],
+      "filename": "Phase6_31_2026-11-10.md",
+      "path": "audit-reports/Phase6_31_2026-11-10.md",
+      "bytes": 8065,
+      "sha256": "f75adf3e7e1a0b645117e0155b21b8a28a60ed32591c92bb6c7cfb58d69721c5"
+    },
+    {
+      "id": "wrist-foundation-p31",
+      "title": "Wrist foundation — finite movement planning",
+      "kind": "proposal",
+      "date": "2026-11-10",
+      "tags": [
+        "body",
+        "movement",
+        "terra",
+        "health",
+        "governance"
+      ],
+      "filename": "Wrist_Foundation_2026-11-10_P31.md",
+      "path": "audit-reports/Wrist_Foundation_2026-11-10_P31.md",
+      "bytes": 3985,
+      "sha256": "536948f5dc3ce47c21c2eab461a979e908c9e4aae2ddad4dfe71f1df63fe31d8"
+    },
+    {
+      "id": "phase6-30-2026-11-10",
+      "title": "Phase 6 build30 — One mineral pilot and durable elbow handoff",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "movement",
+        "lapidis",
+        "correspondence",
+        "terra",
+        "health"
+      ],
+      "filename": "Phase6_30_2026-11-10.md",
+      "path": "audit-reports/Phase6_30_2026-11-10.md",
+      "bytes": 14359,
+      "sha256": "55beb1a5cf1b33ac16c7cc7a23833f5771a5142e0ca1857601c1e3e0d67b5c8c"
+    },
+    {
+      "id": "mineral-periodic-review-p30",
+      "title": "Mineral and Periodic Temples — 1,008-entry review and family proposals",
+      "date": "2026-11-10",
+      "kind": "proposal",
+      "tags": [
+        "lapidis",
+        "correspondence",
+        "governance"
+      ],
+      "filename": "Mineral_Periodic_Review_2026-11-10_P30.md",
+      "path": "audit-reports/Mineral_Periodic_Review_2026-11-10_P30.md",
+      "bytes": 14702,
+      "sha256": "540d314b57783ba5fde30a3f3cfe8a9286097c69fd629562ec9ea41b88fa10c9"
+    },
+    {
+      "id": "mineral-integration-map-p30",
+      "title": "Mineral integration map — 29 surfaces and reusable checklist",
+      "date": "2026-11-10",
+      "kind": "proposal",
+      "tags": [
+        "lapidis",
+        "body",
+        "correspondence",
+        "health"
+      ],
+      "filename": "Mineral_Integration_Map_2026-11-10_P30.md",
+      "path": "audit-reports/Mineral_Integration_Map_2026-11-10_P30.md",
+      "bytes": 11036,
+      "sha256": "0e5eaefd2628f02398fb63c290828c66e8fe7a35af75d0b9089bc9a7e71c7bc2"
+    },
+    {
+      "id": "phase6-29-2026-11-10",
+      "title": "Phase 6 build29 — Finite elbow release and image receipts",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "body",
+        "governance",
+        "health"
+      ],
+      "filename": "Phase6_29_2026-11-10.md",
+      "path": "audit-reports/Phase6_29_2026-11-10.md",
+      "bytes": 9623,
+      "sha256": "ab200ef9ba7a5431bb3b76eaf784f80c2abdc314c8f52f21d733995f2d7ad856"
+    },
+    {
+      "id": "elbow-suitability-p29-2026-11-10",
+      "title": "Elbow source suitability and ownership/reset receipt",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "movement"
+      ],
+      "filename": "Elbow_Suitability_2026-11-10_P29.md",
+      "path": "audit-reports/Elbow_Suitability_2026-11-10_P29.md",
+      "bytes": 12542,
+      "sha256": "50f9d1905b97226e868ea9b07c709baecaec16888ca07d1db74081d84a3d1c9c"
+    },
+    {
+      "id": "image-local-loop-p29-2026-11-10",
+      "title": "Local image settings receipts and Qwen finish gate",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "image-resonance"
+      ],
+      "filename": "Image_Local_Loop_2026-11-10_P29.md",
+      "path": "audit-reports/Image_Local_Loop_2026-11-10_P29.md",
+      "bytes": 7954,
+      "sha256": "acd184c29fe1f42725dd3bbb48c1c056f2e7c7c5015524b7d3438f42f52a7022"
+    },
+    {
+      "id": "relationship-nominations-p29-2026-11-10",
+      "title": "Source relationships and first native Body nominations",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "correspondence",
+        "ledger"
+      ],
+      "filename": "Relationship_Nominations_2026-11-10_P29.md",
+      "path": "audit-reports/Relationship_Nominations_2026-11-10_P29.md",
+      "bytes": 9421,
+      "sha256": "e54daf0d2790155f4a73f3738c8f83ae25200bf30f5f5666ff1340e96f971c26"
+    },
+    {
+      "id": "app-health-p29-2026-11-10",
+      "title": "Elbow review, planner continuity and scoped app health",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "health",
+        "governance"
+      ],
+      "filename": "App_Health_2026-11-10_P29.md",
+      "path": "audit-reports/App_Health_2026-11-10_P29.md",
+      "bytes": 10135,
+      "sha256": "3219f0e9b45b22e7d70bcc7a98809d6fea2d09296304680f742f82a421785f72"
+    },
+    {
+      "id": "phase6-28-2026-11-10",
+      "title": "Phase 6 build28 — Shared Guide, image workflow and app knowledge",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "body",
+        "governance"
+      ],
+      "filename": "Phase6_28_2026-11-10.md",
+      "path": "audit-reports/Phase6_28_2026-11-10.md",
+      "bytes": 12666,
+      "sha256": "0c15f34ae936c47ed246ad00467ad083c16f079ddf37ba0b63f654f28d3c4c22"
+    },
+    {
+      "id": "app-knowledge-p28-2026-11-10",
+      "title": "Updateable app knowledge library",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "correspondence"
+      ],
+      "filename": "App_Knowledge_2026-11-10_P28.md",
+      "path": "audit-reports/App_Knowledge_2026-11-10_P28.md",
+      "bytes": 9754,
+      "sha256": "32384a559850e3f56a7f4f7769118e7897e971cc3be566f3e83d107e250a32b2"
+    },
+    {
+      "id": "resource-body-p28-2026-11-10",
+      "title": "Oils and plants — primary and helper Body study anchors",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "correspondence"
+      ],
+      "filename": "Resource_Body_2026-11-10_P28.md",
+      "path": "audit-reports/Resource_Body_2026-11-10_P28.md",
+      "bytes": 11825,
+      "sha256": "94fe7d986f84413dcee02614c10ac8af6c2698496d7358fbbfc1fbf8144055f0"
+    },
+    {
+      "id": "image-guide-p28-2026-11-10",
+      "title": "Svobo-Guide and Image Resonance prompt workflow",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "image-resonance"
+      ],
+      "filename": "Image_Guide_2026-11-10_P28.md",
+      "path": "audit-reports/Image_Guide_2026-11-10_P28.md",
+      "bytes": 10889,
+      "sha256": "2048b3614454094ef4a61d0552b09a6fdd05cab8689bff40e4fbce909098d419"
+    },
+    {
+      "id": "svobodex-health-p28-2026-11-10",
+      "title": "Shared Svobodex Guide and app health",
+      "date": "2026-11-10",
+      "kind": "audit",
+      "tags": [
+        "health",
+        "terra"
+      ],
+      "filename": "App_Health_Svobodex_2026-11-10_P28.md",
+      "path": "audit-reports/App_Health_Svobodex_2026-11-10_P28.md",
+      "bytes": 7012,
+      "sha256": "2fe90b944d6c713d8a78a107046a2e548d04a8d5b8e36f3af21218aecb6238b5"
+    },
+    {
+      "id": "phase6-27-2026-11-09",
+      "title": "Phase 6 build27 — Rhythms, Boda Vibe and full source access",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "body",
+        "governance"
+      ],
+      "filename": "Phase6_27_2026-11-09.md",
+      "path": "audit-reports/Phase6_27_2026-11-09.md",
+      "bytes": 10495,
+      "sha256": "d5d8771bd61a9f26f0384bfbbecef00fb978121d657e03d8423a8724da128f30"
+    },
+    {
+      "id": "clock-ledger-p27-2026-11-09",
+      "title": "Event clocks and Boda Vibe memory contracts",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "first-breath"
+      ],
+      "filename": "Clock_Ledger_2026-11-09_P27.md",
+      "path": "audit-reports/Clock_Ledger_2026-11-09_P27.md",
+      "bytes": 10251,
+      "sha256": "7a7d43683a56901bdec9d23e707c87d18d2b5047202c427c699f825a3ac6c5e7"
+    },
+    {
+      "id": "source-coverage-2026-11-09-p27",
+      "title": "Full published-source access and resource evidence",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "correspondence"
+      ],
+      "filename": "Source_Coverage_2026-11-09_P27.md",
+      "path": "audit-reports/Source_Coverage_2026-11-09_P27.md",
+      "bytes": 9370,
+      "sha256": "cd4ba62960c6b4c5c50b1520a61d44e22b31099c371af4c63f798e74e2f7fe17"
+    },
+    {
+      "id": "five-elements-vibe-2026-11-09-p27",
+      "title": "Five Elements navigator and Boda Vibe rules",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "field-lens",
+        "body",
+        "meridians"
+      ],
+      "filename": "Five_Elements_Vibe_2026-11-09_P27.md",
+      "path": "audit-reports/Five_Elements_Vibe_2026-11-09_P27.md",
+      "bytes": 11423,
+      "sha256": "c70b76290718571171cf716665c46ba65302ee19266868aa98e38bc8124283a8"
+    },
+    {
+      "id": "hearth-health-2026-11-09-p27",
+      "title": "Hearth1 linked-card health and mini rhythm clocks",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "health",
+        "governance"
+      ],
+      "filename": "Hearth_Health_2026-11-09_P27.md",
+      "path": "audit-reports/Hearth_Health_2026-11-09_P27.md",
+      "bytes": 9341,
+      "sha256": "207229b49385ed25f3f52ecf8fb75e0f8b70fec85b7dec8f3cb780c3ad8e8dcf"
+    },
+    {
+      "id": "phase6-26-2026-11-09",
+      "title": "Phase 6 build26 — Svobo-Guide, finite elbow & twelve-hearth sweep",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "body",
+        "health",
+        "governance"
+      ],
+      "filename": "Phase6_26_2026-11-09.md",
+      "path": "audit-reports/Phase6_26_2026-11-09.md",
+      "bytes": 13580,
+      "sha256": "1b21f7d5b29a83160fc3828e59d01bf4e491ff2491d42d92842ef3f9920817bf"
+    },
+    {
+      "id": "svobo-guide-p26-2026-11-09",
+      "title": "Svobo-Guide · journal completion, unified chat & Body context",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "terra",
+        "ledger",
+        "field-lens",
+        "first-breath"
+      ],
+      "filename": "Svobo_Guide_Integration_2026-11-09_P26.md",
+      "path": "audit-reports/Svobo_Guide_Integration_2026-11-09_P26.md",
+      "bytes": 11647,
+      "sha256": "b7441f7016ebff2fc353b6809a6ea008b1738661819749174bbe07584f44fd72"
+    },
+    {
+      "id": "relationship-increment-p26-2026-11-09",
+      "title": "Relationships · complete named-landmark source table & continuity",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "ledger",
+        "body",
+        "sources"
+      ],
+      "filename": "Relationship_Increment_2026-11-09_P26.md",
+      "path": "audit-reports/Relationship_Increment_2026-11-09_P26.md",
+      "bytes": 6945,
+      "sha256": "42015f8cf4ea6be4e3a46d6ccbe66e58fe1e86977b068f3dae27e206c9a45a65"
+    },
+    {
+      "id": "elbow-construction-p26-2026-11-09",
+      "title": "Elbow · finite construction decision &18-pose sensitivity",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "body",
+        "sources"
+      ],
+      "filename": "Elbow_Construction_Decision_2026-11-09_P26.md",
+      "path": "audit-reports/Elbow_Construction_Decision_2026-11-09_P26.md",
+      "bytes": 10988,
+      "sha256": "53c70c49628adce84d00c69d0d3d3f5594b5c8fb06fd8ec5bac2290392b88de1"
+    },
+    {
+      "id": "hearth-sweep-p26-2026-11-09",
+      "title": "Twelve-hearth color sweep · Hearth1 and scoped app health",
+      "date": "2026-11-09",
+      "kind": "roadmap",
+      "tags": [
+        "governance",
+        "health",
+        "color"
+      ],
+      "filename": "Hearth_Sweep_Health_2026-11-09_P26.md",
+      "path": "audit-reports/Hearth_Sweep_Health_2026-11-09_P26.md",
+      "bytes": 9827,
+      "sha256": "df6697b5cae5f0d8e5895ba69b97004f6611e6973d17ec40ee5c1c7ae5d2b21a"
+    },
+    {
+      "id": "phase6-25-2026-11-09",
+      "title": "Phase 6 build25 — Governance archive, Terra memory & elbow comparisons",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "terra",
+        "ledger",
+        "body",
+        "health"
+      ],
+      "filename": "Phase6_25_2026-11-09.md",
+      "path": "audit-reports/Phase6_25_2026-11-09.md",
+      "bytes": 13134,
+      "sha256": "f413e62f9c7c75c60aab3c3a6c140563125a4b04f6cee24ce440707848f1854a"
+    },
+    {
+      "id": "terra-experience-p25-2026-11-09",
+      "title": "Terra · everyday companion and app-integration roadmap",
+      "date": "2026-11-09",
+      "kind": "roadmap",
+      "tags": [
+        "terra",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Terra_Experience_Roadmap_2026-11-09_P25.md",
+      "path": "audit-reports/Terra_Experience_Roadmap_2026-11-09_P25.md",
+      "bytes": 18375,
+      "sha256": "5ba2b3b743fa4b48b8400d631c4201c420721c8cbc682be6f42d6e53f819e2a9"
+    },
+    {
+      "id": "relationship-increment-p25-2026-11-09",
+      "title": "Relationship registry increment — named landmarks, study sets & continuity",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "ledger",
+        "body",
+        "sources"
+      ],
+      "filename": "Relationship_Increment_2026-11-09_P25.md",
+      "path": "audit-reports/Relationship_Increment_2026-11-09_P25.md",
+      "bytes": 7079,
+      "sha256": "a479fbb5817b008142955de040f42ec6571b669c3be0d3a5077a60af6c20ca8a"
+    },
+    {
+      "id": "elbow-center-construction-p25-2026-11-09",
+      "title": "Elbow · expanded source patches, center construction & dual movement meaning",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "body",
+        "movement",
+        "research"
+      ],
+      "filename": "Elbow_Center_Construction_2026-11-09_P25.md",
+      "path": "audit-reports/Elbow_Center_Construction_2026-11-09_P25.md",
+      "bytes": 13054,
+      "sha256": "a8021daf88b6a9eb627abc4bab446f5bea31ee82255089d431ec97cf56bd7520"
+    },
+    {
+      "id": "app-health-p25-2026-11-09",
+      "title": "App health · lifecycle, assets and bounded Terra review",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "health",
+        "terra",
+        "body"
+      ],
+      "filename": "App_Health_2026-11-09_P25.md",
+      "path": "audit-reports/App_Health_2026-11-09_P25.md",
+      "bytes": 9943,
+      "sha256": "6c871970ae63571a91cbd7d6c69a10de1705c87008d3100576152c6be352c327"
+    },
+    {
+      "id": "phase6-24-2026-11-09",
+      "title": "Phase6 build24 — source retrieval, recall controls & elbow evidence",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "movement",
+        "health"
+      ],
+      "filename": "Phase6_24_2026-11-09.md",
+      "path": "audit-reports/Phase6_24_2026-11-09.md",
+      "bytes": 7397,
+      "sha256": "d010c8422147c8605acd1108f495ae93812427e9b727cb5de45bb9785f737145"
+    },
+    {
+      "id": "elbow-landmark-review-p24-2026-11-09",
+      "title": "Elbow · measured patches and finite calibration gate",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "terra",
+        "ledger",
+        "movement",
+        "health"
+      ],
+      "filename": "Elbow_Landmark_Review_2026-11-09_P24.md",
+      "path": "audit-reports/Elbow_Landmark_Review_2026-11-09_P24.md",
+      "bytes": 9732,
+      "sha256": "4ef53fbaf2113cd3fb147bee0ae9029ea79a6a5936983b631d6868956d6e10ea"
+    },
+    {
+      "id": "phase6-23-2026-11-09",
+      "title": "Phase 6 build 23 — Terra methods, reference tool & bilateral elbow",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "terra",
+        "ledger",
+        "movement",
+        "health"
+      ],
+      "filename": "Phase6_23_2026-11-09.md",
+      "path": "audit-reports/Phase6_23_2026-11-09.md",
+      "bytes": 12429,
+      "sha256": "b0b1d677762f9b692cc488872ba70d2b9f2fa1e3338788348a866a2b06754f9d"
+    },
+    {
+      "id": "terra-methods-plan-2026-11-09",
+      "title": "Terra Guide · full methods and controlled-tools implementation plan",
+      "date": "2026-11-09",
+      "kind": "roadmap",
+      "tags": [
+        "terra",
+        "ledger",
+        "movement",
+        "health"
+      ],
+      "filename": "Terra_Methods_Implementation_Plan_2026-11-09.md",
+      "path": "audit-reports/Terra_Methods_Implementation_Plan_2026-11-09.md",
+      "bytes": 16470,
+      "sha256": "d85df5f42c5280c4936dd84990223447ee07c914845f54dc3bd3e42dd4f89472"
+    },
+    {
+      "id": "elbow-bilateral-review-2026-11-09",
+      "title": "Elbow source review · four bilateral candidate patches",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "terra",
+        "ledger",
+        "movement",
+        "health"
+      ],
+      "filename": "Elbow_Bilateral_Review_2026-11-09.md",
+      "path": "audit-reports/Elbow_Bilateral_Review_2026-11-09.md",
+      "bytes": 8629,
+      "sha256": "44f5c9853cf4ce21c399c5d7034005b2553086d7bf6379f5599e54bc6b1af334"
+    },
+    {
+      "id": "phase6-22-2026-11-09",
+      "title": "Phase 6 build 22 — Exact-source elbow witnesses & real Terra study",
+      "date": "2026-11-09",
+      "kind": "audit",
+      "tags": [
+        "movement",
+        "body",
+        "terra",
+        "health"
+      ],
+      "filename": "Phase6_22_2026-11-09.md",
+      "path": "audit-reports/Phase6_22_2026-11-09.md",
+      "bytes": 12407,
+      "sha256": "51ad9d9f4751cee194e2a2cdab7be9db2c7db1f88af5c540f0d54b19dc9146ac"
+    },
+    {
+      "id": "elbow-source-2026-11-09",
+      "title": "Elbow source anatomy · finite landmark decision review",
+      "date": "2026-11-09",
+      "kind": "review",
+      "tags": [
+        "movement",
+        "body",
+        "terra",
+        "health"
+      ],
+      "filename": "Elbow_Source_Review_2026-11-09.md",
+      "path": "audit-reports/Elbow_Source_Review_2026-11-09.md",
+      "bytes": 12266,
+      "sha256": "40b9cb2208bedf589354e96158d07dd6f5c4ce1bcd221f340cae19678ae81da6"
+    },
+    {
+      "id": "phase6-21-2026-11-08",
+      "title": "Phase 6 build 21 — Terra chat, memory and movement repair",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "movement",
+        "health",
+        "governance"
+      ],
+      "filename": "Phase6_21_2026-11-08.md",
+      "path": "audit-reports/Phase6_21_2026-11-08.md",
+      "bytes": 9443,
+      "sha256": "9a618d8251427ff22e60abeba4a290a59617b82b23978da8d64369a85aaf5f0c"
+    },
+    {
+      "id": "app-health-2026-11-08",
+      "title": "Four-app health · lifecycle maintenance review",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "movement",
+        "health",
+        "governance"
+      ],
+      "filename": "App_Health_2026-11-08.md",
+      "path": "audit-reports/App_Health_2026-11-08.md",
+      "bytes": 2913,
+      "sha256": "f92a11ea46a2967421af41969ebe598361b9778122b0533d95a4ee1b657385d8"
+    },
+    {
+      "id": "source-coverage-2026-11-08",
+      "title": "Source coverage · finite indexing finish lines",
+      "date": "2026-11-08",
+      "kind": "review",
+      "tags": [
+        "ledger",
+        "movement",
+        "health",
+        "governance"
+      ],
+      "filename": "Source_Coverage_2026-11-08.md",
+      "path": "audit-reports/Source_Coverage_2026-11-08.md",
+      "bytes": 6308,
+      "sha256": "bf617c49e49a656ce23079b07ed2724c7e13ed7482b99ed6cbf1a8ae2e0459a6"
+    },
+    {
+      "id": "movement-wrist-handoff-2026-11-08",
+      "title": "Movement · elbow repair and wrist/thumb/hand handoff",
+      "date": "2026-11-08",
+      "kind": "review",
+      "tags": [
+        "ledger",
+        "movement",
+        "health",
+        "governance"
+      ],
+      "filename": "Movement_Wrist_Handoff_2026-11-08.md",
+      "path": "audit-reports/Movement_Wrist_Handoff_2026-11-08.md",
+      "bytes": 12268,
+      "sha256": "910d471c14a24477eb55e0dabd39eb8a5d6d64d35af3deadc1ad496f03fd3655"
+    },
+    {
+      "id": "phase6-20-2026-11-08",
+      "title": "Phase 6 build 20 — Evidence, personal memory and elbow landmark review",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "memory",
+        "body",
+        "movement",
+        "governance"
+      ],
+      "filename": "Phase6_20_2026-11-08.md",
+      "path": "audit-reports/Phase6_20_2026-11-08.md",
+      "bytes": 9196,
+      "sha256": "0d5d69fb2d3e2a0f940d77e71d53b42eeca4001cd8062e3172595021f2684fe0"
+    },
+    {
+      "id": "phase6-19-2026-11-08",
+      "title": "Phase 6 build 19 — Terra orientation and Body study doors",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "body",
+        "movement",
+        "governance"
+      ],
+      "filename": "Phase6_19_2026-11-08.md",
+      "path": "audit-reports/Phase6_19_2026-11-08.md",
+      "bytes": 9432,
+      "sha256": "e621dba1fcad77ed30cf5dd4700c056b53a659d3bdeceaf167bafdaf3272d1ae"
+    },
+    {
+      "id": "phase6-18-2026-11-08",
+      "title": "Phase 6 build 18 — Ascension Spiral and Terra context",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "governance",
+        "ascension"
+      ],
+      "filename": "Phase6_18_2026-11-08.md",
+      "path": "audit-reports/Phase6_18_2026-11-08.md",
+      "bytes": 6854,
+      "sha256": "b027076be5bc330bced450b2528e10f898d7c8d70f6e10409788789160ac13a4"
+    },
+    {
+      "id": "image-ledger-adapter-review-2026-11-08",
+      "title": "Image Resonance provenance and elbow evidence review",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "governance",
+        "ascension"
+      ],
+      "filename": "Image_Ledger_Adapter_Review_2026-11-08.md",
+      "path": "audit-reports/Image_Ledger_Adapter_Review_2026-11-08.md",
+      "bytes": 6136,
+      "sha256": "ddb659be90a121685940ebec2bd89475046b816cbf265c16b7f277d84e809a9d"
+    },
+    {
+      "id": "ascension-spiral-source-review-2026-11-08",
+      "title": "Ascension Spiral — source review and finite completion proposal",
+      "date": "2026-11-08",
+      "kind": "proposal",
+      "tags": [
+        "ledger",
+        "governance",
+        "ascension"
+      ],
+      "filename": "Ascension_Spiral_Source_Review_2026-11-08.md",
+      "path": "audit-reports/Ascension_Spiral_Source_Review_2026-11-08.md",
+      "bytes": 14982,
+      "sha256": "d4f8b86cad58dedf48cce9689075a5f63b967bc80acb7fc2925280364349a0ed"
+    },
+    {
+      "id": "phase6-17-2026-11-08",
+      "title": "Phase 6 build 17 — Forearm ownership and Pulse study memory",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "movement",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Phase6_17_2026-11-08.md",
+      "path": "audit-reports/Phase6_17_2026-11-08.md",
+      "bytes": 6905,
+      "sha256": "c9c4c3174d1ec3f5157ac04bbf44ecd5875166f03ef685c14f044ae5c93462d3"
+    },
+    {
+      "id": "forearm-landmark-frame-review-2026-11-08",
+      "title": "Forearm landmark/frame requirements and exact ownership inventory",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "movement",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Forearm_Landmark_Frame_Review_2026-11-08.md",
+      "path": "audit-reports/Forearm_Landmark_Frame_Review_2026-11-08.md",
+      "bytes": 8319,
+      "sha256": "4e128eda3cdaabc9771ecbcc5448ba68dece2b8763ae2e157441e319b1ae5f44"
+    },
+    {
+      "id": "pulse-study-preferences-2026-11-08",
+      "title": "Pulse study preferences, repeat awareness and optional Terra context",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "movement",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Pulse_Study_Preferences_2026-11-08.md",
+      "path": "audit-reports/Pulse_Study_Preferences_2026-11-08.md",
+      "bytes": 6380,
+      "sha256": "23554c2c967621a920940cfe66f8753db24ec7ce6a40ced70c26bc5b0e187679"
+    },
+    {
+      "id": "phase6-16-2026-11-08",
+      "title": "Phase 6 build 16 — Project finish checklists and explicit feedback",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "ledger",
+        "movement"
+      ],
+      "filename": "Phase6_16_2026-11-08.md",
+      "path": "audit-reports/Phase6_16_2026-11-08.md",
+      "bytes": 6388,
+      "sha256": "3f9bdc87687aaaf482af54b8a2d4c879b14786186e2307b89c34532c180fea2a"
+    },
+    {
+      "id": "forearm-landmark-source-review-2026-11-08",
+      "title": "Forearm landmark source review — evidence and anatomical blocker",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "ledger",
+        "movement"
+      ],
+      "filename": "Forearm_Landmark_Source_Review_2026-11-08.md",
+      "path": "audit-reports/Forearm_Landmark_Source_Review_2026-11-08.md",
+      "bytes": 5554,
+      "sha256": "2cca41c46cf322f6cd3a893da8f90e920295ecd0324319bc6c6d57a259a3760a"
+    },
+    {
+      "id": "guide-explicit-feedback-2026-11-08",
+      "title": "Explicit Terra response feedback — reversible private choices",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "ledger",
+        "movement"
+      ],
+      "filename": "Guide_Explicit_Feedback_2026-11-08.md",
+      "path": "audit-reports/Guide_Explicit_Feedback_2026-11-08.md",
+      "bytes": 3251,
+      "sha256": "b849b605714c37902546c604d679057e3ed30e3a3857589acec2378e19ea6d6e"
+    },
+    {
+      "id": "phase6-15-2026-11-08",
+      "title": "Phase 6 build 15 — Saved Terra responses and landmark handoff",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "guide",
+        "ledger",
+        "movement"
+      ],
+      "filename": "Phase6_15_2026-11-08.md",
+      "path": "audit-reports/Phase6_15_2026-11-08.md",
+      "bytes": 4438,
+      "sha256": "2fe146d6d791bfe3d6fcf830d09a15c78d9a270cabf5aada847e201c3ccf6244"
+    },
+    {
+      "id": "forearm-landmark-draft-2026-11-08",
+      "title": "Forearm source-landmark draft and finish criteria",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "guide",
+        "ledger",
+        "movement"
+      ],
+      "filename": "Forearm_Landmark_Draft_2026-11-08.md",
+      "path": "audit-reports/Forearm_Landmark_Draft_2026-11-08.md",
+      "bytes": 3575,
+      "sha256": "e6bee936b46193fb9f4f41bf62ec8ed73967a7041204c0b01d481664fb8b5d24"
+    },
+    {
+      "id": "guide-response-jobs-2026-11-08",
+      "title": "Terra response jobs — save, claim and recover",
+      "date": "2026-11-08",
+      "kind": "audit",
+      "tags": [
+        "guide",
+        "ledger",
+        "movement"
+      ],
+      "filename": "Guide_Response_Jobs_2026-11-08.md",
+      "path": "audit-reports/Guide_Response_Jobs_2026-11-08.md",
+      "bytes": 3585,
+      "sha256": "3a7a55ad80c83d21e32afcce22d2975854a1b768038f9e31183a197ead10dbaa"
+    },
+    {
+      "id": "phase6-14-2026-11-07",
+      "title": "Phase 6 build 14 — Secure Terra setup and two live journal tests",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "guide",
+        "ledger",
+        "first-breath"
+      ],
+      "filename": "Phase6_14_2026-11-07.md",
+      "path": "audit-reports/Phase6_14_2026-11-07.md",
+      "bytes": 2883,
+      "sha256": "850ec7ceaef085ff71f560b7e6b29b50033d71fa901ba07f11a90b0b7a6eace1"
+    },
+    {
+      "id": "phase6-13-2026-11-07",
+      "title": "Phase 6 build 13 — Journal context and forearm witnesses",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "body",
+        "guide"
+      ],
+      "filename": "Phase6_13_2026-11-07.md",
+      "path": "audit-reports/Phase6_13_2026-11-07.md",
+      "bytes": 3246,
+      "sha256": "493ac63ce6bd23041c824f6ce7d64558bb8eb5cd0afadc9a28eaf8cc83dc5b99"
+    },
+    {
+      "id": "forearm-endpoint-witnesses-2026-11-07",
+      "title": "Forearm endpoint source witnesses",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "body",
+        "guide"
+      ],
+      "filename": "Forearm_Endpoint_Witnesses_2026-11-07.md",
+      "path": "audit-reports/Forearm_Endpoint_Witnesses_2026-11-07.md",
+      "bytes": 2616,
+      "sha256": "5a76ba1e958908b1fb07457d41065a8fd5aa47b0b204f79ccec6278a133c25d5"
+    },
+    {
+      "id": "journal-response-context-2026-11-07",
+      "title": "Journal-response context — bounded owner history",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "body",
+        "guide"
+      ],
+      "filename": "Journal_Response_Context_2026-11-07.md",
+      "path": "audit-reports/Journal_Response_Context_2026-11-07.md",
+      "bytes": 2912,
+      "sha256": "ac1c2f1392f6e4c43320530a04b2d4b2aebb658dfc5ebf2c81f66fe080237a4e"
+    },
+    {
+      "id": "phase6-12-2026-11-07",
+      "title": "Phase 6 build 12 — Guide orientation and controls",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "guide",
+        "ledger",
+        "qwen"
+      ],
+      "filename": "Phase6_12_2026-11-07.md",
+      "path": "audit-reports/Phase6_12_2026-11-07.md",
+      "bytes": 2072,
+      "sha256": "0b1178552528850407d215a1d21b532751465f2a3844e8e3f371978dc4ac9d1a"
+    },
+    {
+      "id": "guide-orientation-qwen-2026-11-07",
+      "title": "Guide orientation and Qwen readiness",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "guide",
+        "ledger",
+        "qwen"
+      ],
+      "filename": "Guide_Orientation_Qwen_2026-11-07.md",
+      "path": "audit-reports/Guide_Orientation_Qwen_2026-11-07.md",
+      "bytes": 2759,
+      "sha256": "02d72244fa48e548599273fa634f30c2be8125478cb42494237e73ab13db4374"
+    },
+    {
+      "id": "phase6-11-2026-11-07",
+      "title": "Phase 6 build 11 — Forearm axis sensitivity and SvobodeX Guide review",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Phase6_11_2026-11-07.md",
+      "path": "audit-reports/Phase6_11_2026-11-07.md",
+      "bytes": 2178,
+      "sha256": "ba78d8ef3d1deb3113e0b6130ab9dfa8b883b8759e895a52420c3d9a61b2c9bd"
+    },
+    {
+      "id": "svx-terra-guide-2026-11-07",
+      "title": "SvobodeX Terra Guide — live review and ledger implications",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "guide",
+        "svobodex"
+      ],
+      "filename": "SvobodeX_Terra_Guide_Audit_2026-11-07.md",
+      "path": "audit-reports/SvobodeX_Terra_Guide_Audit_2026-11-07.md",
+      "bytes": 5455,
+      "sha256": "184bed978431e4e94ff4435dec5ea64c0dc45d2e6cfac5ea25cd8a0358c5328b"
+    },
+    {
+      "id": "forearm-sensitivity-2026-11-07",
+      "title": "Forearm axis sensitivity — source-geometry study",
+      "date": "2026-11-07",
+      "kind": "research",
+      "tags": [
+        "body",
+        "movement"
+      ],
+      "filename": "Forearm_Axis_Sensitivity_2026-11-07.md",
+      "path": "audit-reports/Forearm_Axis_Sensitivity_2026-11-07.md",
+      "bytes": 3149,
+      "sha256": "a0c15eff2b416edf296aa979ce06f1b93c7c193c80f04f6a7c4cceb892559bf0"
+    },
+    {
+      "id": "phase6-10-2026-11-07",
+      "title": "Phase 6 build 10 — Standalone journey preservation and movement study",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "ledger",
+        "body"
+      ],
+      "filename": "Phase6_10_2026-11-07.md",
+      "path": "audit-reports/Phase6_10_2026-11-07.md",
+      "bytes": 2735,
+      "sha256": "48329f28644828e34508b1f6c581360749ed2b932b39c3e18dc6c3c9cabb9f95"
+    },
+    {
+      "id": "ledger-progress-2026-11-07",
+      "title": "Svoboda-ledger — standalone journey progress",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "ledger",
+        "first-breath"
+      ],
+      "filename": "Svoboda_Ledger_Progress_2026-11-07.md",
+      "path": "audit-reports/Svoboda_Ledger_Progress_2026-11-07.md",
+      "bytes": 5016,
+      "sha256": "e16d740a41549180685d5b3d7d166c2b694f63a4c08dea5b8d3f6bdcb4d32af2"
+    },
+    {
+      "id": "ledger-memory-design-2026-11-07",
+      "title": "Svoboda-ledger — memory and response design",
+      "date": "2026-11-07",
+      "kind": "plan",
+      "tags": [
+        "ledger",
+        "guide"
+      ],
+      "filename": "Svoboda_Ledger_Memory_Design_2026-11-07.md",
+      "path": "audit-reports/Svoboda_Ledger_Memory_Design_2026-11-07.md",
+      "bytes": 5718,
+      "sha256": "eb85e1d2a834ebc5b2d5213104f74e32df67c90b0d3d2331734bbe026b78f85a"
+    },
+    {
+      "id": "elbow-forearm-progress-2026-11-07",
+      "title": "Elbow and forearm — selected point progress",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "movement"
+      ],
+      "filename": "Elbow_Forearm_Progress_2026-11-07.md",
+      "path": "audit-reports/Elbow_Forearm_Progress_2026-11-07.md",
+      "bytes": 6469,
+      "sha256": "837692c578a1c5bc9435a9a067c76fdefed52a3bd80fa511b2e720cc34c4962a"
+    },
+    {
+      "id": "movement-research-2026-11-07",
+      "title": "Svobodaverse Movement — research and proposal",
+      "date": "2026-11-07",
+      "kind": "research",
+      "tags": [
+        "body",
+        "movement"
+      ],
+      "filename": "Svobodaverse_Movement_Research_2026-11-07.md",
+      "path": "audit-reports/Svobodaverse_Movement_Research_2026-11-07.md",
+      "bytes": 12682,
+      "sha256": "4e51f92be3066fa39ef7c470c611bc006496ac2a750cf1fb4cbd0ebcdfe41e80"
+    },
+    {
+      "id": "phase6-09-2026-11-07",
+      "title": "Phase 6 build 09 — Pulse writing library and two review editions",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Phase6_09_2026-11-07.md",
+      "path": "audit-reports/Phase6_09_2026-11-07.md",
+      "bytes": 7698,
+      "sha256": "abc1b89e95d049182a5013bbb7e9b96bc85ef28e951f32147656b1bec9b3b9c7"
+    },
+    {
+      "id": "pulse32-candidate-review-2026-11-07",
+      "title": "Pulse 32 expanded candidate — independent editorial review",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse32_Candidate_Review_2026-11-07.md",
+      "path": "audit-reports/Pulse32_Candidate_Review_2026-11-07.md",
+      "bytes": 13808,
+      "sha256": "445e93247a31b679ee23d4efeb1e9f1b48ddc929802e9d294f148400bcc243c5"
+    },
+    {
+      "id": "pulse-candidate-editorial-review-2026-11-07",
+      "title": "Pulse candidate authoring and source review — 7 November 2026",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse_Candidate_Editorial_Review_2026-11-07.md",
+      "path": "audit-reports/Pulse_Candidate_Editorial_Review_2026-11-07.md",
+      "bytes": 16976,
+      "sha256": "3e416f99dd4e5e07625cdc45f5f4f569d6157a8a0d5afd63222935edd667a8f6"
+    },
+    {
+      "id": "pulse32-source-review-2026-11-07",
+      "title": "Pulse 32 source review — 7 November 2026",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse32_Source_Review_2026-11-07.md",
+      "path": "audit-reports/Pulse32_Source_Review_2026-11-07.md",
+      "bytes": 22814,
+      "sha256": "82eb94adb9a93fddbf00d3473e75668396b0a701a324e71cca4418e02fbbbeda"
+    },
+    {
+      "id": "pulse-corpus-reconciliation-2026-11-07",
+      "title": "Pulse corpus reconciliation and editorial review — 7 November 2026",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse_Corpus_Reconciliation_2026-11-07.md",
+      "path": "audit-reports/Pulse_Corpus_Reconciliation_2026-11-07.md",
+      "bytes": 18441,
+      "sha256": "5176dd3bfac10ee98e3002cd0c1c05d027d0055d7229933c4779cfc199110666"
+    },
+    {
+      "id": "pulse-wave-method-review-2026-11-07",
+      "title": "78 Pulse Wave project — method and continuity review",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse_Wave_Method_Review_2026-11-07.md",
+      "path": "audit-reports/Pulse_Wave_Method_Review_2026-11-07.md",
+      "bytes": 9940,
+      "sha256": "5ad04e8621602a1c057b6c2a2c001864ed5792b6d80e113714ad4bed016eb73f"
+    },
+    {
+      "id": "pulse-ledger-link-plan-2026-11-07",
+      "title": "Pulse writing library and shared-ledger link plan",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse_Ledger_Link_Plan_2026-11-07.md",
+      "path": "audit-reports/Pulse_Ledger_Link_Plan_2026-11-07.md",
+      "bytes": 10562,
+      "sha256": "4af7f69434aaad514ff8d4bd730db91fa54f5e8ef18e10fbcb8adda04c3cb0cc"
+    },
+    {
+      "id": "pulse-recovery-checkpoint-2026-11-07",
+      "title": "Pulse project — unpublished recovery checkpoint",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "pulses",
+        "heartfield",
+        "governance"
+      ],
+      "filename": "Pulse_Recovery_Checkpoint_2026-11-07.md",
+      "path": "audit-reports/Pulse_Recovery_Checkpoint_2026-11-07.md",
+      "bytes": 1536,
+      "sha256": "70a2a19c4a3838e019aacf0cb9fbf56d889c4559e23601cff56557f2f01e4b7c"
+    },
+    {
+      "id": "sacred-scientific-archive-2026-11-07",
+      "title": "Sacred-Scientific archive and correspondence review",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "body",
+        "research",
+        "field-lens"
+      ],
+      "filename": "Sacred_Scientific_Archive_Review_2026-11-07.md",
+      "path": "audit-reports/Sacred_Scientific_Archive_Review_2026-11-07.md",
+      "bytes": 14968,
+      "sha256": "e27088bf2317b4ef39a225f86d8bec1e8712c33a684106c548b6e905953c7c27"
+    },
+    {
+      "id": "phase6-08-2026-11-07",
+      "title": "Sacred and Scientific Body, visual Field Lens and journal metadata",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "ledger",
+        "governance",
+        "field-lens"
+      ],
+      "filename": "Phase6_08_2026-11-07.md",
+      "path": "audit-reports/Phase6_08_2026-11-07.md",
+      "bytes": 7583,
+      "sha256": "03dcb2740893336dd7ca15e3e821f935635481ee39db096e85ab774966696e5c"
+    },
+    {
+      "id": "phase6-07-2026-11-07",
+      "title": "Forearm probes and private Svoboda-ledger reader",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "body",
+        "ledger",
+        "governance"
+      ],
+      "filename": "Phase6_07_2026-11-07.md",
+      "path": "audit-reports/Phase6_07_2026-11-07.md",
+      "bytes": 5629,
+      "sha256": "8b8cab9f62789fd66245d26ffdedca992a32c0dc7a197ac00f517f6615d18cd3"
+    },
+    {
+      "id": "forearm-evidence-2026-11-07",
+      "title": "Forearm axis, points and soft-tissue evidence",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "body",
+        "research"
+      ],
+      "filename": "Forearm_Axis_and_Soft_Tissue_Evidence_2026-11-07.md",
+      "path": "audit-reports/Forearm_Axis_and_Soft_Tissue_Evidence_2026-11-07.md",
+      "bytes": 10228,
+      "sha256": "8ff3f188b16ef4b01740f625eebbebeec014613abfd1b0d995e6fbe16a91d941"
+    },
+    {
+      "id": "ledger-increment-2026-11-07",
+      "title": "Svoboda-ledger architecture and current limits",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "ledger",
+        "governance"
+      ],
+      "filename": "Svoboda_Ledger_Increment_2026-11-07.md",
+      "path": "audit-reports/Svoboda_Ledger_Increment_2026-11-07.md",
+      "bytes": 6102,
+      "sha256": "eeb6269ae47c0d9bbfb40962a19323071926886346c5946bbe3ba568a0cfc2db"
+    },
+    {
+      "id": "phase6-06-2026-11-07",
+      "title": "Governance dashboard, Matrix and hearth navigation",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "color",
+        "ledger",
+        "body"
+      ],
+      "filename": "Phase6_06_2026-11-07.md",
+      "path": "audit-reports/Phase6_06_2026-11-07.md",
+      "bytes": 4970,
+      "sha256": "de372d50c2da35a2a2a328258b84938501bf4ff901112ed527579393cdddaf7b"
+    },
+    {
+      "id": "matrix-review-2026-11-07",
+      "title": "Matrix source audit and current-work update",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "governance",
+        "matrix"
+      ],
+      "filename": "Matrix_Audit_2026-11-07.md",
+      "path": "audit-reports/Matrix_Audit_2026-11-07.md",
+      "bytes": 6448,
+      "sha256": "40cf6e1442aa09a31f82ad3eff94e59fcb0efbb2ed69fc827ba866f411d09582"
+    },
+    {
+      "id": "point-movement-review-2026-11-07",
+      "title": "Point register and elbow/forearm research",
+      "date": "2026-11-07",
+      "kind": "review",
+      "tags": [
+        "body",
+        "research"
+      ],
+      "filename": "HeartStone_Point_and_Movement_Review_2026-11-07.md",
+      "path": "audit-reports/HeartStone_Point_and_Movement_Review_2026-11-07.md",
+      "bytes": 9823,
+      "sha256": "f5dc42034a1bbdbf62b1ac8f5601b4475a358297d3a53b22b184ed71e7f8545a"
+    },
+    {
+      "id": "phase6-05-2026-11-07",
+      "title": "Hearth navigation, 3D Body and ledger reliability",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "color",
+        "body",
+        "ledger"
+      ],
+      "filename": "Phase6_05_2026-11-07.md",
+      "path": "audit-reports/Phase6_05_2026-11-07.md",
+      "bytes": 1202,
+      "sha256": "b57782a9ce8b66884d5d41138743bea18ee8bd301d1d3976e4067fbad985d014"
+    },
+    {
+      "id": "phase6-04-2026-11-07",
+      "title": "Daily Breath, laptop feed & body study",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "first-breath",
+        "ledger",
+        "body",
+        "governance"
+      ],
+      "filename": "Phase6_04_2026-11-07.md",
+      "path": "audit-reports/Phase6_04_2026-11-07.md",
+      "bytes": 1746,
+      "sha256": "48eb6815458e36afce64a9c61e563363dc79537746045d951589a05cec547c62"
+    },
+    {
+      "id": "phase6-3-2026-11-07",
+      "title": "Correspondence grid, twelve hearths and forearm turn study",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "first-breath",
+        "governance",
+        "body",
+        "color",
+        "ledger"
+      ],
+      "filename": "Phase6_03_2026-11-07.md",
+      "path": "audit-reports/Phase6_03_2026-11-07.md",
+      "bytes": 1814,
+      "sha256": "37eb62e588a1ce189f6a4a507c791ad465df5ab58721c18557726a673b68065a"
+    },
+    {
+      "id": "phase6-2-2026-11-07",
+      "title": "First Breath timing, journal doors and private image studio",
+      "date": "2026-11-07",
+      "kind": "audit",
+      "tags": [
+        "first-breath",
+        "ledger",
+        "body",
+        "imaging"
+      ],
+      "filename": "Phase6_02_2026-11-07.md",
+      "path": "audit-reports/Phase6_02_2026-11-07.md",
+      "bytes": 1003,
+      "sha256": "eab9813464ee82e9d9fc377d8ecce74c910bed0340aef08830d3fe9d1a81c319"
+    },
+    {
+      "id": "phase6-1-2026-11-06",
+      "title": "Archive, Governance library and Living Light reference",
+      "date": "2026-11-06",
+      "kind": "audit",
+      "tags": [
+        "governance",
+        "hosting",
+        "classroom"
+      ],
+      "filename": "Phase6_01_2026-11-06.md",
+      "path": "audit-reports/Phase6_01_2026-11-06.md",
+      "bytes": 991,
+      "sha256": "492d6fdf480be7a15ffc2a1f2d0966c891af54593cddd1d6985ba8a3bb96e4b3"
+    },
     {
       "id": "mineral-temple-recovery-2026-11-01",
       "title": "Mineral Temple · empty page recovery",

@@ -1,0 +1,499 @@
+{
+  "schema": "svobodex-astronomy-study-catalog/1",
+  "derivedAt": "2026-11-01",
+  "starSource": {
+    "source": "HYG database v4.1",
+    "sourceUrl": "https://github.com/astronexus/HYG-Database",
+    "upstreamSha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "HYG database v4.1, Astronexus / HYG Database contributors. Subset selection and unit conversion for SvobodeX, 2026-11-01. Licensed CC BY-SA 4.0.",
+    "coordinateFrame": "Mean equatorial J2000.0",
+    "coordinateEpoch": "J2000.0 (epoch and equinox 2000.0 per HYG README)",
+    "rightAscensionUnit": "degrees",
+    "declinationUnit": "degrees",
+    "upstreamCommit": "c7f7f883fe678cc7680169a50ccd7dcc49b060ce"
+  },
+  "deepSkySource": {
+    "source": "OpenNGC",
+    "sourceUrl": "https://github.com/mattiaverga/OpenNGC",
+    "upstreamSha256": "54abea0b57b0a103831bfc7a8e3a99a23acfbf4bb581fcf3d8af539cbb826c84",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "OpenNGC, Mattia Verga and contributors, CC BY-SA 4.0. Coordinates, object classes and angular extents derived from the 2026-11-01 downloaded catalog; subset and decimal-coordinate conversion by SvobodeX.",
+    "coordinateFrame": "ICRS (as declared by the GAVO OpenNGC table); J2000 equatorial coordinates per upstream field guide",
+    "coordinateEpoch": "J2000.0",
+    "rightAscensionUnit": "degrees",
+    "declinationUnit": "degrees",
+    "coordinateReference": "https://dc.zah.uni-heidelberg.de/tableinfo/openngc.data",
+    "originalFieldGuide": "https://github.com/mattiaverga/OpenNGC/blob/master/NGC_guide.txt",
+    "limitations": [
+      "Catalog centroids and angular extents do not define detailed nebula/galaxy outlines.",
+      "Deep-sky marker sizes are selectable study aids. An icon is not survey imagery.",
+      "Source type codes are preserved; M16/NGC6611 conventions differ between associated cluster and nebula."
+    ],
+    "upstreamCommit": "be3cd6c5498806a2fbb2f7e0452ef802dbb02be0"
+  },
+  "stars": [
+    {
+      "id": "hyg:32263",
+      "hip": "32349",
+      "name": "Sirius",
+      "raDeg": 101.287215,
+      "decDeg": -16.716116,
+      "visualMagnitude": -1.44,
+      "bvColorIndex": 0.009
+    },
+    {
+      "id": "hyg:90979",
+      "hip": "91262",
+      "name": "Vega",
+      "raDeg": 279.2346,
+      "decDeg": 38.783692,
+      "visualMagnitude": 0.03,
+      "bvColorIndex": -0.001
+    },
+    {
+      "id": "hyg:11734",
+      "hip": "11767",
+      "name": "Polaris",
+      "raDeg": 37.94625,
+      "decDeg": 89.264109,
+      "visualMagnitude": 1.97,
+      "bvColorIndex": 0.636
+    },
+    {
+      "id": "hyg:27919",
+      "hip": "27989",
+      "name": "Betelgeuse",
+      "raDeg": 88.792935,
+      "decDeg": 7.407063,
+      "visualMagnitude": 0.45,
+      "bvColorIndex": 1.5
+    },
+    {
+      "id": "hyg:24378",
+      "hip": "24436",
+      "name": "Rigel",
+      "raDeg": 78.63447,
+      "decDeg": -8.20164,
+      "visualMagnitude": 0.18,
+      "bvColorIndex": -0.03
+    },
+    {
+      "id": "hyg:80519",
+      "hip": "80763",
+      "name": "Antares",
+      "raDeg": 247.35192,
+      "decDeg": -26.432002,
+      "visualMagnitude": 1.06,
+      "bvColorIndex": 1.865
+    },
+    {
+      "id": "hyg:101767",
+      "hip": "102098",
+      "name": "Deneb",
+      "raDeg": 310.35798,
+      "decDeg": 45.280338,
+      "visualMagnitude": 1.25,
+      "bvColorIndex": 0.092
+    },
+    {
+      "id": "hyg:69451",
+      "hip": "69673",
+      "name": "Arcturus",
+      "raDeg": 213.91545,
+      "decDeg": 19.18241,
+      "visualMagnitude": -0.05,
+      "bvColorIndex": 1.239
+    },
+    {
+      "id": "hyg:97338",
+      "hip": "97649",
+      "name": "Altair",
+      "raDeg": 297.69582,
+      "decDeg": 8.868322,
+      "visualMagnitude": 0.76,
+      "bvColorIndex": 0.221
+    },
+    {
+      "id": "hyg:24549",
+      "hip": "24608",
+      "name": "Capella",
+      "raDeg": 79.17225,
+      "decDeg": 45.997991,
+      "visualMagnitude": 0.08,
+      "bvColorIndex": 0.795
+    },
+    {
+      "id": "hyg:21368",
+      "hip": "21421",
+      "name": "Aldebaran",
+      "raDeg": 68.980155,
+      "decDeg": 16.509301,
+      "visualMagnitude": 0.87,
+      "bvColorIndex": 1.538
+    },
+    {
+      "id": "hyg:65269",
+      "hip": "65474",
+      "name": "Spica",
+      "raDeg": 201.298245,
+      "decDeg": -11.161322,
+      "visualMagnitude": 0.98,
+      "bvColorIndex": -0.235
+    },
+    {
+      "id": "hyg:49528",
+      "hip": "49669",
+      "name": "Regulus",
+      "raDeg": 152.09298,
+      "decDeg": 11.967207,
+      "visualMagnitude": 1.36,
+      "bvColorIndex": -0.087
+    },
+    {
+      "id": "hyg:37173",
+      "hip": "37279",
+      "name": "Procyon",
+      "raDeg": 114.825495,
+      "decDeg": 5.224993,
+      "visualMagnitude": 0.4,
+      "bvColorIndex": 0.432
+    }
+  ],
+  "deepSky": [
+    {
+      "id": "openngc:NGC0224",
+      "catalogId": "NGC0224",
+      "messierId": "M31",
+      "name": "Andromeda Galaxy",
+      "kind": "Galaxy",
+      "sourceTypeCode": "G",
+      "raDeg": 10.68479167,
+      "decDeg": 41.26905556,
+      "coordinateText": {
+        "ra": "00:42:44.35",
+        "dec": "+41:16:08.6"
+      },
+      "constellationAbbreviation": "And",
+      "majorAxisArcmin": 177.83,
+      "minorAxisArcmin": 69.66,
+      "studyPrompt": "A nearby spiral galaxy: compare a galaxy with an individual star.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:3|MinAx:3|PosAng:3|B-Mag:3|V-Mag:2|J-Mag:2|H-Mag:2|K-Mag:2|SurfBr:3|Hubble:3|Pax:2|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC0224"
+    },
+    {
+      "id": "openngc:NGC1976",
+      "catalogId": "NGC1976",
+      "messierId": "M42",
+      "name": "Orion Nebula",
+      "kind": "Nebula and star cluster",
+      "sourceTypeCode": "Cl+N",
+      "raDeg": 83.81866667,
+      "decDeg": -5.38966667,
+      "coordinateText": {
+        "ra": "05:35:16.48",
+        "dec": "-05:23:22.8"
+      },
+      "constellationAbbreviation": "Ori",
+      "majorAxisArcmin": 90.0,
+      "minorAxisArcmin": 60.0,
+      "studyPrompt": "A star-forming nebula and embedded cluster; compare a nebula with a galaxy.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:9|MinAx:9|B-Mag:3|V-Mag:10|Pm-RA:2|Pm-Dec:2|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC1976"
+    },
+    {
+      "id": "openngc:NGC6205",
+      "catalogId": "NGC6205",
+      "messierId": "M13",
+      "name": "Hercules Globular Cluster",
+      "kind": "Globular cluster",
+      "sourceTypeCode": "GCl",
+      "raDeg": 250.42345833,
+      "decDeg": 36.46130556,
+      "coordinateText": {
+        "ra": "16:41:41.63",
+        "dec": "+36:27:40.7"
+      },
+      "constellationAbbreviation": "Her",
+      "majorAxisArcmin": 16.5,
+      "minorAxisArcmin": null,
+      "studyPrompt": "A dense globular cluster: many stars share one compact region.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:5|V-Mag:2|J-Mag:2|H-Mag:2|K-Mag:2|Pax:2|Pm-RA:2|Pm-Dec:2|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC6205"
+    },
+    {
+      "id": "openngc:NGC6720",
+      "catalogId": "NGC6720",
+      "messierId": "M57",
+      "name": "Ring Nebula",
+      "kind": "Planetary nebula",
+      "sourceTypeCode": "PN",
+      "raDeg": 283.395875,
+      "decDeg": 33.02858333,
+      "coordinateText": {
+        "ra": "18:53:35.01",
+        "dec": "+33:01:42.9"
+      },
+      "constellationAbbreviation": "Lyr",
+      "majorAxisArcmin": 1.27,
+      "minorAxisArcmin": null,
+      "studyPrompt": "A planetary nebula: the name does not mean a planet.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:8|B-Mag:3|V-Mag:3|J-Mag:2|Pax:2|Pm-RA:2|Pm-Dec:2|RadVel:2|Redshift:2|Cstar B-Mag:8|Cstar V-Mag:8",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC6720"
+    },
+    {
+      "id": "openngc:NGC6853",
+      "catalogId": "NGC6853",
+      "messierId": "M27",
+      "name": "Dumbbell Nebula",
+      "kind": "Planetary nebula",
+      "sourceTypeCode": "PN",
+      "raDeg": 299.90158333,
+      "decDeg": 22.72102778,
+      "coordinateText": {
+        "ra": "19:59:36.38",
+        "dec": "+22:43:15.7"
+      },
+      "constellationAbbreviation": "Vul",
+      "majorAxisArcmin": 6.7,
+      "minorAxisArcmin": null,
+      "studyPrompt": "Compare the extended gas shape with the Ring Nebula.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:8|B-Mag:3|V-Mag:3|J-Mag:2|H-Mag:2|K-Mag:2|Pax:2|Pm-RA:2|Pm-Dec:2|RadVel:2|Redshift:2|Cstar U-Mag:8|Cstar B-Mag:8|Cstar V-Mag:8",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC6853"
+    },
+    {
+      "id": "openngc:NGC5194",
+      "catalogId": "NGC5194",
+      "messierId": "M51",
+      "name": "Whirlpool Galaxy",
+      "kind": "Galaxy",
+      "sourceTypeCode": "G",
+      "raDeg": 202.469625,
+      "decDeg": 47.19516667,
+      "coordinateText": {
+        "ra": "13:29:52.71",
+        "dec": "+47:11:42.6"
+      },
+      "constellationAbbreviation": "CVn",
+      "majorAxisArcmin": 13.71,
+      "minorAxisArcmin": 11.67,
+      "studyPrompt": "An opportunity to study spiral structure; its companion is a separate catalog object.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:3|MinAx:3|PosAng:3|B-Mag:3|V-Mag:2|J-Mag:2|H-Mag:2|K-Mag:2|SurfBr:3|Hubble:3|Pax:2|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC5194"
+    },
+    {
+      "id": "openngc:NGC3031",
+      "catalogId": "NGC3031",
+      "messierId": "M81",
+      "name": "Bode’s Galaxy",
+      "kind": "Galaxy",
+      "sourceTypeCode": "G",
+      "raDeg": 148.88820833,
+      "decDeg": 69.06530556,
+      "coordinateText": {
+        "ra": "09:55:33.17",
+        "dec": "+69:03:55.1"
+      },
+      "constellationAbbreviation": "UMa",
+      "majorAxisArcmin": 21.63,
+      "minorAxisArcmin": 11.25,
+      "studyPrompt": "Compare this galaxy with neighboring M82.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:3|MinAx:3|PosAng:3|B-Mag:3|V-Mag:3|J-Mag:2|H-Mag:2|K-Mag:2|SurfBr:3|Hubble:3|Pax:2|Pm-RA:2|Pm-Dec:2|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC3031"
+    },
+    {
+      "id": "openngc:NGC3034",
+      "catalogId": "NGC3034",
+      "messierId": "M82",
+      "name": "Cigar Galaxy",
+      "kind": "Galaxy",
+      "sourceTypeCode": "G",
+      "raDeg": 148.96970833,
+      "decDeg": 69.67938889,
+      "coordinateText": {
+        "ra": "09:55:52.73",
+        "dec": "+69:40:45.8"
+      },
+      "constellationAbbreviation": "UMa",
+      "majorAxisArcmin": 10.99,
+      "minorAxisArcmin": 5.11,
+      "studyPrompt": "Compare two galaxies close together in the sky without assuming they look alike.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:3|MinAx:3|PosAng:3|B-Mag:3|V-Mag:3|J-Mag:2|H-Mag:2|K-Mag:2|SurfBr:3|Hubble:3|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC3034"
+    },
+    {
+      "id": "openngc:NGC0598",
+      "catalogId": "NGC0598",
+      "messierId": "M33",
+      "name": "Triangulum Galaxy",
+      "kind": "Galaxy",
+      "sourceTypeCode": "G",
+      "raDeg": 23.46204167,
+      "decDeg": 30.66022222,
+      "coordinateText": {
+        "ra": "01:33:50.89",
+        "dec": "+30:39:36.8"
+      },
+      "constellationAbbreviation": "Tri",
+      "majorAxisArcmin": 62.09,
+      "minorAxisArcmin": 36.73,
+      "studyPrompt": "Compare a second nearby spiral galaxy with Andromeda.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:3|MinAx:3|PosAng:3|B-Mag:3|V-Mag:3|J-Mag:2|H-Mag:2|K-Mag:2|SurfBr:3|Hubble:3|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC0598"
+    },
+    {
+      "id": "openngc:NGC1952",
+      "catalogId": "NGC1952",
+      "messierId": "M1",
+      "name": "Crab Nebula",
+      "kind": "Supernova remnant",
+      "sourceTypeCode": "SNR",
+      "raDeg": 83.63320833,
+      "decDeg": 22.01447222,
+      "coordinateText": {
+        "ra": "05:34:31.97",
+        "dec": "+22:00:52.1"
+      },
+      "constellationAbbreviation": "Tau",
+      "majorAxisArcmin": 8.0,
+      "minorAxisArcmin": 4.0,
+      "studyPrompt": "A supernova remnant, distinct from a star-forming or planetary nebula.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:9|MinAx:9|V-Mag:3",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC1952"
+    },
+    {
+      "id": "openngc:NGC6611",
+      "catalogId": "NGC6611",
+      "messierId": "M16",
+      "name": "Eagle Nebula region",
+      "kind": "Nebula region",
+      "sourceTypeCode": "Neb",
+      "raDeg": 274.70070833,
+      "decDeg": -13.80722222,
+      "coordinateText": {
+        "ra": "18:18:48.17",
+        "dec": "-13:48:26.0"
+      },
+      "constellationAbbreviation": "Se2",
+      "majorAxisArcmin": 120.0,
+      "minorAxisArcmin": 25.0,
+      "studyPrompt": "This target includes the Eagle Nebula region; catalog conventions differ for the associated cluster and nebula.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:9|MinAx:9|B-Mag:2|V-Mag:2|Pax:2|Pm-RA:2|Pm-Dec:2|RadVel:2|Redshift:2",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC6611"
+    },
+    {
+      "id": "openngc:NGC7000",
+      "catalogId": "NGC7000",
+      "messierId": null,
+      "name": "North America Nebula",
+      "kind": "H II region",
+      "sourceTypeCode": "HII",
+      "raDeg": 314.82141667,
+      "decDeg": 44.52877778,
+      "coordinateText": {
+        "ra": "20:59:17.14",
+        "dec": "+44:31:43.6"
+      },
+      "constellationAbbreviation": "Cyg",
+      "majorAxisArcmin": 120.0,
+      "minorAxisArcmin": 30.0,
+      "studyPrompt": "A broad ionized region: its familiar shape is a viewing impression.",
+      "coordinateSource": "NASA/IPAC Extragalactic Database via OpenNGC",
+      "sourceFieldMap": "Type:1|RA:1|Dec:1|Const:99|MajAx:9|MinAx:9|B-Mag:3",
+      "referenceUrl": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC7000"
+    }
+  ],
+  "solarSystem": [
+    {
+      "id": "solar:sun",
+      "name": "Sun",
+      "astronomyEngineBody": "Sun",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Sun, date, true)"
+    },
+    {
+      "id": "solar:moon",
+      "name": "Moon",
+      "astronomyEngineBody": "Moon",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Moon, date, true)"
+    },
+    {
+      "id": "solar:mercury",
+      "name": "Mercury",
+      "astronomyEngineBody": "Mercury",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Mercury, date, true)"
+    },
+    {
+      "id": "solar:venus",
+      "name": "Venus",
+      "astronomyEngineBody": "Venus",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Venus, date, true)"
+    },
+    {
+      "id": "solar:mars",
+      "name": "Mars",
+      "astronomyEngineBody": "Mars",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Mars, date, true)"
+    },
+    {
+      "id": "solar:jupiter",
+      "name": "Jupiter",
+      "astronomyEngineBody": "Jupiter",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Jupiter, date, true)"
+    },
+    {
+      "id": "solar:saturn",
+      "name": "Saturn",
+      "astronomyEngineBody": "Saturn",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Saturn, date, true)"
+    },
+    {
+      "id": "solar:uranus",
+      "name": "Uranus",
+      "astronomyEngineBody": "Uranus",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Uranus, date, true)"
+    },
+    {
+      "id": "solar:neptune",
+      "name": "Neptune",
+      "astronomyEngineBody": "Neptune",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Neptune, date, true)"
+    },
+    {
+      "id": "solar:pluto",
+      "name": "Pluto",
+      "astronomyEngineBody": "Pluto",
+      "positionMode": "live-geocentric-ephemeris",
+      "engineCall": "GeoVector(Body.Pluto, date, true)"
+    }
+  ],
+  "displayContract": [
+    "Show astronomy facts separately from authored reflective interpretations and mineral-star visual layers.",
+    "Show current UTC instant; use one shared instant for all ephemerides.",
+    "Geocentric all-sky globe directions are not a person’s local horizon view.",
+    "Earth, stars, planetary icons, deep-sky icons and distances are not displayed to common physical scale.",
+    "Sun, Moon and planet icons are intentionally enlarged. Star and deep-sky icons are not physical objects at those icon radii.",
+    "Observer-dependent altitude/azimuth requires a chosen latitude, longitude, elevation and time zone."
+  ]
+}

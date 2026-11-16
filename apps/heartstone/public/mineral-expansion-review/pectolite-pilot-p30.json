@@ -1,0 +1,255 @@
+{
+  "schema": "svobodaverse-mineral-pilot/1",
+  "version": "mineral-pilot/2026-11-10.1",
+  "status": "one-user-authorized-catalog-entry;scientific-fields-sourced;reflective-links-remain-proposals",
+  "entry": {
+    "id": "pectolite",
+    "name": "Pectolite",
+    "aliases": [
+      "Pektolith"
+    ],
+    "classGroup": "Silicate",
+    "workingFamily": "Chain silicates / pyroxenoids",
+    "chemistry": "NaCa2Si3O8(OH)",
+    "idealFormula": "NaCa2Si3O8(OH)",
+    "symbols": [
+      "Na",
+      "Ca",
+      "Si",
+      "O",
+      "H"
+    ],
+    "crystalSystem": "Triclinic",
+    "hardness": "4.5–5",
+    "luster": "Silky to subvitreous",
+    "streak": "Not verified in the checked sources",
+    "cleavage": "Perfect on {100} and {001}",
+    "habit": "Acicular or radiating aggregates; also tabular, fibrous or massive.",
+    "colors": [
+      "#ece9df",
+      "#b5b3ad",
+      "#fffdf4"
+    ],
+    "paletteStatus": "Illustrative pale UI palette, not a measured specimen color",
+    "reportedColors": [
+      "Colorless",
+      "Whitish",
+      "Grayish",
+      "Yellowish"
+    ],
+    "localities": [
+      "Paterson and Bergen Hill, New Jersey, USA",
+      "Monzoni and Mount Baldo region, Italy",
+      "Mont Saint-Hilaire, Quebec, Canada"
+    ],
+    "typeLocality": "Monzoni and Sano / Mount Baldo, Trentino, Italy (museum reference)",
+    "livingDescription": "Pectolite gives the existing Larimar study a species-level companion. Compare its sodium–calcium silicate identity and triclinic structure with the blue variety already in LAPIDIS. The same species can appear in different habits and localities; a name match does not make every specimen or atomic model identical.",
+    "safety": "Specimen-specific handling has not been audited. Avoid ingestion, dust, grinding and heating.",
+    "care": "Care for an individual specimen remains to be checked; retain its label and provenance.",
+    "harmonic": "Metal",
+    "harmonicStatus": "Gemini draft Water/Metal pairing retained as an authored study proposal; not a chemical classification or clinical claim.",
+    "sources": [
+      {
+        "id": "HOM-pectolite",
+        "title": "Handbook of Mineralogy · Pectolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/pectolite.pdf",
+        "fields": [
+          "formula",
+          "crystalSystem",
+          "hardness",
+          "cleavage",
+          "habit",
+          "occurrence"
+        ],
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "GIA-larimar-1989",
+        "title": "Woodruff & Fritsch (1989) · Blue Pectolite from the Dominican Republic",
+        "url": "https://www.gia.edu/gems-gemology/winter-1989-blue-pectolite-woodruff",
+        "fields": [
+          "varietyRelationship"
+        ],
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "NMNHS-pectolite",
+        "title": "National Museum of Natural History Sofia · Pectolite",
+        "url": "https://www.nmnhs.com/gemmology/classification/gem_id_en-9DG05-Pectolite.html",
+        "fields": [
+          "species",
+          "typeLocality",
+          "elements",
+          "varietyRelationship"
+        ],
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "COD-9000612",
+        "title": "Ohashi & Finger (1978), COD9000612 · composition-specific series sample SCH",
+        "url": "https://www.crystallography.net/cod/9000612.html",
+        "fields": [
+          "comparisonCoordinates",
+          "sampleComposition",
+          "cell"
+        ],
+        "accessed": "2026-11-10"
+      }
+    ],
+    "sourceTags": [
+      {
+        "id": "HOM-pectolite",
+        "title": "Handbook of Mineralogy · Pectolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/pectolite.pdf",
+        "fields": [
+          "formula",
+          "crystalSystem",
+          "hardness",
+          "cleavage",
+          "habit",
+          "occurrence"
+        ],
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "GIA-larimar-1989",
+        "title": "Woodruff & Fritsch (1989) · Blue Pectolite from the Dominican Republic",
+        "url": "https://www.gia.edu/gems-gemology/winter-1989-blue-pectolite-woodruff",
+        "fields": [
+          "varietyRelationship"
+        ],
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "NMNHS-pectolite",
+        "title": "National Museum of Natural History Sofia · Pectolite",
+        "url": "https://www.nmnhs.com/gemmology/classification/gem_id_en-9DG05-Pectolite.html",
+        "fields": [
+          "species",
+          "typeLocality",
+          "elements",
+          "varietyRelationship"
+        ],
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "COD-9000612",
+        "title": "Ohashi & Finger (1978), COD9000612 · composition-specific series sample SCH",
+        "url": "https://www.crystallography.net/cod/9000612.html",
+        "fields": [
+          "comparisonCoordinates",
+          "sampleComposition",
+          "cell"
+        ],
+        "accessed": "2026-11-10"
+      }
+    ],
+    "scientificStatus": {
+      "identity": "species-level record checked against museum and mineral reference",
+      "idealFormula": "checked-reference-formula",
+      "crystalSystem": "checked-reference",
+      "supportingPhysicalFields": "source-specific; missing fields explicit",
+      "atomicCoordinateModel": "composition-specific-series-comparison;not-ideal-pectolite-or-larimar-specimen"
+    },
+    "evidenceBlocks": [
+      {
+        "layer": "mineral_fact",
+        "text": "Pectolite is a triclinic sodium–calcium silicate, NaCa2Si3O8(OH). The cited Handbook reports Mohs4.5–5 and perfect cleavage on two planes."
+      },
+      {
+        "layer": "scientific_evidence",
+        "text": "GIA identifies Larimar as blue pectolite from the Dominican Republic. The existing Larimar catalog record is preserved as a variety, not merged or renamed."
+      },
+      {
+        "layer": "scientific_evidence",
+        "text": "The retained COD9000612 comparison is the manganese-bearing series sample SCH, Ca1.23Mn0.77NaO9Si3. Its coordinates do not represent an ideal pure endmember or prove a blue-color mechanism."
+      },
+      {
+        "layer": "speculative_bridge",
+        "text": "The supplied Gemini draft proposes Water with Metal as helper. These are authored contemplative study themes, not an established TCM mineral assignment, body deposit or treatment placement."
+      },
+      {
+        "layer": "personal_reflection",
+        "text": "What changes when I distinguish a species, a named variety and one particular observed specimen?"
+      },
+      {
+        "layer": "source_to_verify",
+        "text": "The draft F05/R08 family/room coordinates remain proposals. Chakra, Global State, specimen-specific color mechanism and a new ideal-endmember coordinate model are not assigned by this pilot."
+      }
+    ],
+    "correspondences": {
+      "element": "Water",
+      "helperElement": "Metal",
+      "meridians": [
+        "Kidney",
+        "Bladder"
+      ],
+      "helperMeridians": [
+        "Lung",
+        "Large Intestine"
+      ],
+      "status": "authored-study-proposal-P30-not-canon",
+      "evidenceClass": "authored-contemplative-correspondence",
+      "rationale": "Water/Metal comes from the supplied Gemini candidate. Channel partners follow the app’s existing phase vocabulary; the mineral-to-channel join is an authored study invitation.",
+      "seedLore": "Compare a quiet field with a clearly named structure; choose your own interpretation.",
+      "crystalSuitTheme": "A species and its named variety can share a structure reference without becoming interchangeable specimens.",
+      "keywords": [
+        "Pectolite",
+        "Larimar",
+        "Pyroxenoid",
+        "Species and variety",
+        "Na",
+        "Ca",
+        "Si",
+        "O",
+        "H",
+        "P30 pilot"
+      ]
+    },
+    "expeditionHooks": {
+      "status": "locked",
+      "typeLocality": "Monzoni and Sano / Mount Baldo, Italy",
+      "guides": [],
+      "shadowFacet": "",
+      "specimenStages": []
+    },
+    "relatedMineralIds": [
+      "larimar",
+      "wollastonite"
+    ],
+    "pilotProvenance": {
+      "id": "mineral-pilot-P30",
+      "draftOrdinal": 583,
+      "draftFamily16": "F05",
+      "draftRoom24": "R08",
+      "draftGroupingStatus": "proposal-only",
+      "runtimeOrdinal": 451,
+      "status": "one-entry-integration-pilot",
+      "sourceDocumentSha256": "1a1455b73db62fc67305b8497b5d820bdb975743ec4e12839fe819652999c99a"
+    }
+  },
+  "structureLink": {
+    "modelId": "cod-9000612",
+    "status": "host_or_endmember_reference",
+    "catalogName": "Pectolite",
+    "sourceName": "Pectolite series sample SCH",
+    "note": "Composition-specific series comparison: COD9000612 contains Ca1.23Mn0.77NaO9Si3 (sample SCH), not ideal pure pectolite and not a Larimar specimen. Existing model bytes are unchanged."
+  },
+  "chromophore": {
+    "mineralId": "pectolite",
+    "name": "Pectolite",
+    "status": "material-specific research gap",
+    "summary": "Species identity is sourced; no specimen-specific color mechanism is inferred from the pale UI palette.",
+    "agents": "Not assigned for a particular specimen",
+    "detail": "Compare the existing Larimar variety without transferring its proposed copper-color explanation to all pectolite.",
+    "mechanisms": [],
+    "studyProtocol": [
+      "Identify the specimen and its composition before interpreting color.",
+      "Keep the manganese-bearing atomic comparison distinct from an optical explanation."
+    ],
+    "boundary": "No therapeutic or causal body effect is established.",
+    "sourceUrls": [
+      "https://www.gia.edu/gems-gemology/winter-1989-blue-pectolite-woodruff"
+    ]
+  }
+}

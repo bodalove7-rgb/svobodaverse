@@ -54,6 +54,24 @@ export default defineConfig(async ({ command }) => {
     },
     plugins: [
       vinext(),
+      {
+        name: "svobodaverse:commonjs-json-boundary",
+        configResolved(config) {
+          // JSON has no executable CommonJS imports. The framework's CommonJS
+          // plugin scans it before its filter, and its comment regexp overflows
+          // on long extracted-document strings. Keep Vite's JSON loader intact.
+          for (const plugin of config.plugins) {
+            if (plugin.name !== "vite-plugin-commonjs" || !plugin.transform) continue;
+            const hook = plugin.transform;
+            const handler = typeof hook === "function" ? hook : hook.handler;
+            const guarded = function (this: unknown, code: string, id: string, ...args: unknown[]) {
+              if (/\.json(?:[?#]|$)/i.test(id)) return null;
+              return handler.call(this, code, id, ...args);
+            };
+            plugin.transform = typeof hook === "function" ? guarded : { ...hook, handler: guarded };
+          }
+        },
+      },
       sites({ mockAuth: !managedLinux }),
       connectorPreview(),
       cloudflare({

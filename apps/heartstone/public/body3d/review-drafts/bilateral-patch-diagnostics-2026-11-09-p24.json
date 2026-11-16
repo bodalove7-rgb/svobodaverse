@@ -1,0 +1,158 @@
+{
+  "schema": "svobodaverse-bilateral-patch-diagnostics/1",
+  "asOf": "2026-11-09",
+  "sourceBaseline": "66e47b87ea7916017aae860c5b7821eb0c6256fc",
+  "sourceHash": "2d159eddbc12de45d84195fc56957b274e7086b00224c245f22ea9d8ea6409eb",
+  "packet": "body3d/review-drafts/bilateral-source-review-2026-11-09.json",
+  "packetSha256": "b3aebded1b9a3c62ca4d4907b050abfff03801d3d30e6d1d44765a0e5b359db0",
+  "method": "Decode pinned Draco position/index data using bundled decoder; include a triangle only when all three of its vertices belong to the named candidate; sum cross-product triangle area. Centroid is an unweighted vertex average, not surface centroid or anatomical center. Singular values describe selected vertex spread only.",
+  "rows": [
+    {
+      "side": "right",
+      "annotation": "radial-head-articular-region",
+      "node": "Radius.r.001",
+      "mesh": "Radius.001",
+      "vertexIds": [
+        21,
+        16,
+        24
+      ],
+      "uniqueVertices": 3,
+      "sourceFaceOrdinals": [
+        20
+      ],
+      "fullySupportedFaces": 1,
+      "fullySupportedAreaMm2": 95.23352563797316,
+      "vertexCentroidMetres": [
+        -0.23660343885421753,
+        1.0912266969680786,
+        -0.032486816868186
+      ],
+      "extentMm": [
+        11.417031288146973,
+        4.066109657287598,
+        16.177749261260033
+      ],
+      "centeredSingularValuesMm": [
+        11.836311513755483,
+        9.290580363496298,
+        2.623306195133593e-16
+      ],
+      "disposition": "Retain as gross-source inspection seed; insufficient to adopt an anatomical center or motion axis",
+      "anatomicallyAccepted": false
+    },
+    {
+      "side": "right",
+      "annotation": "ulnar-head-dome-region",
+      "node": "Ulna.r.001",
+      "mesh": "Ulna.001",
+      "vertexIds": [
+        59,
+        60,
+        74,
+        75,
+        88
+      ],
+      "uniqueVertices": 5,
+      "sourceFaceOrdinals": [
+        104,
+        105,
+        131
+      ],
+      "fullySupportedFaces": 3,
+      "fullySupportedAreaMm2": 23.578871791293448,
+      "vertexCentroidMetres": [
+        -0.2519845306873322,
+        0.8631113171577454,
+        0.013654222339391708
+      ],
+      "extentMm": [
+        6.68942928314209,
+        2.13623046875,
+        11.008724570274353
+      ],
+      "centeredSingularValuesMm": [
+        8.282776908516649,
+        5.533031881517671,
+        1.5909252568793248
+      ],
+      "disposition": "Retain as gross-source inspection seed; insufficient to adopt an anatomical center or motion axis",
+      "anatomicallyAccepted": false
+    },
+    {
+      "side": "left",
+      "annotation": "radial-head-articular-region",
+      "node": "Radius.l.001",
+      "mesh": "Radius.002",
+      "vertexIds": [
+        16,
+        19,
+        31
+      ],
+      "uniqueVertices": 3,
+      "sourceFaceOrdinals": [
+        36
+      ],
+      "fullySupportedFaces": 1,
+      "fullySupportedAreaMm2": 95.23352563797316,
+      "vertexCentroidMetres": [
+        0.2366020232439041,
+        1.0912266969680786,
+        -0.032486816868186
+      ],
+      "extentMm": [
+        11.417031288146973,
+        4.066109657287598,
+        16.177749261260033
+      ],
+      "centeredSingularValuesMm": [
+        11.836311513755481,
+        9.2905803634963,
+        4.0476070536954994e-16
+      ],
+      "disposition": "Retain as gross-source inspection seed; insufficient to adopt an anatomical center or motion axis",
+      "anatomicallyAccepted": false
+    },
+    {
+      "side": "left",
+      "annotation": "ulnar-head-dome-region",
+      "node": "Ulna.l.001",
+      "mesh": "Ulna.002",
+      "vertexIds": [
+        0,
+        2,
+        7,
+        6,
+        23
+      ],
+      "uniqueVertices": 5,
+      "sourceFaceOrdinals": [
+        6,
+        7,
+        30
+      ],
+      "fullySupportedFaces": 3,
+      "fullySupportedAreaMm2": 23.579035389319138,
+      "vertexCentroidMetres": [
+        0.2519843727350235,
+        0.8631113171577454,
+        0.013654222339391708
+      ],
+      "extentMm": [
+        6.689444184303284,
+        2.13623046875,
+        11.008724570274353
+      ],
+      "centeredSingularValuesMm": [
+        8.282779480420134,
+        5.533037264280919,
+        1.5909284320350705
+      ],
+      "disposition": "Retain as gross-source inspection seed; insufficient to adopt an anatomical center or motion axis",
+      "anatomicallyAccepted": false
+    }
+  ],
+  "anatomicallyAccepted": false,
+  "axisApplied": false,
+  "boundary": "These are deterministic geometric diagnostics, not clinical precision, source-specific anatomical acceptance, neutral posture or a calibrated axis. Source face ordinals are diagnostic only; source hash and exact node/mesh/vertex IDs are the durable witness identity."
+}

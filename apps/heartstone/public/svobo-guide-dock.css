@@ -1,0 +1,30 @@
+#svobo-guide-dock{position:fixed;right:18px;bottom:72px;z-index:10000;font:15px/1.4 system-ui;color:#ecf7ff;max-width:calc(100vw - 24px)}
+#svobo-guide-dock [hidden]{display:none!important}
+#svobo-guide-dock button,#svobo-guide-dock a{background:#0a2655;color:#ecf7ff;border:1px solid #69aeff;border-radius:9px;min-height:42px;padding:8px 12px;font:inherit;cursor:pointer;text-decoration:none}
+#svobo-guide-dock>button{box-shadow:0 0 14px #4181fb66}
+#svobo-guide-panel{display:flex;flex-direction:column;width:min(470px,calc(100vw - 24px));height:min(740px,calc(100dvh - 104px));background:linear-gradient(140deg,#123a73,#0a1d3f 65%);border:1px solid #69aeff;border-top:3px solid #4181fb;border-radius:14px;overflow:hidden;box-shadow:0 12px 35px #0008}
+#svobo-guide-panel header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px}
+#svobo-guide-panel .svo-guide-actions{display:flex;flex-wrap:wrap;gap:5px;padding:0 10px}
+#svobo-guide-panel .svo-guide-actions button,#svobo-guide-panel .svo-guide-actions a{font-size:12px;min-height:36px;padding:5px 8px}
+#svobo-guide-panel>p{color:#d0e8ff;font-size:12px;margin:8px 12px;line-height:1.4}
+#svobo-guide-panel iframe{width:100%;flex:1;min-height:0;border:0;background:#0a1d3f;color-scheme:dark}
+#svobo-guide-dock :focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:600px){#svobo-guide-dock{right:8px;bottom:72px}#svobo-guide-panel{height:min(680px,calc(100dvh - 96px))}}
+/* A quiet scripted invitation; opening the chat and sending remain separate. */
+#svobo-guide-dock .svo-guide-welcome{box-sizing:border-box;width:min(330px,calc(100vw - 24px));margin-bottom:8px;padding:14px;background:linear-gradient(140deg,#123a73,#0a1d3f 78%);border:1px solid #69aeff;border-left:3px solid #4181fb;border-radius:14px;box-shadow:0 8px 24px #0007}
+#svobo-guide-dock .svo-guide-welcome p{margin:5px 0;color:#d0e8ff;overflow-wrap:anywhere}
+#svobo-guide-dock .svo-guide-welcome small{display:block;color:#b9dcff;margin-bottom:9px}
+#svobo-guide-dock .svo-guide-welcome .svo-guide-welcome-actions{display:flex;flex-wrap:wrap;gap:5px}
+#svobo-guide-dock .svo-guide-welcome button{font-size:12px;min-height:36px;padding:5px 8px}
+#svobo-guide-panel .svo-guide-preference{margin:0 12px 7px;font-size:12px;color:#d0e8ff;flex:none}
+#svobo-guide-panel .svo-guide-preference summary{cursor:pointer}
+#svobo-guide-panel .svo-guide-preference label{display:flex;align-items:center;gap:6px;padding-top:5px}
+#svobo-guide-panel .svo-guide-point-receipt{flex:none;max-height:min(220px,30dvh);overflow:auto;margin:2px 10px 8px;padding:9px;border:1px solid #69aeff;border-radius:10px;background:#0a1d3f;color:#ecf7ff;font-size:12px}
+#svobo-guide-panel .svo-guide-point-receipt>button{float:right;font-size:11px;min-height:30px;padding:4px 7px}
+#svobo-guide-panel .svo-guide-point-receipt>p{clear:both;color:#d0e8ff;margin:6px 0 0}
+#svobo-guide-panel .svo-guide-point-list{display:grid;gap:5px;clear:both;padding-top:6px}
+#svobo-guide-panel .svo-guide-point-list article{border-left:2px solid #69aeff;border-radius:6px;background:#173861;padding:6px 8px;overflow-wrap:anywhere}
+#svobo-guide-panel .svo-guide-point-list p{color:#d0e8ff;margin:3px 0 0}
+#svobo-guide-panel .svo-guide-preference input{accent-color:#4181fb}
+
+/* Keep the companion reachable above the existing 9995 Field Effects controls on narrow screens. */

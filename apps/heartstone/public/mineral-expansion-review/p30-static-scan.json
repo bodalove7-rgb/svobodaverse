@@ -1,0 +1,1629 @@
+{
+  "schema": "svobodaverse-mineral-static-scan/1",
+  "date": "2026-11-10",
+  "scope": "All first-party JS/MJS/HTML/TSX/TS/Python under public/lib/app/scripts; excludes vendor, generated App Knowledge, stored governance originals and table payloads. Table payload mineral coverage checked separately in reconciliation. Not a live every-card or every-route test.",
+  "scannedFiles": 324,
+  "keywordPositiveFiles": 109,
+  "files": [
+    {
+      "path": "public/activity-audit.js",
+      "sha256": "1c68cb02f43a200dae5a23f158c731a2ad133f02f5e9b906a6995079231a01f5",
+      "matches": 2
+    },
+    {
+      "path": "public/app.js",
+      "sha256": "b70371bff87249206ff51f0ffc2ef7dcecd52d4317f15edb46f5dff111f0be2f",
+      "matches": 1262
+    },
+    {
+      "path": "public/arizona_pilot.js",
+      "sha256": "e7206e7bbcf84376898ee743e1cd79bb0a2196c87f620b0fd4a8ed7d12a21877",
+      "matches": 12
+    },
+    {
+      "path": "public/aroma-constituents-index.js",
+      "sha256": "6db9552ebdae9c5d23785ba65e0a5c35b37f8f8e14ae5481632cbf4794431ea6",
+      "matches": 0
+    },
+    {
+      "path": "public/aroma-constituents.js",
+      "sha256": "0879b6e61cfc37dafaf531cb1f6f6dd2bf385433d085180f74e1c6eec860919d",
+      "matches": 0
+    },
+    {
+      "path": "public/aroma-expansion-data.js",
+      "sha256": "6f56e377df0840e163d51275a9964c30f1985e8255ba44636cb6586a6a8fc66b",
+      "matches": 0
+    },
+    {
+      "path": "public/aroma-increment-034.js",
+      "sha256": "c2b4a14b8d251e8e9b3f9e6afd36b838632088193896aaa3d911a2d2d03d73cb",
+      "matches": 0
+    },
+    {
+      "path": "public/aroma-source-associations.js",
+      "sha256": "5c670edf46e6733f3cbd5a92d371ad502cfd1f3a03f802ed0f358d16b9d56091",
+      "matches": 0
+    },
+    {
+      "path": "public/ascension-journal.js",
+      "sha256": "4aa9f5c1a35be712ad454709660f0fcef9deb7190b0c1e8ca76e583417413095",
+      "matches": 0
+    },
+    {
+      "path": "public/assets/image-resonance/offline-generator-guide.html",
+      "sha256": "30f41f0fc26cd2eb0059de9fd8ebb3d537297b86f9c7c34e831aaea9443ede5e",
+      "matches": 11
+    },
+    {
+      "path": "public/assets/image-resonance/samplers-schedulers-lora-guide.html",
+      "sha256": "c2c497c9890c0a2aeb2f93e65f550811ab090d99b96c334471ca05895cf5f5e6",
+      "matches": 4
+    },
+    {
+      "path": "public/audit-grouping.js",
+      "sha256": "9c4609d29b8711dcc30c6e01847e5322ea546d8567e95b44c38864ad838f896e",
+      "matches": 5
+    },
+    {
+      "path": "public/audit-trail.js",
+      "sha256": "f1b5e2eaeea7c7150d182e5bb4d5b459f5a4fc2d99372b93121e2e05b31983db",
+      "matches": 0
+    },
+    {
+      "path": "public/boda-vibe-core.mjs",
+      "sha256": "f6a1ff4a5ffbdd3111beae7623f4b0dfbaddcf6380a4b57b88c3a773fbbb4951",
+      "matches": 0
+    },
+    {
+      "path": "public/boda-vibe.js",
+      "sha256": "96fbd707e4bac4b1a972163bd82fd58df4c5c0d2d6458154553fa02df8cfd436",
+      "matches": 0
+    },
+    {
+      "path": "public/body-study-index-data.js",
+      "sha256": "26dc2a74d64d7e4a6cf3986a083c9653e2c9ebff389cf7584538640f93ed88b7",
+      "matches": 0
+    },
+    {
+      "path": "public/body-study-links.js",
+      "sha256": "9b92aaab34e0c9764cd31ccaf3b379c0d559ff2f1b49107df993eb205f0a1dce",
+      "matches": 17
+    },
+    {
+      "path": "public/body3d/ATTRIBUTION.html",
+      "sha256": "2b00384a59ff55d48e7f6e6379392c89ecf6e8388a7faf32308effd9320efaef",
+      "matches": 1
+    },
+    {
+      "path": "public/body3d/anatomy-config.js",
+      "sha256": "3d8f22f1a38833c0eafd6bfe909c330734667b4197fb1700c24d0a97e76fee9e",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/anatomy-knowledge.js",
+      "sha256": "1ec9698a9a421de88abc8a57f4ad61d398bfec2debd20a06909b3ee9bb6752fb",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/anatomy-labels.js",
+      "sha256": "eca6bcc0c58a8d2706e04cdddab3e4ff5fcaf4efd78e3a33aaa03f5f920c88db",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/anatomy-layers.js",
+      "sha256": "5524f38e77ab267ba18348507369b0e49d3663d08226d366a7fbaa056201ed0b",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/anchor-review.js",
+      "sha256": "58fd5cfaf61ecaca90106be7544e9d3973adc572eec9f6da0b2c649d669d3458",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/attachment-study.js",
+      "sha256": "eea4f210e01ed3d6e7bfb69b2a54b10fad4f2367d19a8e5f407bab662dcbacaa",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/aura-study.js",
+      "sha256": "0009a741196ff453114eacb651002f5c0de3fd6df3dcfeef4fee50fea7856c4a",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/axis-math.js",
+      "sha256": "989fe8f49af45478aa7e16ed047c63aef5583c07653a7721d2fe3ddf8244c44e",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/axis-study.js",
+      "sha256": "c03f340cdbbf8cc90ec35f3e68de9cb6c2d136b2f5be6c8445f7ce6508015235",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/chakra-glyphs.js",
+      "sha256": "93e32a625c05a2387bbe0d835db26b7a92ebd1b3157f034214818a0cbfc91a33",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/chakra-study.js",
+      "sha256": "778bca808002e602265f804477d4c9143feb867a0f9d2c19cf23172b7d6d0da5",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/cord-study.js",
+      "sha256": "062db18cddc1bd9eabc00ed704ed097b242aa1526563398eb9e3a6ed564c5c10",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/core.js",
+      "sha256": "c9ea09bcdcbcd7986b921639970b8a5e12d66a0032e37d4defc4f88c6a862cac",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/direction-compass.js",
+      "sha256": "02dd875b1aebeece478690351b0841149dcd72a38629e2e1f727fe61a61d4577",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/elbow-decision-panel.js",
+      "sha256": "10eab0144890dcd26f0951bebcf439be3b1770e2e48017defb459aa45ed94e30",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/elbow-handoff-verify-p30.mjs",
+      "sha256": "3ead478073de4a099c6b19d71ee442354ff5088ff166e576e9b92632c7d5afc8",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/elbow-lab.js",
+      "sha256": "da754ed29dccd1a1be5cd2102ce32c86f921c5d600c9e2939fabc5559d234edb",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/elbow-math.js",
+      "sha256": "2f18a85551363cb0eaa79f23920df2d4a4692d3ffb30e9612b535287bf7522e3",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/floor-study.js",
+      "sha256": "ccf5618fe853e79f86592718273cc6d1cd1145651874014cff59a9bf4eae7ac5",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/flow.js",
+      "sha256": "9175c60ef7d8aa04d9ea0f43c78a763c302f05fae03b5d1dbd690ba8165f9fcd",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-math.js",
+      "sha256": "cf86d6ff8850ca2c34e825f8b58f1ccf301ae5a3c7b2da6afcdb11ac1074c658",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-packet-contract.mjs",
+      "sha256": "6c6bccf8c5d2a59602b9cf534c9a88d2e00809be7aed2651a56b64d2c936aa09",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-packet-review.js",
+      "sha256": "db09ffd471c6b4fe9493e6737dd2955469a1724605b8ee095ebdcaecffdabb23",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-review.html",
+      "sha256": "c6b0b57d9d483dfe16c14bb17e8c94f091755035caf12155b8c64a112beeea2e",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-turn.js",
+      "sha256": "10ae2626edca5238ac98c505fb31edec9858294c052122fd57a6169e34ae33a5",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-witness-core.mjs",
+      "sha256": "309bde1ff3c9c07da17ce9a3900ac5a68d92343b07063fad809be5076f0776b2",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-witness.html",
+      "sha256": "bd9fc16c0b55bb91a3efa63714af6e1f8645f3ace69e5cd08a8adad10c31cb69",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/forearm-witness.js",
+      "sha256": "19fdc61d20ca828e9833b5c4584ed0155e8e68c85b9f09410e0fdfb87d08e654",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/gap-notebook.js",
+      "sha256": "d0d63beb02fc400e541d5ec0049eb6eff030c9e2a59d4b9a4156a7f492a31330",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/heart-observatory.js",
+      "sha256": "b73e324ac6d6ef463b8b48f6851f2bf4864349a6b6cf6d98c06aaf56a45fd5ca",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/inspection.js",
+      "sha256": "97578ac1109f3bde8113f94a6a115d5f7fa518971bdaef4fb1767516686348ba",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/mineral-constellation.js",
+      "sha256": "5aad387f1343be323494b8ae0d0b8d8f06c95229fc8fc0757b8ac98758d4e8d0",
+      "matches": 39
+    },
+    {
+      "path": "public/body3d/muscle-actions.js",
+      "sha256": "7968a0a2fc9bc792a37be7ab6dcb3472e9d346a40e55709ffa14ce1ce29bdea4",
+      "matches": 1
+    },
+    {
+      "path": "public/body3d/native-bone-groups.js",
+      "sha256": "a89cc43e26b650ed31e3d3272aa0a9f553995d1698d5a0b5835d169258dcd2d1",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/native-regions.js",
+      "sha256": "fa0a610d7c67b31aa744b11e4f4612a855b25ac3e7ab37924c3fea7217365857",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/native-tissue-groups.js",
+      "sha256": "32b9ea86b31f35ddaec323c4e9045886655e8abc27f2a74adf97bc15dee95316",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/overview.js",
+      "sha256": "46080d924c5af1d9493a5cf53693ba2b5643a0a294cc906ad27ec2bf47521ff5",
+      "matches": 1
+    },
+    {
+      "path": "public/body3d/placement-acceptance.js",
+      "sha256": "52fcc36c8c4869a9632e47f62a1682c9f91a37bc26263b72526f577a27806059",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/point-interaction.js",
+      "sha256": "9e0b4efc440a29e48be3bd46cb954ac8dd7ddd5da312a7324a3cd726974f5833",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/pose-compare.js",
+      "sha256": "791b987307b28890ebf8784d55ccc81e082e7a890bf3014b36b6217e55dea67a",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/reflex-region-viewer.js",
+      "sha256": "4a5fa6c60b7394b2dba4cfe524bcd18ff8b725cee37d6afdcb00485333716ee1",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/regional-rig.js",
+      "sha256": "e0c223458f530ce6e82205d0bd738a5842bf207dfce5385fb7c0dbec57e653f1",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/regional-study.js",
+      "sha256": "fa66808264ce5da2d54208d64171b7abb24ca5497e4ffe4d5cbb031738ffc1f6",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/review-drafts/decode-center-source-2026-11-09-p25.mjs",
+      "sha256": "c5864483ac7b8bca0c1431dee4e622918cdba3a28cd5c9c8935a4b5d5ced9856",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/review-drafts/generate-center-comparison-2026-11-09-p25.py",
+      "sha256": "4d3a3e8355b5d4a34d124af5cf3d27eccb5b31a6b3ee9ef5a94f130e0fdc2fa4",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/rig-math.js",
+      "sha256": "3856f67e530850aeb925ed00212c4f424f590ecbb37655b90153ab03d2db119f",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/sacred-view.js",
+      "sha256": "d993958932088d81401bd2d035aed829f84f3bf44ce03899fdaa38b12b914ad0",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/sections.js",
+      "sha256": "b59f6d97b6b7fb45cc7af4cf901dfeff32b70dead0e2cd9d4b4ad46d57bc4590",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/source-checkpoints.js",
+      "sha256": "f70b0263587141c04f2ab3a6b0d57cf1306916ad1896625a2b7a8c4878115cba",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/structure-catalog.js",
+      "sha256": "ca406045cbcf09b80e397ca86ff27a7d53c20ac953ed9d9392aced0dbf66b8da",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/structure-study.js",
+      "sha256": "8f08a3ee011f2e4936fa59079905c495063774eeb692bdada41b07223cbf478b",
+      "matches": 1
+    },
+    {
+      "path": "public/body3d/study-record.js",
+      "sha256": "f314b4cafdde0e741bff7d7eb874709b95f56fc28755b24484b7e945b96a0e13",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/study-tools.js",
+      "sha256": "bda965e4510e6c1b14990709d286361b0cf083bca56246abe7a331c3f8527b02",
+      "matches": 6
+    },
+    {
+      "path": "public/body3d/surface-review.js",
+      "sha256": "ea6b6270c37c42470ff8614f945e010e326cdf8b1d50fc8b1ef76b96f66eb65d",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/view-settings.js",
+      "sha256": "4d4192c68ddc6d2746e7b1cd8a90f09d65c0d48cee08f6e30c20b38861ac3db0",
+      "matches": 0
+    },
+    {
+      "path": "public/body3d/viewer.js",
+      "sha256": "e0fc1a5916834a29745d65731f7c855c6238b2b7a319c002258d00073f0e4a78",
+      "matches": 8
+    },
+    {
+      "path": "public/body3d/workbench.js",
+      "sha256": "537cde3fba629a5ffef39151f441bbb123419cb1d2f805d1f8da2276d20bbf25",
+      "matches": 5
+    },
+    {
+      "path": "public/body3d-runtime.js",
+      "sha256": "78fae678a47247b50b483bd15dca6a028451dff9e45e7c706d5d4f56c5c77a91",
+      "matches": 1
+    },
+    {
+      "path": "public/body_time_chakras.js",
+      "sha256": "58161da266f9da639e970891fa70b7ce9a5131dd88518cc161ccf34b2dff9a9f",
+      "matches": 0
+    },
+    {
+      "path": "public/botanical_catalog_data.js",
+      "sha256": "1166e9ede76754ec4e7ebc658d71deb9de12b5a6718b10b18a491766fb149a4e",
+      "matches": 28
+    },
+    {
+      "path": "public/build-records.js",
+      "sha256": "0c99f8c1078feae952e125129599c1829d17f64638ac82b9a5b72cf6c56c8dc6",
+      "matches": 14
+    },
+    {
+      "path": "public/chakra-radiance.js",
+      "sha256": "366fd45b5e847555f5208dad8711744b71f0c02f3d1a3f04483dde6b05d45ae4",
+      "matches": 0
+    },
+    {
+      "path": "public/chakra_room.js",
+      "sha256": "219913d03c19c29e694d49815596b4683780c5f5ed3720300413973f1b83508c",
+      "matches": 1
+    },
+    {
+      "path": "public/chemistry-type.js",
+      "sha256": "7405769fcf243319031b330e395951b6353efac3ea17b34e37a013ced555301f",
+      "matches": 0
+    },
+    {
+      "path": "public/chromophore-data.js",
+      "sha256": "dc3a4c186a142f5eb4005ccff1f85891e31764cd8f2e8e4039681c38334ce81b",
+      "matches": 425
+    },
+    {
+      "path": "public/chromophores.js",
+      "sha256": "7a2d71a05b3f7000d0840ad50af030730047315624423634246a2adfba4587ce",
+      "matches": 28
+    },
+    {
+      "path": "public/classroom-crystals.js",
+      "sha256": "2e62baa8bb001cb8dc43750703937bfcbdb8a424a4e1ba27647edb0b7cb9dc62",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom-expansion.js",
+      "sha256": "38439053cd3359cc9358322b6c46d99dc5523904df18ebb1d8f706be3d28d356",
+      "matches": 100
+    },
+    {
+      "path": "public/classroom-foundations-data.js",
+      "sha256": "5bc1173466dafa895806046d5f370275f2ac00a83ce0b6d670a6c04530ca9b07",
+      "matches": 24
+    },
+    {
+      "path": "public/classroom-foundations.js",
+      "sha256": "eef9ea92c79e67dacc6aa18f4a5b4f9f0c2afdd2ed6458424dbd22df874543c1",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom-glossaries.js",
+      "sha256": "ca1117b1e2e0ed6003ab78680a18152097069e23ac73b3bd26d644cfb712ae57",
+      "matches": 40
+    },
+    {
+      "path": "public/classroom-governance.js",
+      "sha256": "3a31864065cd12593c0bd80729e14b12bfc4597bf46a8e94d5a47402bbe82c09",
+      "matches": 9
+    },
+    {
+      "path": "public/classroom-math.js",
+      "sha256": "fc32bd16e296998bbb0f86a207338f66be515ba057e5fa0c375d9c489eb52976",
+      "matches": 1
+    },
+    {
+      "path": "public/classroom-molecules.js",
+      "sha256": "7f1c69671fcdfd1121be1741ca1472da4b5c741eb58dc5a17889c245b6a994d3",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom-structure.js",
+      "sha256": "ceac1c6bb9411a35a54d79fdbad96a85793416abe2af9f354887a41d80d6bc6b",
+      "matches": 42
+    },
+    {
+      "path": "public/classroom.js",
+      "sha256": "911fbb766fe525d7e2180f8fcdc26a95f32efddc1166fc8f442cede8e27a5b1e",
+      "matches": 2
+    },
+    {
+      "path": "public/classroom_astronomy_registry.js",
+      "sha256": "8a8314480491802d75381a3a44e3b4a0589672daf9b30777c264b6caeaf848c6",
+      "matches": 1
+    },
+    {
+      "path": "public/classroom_audio_bus.js",
+      "sha256": "9cdb72953d63e13edcd9fa3e2d6ac7d29b32cefda6f4bd6037ea255613556187",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom_brightfield_color_registry.js",
+      "sha256": "f306689a4d47156c55af2f5a4914aab6b30d7945749bf7cabe8cf700ab3910b5",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom_brightfield_resonance_registry.js",
+      "sha256": "5bf3b3ea8c796297c0aa02647c9592da13426d2342bdf7186eafd4690bcb663a",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom_guide_registry.js",
+      "sha256": "9c5405a177a613869f7a1d2bf98a6fcdaf85bd6bc5f4eccf3b611d5fb3c9e0b0",
+      "matches": 87
+    },
+    {
+      "path": "public/classroom_history_registry.js",
+      "sha256": "5073bb11d8d13705305fbbc80007cd7aa36b239a61d212affae6e73ca28e2fcf",
+      "matches": 3
+    },
+    {
+      "path": "public/classroom_lightning_registry.js",
+      "sha256": "f7968ef5ea10638afc87dbb4ddc0b971378888e609d222844f3eb2a684550cec",
+      "matches": 1
+    },
+    {
+      "path": "public/classroom_orientation_registry.js",
+      "sha256": "84a2137db1f6556a6cc1d0eaa7f085f004fdb982750dd68a6a92e323d245f752",
+      "matches": 5
+    },
+    {
+      "path": "public/classroom_registry.js",
+      "sha256": "8c4a5bdb27b3b651ae1fd8ad60d5454644607a1dbebbd6b2e9dee22e3e880c3e",
+      "matches": 14
+    },
+    {
+      "path": "public/classroom_resonance_audio.js",
+      "sha256": "59af044993a219aebda66a3a0b4b3084e0c3a8582eab5f3a6695aea8b343f7df",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom_resonance_audio_registry.js",
+      "sha256": "3b378a551de4b7824aae479240eeb9e45b9892026001b5bbd1918601aedc665d",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom_source_registry.js",
+      "sha256": "a0f7b9dde96e6a55c3167448f288d0335bde407b5d5123f2cf2a6505b8666244",
+      "matches": 1
+    },
+    {
+      "path": "public/classroom_sri_yantra.js",
+      "sha256": "798cee201f74c355d54ee5395e28e8a3198e7522cf5462abafca308aa2d0053e",
+      "matches": 0
+    },
+    {
+      "path": "public/classroom_sri_yantra_registry.js",
+      "sha256": "045da85f14c2e2b65ff9e831e87f4230ae4a9ca1334096787108b1b3e662ce64",
+      "matches": 0
+    },
+    {
+      "path": "public/color-depth.js",
+      "sha256": "f44839323f699e6f26b46f0994581e8cb9ca834ad703a41ec5b6b0e166ccc08f",
+      "matches": 7
+    },
+    {
+      "path": "public/color_field_lab.js",
+      "sha256": "c82e03701abfd2261fefebe1c4c67fdb68da9d937a47e3f400e8b9eb1b34837f",
+      "matches": 0
+    },
+    {
+      "path": "public/connect.html",
+      "sha256": "3ebc36233f14e1b0749a682aa53b5e84ce457c91c6350ec90482591bd8520723",
+      "matches": 0
+    },
+    {
+      "path": "public/connected-globe.js",
+      "sha256": "5980cd097b2581ca9b70967eb824b650a052d702c86cb8cc502278625370e82a",
+      "matches": 0
+    },
+    {
+      "path": "public/cosmic_clock.js",
+      "sha256": "3338d3d229884bd4018a35c358bd17eb032d008e68868c38fc5b19f5f06b5815",
+      "matches": 0
+    },
+    {
+      "path": "public/cosmic_clock_data.js",
+      "sha256": "5612f8c0f9b754767095157375b15a5af615d91949c6bdf6ab509a1372f9db86",
+      "matches": 0
+    },
+    {
+      "path": "public/cosmic_clock_palette.js",
+      "sha256": "ee1e88f70e62cf516e81c96df1b4e8c97183b8eb46f7782f4094f48df223219e",
+      "matches": 0
+    },
+    {
+      "path": "public/cosmic_time_layers.js",
+      "sha256": "553cf30c8a851c4015c38554a8e16c1199808672c7b082d2a468a6e6dc385943",
+      "matches": 0
+    },
+    {
+      "path": "public/cosmic_time_layers_data.js",
+      "sha256": "9f614f3cc613a88f93eca75c50fe49b41ee7777840f959433a8c23423e297256",
+      "matches": 0
+    },
+    {
+      "path": "public/crystal-growth.js",
+      "sha256": "82a7b3cbeb0e084de2e57a3cba17fabe1e2eebf651d2abc45faf19187562ecd0",
+      "matches": 20
+    },
+    {
+      "path": "public/data.js",
+      "sha256": "64f7a099e17f8d813b01c9cf74c224d3d6e174dd67c551fb982b6265bb47edbb",
+      "matches": 206
+    },
+    {
+      "path": "public/earth-layers.js",
+      "sha256": "18845c64a2bdb09678d044a71f56e8882fa409af5573f40f7287b85381885757",
+      "matches": 1
+    },
+    {
+      "path": "public/earth-study.js",
+      "sha256": "30f606351cde4b597919a65eb0840b1b6b82e213d7735fcd64384f8bc3ad6155",
+      "matches": 27
+    },
+    {
+      "path": "public/field_lightning.js",
+      "sha256": "a3cb364a61eeaa1866ef68eef44b41e7d79b15b311e9d3815020bc1c642024fb",
+      "matches": 1
+    },
+    {
+      "path": "public/first-breath/assets/index-linked-9bfb447ad949.js",
+      "sha256": "c5b996edec457c7a045765dd93efed59a64a1300f9a1563b9f303e87c762f506",
+      "matches": 2
+    },
+    {
+      "path": "public/first-breath/first-breath-radiance-v03.js",
+      "sha256": "d780877a883d98ee6908f0674c96213e6b278b458ce95dbada31f89ab21e8fa7",
+      "matches": 28
+    },
+    {
+      "path": "public/first-breath/first-breath-radiance-v05.js",
+      "sha256": "32a7d7c8257c57b021358bd1baffc2008925710983e9fdfadd83fbb276212bae",
+      "matches": 39
+    },
+    {
+      "path": "public/first-breath/index.html",
+      "sha256": "4649b8cd680d4dac068a3505d6f120511ec04728472d4f791c08224055b96040",
+      "matches": 0
+    },
+    {
+      "path": "public/first-breath/mineral-sky-v03.js",
+      "sha256": "1ce8c9c2e83aa1b7289dc4f5f17ae8140db85f60a8ab0c547dcc1e9f124421df",
+      "matches": 14
+    },
+    {
+      "path": "public/first-breath/mineral-sky-v05.js",
+      "sha256": "a4aca35c02e48b670b6539b19fd6dd32fc7108abcd6dcef21d1d95f8d7831f79",
+      "matches": 19
+    },
+    {
+      "path": "public/first-breath/realm-formations-v05.js",
+      "sha256": "3e92c69116be47d15cdb49207fd51dea9c5f1e0e7a7fe0e5dc3af97c73fd32a4",
+      "matches": 1
+    },
+    {
+      "path": "public/first-breath/sky-lifecycle.js",
+      "sha256": "092a627c16ac451eadaeda595fee2963c63108370bacaa2fed075624eb891d67",
+      "matches": 1
+    },
+    {
+      "path": "public/first-breath-auto.js",
+      "sha256": "1038be11d8cf19580c6f802c3b0a19f2ddf11054ca3a391eb77360547c1b2cc6",
+      "matches": 0
+    },
+    {
+      "path": "public/first-breath-index-data.js",
+      "sha256": "bcb3115584da044ffc7f7754460df6edcf38c280847069be1a7c50db73596577",
+      "matches": 10
+    },
+    {
+      "path": "public/first_breath_ai.js",
+      "sha256": "111d62207b56aec6fa1fc3b5c4c76b51e1970dd1806343c8a9c8152d48da292c",
+      "matches": 0
+    },
+    {
+      "path": "public/first_breath_daily.js",
+      "sha256": "9aad3a0c3819a30f9b54d4341c78b26a0f975dc8f10a6ccadb67021ea307e055",
+      "matches": 0
+    },
+    {
+      "path": "public/first_breath_gateway.js",
+      "sha256": "0cd62b939ad00aab364d4d498b4412a6a632d7024cd8e5320916190acfc67b6a",
+      "matches": 0
+    },
+    {
+      "path": "public/first_breath_memory.js",
+      "sha256": "622309c2f1db26c8bc1510362ae532612e819d61088a576028ca7b6d55c0243f",
+      "matches": 0
+    },
+    {
+      "path": "public/five-elements-study.js",
+      "sha256": "3c401d5df48db021053ef28e5319c1f270f850c9f85f2e6fff94dbe1744b5a6d",
+      "matches": 2
+    },
+    {
+      "path": "public/gem-cut-core.js",
+      "sha256": "46e6e75ae4b8d6b2ed80093d87fb8c93cb4030e39db1d70c85f1315cb9a48710",
+      "matches": 0
+    },
+    {
+      "path": "public/gem-cut-studio.js",
+      "sha256": "b6b1ead902fd0ccd364818d00f4cc4474adfa00564d37ce168c014c2490dbca0",
+      "matches": 12
+    },
+    {
+      "path": "public/gem-cut-viewer.js",
+      "sha256": "c8a8dad58ba1b085bd8bd6fb53c352c3ba6b9494b7fc483e83111eaaa0b3ee07",
+      "matches": 2
+    },
+    {
+      "path": "public/geology-lab.js",
+      "sha256": "e4f73f4b6abf79ef9aacfa5f0c148073e8989bf5b9ff352ec57c4e4358332e4e",
+      "matches": 9
+    },
+    {
+      "path": "public/globe-runtime.js",
+      "sha256": "d51d6308641adca60d64d080f00e9b5f079d2094e53b91cad7a5cb00e0ccb239",
+      "matches": 2
+    },
+    {
+      "path": "public/globe.js",
+      "sha256": "cfd4f619aacb48dcfde8b30612eafc15339c011ec4e1dc627d3da33b2a139736",
+      "matches": 81
+    },
+    {
+      "path": "public/globe_data.js",
+      "sha256": "443ee3e0fda32eea57300fce064c5872f76fe169bdfe77729ac1bc7692125d3d",
+      "matches": 19
+    },
+    {
+      "path": "public/governance-dashboard.js",
+      "sha256": "5b784ffaa512b9241c486104a7596368442b8739c9e3c608a520d37ba2806675",
+      "matches": 0
+    },
+    {
+      "path": "public/guide-feedback.js",
+      "sha256": "7be48e6c09ab44a4005c41df985ded69932311c68b23dd878ca2e9d47e625e90",
+      "matches": 0
+    },
+    {
+      "path": "public/heartfield-study-data.js",
+      "sha256": "ac0a365f5c3d8fc3ff760bb3b6893e9b8b05ba54b9171cee1cf9a6fc7e6017f0",
+      "matches": 15
+    },
+    {
+      "path": "public/heartfield-study.js",
+      "sha256": "9d4a09ff6c884b498e413afb01b55d632b34bda2cfd621fe584a7e17aa960cf1",
+      "matches": 0
+    },
+    {
+      "path": "public/heartfield_phase_a.js",
+      "sha256": "c5f07f1cbd676735faa7c0dbe61df8f8776d948d303d98047112174d95917e9c",
+      "matches": 4
+    },
+    {
+      "path": "public/heartfield_pulses.js",
+      "sha256": "19dbacc5c5ece9983afe430838a3d3fd6e8675340b159523c0afd5a02338fd8d",
+      "matches": 0
+    },
+    {
+      "path": "public/heartfield_wave_import.js",
+      "sha256": "e316d376d70603b8e14356f9c9dcd0811824779d3d53a4d1a8cf8fa7a344ae20",
+      "matches": 27
+    },
+    {
+      "path": "public/hearth-map.js",
+      "sha256": "cd33bada5086b7283daf9f648e3cc488bb922b1eae04d89c220848eff79fcee2",
+      "matches": 7
+    },
+    {
+      "path": "public/hearth-records.js",
+      "sha256": "4cc09e6d038a09c99c04f30891957a5a187586145c23146f68437afdf00e82b4",
+      "matches": 2
+    },
+    {
+      "path": "public/hearth-variation.js",
+      "sha256": "bcda32c1c5cae542d79234f3196ec2dcd41994148102d0292c62f1088428ba3a",
+      "matches": 0
+    },
+    {
+      "path": "public/hearths.js",
+      "sha256": "f46f881c1ffb7a411263d6610f7422a8cde4225d385dfe5189339ede644a32fe",
+      "matches": 0
+    },
+    {
+      "path": "public/heartstone-card-collapse.js",
+      "sha256": "5dd3bcbe94f108ca6d5a3a28a4964a0f684a3eec1b7a84521f8697fea7f47a90",
+      "matches": 0
+    },
+    {
+      "path": "public/holy-oil-study.js",
+      "sha256": "860c1932b6abf2b29285d53a78a739819dd5ba9ac58a1593c2d04320a36f57b1",
+      "matches": 7
+    },
+    {
+      "path": "public/home-navigation.js",
+      "sha256": "15caa03414cc9d2b493880edd90a59167b3547b06e02546b9481487784ccfd85",
+      "matches": 3
+    },
+    {
+      "path": "public/hosted-companion.js",
+      "sha256": "0d961d2f747cdaf4ef29661f51d551cfb26a484792a88be9a2a120c1f20a60bf",
+      "matches": 0
+    },
+    {
+      "path": "public/image-draft-contract.js",
+      "sha256": "d908f66be056ec7060e0963ff1e5de5da8f8c1b82f239bc50dc0df7045d42be7",
+      "matches": 0
+    },
+    {
+      "path": "public/image-embed.js",
+      "sha256": "d841626c521a9f66b80745c790dc84efea8bd95dd1e61e800df0bc53ec44668a",
+      "matches": 0
+    },
+    {
+      "path": "public/image-ledger.js",
+      "sha256": "6f139d561550b098c7c38299bb85db82752fdedff7d69c97632d39d4e1249bcf",
+      "matches": 0
+    },
+    {
+      "path": "public/image-resonance-studio.js",
+      "sha256": "6474638b311fdbddbe43a780b2a16102e0ae7be9c79067b81a8f7c4b47885463",
+      "matches": 0
+    },
+    {
+      "path": "public/image-studio/index.html",
+      "sha256": "4d7a1fbb9940acc1f6f8521e2f4d492e71891c8c6cd7301180197977e44e8234",
+      "matches": 0
+    },
+    {
+      "path": "public/image-studio/studio.js",
+      "sha256": "88c44525c0be4254ddb3c29be34a1e16a37658821bba6d3ff911e258e9335e44",
+      "matches": 0
+    },
+    {
+      "path": "public/image_resonance_registry.js",
+      "sha256": "15fb59577fcb77ecb5743a12460a31d61142a51d48f291180b2a1cbb8218dc27",
+      "matches": 0
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "221df4baf779cffcb7a8c8373c53000372481a3baa175cb4294fd6d0ee58f68f",
+      "matches": 160
+    },
+    {
+      "path": "public/journal-fields.js",
+      "sha256": "3ba5c259c30d389f89b417b5d8cfa0842d62ddbd83365ba23bb07e5bbae0aeda",
+      "matches": 0
+    },
+    {
+      "path": "public/journal-terms.js",
+      "sha256": "04a7cd41af3a3338f2c268cf335891749f1a29580956c5962fa5a1b5dd96abd9",
+      "matches": 0
+    },
+    {
+      "path": "public/knowledge-doors.js",
+      "sha256": "038cdd5a7ef3c82e764365404c42e9419cfe732ab9d683e29a79cae8dfb341c3",
+      "matches": 0
+    },
+    {
+      "path": "public/lapidis_v11.js",
+      "sha256": "5fb6196eea45555f0d8c1ceffa174f7ba0043dcebd0db9f4094796ff46fb4595",
+      "matches": 17
+    },
+    {
+      "path": "public/linked-client.js",
+      "sha256": "b75f3db8231da33a6542f612ea1bded725a3d991a373253e6531708505307abb",
+      "matches": 0
+    },
+    {
+      "path": "public/living-kingdom-data.js",
+      "sha256": "47e5fab2f1b56e33191646bba25babfa2083f968fae89c4c9a4c922b7dd98d35",
+      "matches": 0
+    },
+    {
+      "path": "public/living-kingdoms.js",
+      "sha256": "2a79043894448cceb3fe4589b7d79f8dde962e74b9ba7eb98194a754ed825a45",
+      "matches": 0
+    },
+    {
+      "path": "public/living-light/index.html",
+      "sha256": "66b70e7d4ac218c00f43906309017259bc3384572aa3c69d39d59adae1d00216",
+      "matches": 24
+    },
+    {
+      "path": "public/matrix-overview.js",
+      "sha256": "4cedb60b9577c001289c706856e6eb18b93c1ba1a21c6abd2f3fc6d604603800",
+      "matches": 0
+    },
+    {
+      "path": "public/mineral-structure-catalog.js",
+      "sha256": "9c3bd0612191d17d019f40f93170451762837cfe41367c5b051cb6c17da5bec3",
+      "matches": 688
+    },
+    {
+      "path": "public/mineral-structure-library.js",
+      "sha256": "dd96386f9c71f60ac07ec81d268fec032502e60ee10614aefd3df1b0494883da",
+      "matches": 19
+    },
+    {
+      "path": "public/mineral-temple.js",
+      "sha256": "3a76ede1f881f542904da3e42bd15f8551524a544d8adc078784bda843405426",
+      "matches": 62
+    },
+    {
+      "path": "public/mineral_batch_06.js",
+      "sha256": "dbb9f1abeda85402e3d502bbb1e03affe69651e5691f46620e778a95ce6f3cf5",
+      "matches": 47
+    },
+    {
+      "path": "public/mineral_batch_07.js",
+      "sha256": "1fc9c6c32d831ae366a6a207cbbb71ab457ddde4886f41ee2941da6408ae05b1",
+      "matches": 47
+    },
+    {
+      "path": "public/mineral_batch_08.js",
+      "sha256": "b8b08b7c0913028e13632dc2c8307513f1c53b009857d99a00bab2d4aeee5b5e",
+      "matches": 57
+    },
+    {
+      "path": "public/mineral_batch_09.js",
+      "sha256": "55ec648fca7ada7a8b2c8e7fe8f8dea7f0d6102217e8cb92732455a0534cabc0",
+      "matches": 109
+    },
+    {
+      "path": "public/mineral_batch_09b.js",
+      "sha256": "87fc2e8671e17760bdf619addbd27b145ee4baacc18f26f79771b8981178cf0f",
+      "matches": 118
+    },
+    {
+      "path": "public/mineral_batch_09c.js",
+      "sha256": "18c8ffe3837fc4062dbaa90c21e4b0fefe2cb92c6b430bc7c2b7eddec954936c",
+      "matches": 121
+    },
+    {
+      "path": "public/mineral_batch_09d.js",
+      "sha256": "0e639f49e4c37526e2b297f45dc6c1fc80f9d58f992f001cc5f8ca4175feb750",
+      "matches": 94
+    },
+    {
+      "path": "public/mineral_batch_09e.js",
+      "sha256": "d7430b6ebdf1aed74392b0a252f071b0d2ecaa5af797fc48d3d7ec4ce413bace",
+      "matches": 114
+    },
+    {
+      "path": "public/movement-system/portal.js",
+      "sha256": "4ce17ccbcc9cd60b9e20335655a4fd2dd0e1d6c05b31b775cadbc8380da0a644",
+      "matches": 0
+    },
+    {
+      "path": "public/muscle-action-data.js",
+      "sha256": "ac2e820016aefd23d6ddf250898e155aeae64fab8cac53d06b8c049fd1412ec2",
+      "matches": 0
+    },
+    {
+      "path": "public/native-tissue-data.js",
+      "sha256": "a365acc3615c7805278a179c10d3ab3180d4df430d38755f7e83b72df288e6f2",
+      "matches": 0
+    },
+    {
+      "path": "public/navigation-catalog.js",
+      "sha256": "3ab1eee84ccedf07b7dee776c0e710352832b4faaef75644e67772c8762bce5b",
+      "matches": 25
+    },
+    {
+      "path": "public/oil-study-data.js",
+      "sha256": "9d1193802a9743caf9261913e32284cb5d382f9f641a3674a9f47919c6d5fc9d",
+      "matches": 8
+    },
+    {
+      "path": "public/oil_profiles.js",
+      "sha256": "ab794d6cca39ba11f8852934800cbf9e17ff3e55a543939b7957cb3252aacda9",
+      "matches": 2
+    },
+    {
+      "path": "public/orientation-portals.js",
+      "sha256": "e7b45f83c1b64eca54bb3052353b5054cf5c6299646a9c84df8c7d8bb83c31bc",
+      "matches": 12
+    },
+    {
+      "path": "public/periodic_table_pilot.js",
+      "sha256": "d3ab490b1c7d0ff603795f3cf8407434e784aa7ea05e818f64f4d954b8be3cfb",
+      "matches": 33
+    },
+    {
+      "path": "public/personal-study.js",
+      "sha256": "2ed950983c41cdae95778c7fff93a4f49a2d63e665389d650fc6d9b7e9875ac9",
+      "matches": 0
+    },
+    {
+      "path": "public/phenomenal-data.js",
+      "sha256": "383dab3ddd4f007fd27ab92f82c03f01d5919ca544d91a962f04cc5eded34c2a",
+      "matches": 0
+    },
+    {
+      "path": "public/phenomenal-media.js",
+      "sha256": "303a17b9755e2736031db6e870140c5ea997a371c33148df913b43fc09c5056c",
+      "matches": 1
+    },
+    {
+      "path": "public/phenomenal.js",
+      "sha256": "794cdf7adbee2600a30ae0bf7a583d40827a722c95a2cdb68038f6c0e278b713",
+      "matches": 27
+    },
+    {
+      "path": "public/phone-layout.js",
+      "sha256": "da405c7c2cd2723170ad6992c7ab8d5d6b34a94d74bcbf7eaa59209ef02575ba",
+      "matches": 6
+    },
+    {
+      "path": "public/portable-study.js",
+      "sha256": "f2a1ddff03e4477165aae2712f69437c51a711e49c2b4cad0a72c1c13e1971e4",
+      "matches": 3
+    },
+    {
+      "path": "public/private-memory-lens.js",
+      "sha256": "d3d0dfc9be8ac81c3a9b7b354499793f32bcda1695c92382ad3626e207e4cf81",
+      "matches": 0
+    },
+    {
+      "path": "public/project-plans/project-plans.js",
+      "sha256": "b7fbd85357487d4afc519219cd2f27edef6343426ea37a3b76df5cb89d886768",
+      "matches": 0
+    },
+    {
+      "path": "public/pulse-project.js",
+      "sha256": "53af8daf1c0526c0bd707a6c025bb8d51274e062f5fdb5400006ffd4807f8ab9",
+      "matches": 0
+    },
+    {
+      "path": "public/pulse-study.js",
+      "sha256": "b22cd9a2fd37264396f116183e25f56d625aabdabd196fffbe554917008dd6ae",
+      "matches": 0
+    },
+    {
+      "path": "public/quartz-habit.js",
+      "sha256": "0c251a256acff23c0146605d4d6e91b1559b627cdb4a08fa37d76262886cff41",
+      "matches": 0
+    },
+    {
+      "path": "public/rainbow-bridge.js",
+      "sha256": "61541161ecac19d496ae16a7856b8653437c6e8def9627dc6f242643c99713af",
+      "matches": 70
+    },
+    {
+      "path": "public/realm-connections.js",
+      "sha256": "814bdc23419381fed63d0ed2bd08fd2d05e2025d2d2397503b598dade4c0f78c",
+      "matches": 2
+    },
+    {
+      "path": "public/realm-journey-data.js",
+      "sha256": "0cfb9c9b4312e345c0c868bbec253530182eb251779ed0c73f9b4f8183fe394f",
+      "matches": 3
+    },
+    {
+      "path": "public/realm-observatory.js",
+      "sha256": "7bd54059263570875edb43aa903a44d490d5f9338418659c7a7cb7985c56b86b",
+      "matches": 1
+    },
+    {
+      "path": "public/reflexology-study-index.js",
+      "sha256": "44ff2f820e17fa85428727ab781a61e20951590c0a37e93204f0acfcb2df8642",
+      "matches": 0
+    },
+    {
+      "path": "public/reflexology-study.js",
+      "sha256": "083ee3aef2b5b162527e065fa06cd98097a10d5fc3a66602a4b2f07cdcc29d94",
+      "matches": 0
+    },
+    {
+      "path": "public/research-search.js",
+      "sha256": "87302a57224d4ec4ca522f29d0f22c4074512fef38e53a0de9f9cc3bcf047fea",
+      "matches": 0
+    },
+    {
+      "path": "public/resonance-home.js",
+      "sha256": "dd9477bd90aa32daf2d30a48ff13525d261270c1b693d285d4a2e78ff309aad3",
+      "matches": 0
+    },
+    {
+      "path": "public/resource-body/index.html",
+      "sha256": "31bd3dec02fd55160989aa7e11e90f513e24a3e2783bca8fea9773b337e3dfb9",
+      "matches": 0
+    },
+    {
+      "path": "public/resource-body/nomination-contract.mjs",
+      "sha256": "126037b5e08a3efa71cff25b0c02696e60623c7338d25eb134ba884e25fa09b1",
+      "matches": 0
+    },
+    {
+      "path": "public/resource-body/nominations.js",
+      "sha256": "761682eca2870898bbdbf154a8fa78deda148dd85f3d440d2f0426387b8a413c",
+      "matches": 0
+    },
+    {
+      "path": "public/resource-body/overlay.js",
+      "sha256": "abf279a9eed669a300d9871b1b88d3afaa301e41270af77e0fc3b1b482713cdc",
+      "matches": 0
+    },
+    {
+      "path": "public/resource-body/study.js",
+      "sha256": "3af9e1b3d0a3841875f89e91fb032ab97746de54d99a28a55699a3248bbe1e42",
+      "matches": 0
+    },
+    {
+      "path": "public/rhythm-dock.js",
+      "sha256": "111eb3fc415023fe3f22a11fdce9eb90f214e5c795809b1987400a9ed53f5d99",
+      "matches": 0
+    },
+    {
+      "path": "public/shared-field/field_lightning.js",
+      "sha256": "a3cb364a61eeaa1866ef68eef44b41e7d79b15b311e9d3815020bc1c642024fb",
+      "matches": 1
+    },
+    {
+      "path": "public/shared-field/mineral-sky-v05.js",
+      "sha256": "e487f3e7f34928fd70035de1bcad788fa5254aef77154ed5059eb7ced21fe22c",
+      "matches": 19
+    },
+    {
+      "path": "public/shared-field/realm-formations-v05.js",
+      "sha256": "3e92c69116be47d15cdb49207fd51dea9c5f1e0e7a7fe0e5dc3af97c73fd32a4",
+      "matches": 1
+    },
+    {
+      "path": "public/shared-field/shared-field.js",
+      "sha256": "a6a7719744c07765c339b00a7c5bd98a72cd1205e5389111cedb3d921cb68f42",
+      "matches": 16
+    },
+    {
+      "path": "public/shared-field/workspace-comfort.js",
+      "sha256": "781b422f7f7258537bb03afc98a1e8e13292aa3a75948bae73ee54fa234d7eb6",
+      "matches": 7
+    },
+    {
+      "path": "public/somatic-study-data.js",
+      "sha256": "5710c1fd5c6ded9ff82fbdffc1eab12abc691853cd8694165e67f75ebb4e800e",
+      "matches": 0
+    },
+    {
+      "path": "public/somatic-study.js",
+      "sha256": "2954b94880e6233c83d2992c886d5519ce0fa76b80374920d6c75281ce5dbf96",
+      "matches": 2
+    },
+    {
+      "path": "public/source_registry.js",
+      "sha256": "33edd508958ca69701f1f25f54cd44cfacce4d2db95b9bbc9ae42e4443307554",
+      "matches": 15
+    },
+    {
+      "path": "public/spectral-study.js",
+      "sha256": "9d0dff59647191b483a70ca16954fe6c9090ab1036d7f3f02eef6ddef71a04e8",
+      "matches": 1
+    },
+    {
+      "path": "public/spectroscopy_cabinet.js",
+      "sha256": "3d7b404c23ac43221b2a961d49fc3394a80bf8f5a2985b55aa042522de47c5be",
+      "matches": 2
+    },
+    {
+      "path": "public/spreadsheet-export.mjs",
+      "sha256": "b8de7def99e7ea3464122f2180a624621cda55aa1c0ada3446b5720aa1d96eff",
+      "matches": 0
+    },
+    {
+      "path": "public/spreadsheet-import.mjs",
+      "sha256": "56c78865a78e3f4f5f7f8b570bc8521430e00da068c597d398945bb725363aa1",
+      "matches": 0
+    },
+    {
+      "path": "public/star-lab-3d.js",
+      "sha256": "0d27453680b5fceff21f5d8080f627e5088ee2293cfa1149c6f42c5bd808ff50",
+      "matches": 0
+    },
+    {
+      "path": "public/star-lab.js",
+      "sha256": "27cb4f72b64c578283e7855ca3beff41e1773cac1467c45108462473f289de1a",
+      "matches": 22
+    },
+    {
+      "path": "public/star-look.js",
+      "sha256": "a0525610af16a26eba058b737fee1bf6dc2aa18984d30eb46586494200b82933",
+      "matches": 16
+    },
+    {
+      "path": "public/study-image-cabinet.js",
+      "sha256": "c049adf17a3e05a1461dc60a57da01d0a8ba95002128eac07368674df2c86080",
+      "matches": 0
+    },
+    {
+      "path": "public/study-memory/desk.js",
+      "sha256": "ac1ed1bc0f39b6a9fdeec1dc3927fe90e05b78c97be1716267bdb6781a08cdbc",
+      "matches": 0
+    },
+    {
+      "path": "public/study-memory/index.html",
+      "sha256": "1fc1b6904509a16304ec2603833758fd86b02ac886bd2c8ff92a0a8ce96139d9",
+      "matches": 0
+    },
+    {
+      "path": "public/study-navigation.js",
+      "sha256": "4ce7c59b37ffac03534d215cabe9186d59893d64673ec532e4f00adbbd8d5553",
+      "matches": 11
+    },
+    {
+      "path": "public/svobo-clock-context.mjs",
+      "sha256": "07ac07bd1eb87b13684193005f2fc7859cd83d909575561173bf19c1fe535834",
+      "matches": 0
+    },
+    {
+      "path": "public/svobo-guide-dock.js",
+      "sha256": "c35e625e4975de2b04c2890c70d4119a1f869f5a07e53fc9adf39eb4404c721b",
+      "matches": 0
+    },
+    {
+      "path": "public/svobodasearch-adapter.js",
+      "sha256": "993bd2f614b90ed7f4b02d0322fed719fef20993f50fbd4a4e390df1b7989edf",
+      "matches": 0
+    },
+    {
+      "path": "public/svobodasearch-engine.js",
+      "sha256": "863cd82275afa007d4e48fbad777908cf119ef9e14f096b93187cb3685661a53",
+      "matches": 0
+    },
+    {
+      "path": "public/svobodasearch.js",
+      "sha256": "0a7b919afdb95073953c05259703bf3ab474f8cd79f377554a679c6a5be49e6a",
+      "matches": 2
+    },
+    {
+      "path": "public/svobodaverse_matrix_registry.js",
+      "sha256": "82e6dcbb030d1222902f34f6188b8b526fcdb3f39e9fcd4a7aef0ec0dda826d4",
+      "matches": 7
+    },
+    {
+      "path": "public/svobodavibrancy.js",
+      "sha256": "0b84de70174d612dca32468b9d504053587e65fb59d2579a1c014890fa2e520d",
+      "matches": 0
+    },
+    {
+      "path": "public/temple_catalog_data.js",
+      "sha256": "d08f90805ef7721669d0c35763759bdda18797e5dd1b93bc4aca6939e1d88fa7",
+      "matches": 3140
+    },
+    {
+      "path": "public/terra-chat/chat.js",
+      "sha256": "fa6b6ede683c2febc4ea6984f9cd89c242b472e78b35697c6468345b7597e43f",
+      "matches": 0
+    },
+    {
+      "path": "public/terra-chat/index.html",
+      "sha256": "ba3a99e99ceae054e424b0621a1ce916953708f4bed3262994c495db71cd90e2",
+      "matches": 0
+    },
+    {
+      "path": "public/terra-methods/index.html",
+      "sha256": "f095db4ee85e634058feb49b14427347077f85466b592b3be342364a9f2d5c39",
+      "matches": 0
+    },
+    {
+      "path": "public/terra-methods/library.js",
+      "sha256": "6d984165d0ce62bbea5922746adae31bef806db0d780f9085b4542261c428a6a",
+      "matches": 0
+    },
+    {
+      "path": "public/terra-orientation.js",
+      "sha256": "5760c8e00f64bc2c8aecec19e3a4e699ec4732207c310e7482370d47ae5767c7",
+      "matches": 0
+    },
+    {
+      "path": "public/terra-study-links.js",
+      "sha256": "b6af804b2716f3606a5d0a2abce16c59b52454ac4f629b50458ef76ac96969dd",
+      "matches": 0
+    },
+    {
+      "path": "public/thunder_audio.js",
+      "sha256": "8f414483b0b3d01d0aff6a47dd28d085634635ab41f86f408dd3239db6676897",
+      "matches": 0
+    },
+    {
+      "path": "public/viewer-directory.js",
+      "sha256": "302b088f0503a1179fc927c2cd9029ad16a5efa729cff5a7f4907123fca8f071",
+      "matches": 0
+    },
+    {
+      "path": "public/workspace-comfort.js",
+      "sha256": "6309d737ef1e84cf33d4a9ccd5cdba7a8526f74940210bbeedb55c6200f7136a",
+      "matches": 7
+    },
+    {
+      "path": "public/workspace-navigation.js",
+      "sha256": "04e16eccc2f822c320995adde41f3c2bd89f0603900a147814d2025350125ae1",
+      "matches": 0
+    },
+    {
+      "path": "lib/app-knowledge.mjs",
+      "sha256": "cb3ea601c2af5b15b2ff2a768f6032ea89fb614432cc0eff1a51f124b9ad3536",
+      "matches": 0
+    },
+    {
+      "path": "lib/ascension-context.mjs",
+      "sha256": "c8b3330c0ae3880adceec1f4217ccb21afcc51274ee3c137b308cc2845ade0fd",
+      "matches": 0
+    },
+    {
+      "path": "lib/boda-vibe-context.mjs",
+      "sha256": "7a79390c6444f9f06a4adefbc72583ccc05da1e074decaf9ebd80c8d2316e93e",
+      "matches": 0
+    },
+    {
+      "path": "lib/body-guide-catalog.mjs",
+      "sha256": "341c3fefb773d7debecf967c3151161a540fe0eed44ac0775ec091d7735ffeaa",
+      "matches": 0
+    },
+    {
+      "path": "lib/body-guide-context.mjs",
+      "sha256": "dc723a09e6e28147efb48cba9591cf304bfb6da605dfd7185a866ee70cba2759",
+      "matches": 0
+    },
+    {
+      "path": "lib/connector-context.ts",
+      "sha256": "bbddff68689cb0f6926fecd4b8b96f12f2054277c296e97b0df07d4ad5ece24e",
+      "matches": 0
+    },
+    {
+      "path": "lib/connector-preview.d.ts",
+      "sha256": "abd69a94f7f61f1359063bb557574faae35e8ff5a028cc4c04b9ee248ef52642",
+      "matches": 0
+    },
+    {
+      "path": "lib/connectors.ts",
+      "sha256": "1c93d747e384c8e17e3e3dd5361b24412babf5eba2a11d2ae7a75f4e0924112c",
+      "matches": 0
+    },
+    {
+      "path": "lib/correspondence-catalog.mjs",
+      "sha256": "46d20c28181806ee08ed2fc9b35e26cc20cb3d938e4856c35fcc28a56cc797ca",
+      "matches": 5
+    },
+    {
+      "path": "lib/correspondence-context.mjs",
+      "sha256": "f331c8642117fbef775e78eb27dc4c9735a68598a6aeed0e50e835166839edc3",
+      "matches": 0
+    },
+    {
+      "path": "lib/current-study-contract.mjs",
+      "sha256": "8eff85e1e7610fc723f106bb6dc3253e167ee04019c466f6661a3a9562528bf9",
+      "matches": 0
+    },
+    {
+      "path": "lib/guide-contract.mjs",
+      "sha256": "f84782a43009033f5c85041fa206ffe3c4d5199c239c5657741251a0d1fb20fd",
+      "matches": 0
+    },
+    {
+      "path": "lib/guide-job-contract.mjs",
+      "sha256": "ef59f69097cc261ada8a1bcc7a1bdfb9d237ab206714e1f8e582b4ddece69ffa",
+      "matches": 0
+    },
+    {
+      "path": "lib/image-prompt-contract.mjs",
+      "sha256": "ccfc2f03e534a5b172860adef881d23b7ef2a901c53009901958ca571a1e12c2",
+      "matches": 0
+    },
+    {
+      "path": "lib/image-worker-receipt.mjs",
+      "sha256": "5b37fcd7b85f1983bbe5ebf27397f7d96e3a6f9d64d161bb4a719dd552db5e34",
+      "matches": 0
+    },
+    {
+      "path": "lib/journal-context.mjs",
+      "sha256": "28fc2eb1a775163a97ccf1e587c3bb66c0bd6f0f3c482760dba8a96357e3c0aa",
+      "matches": 0
+    },
+    {
+      "path": "lib/ledger-timeline.mjs",
+      "sha256": "f8cd25b1faf1c7a73537013161a3adddb5fed885874031667ead14a45256b9e5",
+      "matches": 0
+    },
+    {
+      "path": "lib/linked-service.mjs",
+      "sha256": "623895560ff0482475858a584f72477d212e3d6eb91e0ed155a7cf8ee140bb27",
+      "matches": 0
+    },
+    {
+      "path": "lib/personal-memory.mjs",
+      "sha256": "e6f893d80354200bd32c71f617dfd2f652126cbe59dfee70f8013dc75bd10e31",
+      "matches": 0
+    },
+    {
+      "path": "lib/pulse-preference.mjs",
+      "sha256": "6b54924493eef73e47a4682ec3d10f3bacc5b454aba7258dfcfa5fa584455e20",
+      "matches": 0
+    },
+    {
+      "path": "lib/pulse-study-catalog.mjs",
+      "sha256": "356a47bdf6165e5dff5b776fc57abc8eb1092feab8af122d881e4c8e2f56c2b6",
+      "matches": 3
+    },
+    {
+      "path": "lib/record-contract.mjs",
+      "sha256": "ec1245ab5f05df13490257ebf88e7426080e15b989165a9d92a7133f36fddd42",
+      "matches": 0
+    },
+    {
+      "path": "lib/relationship-evidence.mjs",
+      "sha256": "4afc0b11ed33e786e7f9c834f8d2a53c591611b93183fcf1263ec81659391e8b",
+      "matches": 6722
+    },
+    {
+      "path": "lib/terra-chat.mjs",
+      "sha256": "9a9006d923648a92365f05c2edaad9bb2caf8a7016c4c18d774ac7df3b2b162a",
+      "matches": 0
+    },
+    {
+      "path": "lib/terra-methods.mjs",
+      "sha256": "cdd3804b25c5ed45557dfa5504f30c3bb43d93d97cf571299c118466c91ee0c5",
+      "matches": 0
+    },
+    {
+      "path": "lib/terra-orientation.mjs",
+      "sha256": "140178fb9e85737c136a1d09ccc190c177d541129501fa0528ef2698bd47ac55",
+      "matches": 0
+    },
+    {
+      "path": "lib/terra-project-memory.mjs",
+      "sha256": "d7c53b0976f6618e6d8dec4520d4d725c9583f441cab37003830cd83c63b3ffe",
+      "matches": 0
+    },
+    {
+      "path": "lib/terra-recall.mjs",
+      "sha256": "91eb05a78366db8a3fcda9937eab722cac5bb0ca858fc3445ae27e0515d240d0",
+      "matches": 0
+    },
+    {
+      "path": "lib/terra-response-runner.mjs",
+      "sha256": "877956eec8f381886db4ac1f712a525f18d9e5268641095d3f83ca8583001942",
+      "matches": 0
+    },
+    {
+      "path": "lib/terra-source-index.mjs",
+      "sha256": "8e35f163b49019e65c74d3c715c4d5adfb4c83a289d5529a661cb7cbd9e150aa",
+      "matches": 0
+    },
+    {
+      "path": "lib/utils.ts",
+      "sha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "matches": 0
+    },
+    {
+      "path": "lib/whole-ledger-memory.mjs",
+      "sha256": "ba5107cede213d0ad0d66337e6f788eaf0de24f3571d03f7534856928c1abc12",
+      "matches": 0
+    },
+    {
+      "path": "app/api/[...path]/route.ts",
+      "sha256": "de62b402288a6bd71d3ddb39281bfdd0f63bd57f94368a5efac50d43a64b71b8",
+      "matches": 0
+    },
+    {
+      "path": "app/chatgpt-auth.ts",
+      "sha256": "4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
+      "matches": 0
+    },
+    {
+      "path": "app/layout.tsx",
+      "sha256": "59302e802d49f020dfb40efeaf114d351c67a15485c941ec1c2d83a9edecc975",
+      "matches": 0
+    },
+    {
+      "path": "app/page.tsx",
+      "sha256": "3bca214e408b88a26ae6291ae86a7f6566590596c42fde53c64c41ce3dc33bf0",
+      "matches": 0
+    },
+    {
+      "path": "scripts/benchmark-terra-source-index.mjs",
+      "sha256": "012d27800e251c1745b5dbf9001572af9763fb293ef09e7d263b9f4523ba7233",
+      "matches": 0
+    },
+    {
+      "path": "scripts/connector-preview/connector-preview-session.mjs",
+      "sha256": "57224ad185a25115a14fccc68d3217e55b199260c3dd98a2c807beffec1a0a9b",
+      "matches": 0
+    },
+    {
+      "path": "scripts/connector-preview/host-binding.mjs",
+      "sha256": "9e44ab6864133a5c82f834a5904ebb7d6104cb783c24efba3c0fe1a161182cea",
+      "matches": 0
+    },
+    {
+      "path": "scripts/connector-preview/protocol.mjs",
+      "sha256": "111e062ebf08d3f180130f5bc3dcb3c1414c1d7be3c032c9d675a61c0c7513a8",
+      "matches": 0
+    },
+    {
+      "path": "scripts/connector-preview/worker.mjs",
+      "sha256": "bd9c98fc68f29d975fe10508dfc9029bb681dc5789a62861d5c938bdea2064bb",
+      "matches": 0
+    },
+    {
+      "path": "scripts/elbow-construction-p26.mjs",
+      "sha256": "e092f5417ed5d8152cfbb99dd356bdc6e03358daddef5e259f790452b80f44bd",
+      "matches": 0
+    },
+    {
+      "path": "scripts/elbow-suitability-p29.mjs",
+      "sha256": "61f3c0710ea6d960e61f6403eb9d29b9deb6041b8c1362ce8dbae2befba8722a",
+      "matches": 0
+    },
+    {
+      "path": "scripts/execution-profile.mjs",
+      "sha256": "2e71116f4d2b70cff8bb70436f8dd5c709ec7ff62893424530f404e0193d3630",
+      "matches": 0
+    },
+    {
+      "path": "scripts/forearm-annotation-packet.mjs",
+      "sha256": "9d2e2df9ce4edd92a5f156f7f21e6e9acbf7e9b08a15d21e77ce8bf0157e1cb3",
+      "matches": 0
+    },
+    {
+      "path": "scripts/forearm-frame-review.mjs",
+      "sha256": "cb6afb0024053f2ae9932cd55d1404b551c80048f601de1b92512e672ea99532",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-app-knowledge.py",
+      "sha256": "2e471b8ac7f238e2727f4e5b4cdc32f89d7eef0dc7167fcd0333397eac5a2e01",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-body-guide-catalog.mjs",
+      "sha256": "4a2b80f809f326c2c7c14a103e05e2276061075530c443b10a2e4181775df851",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-correspondence-context.mjs",
+      "sha256": "9b62fd40168c9378714ea057c13a5459920f2ee0cab86a2621e6572d095a4d26",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-pulse-study-catalog.mjs",
+      "sha256": "54a91d9ebde97a8d3c8ef7f5490fc7a329de42330555ebf5cd24a5b91fd5d14d",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-relationship-evidence.mjs",
+      "sha256": "d96cc7215c9713445ff0c0b7ff4b09d376b486e5f5c93fca48598309a5cddafe",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-resource-anatomy-nominations.mjs",
+      "sha256": "96bf932ea3e2f43c73c0a0956900802fd5810024f040eb1d8b5f12e5ab806c82",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-resource-body-study.mjs",
+      "sha256": "9d3e57b72b759a5af002188ae4a6b31ef58ec195a1111b0381abf6479b44b888",
+      "matches": 0
+    },
+    {
+      "path": "scripts/generate-terra-source-index.mjs",
+      "sha256": "c3b3cea6f66b2af4a828a3af36973069ec5deb56f8a49082a4afc91b08703ebf",
+      "matches": 0
+    },
+    {
+      "path": "scripts/install-ci.mjs",
+      "sha256": "4a5a92d60a08d0ba54effd8373da2da06284312c55b767287c68a0bec7200da7",
+      "matches": 0
+    },
+    {
+      "path": "scripts/npm-install.mjs",
+      "sha256": "9715c6a32d1d4a0289ef6376a0e819c3b6a6416b8a9877733d9fb4339ce626b6",
+      "matches": 0
+    },
+    {
+      "path": "scripts/pnpm-install.mjs",
+      "sha256": "a83164e344c1947053def83b546be8115deaa827314bbaead7afe6b6451c5cdf",
+      "matches": 0
+    },
+    {
+      "path": "scripts/relationship-compatibility.mjs",
+      "sha256": "c9dd875feb180d79c01ac8f7d4fa91f36cadd680ceca5374e4109a9f9c759668",
+      "matches": 0
+    },
+    {
+      "path": "scripts/review-forearm-landmarks.mjs",
+      "sha256": "8b4b0ea7e831f42ee1a2cab2027d4854d2bb0d554fa3a00a7b967f474afd6786",
+      "matches": 0
+    },
+    {
+      "path": "scripts/review-forearm-ownership.mjs",
+      "sha256": "bce7dc446780b321b5b0f67bab5f1e4f6ac90b10fac8b0d406657b0d833374bf",
+      "matches": 0
+    },
+    {
+      "path": "scripts/run-framework.mjs",
+      "sha256": "9bf9f41a29314cabe0238b8e9c540ec3f7b5a6adafc7c8fb6c3940722d061dca",
+      "matches": 0
+    },
+    {
+      "path": "scripts/sites-env.mjs",
+      "sha256": "21d7bde6acb9f716287e652c1b0e43ae4803d79be367ca2192fcba14740b5338",
+      "matches": 0
+    },
+    {
+      "path": "scripts/test-built-linked-route.mjs",
+      "sha256": "0a1c50e4287e9330c278a6efdb603923b5fbdfaff19fcdf4bf0dccef93b577fc",
+      "matches": 0
+    },
+    {
+      "path": "scripts/test-resource-body-study.mjs",
+      "sha256": "e4c453065fb8d36f45b608e74836061c8e4b203c77672e841073d289786b613c",
+      "matches": 0
+    },
+    {
+      "path": "scripts/tool-environment.mjs",
+      "sha256": "6da99286e0eb7905595ca851e68983bedf94a0f93814819d61f2b1f3a0342ba2",
+      "matches": 0
+    },
+    {
+      "path": "scripts/vite/connector-preview-plugin.mjs",
+      "sha256": "a6a9fe2086e302f94a3f91e3c1a68a45bb3aa07d4a79faf01b14732191eb4e80",
+      "matches": 0
+    },
+    {
+      "path": "scripts/vite/sites-vite-plugin.ts",
+      "sha256": "07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+      "matches": 0
+    }
+  ]
+}

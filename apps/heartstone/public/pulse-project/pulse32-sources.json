@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "title": "Pulse 32 primary-source and claim review",
+  "reviewDate": "2026-11-07",
+  "reviewStatus": "recovered_source_review_with_explicit_access_limits",
+  "pulseIdentity": {
+    "sectionId": "connection-32",
+    "pair": "HEART × FIELD",
+    "title": "The Vibrational Heart"
+  },
+  "originalProseWords": {
+    "fieldPortrait": 617,
+    "deepStudy": 1736,
+    "immersive": 3989,
+    "total": 6342
+  },
+  "originalSourceRows": [
+    {
+      "name": "HeartMath Institute",
+      "citation": "McCraty, R. (2010). Science of the Heart, Vol. 1. HeartMath Institute. Heart's magnetic field 100 stronger than brain's; extends 3+ feet beyond body.",
+      "rawTag": "[SOURCE-GROUNDED]",
+      "cluster": "HeartMath",
+      "weight": "HIGH",
+      "evidenceLayer": "scientific_evidence",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "HeartMath Institute",
+      "citation": "Balaji et al. (2024). HRV biofeedback global study. HRV coherence at ~0.1 Hz = maximum cardiac resilience.",
+      "rawTag": "[SOURCE-GROUNDED]",
+      "cluster": "HeartMath",
+      "weight": "HIGH",
+      "evidenceLayer": "scientific_evidence",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "Fritz-Albert Popp",
+      "citation": "Popp, F.A. (1970s). University of Marburg. Biophoton research coherent ultra-weak photon emission from living cells, 200800nm.",
+      "rawTag": "[SOURCE-GROUNDED]",
+      "cluster": "Biophotonics",
+      "weight": "HIGH",
+      "evidenceLayer": "source_to_verify",
+      "verificationStatus": "source_to_verify",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "Marcel Vogel",
+      "citation": "Vogel, M. (1980s). IBM. Vogel-cut crystal at ~52 matching water's hydrogen bond angle; consciousness-crystal amplification.",
+      "rawTag": "[SOURCE-RESONANT]",
+      "cluster": "Crystal Science",
+      "weight": "MEDIUM",
+      "evidenceLayer": "speculative_bridge",
+      "verificationStatus": "source_resonant",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "Richard Gerber, M.D.",
+      "citation": "Gerber, R. (2001). Vibrational Medicine (608 pp). Heart chakra as crossover point between lower and upper subtle body system.",
+      "rawTag": "[SOURCE-GROUNDED]",
+      "cluster": "Subtle Body",
+      "weight": "HIGH",
+      "evidenceLayer": "scientific_evidence",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "Huang Di Nei Jing",
+      "citation": "~2nd century BCE. Suwen. 'The Heart holds the office of lord and sovereign; the radiance of the spirits (shenming) stems from it.'",
+      "rawTag": "[SOURCE-GROUNDED]",
+      "cluster": "TCM",
+      "weight": "HIGH",
+      "evidenceLayer": "traditional_tcm",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "J. Andrew Armour, M.D.",
+      "citation": "Armour, J.A. (1991). Neurocardiology. ~40,000 intrinsic cardiac neurons the 'little brain in the heart.'",
+      "rawTag": "[SOURCE-GROUNDED]",
+      "cluster": "Neurocardiology",
+      "weight": "HIGH",
+      "evidenceLayer": "scientific_evidence",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "I AM Activity / Summit Lighthouse",
+      "citation": "20th century. Ascended Master Teachings. Secret Chamber of the Heart / Threefold Flame Power, Wisdom, Love.",
+      "rawTag": "[SPIRITUAL TRADITION]",
+      "cluster": "Sacred Tradition",
+      "weight": "HIGH",
+      "evidenceLayer": "spiritual_tradition",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    },
+    {
+      "name": "Catholic Mystical Tradition",
+      "citation": "17th19th c. Devotion to the Sacred Heart of Jesus. St. Margaret Mary Alacoque. Heart surrounded by flames, radiating divine love.",
+      "rawTag": "[SPIRITUAL TRADITION]",
+      "cluster": "Sacred Tradition",
+      "weight": "HIGH",
+      "evidenceLayer": "spiritual_tradition",
+      "verificationStatus": "source_anchor",
+      "usedFor": "Pulse 32 source registry seed; exact claim wording remains bounded by the chamber evidence label."
+    }
+  ],
+  "sources": [
+    {
+      "id": "HM-FIELD",
+      "title": "HeartMath Institute, The Biophysics of Energetic Communication",
+      "url": "https://www.heartmath.org/research/science-of-the-heart/energetic-communication/",
+      "evidenceClass": "institutional_research_and_hypothesis",
+      "accessStatus": "official_page_opened",
+      "support": "Describes cardiac electrical and magnetic recordings and its field-strength/detection comparisons.",
+      "limit": "The 100-times and three-foot statements are source-specific sensing claims, not a fixed aura, healing radius or proven emotional transmission. Original 2010 edition was not verified.",
+      "locator": "Energetic Communication, opening paragraphs; proposed transmission is explicitly a proposal.",
+      "note": "The 100-times and three-foot statements are source-specific sensing claims, not a fixed aura, healing radius or proven emotional transmission. Original 2010 edition was not verified."
+    },
+    {
+      "id": "HRV-2025",
+      "title": "Balaji et al. (2025), Heart rate variability biofeedback in a global study of the most common coherence frequencies and the impact of emotional states",
+      "url": "https://www.nature.com/articles/s41598-025-87729-7",
+      "evidenceClass": "observational_research",
+      "accessStatus": "publisher_full_text_opened",
+      "support": "Scientific Reports 15:3241, DOI 10.1038/s41598-025-87729-7: 1.8 million mobile-app sessions from 2019–2020; associations with reported emotion and individual frequency variation.",
+      "limit": "Published 25 January 2025, not 2024. Observational data do not establish causation, maximum resilience or a universal prescribed breathing frequency.",
+      "locator": "Abstract and article metadata.",
+      "note": "Published 25 January 2025, not 2024. Observational data do not establish causation, maximum resilience or a universal prescribed breathing frequency."
+    },
+    {
+      "id": "POPP-1984",
+      "title": "Popp et al. (1984), Biophoton emission. New evidence for coherence and DNA as source",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6204761/",
+      "evidenceClass": "experimental_research_with_author_interpretation",
+      "accessStatus": "primary_abstract_search_index_inspected",
+      "support": "Cell Biophysics 6:33–52; DOI 10.1007/BF02788579. Describes ultraweak emission experiments and the authors’ coherence/DNA interpretation.",
+      "limit": "The full article was not reviewed. This is not proof of a universal laser-like communication network, a consciousness field or cardiac control of cellular photons.",
+      "locator": "PubMed abstract; direct page retrieval returned only footer on this recovery pass.",
+      "note": "The full article was not reviewed. This is not proof of a universal laser-like communication network, a consciousness field or cardiac control of cellular photons."
+    },
+    {
+      "id": "UPE-2009",
+      "title": "Kobayashi, Kikuchi and Okamura (2009), Imaging of Ultraweak Spontaneous Photon Emission from Human Body Displaying Diurnal Rhythm",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006256",
+      "evidenceClass": "experimental_research",
+      "accessStatus": "publisher_full_text_opened",
+      "support": "PLOS ONE 4:e6256; DOI 10.1371/journal.pone.0006256. Cooled CCD imaging detected faint daily variation in five male volunteers.",
+      "limit": "Not a visible rainbow, aura or chakra image; does not establish heart-directed photons or effects of the app.",
+      "locator": "Abstract, methods and discussion.",
+      "note": "Not a visible rainbow, aura or chakra image; does not establish heart-directed photons or effects of the app."
+    },
+    {
+      "id": "VOGEL-ARCHIVE",
+      "title": "Marcel Vogel Crystal Research archive",
+      "url": "https://marcelvogel.org/marcelvogel/index.htm",
+      "evidenceClass": "advocacy_history_and_speculation",
+      "accessStatus": "historical_archive_reference_not_reverified_directly",
+      "support": "The archived source is a lead for the existence of a Vogel-associated crystal/intention tradition.",
+      "limit": "No peer-reviewed primary support was verified for consciousness amplification, 52-degree water-angle equivalence or a healing mechanism. IBM employment would not establish IBM validation. A direct archive retrieval was inaccessible during recovery.",
+      "locator": "Original source family retained as a speculative historical lead.",
+      "note": "No peer-reviewed primary support was verified for consciousness amplification, 52-degree water-angle equivalence or a healing mechanism. IBM employment would not establish IBM validation. A direct archive retrieval was inaccessible during recovery."
+    },
+    {
+      "id": "GERBER-2001",
+      "title": "Richard Gerber (2001), Vibrational Medicine, third edition",
+      "url": "https://www.innertraditions.com/books/vibrational-medicine",
+      "evidenceClass": "interpretive_energy_medicine_book",
+      "accessStatus": "publisher_search_metadata_only_direct_403",
+      "support": "Publisher metadata identifies the 608-page third edition, Bear & Company, March 2001, and its subtle-energy subject matter.",
+      "limit": "Full book and precise heart-crossover passage/page were not reviewed. Do not present the book’s framework as accepted physiology or clinical proof.",
+      "locator": "Publisher catalogue and contents, not full book text.",
+      "note": "Full book and precise heart-crossover passage/page were not reviewed. Do not present the book’s framework as accepted physiology or clinical proof."
+    },
+    {
+      "id": "SUWEN-8",
+      "title": "Huangdi Neijing, Suwen, Linglan Midian Lun, chapter 8",
+      "url": "https://ctext.org/wiki.pl?chapter=318321&if=en",
+      "evidenceClass": "historical_traditional_primary_text",
+      "accessStatus": "digital_primary_text_search_index_inspected_direct_403",
+      "support": "The received Chinese text assigns the heart the sovereign’s office and associates it with shenming within an interdependent organ model.",
+      "limit": "A traditional cosmophysiological account, not modern electromagnetic evidence. No exact composition date, critical edition or modern English translator was established. Use a fresh short gloss rather than copying an unattributed translation.",
+      "locator": "Chapter 8 opening heart passage; no modern literal-anatomical equivalence.",
+      "note": "A traditional cosmophysiological account, not modern electromagnetic evidence. No exact composition date, critical edition or modern English translator was established. Use a fresh short gloss rather than copying an unattributed translation."
+    },
+    {
+      "id": "ARMOUR-1991",
+      "title": "J. Andrew Armour (1991), Intrinsic Cardiac Neurons",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-8167.1991.tb01330.x",
+      "evidenceClass": "neurophysiology",
+      "accessStatus": "publisher_primary_abstract_opened",
+      "support": "Journal of Cardiovascular Electrophysiology 2:331–341. Describes intrinsic afferent, local-circuit and efferent neurons and interactions with wider thoracic and central networks.",
+      "limit": "Reviewed abstract does not establish exactly 40,000 human neurons, independent consciousness or moral wisdom. The original generic Neurocardiology citation was imprecise.",
+      "locator": "Abstract.",
+      "note": "Reviewed abstract does not establish exactly 40,000 human neurons, independent consciousness or moral wisdom. The original generic Neurocardiology citation was imprecise."
+    },
+    {
+      "id": "SGF-IDENTITY",
+      "title": "Saint Germain Foundation, About Us",
+      "url": "https://www.saintgermainfoundation.org/",
+      "evidenceClass": "religious_self_description",
+      "accessStatus": "official_page_opened",
+      "support": "Identifies the I AM Activity and teaching attributed to Saint Germain through Mr. and Mrs. Ballard.",
+      "limit": "Institutional attribution; do not merge this organization with Summit Lighthouse or Temple of the Presence.",
+      "locator": "About Us section.",
+      "note": "Institutional attribution; do not merge this organization with Summit Lighthouse or Temple of the Presence."
+    },
+    {
+      "id": "SGF-PRESENCE",
+      "title": "Saint Germain Foundation, Beloved Mighty I AM Presence Chart",
+      "url": "https://www.saintgermainfoundation.org/i-am-presence",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_page_opened",
+      "support": "Presents the Presence chart, a ray through the crown to the heart, visualization and Tube of Light as spiritual teachings.",
+      "limit": "Not biomedical protection, literal invulnerability or measured anatomy. Original devotional applications must be distinguished from doctrine.",
+      "locator": "Chart explanation and Read more section.",
+      "note": "Not biomedical protection, literal invulnerability or measured anatomy. Original devotional applications must be distinguished from doctrine."
+    },
+    {
+      "id": "SGF-WORD",
+      "title": "Saint Germain Foundation, The Power of I AM",
+      "url": "https://www.saintgermainfoundation.org/i-am",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_page_opened",
+      "support": "Teaches the creative Word, decreeing, attention, feeling and visualization within its spiritual framework.",
+      "limit": "Doctrinal manifestation/healing language is not empirical efficacy evidence. New affirmations are original Svobodaverse reflections, not quotations.",
+      "locator": "Opening teaching and visualization/decreeing sections.",
+      "note": "Doctrinal manifestation/healing language is not empirical efficacy evidence. New affirmations are original Svobodaverse reflections, not quotations."
+    },
+    {
+      "id": "TSL-FLAME",
+      "title": "The Summit Lighthouse, Heart Chakra — Your Threefold Flame",
+      "url": "https://summitlighthouse.org/heart-chakra-threefold-flame/",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_page_opened",
+      "support": "Locates Threefold Flame in the secret chamber, an eight-petaled antechamber to the twelve-petaled heart; blue power, yellow wisdom, pink love and balanced spiritual cultivation.",
+      "limit": "Spiritual dimensions and flame balance are not anatomical measurements or HRV readings. Do not infer spiritual failure from distress.",
+      "locator": "Qualities and balancing sections.",
+      "note": "Spiritual dimensions and flame balance are not anatomical measurements or HRV readings. Do not infer spiritual failure from distress."
+    },
+    {
+      "id": "TSL-BALANCE",
+      "title": "The Summit Lighthouse, Balancing Your Threefold Flame",
+      "url": "https://summitlighthouse.org/balancing-your-threefold-flame/",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_excerpt_opened",
+      "support": "An official teaching excerpt inviting balanced love, wisdom and power through spiritual application, invocation and service.",
+      "limit": "Not a physiological assessment or a claim that illness results from an unbalanced flame.",
+      "locator": "Pearls of Wisdom volume 17 no. 21; service/application passages.",
+      "note": "Not a physiological assessment or a claim that illness results from an unbalanced flame."
+    },
+    {
+      "id": "TOP-GLOSSARY",
+      "title": "The Temple of The Presence, Glossary of Ascended Master Terminology",
+      "url": "https://www.templeofthepresence.org/Main/glossary",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_page_opened",
+      "support": "Defines I AM Presence, Threefold Flame and related terms; blue power, yellow wisdom and pink love within Temple teaching.",
+      "limit": "Evidence for this institution’s teaching, not physical anatomy, clinical validation or identical canons across all I AM traditions.",
+      "locator": "Entries Mighty I AM Presence, Threefold Flame and I AM.",
+      "note": "Evidence for this institution’s teaching, not physical anatomy, clinical validation or identical canons across all I AM traditions."
+    },
+    {
+      "id": "TOP-PRESENCE",
+      "title": "The Temple of The Presence, I AM Presence Portrait",
+      "url": "https://www.templeofthepresence.org/Main/i_am_presence",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_page_opened",
+      "support": "Explains the Holy Christ Presence, Threefold Flame and Crystal Cord within its spiritual portrait.",
+      "limit": "Doctrinal account; no biomedical conduit or physical protection is inferred. The user’s app architecture is an adaptation, not an official teaching.",
+      "locator": "Portrait explanation, paragraphs on Holy Christ Presence and Crystal Cord.",
+      "note": "Doctrinal account; no biomedical conduit or physical protection is inferred. The user’s app architecture is an adaptation, not an official teaching."
+    },
+    {
+      "id": "TOP-INVOCATION",
+      "title": "The Temple of The Presence, The Law of Invocation",
+      "url": "https://www.templeofthepresence.org/Main/Law_of_Invocation",
+      "evidenceClass": "attributed_spiritual_teaching",
+      "accessStatus": "official_page_opened",
+      "support": "Presents chant, adoration and invocation, including vertical and horizontal figure-eight imagery of attention and return.",
+      "limit": "Spiritual practice language is not a measured energy-transfer mechanism. New prose should not reproduce the decrees or long teaching passages.",
+      "locator": "Opening instruction and figure-eight explanation.",
+      "note": "Spiritual practice language is not a measured energy-transfer mechanism. New prose should not reproduce the decrees or long teaching passages."
+    },
+    {
+      "id": "CATHOLIC-1956",
+      "title": "Pius XII (1956), Haurietis Aquas, On Devotion to the Sacred Heart",
+      "url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html",
+      "evidenceClass": "attributed_catholic_teaching",
+      "accessStatus": "vatican_primary_document_opened",
+      "support": "Catholic devotion to the Heart of Christ as sign/symbol of divine and human love, with gratitude, imitation and charity.",
+      "limit": "Distinct Christological doctrine, not the same teaching as the Ascended Master Threefold Flame or electromagnetic measurement.",
+      "locator": "Especially sections 22–24 and 104–107.",
+      "note": "Distinct Christological doctrine, not the same teaching as the Ascended Master Threefold Flame or electromagnetic measurement."
+    },
+    {
+      "id": "KIRLIAN-1976",
+      "title": "Pehek, Kyler and Faust (1976), Image modulation in corona discharge photography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/968480/",
+      "evidenceClass": "experimental_research",
+      "accessStatus": "primary_abstract_search_index_inspected",
+      "support": "Science 194:263–270; DOI 10.1126/science.968480. Corona images depend on moisture, electrical configuration and exposure conditions.",
+      "limit": "Corona discharge is not spontaneous ultraweak emission, diagnostic aura photography or proof of a missing-leaf template.",
+      "locator": "Original abstract.",
+      "note": "Corona discharge is not spontaneous ultraweak emission, diagnostic aura photography or proof of a missing-leaf template."
+    },
+    {
+      "id": "GEOMAG-2017",
+      "title": "McCraty et al. (2017), Synchronization of Human Autonomic Nervous System Rhythms with Geomagnetic Activity in Human Subjects",
+      "url": "https://www.mdpi.com/1660-4601/14/7/770",
+      "evidenceClass": "small_observational_research",
+      "accessStatus": "primary_search_index_and_official_author_abstract_inspected_direct_429",
+      "support": "International Journal of Environmental Research and Public Health 14:770; DOI 10.3390/ijerph14070770. Ten people monitored for 31 days; reported environmental correlations.",
+      "limit": "Small observational correlation does not establish causal entrainment, therapeutic frequency or human-intention control of the Earth’s field. Not a general consensus claim.",
+      "locator": "Primary indexed abstract and HeartMath author repository.",
+      "note": "Small observational correlation does not establish causal entrainment, therapeutic frequency or human-intention control of the Earth’s field. Not a general consensus claim."
+    },
+    {
+      "id": "HEART-DEV-2020",
+      "title": "Buijtendijk, Barnett and van den Hoff (2020), Development of the human heart",
+      "url": "https://doi.org/10.1002/ajmg.c.31778",
+      "evidenceClass": "scholarly_developmental_review",
+      "accessStatus": "pubmed_and_author_institution_metadata_inspected",
+      "support": "A review of cardiac growth, differentiation, septation, valves and developmental mechanisms.",
+      "limit": "Not primary experimental proof that the heart field creates the whole body. Avoid unsupported exact human day claims.",
+      "locator": "PubMed PMID 32048790; author institution publication record.",
+      "note": "Not primary experimental proof that the heart field creates the whole body. Avoid unsupported exact human day claims."
+    },
+    {
+      "id": "HEART-DEV-2016",
+      "title": "Tyser et al. (2016), Calcium handling precedes cardiac differentiation to initiate the first heartbeat",
+      "url": "https://doi.org/10.7554/eLife.17113",
+      "evidenceClass": "primary_mouse_development_experiment",
+      "accessStatus": "publisher_primary_text_inspected",
+      "support": "High-resolution live imaging and interventions in mouse embryos examine early calcium activity, contraction and cardiac development.",
+      "limit": "Mouse developmental stages are not human calendar days. Does not show a conscious or spiritual field designing the embryo.",
+      "locator": "eLife 5:e17113 abstract/digest; species retained.",
+      "note": "Mouse developmental stages are not human calendar days. Does not show a conscious or spiritual field designing the embryo."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Cardiac fields imply a fixed aura or healing radius",
+      "decision": "attribute_and_bound",
+      "sources": [
+        "HM-FIELD"
+      ],
+      "rewriteRule": "Retain source-specific sensing context; do not infer automatic interpersonal emotional transmission."
+    },
+    {
+      "id": "C02",
+      "claim": "0.1 Hz is universal maximum cardiac resilience",
+      "decision": "correct",
+      "sources": [
+        "HRV-2025"
+      ],
+      "rewriteRule": "Correct year to 2025 and describe observational associations and individual variation."
+    },
+    {
+      "id": "C03",
+      "claim": "Biophoton coherence proves a heart-directed living-light network",
+      "decision": "separate_observation_and_hypothesis",
+      "sources": [
+        "POPP-1984",
+        "UPE-2009"
+      ],
+      "rewriteRule": "Measured faint emission and the authors’ coherence interpretation remain distinct."
+    },
+    {
+      "id": "C04",
+      "claim": "Vogel crystals amplify consciousness through a water-angle match",
+      "decision": "unverified_speculation",
+      "sources": [
+        "VOGEL-ARCHIVE"
+      ],
+      "rewriteRule": "No verified peer-reviewed primary support; omit the angle-equivalence and healing mechanism as facts."
+    },
+    {
+      "id": "C05",
+      "claim": "Gerber provides accepted anatomy or clinical proof",
+      "decision": "reclassify",
+      "sources": [
+        "GERBER-2001"
+      ],
+      "rewriteRule": "Book framework is interpretive and passage remains page-to-verify."
+    },
+    {
+      "id": "C06",
+      "claim": "Suwen sovereign heart is the same mechanism as cardiac EM",
+      "decision": "preserve_tradition_without_equating",
+      "sources": [
+        "SUWEN-8"
+      ],
+      "rewriteRule": "Traditional interdependence and modern recordings can be compared without physical equivalence."
+    },
+    {
+      "id": "C07",
+      "claim": "40,000 neurons prove independent heart wisdom",
+      "decision": "bound",
+      "sources": [
+        "ARMOUR-1991"
+      ],
+      "rewriteRule": "Describe local neural processing in wider networks; omit unverified exact count and conscious wisdom inference."
+    },
+    {
+      "id": "C08",
+      "claim": "I AM Activity, Summit and Temple are one source",
+      "decision": "split_attribution",
+      "sources": [
+        "SGF-IDENTITY",
+        "SGF-PRESENCE",
+        "TSL-FLAME",
+        "TOP-GLOSSARY"
+      ],
+      "rewriteRule": "Identify the separate institutions and teachings."
+    },
+    {
+      "id": "C09",
+      "claim": "Flame expansion equals physiological coherence",
+      "decision": "distinguish_domains",
+      "sources": [
+        "TSL-FLAME",
+        "TSL-BALANCE",
+        "TOP-INVOCATION"
+      ],
+      "rewriteRule": "Devotional balance is a chosen spiritual inquiry; HRV is a separate physiological measure."
+    },
+    {
+      "id": "C10",
+      "claim": "Sacred Heart proves the same field as Threefold Flame",
+      "decision": "compare_meaning_without_identity",
+      "sources": [
+        "CATHOLIC-1956",
+        "TSL-FLAME"
+      ],
+      "rewriteRule": "Compare heart-centered love respectfully while retaining doctrinal distinctions."
+    },
+    {
+      "id": "C11",
+      "claim": "Kirlian phantom leaf proves a biophotonic body template",
+      "decision": "correct",
+      "sources": [
+        "KIRLIAN-1976",
+        "UPE-2009"
+      ],
+      "rewriteRule": "Corona discharge and spontaneous emission are different measurement processes."
+    },
+    {
+      "id": "C12",
+      "claim": "Geomagnetic correlation proves planetary heart entrainment",
+      "decision": "correlation_only",
+      "sources": [
+        "GEOMAG-2017"
+      ],
+      "rewriteRule": "Keep study size/context and avoid causation or treatment claims."
+    },
+    {
+      "id": "C13",
+      "claim": "First Breath imagery or text scores measure cardiac coherence",
+      "decision": "app_authored_metaphor",
+      "sources": [
+        "HRV-2025"
+      ],
+      "rewriteRule": "An animation, chosen state or Pulse coordinate is not a sensor measurement."
+    },
+    {
+      "id": "C14",
+      "claim": "Early heartbeat proves the body is made by the heart field",
+      "decision": "bound_development",
+      "sources": [
+        "HEART-DEV-2020",
+        "HEART-DEV-2016"
+      ],
+      "rewriteRule": "Development can inspire a reflection on beginnings; no heart-field morphogenesis proof or exact human-day assertion."
+    },
+    {
+      "id": "C15",
+      "claim": "Quantum language establishes sacred equivalence",
+      "decision": "no_quantum_bridge_inference",
+      "sources": [
+        "POPP-1984",
+        "VOGEL-ARCHIVE"
+      ],
+      "rewriteRule": "Give field its explicit meaning: physical quantity, tradition, relationship or app metaphor."
+    }
+  ],
+  "boundary": "All nine original reference rows are preserved as ancestry. A source listing or spiritual teaching is not proof of every historical claim. No full unavailable book reading, clinical validation or publication is claimed. Original devotional reflection and proposed app behavior are labeled as authored interpretation.",
+  "paraphrasePolicy": "No direct quotations are needed. Keep source-derived synopsis per URL concise across all tiers; expand chiefly through original reflection and concrete applications, not long source retellings."
+}

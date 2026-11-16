@@ -1,0 +1,12 @@
+{
+  "schema": "svobodaverse-relationship-baselines/1",
+  "registries": {
+    "relationships/729ec8e665f8258f": {
+      "registrySha256": "729ec8e665f8258fb7d8ecfb3faf2581c076a0384e53dda6b0a5e57a4c3cbbe9",
+      "bodyCatalogSha256": "a0036eb288e62bf9d854705822bc554d4f5083e85be79fac64f0ae796cbce54c",
+      "bodyCatalogModuleSha256": "341c3fefb773d7debecf967c3151161a540fe0eed44ac0775ec091d7735ffeaa",
+      "sourceCommit": "f8f996b0abb3d02ce94aef2faec13430272ed9a3",
+      "evidence": "P25 read and byte-compared the Body catalogue module at the pinned baseline commit and current checkout; parsed catalogue data hash records the exact unchanged target contract. This baseline does not confirm personal meanings or anatomy."
+    }
+  }
+}

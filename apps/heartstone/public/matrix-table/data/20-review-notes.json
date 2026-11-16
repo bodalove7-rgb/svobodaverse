@@ -1,0 +1,65 @@
+{
+  "headers": [
+    "Topic",
+    "Finding / action",
+    "Evidence / limit"
+  ],
+  "rows": [
+    [
+      "Scope",
+      "Preserve all 22 original tabs and source cells; append current dated updates",
+      "Source XLSX and prior hosted source/build records"
+    ],
+    [
+      "Stale current wording",
+      "August and October statuses remain as dated history; use Nov 7 current tabs",
+      "01_DASHBOARD, 13_CURRENT_STATE, 15_GIT_AND_BUILD_STATUS"
+    ],
+    [
+      "Identity",
+      "Keep original IDs; append collision-free CS-018 onward, GB-014 onward, PR-017 onward",
+      "Original ID namespaces audited"
+    ],
+    [
+      "Pulse count",
+      "21 authored readings is Boda-confirmed; 78 unique identities retained",
+      "57 remaining is arithmetic, not an independent source census"
+    ],
+    [
+      "Hyperlinks",
+      "Local C:/ and file:/// links need desktop Excel and the correct synced files",
+      "Hosted browser cannot directly open or edit arbitrary laptop files"
+    ],
+    [
+      "Excel synchronization",
+      "Download/export and explicit review/re-import; desktop edits are not automatic hosted writes",
+      "No OneDrive overwrite or cloud-file identity asserted"
+    ],
+    [
+      "Formula boundaries",
+      "Existing formula and hyperlink logic preserved; formula render/export checked",
+      "Native desktop Excel external link behavior not executed"
+    ],
+    [
+      "Authority",
+      "One collaborator can use all five role perspectives; final felt authority remains Boda",
+      "Current phase-6 operating direction"
+    ],
+    [
+      "Evidence",
+      "Source tests, live UI observations, user reports, proposals and historical records remain distinct",
+      "No claim of physiological anatomy validation or cross-device sync"
+    ],
+    [
+      "Priority",
+      "Shared ledger first; current Governance/UI work; elbow validation; scoped color follow-up",
+      "First Breath visual enrichment and SvobodeX facing work parked"
+    ],
+    [
+      "Original file",
+      "SVOBODAVERSE_MATRIX_V0.4(2).xlsx retained unchanged",
+      "Updated working export is a dated review revision of maintained V0.4"
+    ]
+  ],
+  "note": "Current dated working register. Workbook and app edits require explicit export/re-import for synchronization."
+}

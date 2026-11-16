@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wrist movement study · HeartStone</title>
+  <link rel="stylesheet" href="/study-memory/style.css">
+  <link rel="stylesheet" href="./wrist-study.css">
+  <script type="module" src="./wrist-study.mjs"></script>
+</head>
+<body>
+<main>
+  <nav aria-label="HeartStone movement study">
+    <a href="/#body">HeartStone Body</a>
+    <a href="./wrist-plan.html">Wrist plan and evidence</a>
+  </nav>
+  <header>
+    <h1>Wrist movement study</h1>
+    <p>Compare how the wrist bends and tilts to orient the hand. The separate forearm control turns the radius and hand together, with the ulna fixed.</p>
+  </header>
+  <section class="wrist-card" aria-label="Educational wrist viewer">
+    <div class="wrist-actions">
+      <button id="start" type="button">Start wrist viewer</button>
+      <button id="stop" type="button" hidden>Close wrist viewer</button>
+      <p id="status" role="status">Load the source models when you’re ready to study.</p>
+    </div>
+    <div id="workspace" class="wrist-workspace" hidden>
+      <div class="wrist-display">
+        <div id="stage" class="wrist-stage"></div>
+        <div class="wrist-actions" aria-label="Camera views" role="group">
+          <button type="button" data-camera="anterior">Front</button>
+          <button type="button" data-camera="posterior">Back</button>
+          <button type="button" data-camera="lateral">Side</button>
+          <button type="button" data-camera="fit">Fit view</button>
+        </div>
+        <p class="wrist-legend">Ivory · hand bones <span>Seafoam · radius</span> <span>Blue · ulna</span></p>
+      </div>
+      <div class="wrist-controls">
+        <label>Side
+          <select id="side"><option value="right">Right</option><option value="left">Left</option></select>
+        </label>
+        <label>Wrist bend
+          <select id="flexion"><option value="-15">15° extension</option><option value="0" selected>Source pose</option><option value="15">15° flexion</option></select>
+        </label>
+        <label>Wrist tilt
+          <select id="deviation"><option value="-10">10° toward little finger</option><option value="0" selected>Source pose</option><option value="10">10° toward thumb</option></select>
+        </label>
+        <label>Forearm turn · separate study
+          <select id="parent-turn"><option value="-30">−30° source turn</option><option value="0" selected>Source pose</option><option value="30">+30° source turn</option></select>
+        </label>
+        <button id="reset" type="button">Reset to exported source pose</button>
+        <label class="wrist-check"><input id="skin" type="checkbox"> Rigid source-skin illustration</label>
+        <label class="wrist-check"><input id="markers" type="checkbox" disabled> Source-skin points</label>
+        <p id="point-count" role="status"></p>
+      </div>
+    </div>
+  </section>
+  <details id="source-detail" hidden>
+    <summary>Source point ownership</summary>
+    <p>Look up an original skin mesh and triangle. The selected point keeps its source owner when it is hidden.</p>
+    <label>Point <select id="source-point"></select></label>
+    <p id="point-detail"></p>
+  </details>
+  <details>
+    <summary>How to read this study</summary>
+    <p>The viewer moves 27 hand bones as a unit. Zero restores the exported pose. The angle settings are software specimens for comparing motion. Individual carpal motion, anatomical neutral and tissue behavior are still open.</p>
+    <p>With skin enabled, wrist motion hides the unmodeled wrist seam and its points. The separate forearm turn also hides the forearm skin and its points. The remaining hand skin follows its original owner rigidly.</p>
+    <p><a href="./wrist-ownership-coupling-p33.json">Open the source geometry and ownership specification</a> · <a href="./ATTRIBUTION.html">Anatomy source attribution</a></p>
+  </details>
+  <details>
+    <summary>Optional sacred reflection</summary>
+    <p>As you change the hand’s direction, notice what it means to receive, to offer, or to adjust how you meet the world.</p>
+  </details>
+</main>
+</body>
+</html>

@@ -1,0 +1,2 @@
+/* Own exactly one mineral-sky instance through async shell replacements. */
+(()=>{'use strict';window.SVO_SKY_OWNER={create(){let generation=0,current=null,dead=false;return{async replace(factory,onCurrent,onError){const token=++generation;current?.dispose();current=null;const active=()=>!dead&&generation===token;try{const value=await factory(active);if(!active()){value?.dispose();return;}current=value;onCurrent(value);}catch(e){if(active())onError?.(e);}},dispose(){if(dead)return;dead=true;generation++;current?.dispose();current=null;}};}};})();

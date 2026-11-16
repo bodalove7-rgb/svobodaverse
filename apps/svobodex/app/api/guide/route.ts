@@ -1,3 +1,4 @@
+import { studioToolEnabled } from "@/app/lib/ai/guide-controls";
 import OpenAI from "openai";
 import { getChatGPTUser } from "@/app/chatgpt-auth";
 import { isFamilyEmailAllowed } from "@/app/lib/family-core";
@@ -414,8 +415,8 @@ export async function POST(request: Request) {
           ],
           tools: [
             GLOBE_PROPOSAL_TOOL,
-            DOCUMENT_STUDIO_TOOL,
-            IMAGE_STUDIO_TOOL,
+            ...(studioToolEnabled("prepare_document_draft", input.reviewCards) ? [DOCUMENT_STUDIO_TOOL] : []),
+            ...(studioToolEnabled("prepare_image_prompt", input.reviewCards) ? [IMAGE_STUDIO_TOOL] : []),
             MEMORY_PROPOSAL_TOOL,
             ...(input.webSearch
               ? [{
@@ -450,7 +451,7 @@ export async function POST(request: Request) {
             }
             if (item.type === "function_call" && (item.name === "prepare_document_draft" || item.name === "prepare_image_prompt")) {
               const proposal = parseStudioProposal(item.name, item.arguments);
-              if (proposal) send({ type: "studio_proposal", proposal });
+              if (proposal && studioToolEnabled(item.name, input.reviewCards)) send({ type: "studio_proposal", proposal });
             }
             if (item.type === "function_call" && item.name === "propose_memory" && persistence.context) {
               const proposal = parseMemoryProposal(item.arguments);
