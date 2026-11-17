@@ -15,3 +15,28 @@
 #plant-kingdom-root .temple-shell .temple-reading > em,
 #plant-kingdom-root .temple-shell .temple-reading > p { color: #fffdf4 !important; }
 #plant-kingdom-root .temple-shell .temple-reading > em { color: #f0f6ff !important; }
+
+.god-mountain-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin: 16px 0;
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid #557699;
+  border-radius: 18px;
+  background: #122a46;
+  color: #f8fbff;
+}
+.god-mountain-entry p { margin: 0; color: inherit; }
+.god-mountain-entry .god-mountain-entry-title { margin: 3px 0 6px; font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 750; }
+.god-mountain-entry .eyebrow { color: #b5ddff; }
+.god-mountain-entry a.primary-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fff;
+  text-decoration: none;
+}
+.god-mountain-entry a:focus-visible { outline: 3px solid #b5ddff; outline-offset: 4px; }

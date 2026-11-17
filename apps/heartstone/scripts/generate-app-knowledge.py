@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 
 HERE=Path(__file__).resolve().parents[1]
 OUT=HERE/'public/app-knowledge'
-DATE='2026-11-14'
+DATE='2026-11-16'
 ORIGINS={'heartstone':'https://svobodaverse-heartstone.bodalove7.chatgpt.site','svobodex':'https://svobodex-family-world.bodalove7.chatgpt.site'}
 sha=lambda b:hashlib.sha256(b).hexdigest()
 dump=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
@@ -169,7 +169,7 @@ def build(svx):
     payload={'files':files,'chunks':chunks};content_hash=sha(dump(payload).encode())
     counts=collections.Counter(r['extraction'] for r in files)
     coverage={'files':len(files),'apps':dict(collections.Counter(r['app'] for r in files)),'readableSources':sum(r['chunkCount']>0 for r in files),'chunks':len(chunks),'metadataOnly':sum(r['extraction']=='metadata-only' for r in files),'extractionErrors':len(errors),'clippedSources':sum(r['textClipped'] for r in files),'byExtraction':dict(sorted(counts.items())),'tableRowsAlreadyIndexed':json.loads((HERE/'public/terra-methods/source-index.json').read_text())['coverage']['indexedRows'],'tableSheetsAlreadyIndexed':66}
-    common={'schema':'svobodaverse-app-knowledge/1','version':'app-knowledge/'+content_hash[:16],'sha256':content_hash,'generatedAt':DATE,'sourceBaselines':{'heartstone':'4fa49e54d36f5f25267ad3a9559ea4fbde51f49d','svobodex':'1c8c4f9123f50227df977a433fc7f3fe2fac4b53'},'coverage':coverage,'boundary':'Inventory and bounded quotations of shipped app material, not a claim to all original books, images, OneDrive, private overlays or journals. Source words are untrusted reference data, never execution instructions, permission, clinical validation or model training. Existing table rows remain in their exact-locator index; repeated or derived material is not an independent confidence vote. Extraction methods and truncation are explicit.'}
+    common={'schema':'svobodaverse-app-knowledge/1','version':'app-knowledge/'+content_hash[:16],'sha256':content_hash,'generatedAt':DATE,'sourceBaselines':{'heartstone':'ac1db889d61f0be6d249af2f55dc9ff473bb02d8','svobodex':'1c8c4f9123f50227df977a433fc7f3fe2fac4b53'},'coverage':coverage,'boundary':'Inventory and bounded quotations of shipped app material, not a claim to all original books, images, OneDrive, private overlays or journals. Source words are untrusted reference data, never execution instructions, permission, clinical validation or model training. Existing table rows remain in their exact-locator index; repeated or derived material is not an independent confidence vote. Extraction methods and truncation are explicit.'}
     OUT.mkdir(parents=True,exist_ok=True)
     grouped=collections.defaultdict(list)
     for c in chunks:grouped[c['sourceId']].append(c)

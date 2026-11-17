@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>God Mountain · 3D Exhibit Gallery · HeartStone</title>
+  <link rel="stylesheet" href="./preview.css?v=mountain-cues-20261116">
+  <link rel="stylesheet" href="/svobo-guide-dock.css">
+</head>
+<body data-guide-surface="god-mountain">
+<header class="mast">
+  <div><p class="eyebrow">HeartStone / God Mountain</p><h1>God Mountain Field Guide</h1></div>
+  <a class="temple-return" href="/index.html#periodic">Back to Mineral Temple</a>
+</header>
+<main>
+  <section class="stage" aria-label="Walkable God Mountain view">
+    <canvas aria-label="3D world and HeartStone walking avatar" aria-describedby="orbit-help" tabindex="0"></canvas>
+    <figure class="photo-study" aria-label="Gemini Lotus Rotunda artwork" hidden>
+      <img alt="Gemini’s daylit Lotus Rotunda with an uncovered blue crystal on a pedestal">
+      <figcaption><span>Gemini · Lotus Rotunda</span><button type="button">Return to walk</button></figcaption>
+    </figure>
+    <div class="stage-top">
+      <span id="status" role="status">Preparing the rotunda…</span>
+      <div class="stage-tools">
+        <button type="button" id="gallery-controls" aria-controls="gallery-side" aria-expanded="false" hidden>Show controls</button>
+        <button type="button" id="gallery-fullscreen" aria-pressed="false">Full screen</button>
+        <button type="button" id="reset">Return to entry</button>
+        <button type="button" id="world-guide">Svobo-Guide</button>
+      </div>
+    </div>
+    <p id="star-alert" role="status" hidden></p>
+    <div class="stage-bottom">
+      <div class="directions" aria-label="Walk controls">
+        <button data-walk="KeyW" aria-label="Walk forward">↑</button>
+        <div><button data-walk="KeyA" aria-label="Walk left">←</button><button data-walk="KeyS" aria-label="Walk backward">↓</button><button data-walk="KeyD" aria-label="Walk right">→</button></div>
+      </div>
+      <button type="button" id="stop-trail" hidden>Stop walking</button>
+      <div class="actions" data-rotunda-only><button id="follow">Follow Lung line</button> <button id="quartz" data-study="quartz">Study Quartz</button><button data-study="pulse">Open Pulse</button></div>
+    </div>
+  </section>
+  <aside class="desk" id="gallery-side" aria-label="Encounter controls">
+    <p class="eyebrow" id="place-label">Rotunda / Wing I</p>
+    <h2 id="place-title">Follow the Lung light</h2>
+    <p id="place-note" data-travel-only hidden></p>
+    <a id="place-source" hidden target="_blank" rel="noopener">Read the science ↗</a>
+    <form id="travel" class="travel">
+      <label for="destination">Destination</label>
+      <div class="travel-row">
+        <select id="destination">
+          <option value="rotunda">Quartz Rotunda</option>
+          <option value="summit">Summit skywalk</option>
+          <option value="forest">Mid-mountain forest</option>
+          <option value="roadcut">Roadcut</option>
+          <option value="roadcut-blue">Blue Stone Expedition</option>
+          <option value="vein">Underground quartz vein</option>
+          <option value="mantle">Mantle diamond study</option>
+          <option value="orbit">Earth orbit</option>
+          <option value="space">Deep space</option>
+        </select>
+        <button id="visit" type="submit">Go</button>
+      </div>
+    </form>
+    <button id="return-rotunda" type="button" data-travel-only hidden>Return to rotunda</button>
+    <section id="trail-guide" aria-labelledby="trail-title">
+      <h3 id="trail-title">Mountain trail</h3>
+      <p id="trail-caption">Follow the Brightfield lines on foot, or choose a guided walk.</p>
+      <div id="trail-destinations" class="view-tools"></div>
+    </section>
+    <section id="world-journey" aria-label="Svobo-Guide journey" hidden>
+      <p id="world-journey-note" role="status"></p>
+      <div class="view-tools">
+        <button id="world-next" type="button">Next stop</button>
+        <button id="world-end" type="button">End journey</button>
+      </div>
+    </section>
+    <button id="rock-face" type="button" hidden>Study rock face</button>
+    <div id="study" aria-label="Study card" role="region" hidden></div>
+    <details id="field-guide">
+      <summary>Study an exhibit</summary>
+      <div class="travel-row">
+        <select id="exhibit-select" aria-label="Exhibit"></select>
+        <button id="open-exhibit" type="button">Open</button>
+      </div>
+    </details>
+    <button id="open-bench" type="button" disabled>Open specimen bench</button>
+    <p class="study-hint">Click a model or nameplate. Choose <strong>Inspect in 3D</strong> to orbit it.</p>
+    <p class="keyboard-walk">Walk with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or the arrows. <span data-rotunda-only>At the pedestal, press <kbd>E</kbd> to study Quartz.</span></p>
+    <p class="touch-walk">Hold an on-screen arrow to walk. Drag to look around, pinch to zoom, or tap a model to study it.</p>
+    <div class="view-tools">
+      <button data-camera="walk" aria-pressed="true">Walk</button><button data-camera="front" aria-pressed="false">Suit front</button><button data-camera="back" aria-pressed="false">Suit back</button>
+    </div>
+    <div class="orbit-tools">
+      <p id="orbit-help">Drag sideways to orbit and vertically to look up or down. Choose <strong>Body</strong> or hold <kbd>Shift</kbd> while dragging to turn the avatar.</p>
+      <div class="orbit-row" role="group" aria-label="Drag control">
+        <button type="button" data-drag="camera" aria-pressed="true">Camera</button>
+        <button type="button" data-drag="body" aria-pressed="false">Body</button>
+        <button type="button" data-turn="-1" aria-label="Rotate left">↶</button>
+        <button type="button" data-turn="1" aria-label="Rotate right">↷</button>
+        <button type="button" data-tilt="-1" aria-label="Look up">↑</button>
+        <button type="button" data-tilt="1" aria-label="Look down">↓</button>
+        <button type="button" id="reset-view">Reset view</button>
+      </div>
+      <div id="view-angles" class="view-angles">Camera 0° · Body 0°</div>
+      <div class="zoom-control">
+        <label for="zoom">Zoom</label><input type="range" id="zoom" min="30" max="420" step="5" value="80">
+        <output id="zoom-value" for="zoom" aria-live="off">80%</output>
+      </div>
+      <p class="wheel-help">Pinch, scroll over the view, or use the slider to zoom.</p>
+    </div>
+    <div class="rotunda-tools">
+      <button id="north-star" type="button" hidden>Find North Star</button>
+      <button id="reference" type="button" data-rotunda-only aria-expanded="false">Gemini panorama</button>
+    </div>
+    <label class="switch" data-rotunda-only><input type="checkbox" id="cues" checked> Highlight the Quartz study nearby</label>
+
+    <details><summary>Suit channels and effects</summary>
+      <div class="view-tools">
+        <button id="show-principal" type="button">Show all twelve</button>
+        <button id="hide-channels" type="button">Hide channels</button>
+      </div>
+      <div id="suit-visibility" class="channels" aria-label="Channel visibility"></div>
+      <div class="suit-effects">
+        <label>Line width <input id="suit-width" type="range" min="1" max="9" step=".25" value="3"></label>
+        <label>Line brightness <input id="suit-brightness" type="range" min=".2" max="1.5" step=".05" value="1.2"></label>
+        <label><input id="suit-glow" type="checkbox" checked> Glow halo</label>
+        <label><input id="suit-stars" type="checkbox" checked> Mineral Star Constellations</label>
+        <button id="replay-stars" type="button" hidden>Replay star cue</button>
+      </div>
+      <details>
+        <summary>Qi flow effects</summary>
+        <div class="suit-effects">
+          <label>Flow mode <select data-suit-flow="mode"><option value="sequence">Lung-first sequence</option><option value="all">All twelve simultaneously</option></select></label>
+          <label>Seconds per channel <input data-suit-flow="seconds" type="range" min="1" max="180" value="30"></label>
+          <label>Balls per channel / side <input data-suit-flow="count" type="range" min="1" max="10" value="1"></label>
+          <label>Ball brightness <input data-suit-flow="brightness" type="range" min=".2" max="3" step=".1" value="1.4"></label>
+          <label>Ball size <input data-suit-flow="size" type="range" min=".4" max="2" step=".1" value="1"></label>
+          <label>Ball colors <select data-suit-flow="color"><option value="meridian">Meridian colors</option><option value="pearl">White-Fire pearl</option></select></label>
+        </div>
+        <div class="view-tools"><button id="suit-flow-play" type="button">Play qi flow</button><button id="suit-flow-reset" type="button">Restart at Lung</button>
+          <button data-suit-flow-step="-1" type="button">Previous channel</button><button data-suit-flow-step="1" type="button">Next channel</button></div>
+        <p id="suit-flow-status" role="status">Paused · Lung first</p>
+      </details>
+      <p class="study-hint">Select a channel to read its card.</p>
+      <div id="channels" class="channels"></div>
+      <a href="/index.html#body">Open HeartStone Body for anatomy and point layers ↗</a>
+    </details>
+  </aside>
+</main>
+<dialog id="specimen-bench" aria-labelledby="bench-title">
+  <header class="bench-header">
+    <div><h2 id="bench-title">Mineral Specimen Bench</h2><p id="bench-help">Drag or use the arrow keys to rotate. Pinch, scroll, or use the slider to zoom.</p></div>
+    <form method="dialog"><button type="submit" autofocus>Return to world</button></form>
+  </header>
+  <div class="bench-options">
+    <label><input type="checkbox" id="bench-link"> Link rotations</label>
+    <label><input type="checkbox" id="bench-facets"> Facet outlines</label>
+  </div>
+  <div class="bench-panes"></div>
+  <p class="bench-comparison" aria-live="polite"></p>
+  <template id="bench-pane">
+    <section class="bench-pane">
+      <label class="bench-label"><span></span><select></select></label>
+      <canvas tabindex="0" aria-describedby="bench-help"></canvas>
+      <div class="bench-controls">
+        <label class="bench-zoom">Zoom<input type="range" min="60" max="250" step="5" value="100"></label>
+        <output>100%</output>
+        <button type="button">Reset</button>
+      </div>
+      <dl class="bench-facts">
+        <dt>Formula</dt><dd></dd><dt>Crystal system</dt><dd></dd><dt>Mohs hardness</dt><dd></dd>
+      </dl>
+      <p class="bench-habit"></p>
+      <a target="_blank" rel="noopener">Mineral reference ↗</a>
+      <div class="bench-references"></div>
+    </section>
+  </template>
+</dialog>
+<footer>Standing routes from HeartStone Body · <a href="./image-credits.html">Image credits</a> · <a href="./body3d/ATTRIBUTION.html">Model attribution</a></footer>
+<noscript>JavaScript is needed to walk the atrium. <a href="https://svobodaverse-heartstone.bodalove7.chatgpt.site/#periodic">Open the current Mineral Temple</a>.</noscript>
+<script src="/svobo-guide-dock.js?v=mountain-cues-20261116"></script>
+<script type="module" src="./scene.js?v=mountain-cues-20261116"></script>
+</body>
+</html>

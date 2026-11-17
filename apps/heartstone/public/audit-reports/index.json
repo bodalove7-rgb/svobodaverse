@@ -1,7 +1,130 @@
 {
   "schema": "svobodaverse-audit-trail/1",
-  "asOf": "2026-11-14 America/Phoenix",
+  "asOf": "2026-11-16 America/Phoenix",
   "reports": [
+    {
+      "id": "god-mountain-guide-and-star-cues-2026-11-16",
+      "title": "God Mountain · Svobo-Guide navigation and mineral-star cues",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "body3d",
+        "svobo-guide"
+      ],
+      "filename": "God_Mountain_Guide_And_Star_Cues_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Guide_And_Star_Cues_2026-11-16.md",
+      "bytes": 4373,
+      "sha256": "61ba8df2dcf1659cf0b8b6afaaefdba101278d8456e87e021a9e858f726be51a"
+    },
+    {
+      "id": "god-mountain-expedition-atlas-2026-11-16",
+      "title": "God Mountain · Expeditions and Mineral Stars",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "periodic-temple",
+        "body3d"
+      ],
+      "filename": "God_Mountain_Expedition_Atlas_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Expedition_Atlas_2026-11-16.md",
+      "bytes": 4077,
+      "sha256": "028b382459d146119d62773681744c8e1261a3f61761f04be41bda6b285862db"
+    },
+    {
+      "id": "god-mountain-census-and-3d-specimens-2026-11-16",
+      "title": "God Mountain · Census and four 3D specimens",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "periodic-temple",
+        "images"
+      ],
+      "filename": "God_Mountain_Census_And_3D_Specimens_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Census_And_3D_Specimens_2026-11-16.md",
+      "bytes": 3044,
+      "sha256": "baf27b4710dfe54fa258091b8e377820f42fbfb83ac03b7d82825d9ac08b7943"
+    },
+    {
+      "id": "god-mountain-environment-materials-2026-11-16",
+      "title": "God Mountain · Environment materials",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "images"
+      ],
+      "filename": "God_Mountain_Environment_Materials_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Environment_Materials_2026-11-16.md",
+      "bytes": 2836,
+      "sha256": "ae2fc1feb31a260b31b03897547a6b710dc4f68cb86a6dc63e672f0b6c028986"
+    },
+    {
+      "id": "god-mountain-all-destinations-connected-2026-11-16",
+      "title": "God Mountain · All eight destinations connected",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "navigation"
+      ],
+      "filename": "God_Mountain_All_Destinations_Connected_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_All_Destinations_Connected_2026-11-16.md",
+      "bytes": 2160,
+      "sha256": "06fc7b7fd102d0528f665d2d1d9aa0d18fcfc25725b19b7c18465619d4858cab"
+    },
+    {
+      "id": "god-mountain-first-connected-trail-2026-11-16",
+      "title": "God Mountain · First connected trail",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "navigation"
+      ],
+      "filename": "God_Mountain_Connected_Trail_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Connected_Trail_2026-11-16.md",
+      "bytes": 2388,
+      "sha256": "edd455f2127f596ef171d4f7c1efa2e586fe56b0afd06c41d4c21c92a23c256b"
+    },
+    {
+      "id": "god-mountain-fullscreen-touch-art-2026-11-16",
+      "title": "God Mountain · Full screen, touch and artwork",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "mobile"
+      ],
+      "filename": "God_Mountain_Fullscreen_Touch_and_Artwork_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Fullscreen_Touch_and_Artwork_2026-11-16.md",
+      "bytes": 1588,
+      "sha256": "7db8c3af3fa03f13465c3c0feb6bbcd9fbaaff1efd173641e630a21f4feec0e7"
+    },
+    {
+      "id": "god-mountain-hosted-preview-2026-11-16",
+      "title": "God Mountain · Hosted preview",
+      "kind": "build",
+      "date": "2026-11-16",
+      "tags": [
+        "god-mountain",
+        "mineral-temple",
+        "hosted-preview"
+      ],
+      "filename": "God_Mountain_Hosted_Preview_2026-11-16.md",
+      "path": "audit-reports/God_Mountain_Hosted_Preview_2026-11-16.md",
+      "bytes": 1215,
+      "sha256": "0598516a709137218b360e41c0c02b3ac6f63215433d75fbaca4258a90230d5d"
+    },
     {
       "id": "svobo-sol-image-acceptance-2026-11-14",
       "title": "Svobo-Sol · Live image-prompt acceptance",

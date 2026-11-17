@@ -8,7 +8,7 @@ import {attachFloorStudy} from './floor-study.js';
 import {attachInspection} from './inspection.js';
 import {attachChakraStudy} from './chakra-study.js';
 import {attachOverview} from './overview.js';
-import {attachMineralConstellation} from './mineral-constellation.js';
+import {attachMineralConstellation} from './mineral-constellation.js?v=expedition-20261116a';
 import {attachHeartObservatory} from './heart-observatory.js';
 import {attachElbowLab} from './elbow-lab.js';
 import {attachRegionalRig} from './regional-rig.js';
