@@ -1,0 +1,1516 @@
+{
+  "LU1": {
+    "englishName": "Middle Palace",
+    "nameReference": "https://www.americandragon.com/Points/LU-1.html"
+  },
+  "LU2": {
+    "englishName": "Cloud Gate",
+    "nameReference": "https://www.americandragon.com/Points/LU-2.html"
+  },
+  "LU3": {
+    "englishName": "Palace of Heaven",
+    "nameReference": "https://www.americandragon.com/Points/LU-3.html"
+  },
+  "LU4": {
+    "englishName": "Clasping the White",
+    "nameReference": "https://www.americandragon.com/Points/LU-4.html"
+  },
+  "LU5": {
+    "englishName": "Cubit Marsh",
+    "nameReference": "https://www.americandragon.com/Points/LU-5.html"
+  },
+  "LU6": {
+    "englishName": "Maximum Opening",
+    "nameReference": "https://www.americandragon.com/Points/LU-6.html"
+  },
+  "LU7": {
+    "englishName": "Broken Sequence",
+    "nameReference": "https://www.americandragon.com/Points/LU-7.html"
+  },
+  "LU8": {
+    "englishName": "Channel Gutter",
+    "nameReference": "https://www.americandragon.com/Points/LU-8.html"
+  },
+  "LU9": {
+    "englishName": "Supreme Abyss",
+    "nameReference": "https://www.americandragon.com/Points/LU-9.html"
+  },
+  "LU10": {
+    "englishName": "Fish Border",
+    "nameReference": "https://www.americandragon.com/Points/LU-10.html"
+  },
+  "LU11": {
+    "englishName": "Lesser Shang",
+    "nameReference": "https://www.americandragon.com/Points/LU-11.html"
+  },
+  "LI1": {
+    "englishName": "Shang Yang",
+    "nameReference": "https://www.americandragon.com/Points/LI-1.html"
+  },
+  "LI2": {
+    "englishName": "Second Space",
+    "nameReference": "https://www.americandragon.com/Points/LI-2.html"
+  },
+  "LI3": {
+    "englishName": "Third Space",
+    "nameReference": "https://www.americandragon.com/Points/LI-3.html"
+  },
+  "LI4": {
+    "englishName": "Joining Valley",
+    "nameReference": "https://www.americandragon.com/Points/LI-4.html"
+  },
+  "LI5": {
+    "englishName": "Yang Stream",
+    "nameReference": "https://www.americandragon.com/Points/LI-5.html"
+  },
+  "LI6": {
+    "englishName": "Veering Passage",
+    "nameReference": "https://www.americandragon.com/Points/LI-6.html"
+  },
+  "LI7": {
+    "englishName": "Warm Flow",
+    "nameReference": "https://www.americandragon.com/Points/LI-7.html"
+  },
+  "LI8": {
+    "englishName": "Lower Angle",
+    "nameReference": "https://www.americandragon.com/Points/LI-8.html"
+  },
+  "LI9": {
+    "englishName": "Upper Angle",
+    "nameReference": "https://www.americandragon.com/Points/LI-9.html"
+  },
+  "LI10": {
+    "englishName": "Arm Three Miles",
+    "nameReference": "https://www.americandragon.com/Points/LI-10.html"
+  },
+  "LI11": {
+    "englishName": "Crooked Pond",
+    "nameReference": "https://www.americandragon.com/Points/LI-11.html"
+  },
+  "LI12": {
+    "englishName": "Elbow Crevice",
+    "nameReference": "https://www.americandragon.com/Points/LI-12.html"
+  },
+  "LI13": {
+    "englishName": "Arm Five Miles",
+    "nameReference": "https://www.americandragon.com/Points/LI-13.html"
+  },
+  "LI14": {
+    "englishName": "Upper Arm",
+    "nameReference": "https://www.americandragon.com/Points/LI-14.html"
+  },
+  "LI15": {
+    "englishName": "Shoulder Bone",
+    "nameReference": "https://www.americandragon.com/Points/LI-15.html"
+  },
+  "LI16": {
+    "englishName": "Great Bone",
+    "nameReference": "https://www.americandragon.com/Points/LI-16.html"
+  },
+  "LI17": {
+    "englishName": "Heaven's Tripod",
+    "nameReference": "https://www.americandragon.com/Points/LI-17.html"
+  },
+  "LI18": {
+    "englishName": "Support the Prominence",
+    "nameReference": "https://www.americandragon.com/Points/LI-18.html"
+  },
+  "LI19": {
+    "englishName": "Mouth Grain Crevice",
+    "nameReference": "https://www.americandragon.com/Points/LI-19.html"
+  },
+  "LI20": {
+    "englishName": "Welcome Fragrance",
+    "nameReference": "https://www.americandragon.com/Points/LI-20.html"
+  },
+  "ST1": {
+    "englishName": "Container of Tears",
+    "nameReference": "https://www.americandragon.com/Points/ST-1.html"
+  },
+  "ST2": {
+    "englishName": "Four Whites",
+    "nameReference": "https://www.americandragon.com/Points/ST-2.html"
+  },
+  "ST3": {
+    "englishName": "Great Crevice",
+    "nameReference": "https://www.americandragon.com/Points/ST-3.html"
+  },
+  "ST4": {
+    "englishName": "Earth Granary",
+    "nameReference": "https://www.americandragon.com/Points/ST-4.html"
+  },
+  "ST6": {
+    "englishName": "Jaw Bone",
+    "nameReference": "https://www.americandragon.com/Points/ST-6.html"
+  },
+  "ST7": {
+    "englishName": "Below the Joint",
+    "nameReference": "https://www.americandragon.com/Points/ST-7.html"
+  },
+  "ST8": {
+    "englishName": "Head's Binding",
+    "nameReference": "https://www.americandragon.com/Points/ST-8.html"
+  },
+  "ST9": {
+    "englishName": "Man's Welcome",
+    "nameReference": "https://www.americandragon.com/Points/ST-9.html"
+  },
+  "ST10": {
+    "englishName": "Water Prominence",
+    "nameReference": "https://www.americandragon.com/Points/ST-10.html"
+  },
+  "ST11": {
+    "englishName": "Abode of Qi",
+    "nameReference": "https://www.americandragon.com/Points/ST-11.html"
+  },
+  "ST12": {
+    "englishName": "Empty Basin",
+    "nameReference": "https://www.americandragon.com/Points/ST-12.html"
+  },
+  "ST13": {
+    "englishName": "Qi's Door",
+    "nameReference": "https://www.americandragon.com/Points/ST-13.html"
+  },
+  "ST14": {
+    "englishName": "Storehouse",
+    "nameReference": "https://www.americandragon.com/Points/ST-14.html"
+  },
+  "ST15": {
+    "englishName": "Room Screen",
+    "nameReference": "https://www.americandragon.com/Points/ST-15.html"
+  },
+  "ST16": {
+    "englishName": "Breast Window",
+    "nameReference": "https://www.americandragon.com/Points/ST-16.html"
+  },
+  "ST17": {
+    "englishName": "Middle of the Breast",
+    "nameReference": "https://www.americandragon.com/Points/ST-17.html"
+  },
+  "ST18": {
+    "englishName": "Root of the Breast",
+    "nameReference": "https://www.americandragon.com/Points/ST-18.html"
+  },
+  "ST19": {
+    "englishName": "Not Contained",
+    "nameReference": "https://www.americandragon.com/Points/ST-19.html"
+  },
+  "ST20": {
+    "englishName": "Supporting Fullness",
+    "nameReference": "https://www.americandragon.com/Points/ST-20.html"
+  },
+  "ST21": {
+    "englishName": "Beam Gate",
+    "nameReference": "https://www.americandragon.com/Points/ST-21.html"
+  },
+  "ST22": {
+    "englishName": "Pass Gate",
+    "nameReference": "https://www.americandragon.com/Points/ST-22.html"
+  },
+  "ST23": {
+    "englishName": "Supreme Unity",
+    "nameReference": "https://www.americandragon.com/Points/ST-23.html"
+  },
+  "ST24": {
+    "englishName": "Slippery Flesh Gate",
+    "nameReference": "https://www.americandragon.com/Points/ST-24.html"
+  },
+  "ST25": {
+    "englishName": "Heaven's Pivot",
+    "nameReference": "https://www.americandragon.com/Points/ST-25.html"
+  },
+  "ST27": {
+    "englishName": "The Great",
+    "nameReference": "https://www.americandragon.com/Points/ST-27.html"
+  },
+  "ST28": {
+    "englishName": "Water Passage",
+    "nameReference": "https://www.americandragon.com/Points/ST-28.html"
+  },
+  "ST29": {
+    "englishName": "Return",
+    "nameReference": "https://www.americandragon.com/Points/ST-29.html"
+  },
+  "ST30": {
+    "englishName": "Rushing Qi",
+    "nameReference": "https://www.americandragon.com/Points/ST-30.html"
+  },
+  "ST31": {
+    "englishName": "Thigh Gate",
+    "nameReference": "https://www.americandragon.com/Points/ST-31.html"
+  },
+  "ST32": {
+    "englishName": "Crouching Rabbit",
+    "nameReference": "https://www.americandragon.com/Points/ST-32.html"
+  },
+  "ST33": {
+    "englishName": "Yin Market",
+    "nameReference": "https://www.americandragon.com/Points/ST-33.html"
+  },
+  "ST34": {
+    "englishName": "Ridge Mound",
+    "nameReference": "https://www.americandragon.com/Points/ST-34.html"
+  },
+  "ST35": {
+    "englishName": "Calf's Nose",
+    "nameReference": "https://www.americandragon.com/Points/ST-35.html"
+  },
+  "ST36": {
+    "englishName": "Leg Three Miles",
+    "nameReference": "https://www.americandragon.com/Points/ST-36.html"
+  },
+  "ST37": {
+    "englishName": "Upper Great Void",
+    "nameReference": "https://www.americandragon.com/Points/ST-37.html"
+  },
+  "ST38": {
+    "englishName": "Line's Opening",
+    "nameReference": "https://www.americandragon.com/Points/ST-38.html"
+  },
+  "ST39": {
+    "englishName": "Lower Great Void",
+    "nameReference": "https://www.americandragon.com/Points/ST-39.html"
+  },
+  "ST40": {
+    "englishName": "Abundant Bulge",
+    "nameReference": "https://www.americandragon.com/Points/ST-40.html"
+  },
+  "ST41": {
+    "englishName": "Stream Divide",
+    "nameReference": "https://www.americandragon.com/Points/ST-41.html"
+  },
+  "ST42": {
+    "englishName": "Rushing Yang",
+    "nameReference": "https://www.americandragon.com/Points/ST-42.html"
+  },
+  "ST43": {
+    "englishName": "Sunken Valley",
+    "nameReference": "https://www.americandragon.com/Points/ST-43.html"
+  },
+  "ST44": {
+    "englishName": "Inner Courtyard",
+    "nameReference": "https://www.americandragon.com/Points/ST-44.html"
+  },
+  "ST45": {
+    "englishName": "Strict Exchange",
+    "nameReference": "https://www.americandragon.com/Points/ST-45.html"
+  },
+  "SP1": {
+    "englishName": "Hidden White",
+    "nameReference": "https://www.americandragon.com/Points/SP-1.html"
+  },
+  "SP2": {
+    "englishName": "Great Metropolis",
+    "nameReference": "https://www.americandragon.com/Points/SP-2.html"
+  },
+  "SP3": {
+    "englishName": "Supreme White",
+    "nameReference": "https://www.americandragon.com/Points/SP-3.html"
+  },
+  "SP4": {
+    "englishName": "Grandfather Grandson",
+    "nameReference": "https://www.americandragon.com/Points/SP-4.html"
+  },
+  "SP5": {
+    "englishName": "Shang Mound",
+    "nameReference": "https://www.americandragon.com/Points/SP-5.html"
+  },
+  "SP6": {
+    "englishName": "Three Yin Intersection",
+    "nameReference": "https://www.americandragon.com/Points/SP-6.html"
+  },
+  "SP7": {
+    "englishName": "Dripping Valleys",
+    "nameReference": "https://www.americandragon.com/Points/SP-7.html"
+  },
+  "SP8": {
+    "englishName": "Earth Pivot",
+    "nameReference": "https://www.americandragon.com/Points/SP-8.html"
+  },
+  "SP9": {
+    "englishName": "Yin Mound Spring",
+    "nameReference": "https://www.americandragon.com/Points/SP-9.html"
+  },
+  "SP11": {
+    "englishName": "Winnowing Gate",
+    "nameReference": "https://www.americandragon.com/Points/SP-11.html"
+  },
+  "SP12": {
+    "englishName": "Rushing Gate",
+    "nameReference": "https://www.americandragon.com/Points/SP-12.html"
+  },
+  "SP13": {
+    "englishName": "Abode of the Fu",
+    "nameReference": "https://www.americandragon.com/Points/SP-13.html"
+  },
+  "SP14": {
+    "englishName": "Abdomen Knot",
+    "nameReference": "https://www.americandragon.com/Points/SP-14.html"
+  },
+  "SP15": {
+    "englishName": "Great Horizontal",
+    "nameReference": "https://www.americandragon.com/Points/SP-15.html"
+  },
+  "SP16": {
+    "englishName": "Abdomen's Sorrow",
+    "nameReference": "https://www.americandragon.com/Points/SP-16.html"
+  },
+  "SP17": {
+    "englishName": "Food Cavity",
+    "nameReference": "https://www.americandragon.com/Points/SP-17.html"
+  },
+  "SP18": {
+    "englishName": "Heavenly Stream",
+    "nameReference": "https://www.americandragon.com/Points/SP-18.html"
+  },
+  "SP19": {
+    "englishName": "Chest Village",
+    "nameReference": "https://www.americandragon.com/Points/SP-19.html"
+  },
+  "SP20": {
+    "englishName": "Encircling Glory",
+    "nameReference": "https://www.americandragon.com/Points/SP-20.html"
+  },
+  "SP21": {
+    "englishName": "Great Wrapping",
+    "nameReference": "https://www.americandragon.com/Points/SP-21.html"
+  },
+  "HT1": {
+    "englishName": "Summit Spring",
+    "nameReference": "https://www.americandragon.com/Points/HT-1.html"
+  },
+  "HT2": {
+    "englishName": "Green Spirit",
+    "nameReference": "https://www.americandragon.com/Points/HT-2.html"
+  },
+  "HT3": {
+    "englishName": "Lesser Sea",
+    "nameReference": "https://www.americandragon.com/Points/HT-3.html"
+  },
+  "HT4": {
+    "englishName": "Spirit Path",
+    "nameReference": "https://www.americandragon.com/Points/HT-4.html"
+  },
+  "HT5": {
+    "englishName": "Penetrating the Interior",
+    "nameReference": "https://www.americandragon.com/Points/HT-5.html"
+  },
+  "HT6": {
+    "englishName": "Yin Cleft",
+    "nameReference": "https://www.americandragon.com/Points/HT-6.html"
+  },
+  "HT7": {
+    "englishName": "Spirit Gate",
+    "nameReference": "https://www.americandragon.com/Points/HT-7.html"
+  },
+  "HT8": {
+    "englishName": "Lesser Palace",
+    "nameReference": "https://www.americandragon.com/Points/HT-8.html"
+  },
+  "HT9": {
+    "englishName": "Lesser Rushing",
+    "nameReference": "https://www.americandragon.com/Points/HT-9.html"
+  },
+  "SI1": {
+    "englishName": "Lesser Marsh",
+    "nameReference": "https://www.americandragon.com/Points/SI-1.html"
+  },
+  "SI2": {
+    "englishName": "Front Valley",
+    "nameReference": "https://www.americandragon.com/Points/SI-2.html"
+  },
+  "SI3": {
+    "englishName": "Back Stream",
+    "nameReference": "https://www.americandragon.com/Points/SI-3.html"
+  },
+  "SI4": {
+    "englishName": "Wrist Bone",
+    "nameReference": "https://www.americandragon.com/Points/SI-4.html"
+  },
+  "SI5": {
+    "englishName": "Yang Valley",
+    "nameReference": "https://www.americandragon.com/Points/SI-5.html"
+  },
+  "SI6": {
+    "englishName": "Support the Aged",
+    "nameReference": "https://www.americandragon.com/Points/SI-6.html"
+  },
+  "SI7": {
+    "englishName": "Branch of the Upright",
+    "nameReference": "https://www.americandragon.com/Points/SI-7.html"
+  },
+  "SI8": {
+    "englishName": "Small Sea",
+    "nameReference": "https://www.americandragon.com/Points/SI-8.html"
+  },
+  "SI9": {
+    "englishName": "True Shoulder",
+    "nameReference": "https://www.americandragon.com/Points/SI-9.html"
+  },
+  "SI10": {
+    "englishName": "Upper Arm Shu",
+    "nameReference": "https://www.americandragon.com/Points/SI-10.html"
+  },
+  "SI11": {
+    "englishName": "Heavenly Gathering",
+    "nameReference": "https://www.americandragon.com/Points/SI-11.html"
+  },
+  "SI12": {
+    "englishName": "Grasping the Wind",
+    "nameReference": "https://www.americandragon.com/Points/SI-12.html"
+  },
+  "SI13": {
+    "englishName": "Crooked Wall",
+    "nameReference": "https://www.americandragon.com/Points/SI-13.html"
+  },
+  "SI14": {
+    "englishName": "Outer Shoulder Shu",
+    "nameReference": "https://www.americandragon.com/Points/SI-14.html"
+  },
+  "SI16": {
+    "englishName": "Heavenly Window",
+    "nameReference": "https://www.americandragon.com/Points/SI-16.html"
+  },
+  "SI17": {
+    "englishName": "Heavenly Appearance",
+    "nameReference": "https://www.americandragon.com/Points/SI-17.html"
+  },
+  "SI18": {
+    "englishName": "Cheek Bone Crevice",
+    "nameReference": "https://www.americandragon.com/Points/SI-18.html"
+  },
+  "SI19": {
+    "englishName": "Palace of Hearing",
+    "nameReference": "https://www.americandragon.com/Points/SI-19.html"
+  },
+  "BL1": {
+    "englishName": "Bright Eyes",
+    "nameReference": "https://www.americandragon.com/Points/UB-1.html"
+  },
+  "BL2": {
+    "englishName": "Gathered Bamboo",
+    "nameReference": "https://www.americandragon.com/Points/UB-2.html"
+  },
+  "BL3": {
+    "englishName": "Eyebrow's Pouring",
+    "nameReference": "https://www.americandragon.com/Points/UB-3.html"
+  },
+  "BL5": {
+    "englishName": "Fifth Place",
+    "nameReference": "https://www.americandragon.com/Points/UB-5.html"
+  },
+  "BL6": {
+    "englishName": "Receiving Light",
+    "nameReference": "https://www.americandragon.com/Points/UB-6.html"
+  },
+  "BL7": {
+    "englishName": "Heavenly Connection",
+    "nameReference": "https://www.americandragon.com/Points/UB-7.html"
+  },
+  "BL8": {
+    "englishName": "Declining Connection",
+    "nameReference": "https://www.americandragon.com/Points/UB-8.html"
+  },
+  "BL9": {
+    "englishName": "Jade Pillow",
+    "nameReference": "https://www.americandragon.com/Points/UB-9.html"
+  },
+  "BL10": {
+    "englishName": "Celestial Pillar",
+    "nameReference": "https://www.americandragon.com/Points/UB-10.html"
+  },
+  "BL11": {
+    "englishName": "Great Shuttle",
+    "nameReference": "https://www.americandragon.com/Points/UB-11.html"
+  },
+  "BL12": {
+    "englishName": "Wind Gate",
+    "nameReference": "https://www.americandragon.com/Points/UB-12.html"
+  },
+  "BL13": {
+    "englishName": "Lung Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-13.html"
+  },
+  "BL14": {
+    "englishName": "Jue Yin Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-14.html"
+  },
+  "BL15": {
+    "englishName": "Heart Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-15.html"
+  },
+  "BL16": {
+    "englishName": "Governor Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-16.html"
+  },
+  "BL17": {
+    "englishName": "Diaphragm Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-17.html"
+  },
+  "BL18": {
+    "englishName": "Liver Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-18.html"
+  },
+  "BL19": {
+    "englishName": "Gall Bladder Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-19.html"
+  },
+  "BL20": {
+    "englishName": "Spleen Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-20.html"
+  },
+  "BL21": {
+    "englishName": "Stomach Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-21.html"
+  },
+  "BL22": {
+    "englishName": "San Jiao Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-22.html"
+  },
+  "BL23": {
+    "englishName": "Kidney Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-23.html"
+  },
+  "BL24": {
+    "englishName": "Sea of Qi Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-24.html"
+  },
+  "BL25": {
+    "englishName": "Large Intestine Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-25.html"
+  },
+  "BL26": {
+    "englishName": "Gate of Origin Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-26.html"
+  },
+  "BL27": {
+    "englishName": "Small Intestine Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-27.html"
+  },
+  "BL28": {
+    "englishName": "Bladder Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-28.html"
+  },
+  "BL29": {
+    "englishName": "Mid-Spine Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-29.html"
+  },
+  "BL30": {
+    "englishName": "White Ring Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-30.html"
+  },
+  "BL31": {
+    "englishName": "Upper Crevice",
+    "nameReference": "https://www.americandragon.com/Points/UB-31.html"
+  },
+  "BL32": {
+    "englishName": "Second Crevice",
+    "nameReference": "https://www.americandragon.com/Points/UB-32.html"
+  },
+  "BL33": {
+    "englishName": "Middle Crevice",
+    "nameReference": "https://www.americandragon.com/Points/UB-33.html"
+  },
+  "BL34": {
+    "englishName": "Lower Crevice",
+    "nameReference": "https://www.americandragon.com/Points/UB-34.html"
+  },
+  "BL35": {
+    "englishName": "Meeting of Yang",
+    "nameReference": "https://www.americandragon.com/Points/UB-35.html"
+  },
+  "BL36": {
+    "englishName": "Hold and Support",
+    "nameReference": "https://www.americandragon.com/Points/UB-36.html"
+  },
+  "BL37": {
+    "englishName": "Gate of Abundance",
+    "nameReference": "https://www.americandragon.com/Points/UB-37.html"
+  },
+  "BL38": {
+    "englishName": "Floating Cleft",
+    "nameReference": "https://www.americandragon.com/Points/UB-38.html"
+  },
+  "BL39": {
+    "englishName": "Outside of the Crook",
+    "nameReference": "https://www.americandragon.com/Points/UB-39.html"
+  },
+  "BL40": {
+    "englishName": "Middle of the Crook",
+    "nameReference": "https://www.americandragon.com/Points/UB-40.html"
+  },
+  "BL41": {
+    "englishName": "Attached Branch",
+    "nameReference": "https://www.americandragon.com/Points/UB-41.html"
+  },
+  "BL42": {
+    "englishName": "Door of the Corporeal Soul",
+    "nameReference": "https://www.americandragon.com/Points/UB-42.html"
+  },
+  "BL43": {
+    "englishName": "Vital Region Shu",
+    "nameReference": "https://www.americandragon.com/Points/UB-43.html"
+  },
+  "BL44": {
+    "englishName": "Hall of the Spirit",
+    "nameReference": "https://www.americandragon.com/Points/UB-44.html"
+  },
+  "BL45": {
+    "englishName": "Surprise",
+    "nameReference": "https://www.americandragon.com/Points/UB-45.html"
+  },
+  "BL46": {
+    "englishName": "Diaphragm Gate",
+    "nameReference": "https://www.americandragon.com/Points/UB-46.html"
+  },
+  "BL47": {
+    "englishName": "Gate of the Etherial Soul",
+    "nameReference": "https://www.americandragon.com/Points/UB-47.html"
+  },
+  "BL48": {
+    "englishName": "Yang's Key Link",
+    "nameReference": "https://www.americandragon.com/Points/UB-48.html"
+  },
+  "BL49": {
+    "englishName": "Abode of Thought",
+    "nameReference": "https://www.americandragon.com/Points/UB-49.html"
+  },
+  "BL50": {
+    "englishName": "Stomach's Granary",
+    "nameReference": "https://www.americandragon.com/Points/UB-50.html"
+  },
+  "BL51": {
+    "englishName": "Vitals Gate",
+    "nameReference": "https://www.americandragon.com/Points/UB-51.html"
+  },
+  "BL52": {
+    "englishName": "Residence of the Will",
+    "nameReference": "https://www.americandragon.com/Points/UB-52.html"
+  },
+  "BL53": {
+    "englishName": "Bladder's Vitals",
+    "nameReference": "https://www.americandragon.com/Points/UB-53.html"
+  },
+  "BL54": {
+    "englishName": "Order's Limit",
+    "nameReference": "https://www.americandragon.com/Points/UB-54.html"
+  },
+  "BL55": {
+    "englishName": "Confluence of Yang",
+    "nameReference": "https://www.americandragon.com/Points/UB-55.html"
+  },
+  "BL56": {
+    "englishName": "Support the Sinews",
+    "nameReference": "https://www.americandragon.com/Points/UB-56.html"
+  },
+  "BL57": {
+    "englishName": "Support the Mountain",
+    "nameReference": "https://www.americandragon.com/Points/UB-57.html"
+  },
+  "BL58": {
+    "englishName": "Soaring Upwards",
+    "nameReference": "https://www.americandragon.com/Points/UB-58.html"
+  },
+  "BL59": {
+    "englishName": "Instep Yang",
+    "nameReference": "https://www.americandragon.com/Points/UB-59.html"
+  },
+  "BL60": {
+    "englishName": "Kunlun Mountains",
+    "nameReference": "https://www.americandragon.com/Points/UB-60.html"
+  },
+  "BL61": {
+    "englishName": "Servant's Respect",
+    "nameReference": "https://www.americandragon.com/Points/UB-61.html"
+  },
+  "BL62": {
+    "englishName": "Extending Vessel",
+    "nameReference": "https://www.americandragon.com/Points/UB-62.html"
+  },
+  "BL63": {
+    "englishName": "Golden Gate",
+    "nameReference": "https://www.americandragon.com/Points/UB-63.html"
+  },
+  "BL64": {
+    "englishName": "Capital Bone",
+    "nameReference": "https://www.americandragon.com/Points/UB-64.html"
+  },
+  "BL65": {
+    "englishName": "Restraining Bone",
+    "nameReference": "https://www.americandragon.com/Points/UB-65.html"
+  },
+  "BL66": {
+    "englishName": "Foot Connecting Valley",
+    "nameReference": "https://www.americandragon.com/Points/UB-66.html"
+  },
+  "BL67": {
+    "englishName": "Reaching Yin",
+    "nameReference": "https://www.americandragon.com/Points/UB-67.html"
+  },
+  "KI1": {
+    "englishName": "Gushing Spring",
+    "nameReference": "https://www.americandragon.com/Points/KI-1.html"
+  },
+  "KI2": {
+    "englishName": "Blazing Valley",
+    "nameReference": "https://www.americandragon.com/Points/KI-2.html"
+  },
+  "KI3": {
+    "englishName": "Supreme Stream",
+    "nameReference": "https://www.americandragon.com/Points/KI-3.html"
+  },
+  "KI4": {
+    "englishName": "Great Bell",
+    "nameReference": "https://www.americandragon.com/Points/KI-4.html"
+  },
+  "KI5": {
+    "englishName": "Water Spring",
+    "nameReference": "https://www.americandragon.com/Points/KI-5.html"
+  },
+  "KI6": {
+    "englishName": "Shining Sea",
+    "nameReference": "https://www.americandragon.com/Points/KI-6.html"
+  },
+  "KI7": {
+    "englishName": "Returning Current",
+    "nameReference": "https://www.americandragon.com/Points/KI-7.html"
+  },
+  "KI8": {
+    "englishName": "Exchange Belief",
+    "nameReference": "https://www.americandragon.com/Points/KI-8.html"
+  },
+  "KI9": {
+    "englishName": "Guest House",
+    "nameReference": "https://www.americandragon.com/Points/KI-9.html"
+  },
+  "KI10": {
+    "englishName": "Yin Valley",
+    "nameReference": "https://www.americandragon.com/Points/KI-10.html"
+  },
+  "KI11": {
+    "englishName": "Pubic Bone",
+    "nameReference": "https://www.americandragon.com/Points/KI-11.html"
+  },
+  "KI12": {
+    "englishName": "Great Luminance",
+    "nameReference": "https://www.americandragon.com/Points/KI-12.html"
+  },
+  "KI13": {
+    "englishName": "Qi Cave",
+    "nameReference": "https://www.americandragon.com/Points/KI-13.html"
+  },
+  "KI14": {
+    "englishName": "Four Fullness",
+    "nameReference": "https://www.americandragon.com/Points/KI-14.html"
+  },
+  "KI15": {
+    "englishName": "Middle Flow",
+    "nameReference": "https://www.americandragon.com/Points/KI-15.html"
+  },
+  "KI16": {
+    "englishName": "Vital's Shu",
+    "nameReference": "https://www.americandragon.com/Points/KI-16.html"
+  },
+  "KI17": {
+    "englishName": "Shang Bend",
+    "nameReference": "https://www.americandragon.com/Points/KI-17.html"
+  },
+  "KI19": {
+    "englishName": "Yin Metropolis",
+    "nameReference": "https://www.americandragon.com/Points/KI-19.html"
+  },
+  "KI20": {
+    "englishName": "Abdomen Connecting Valley",
+    "nameReference": "https://www.americandragon.com/Points/KI-20.html"
+  },
+  "KI21": {
+    "englishName": "Hidden Gate",
+    "nameReference": "https://www.americandragon.com/Points/KI-21.html"
+  },
+  "KI22": {
+    "englishName": "Walking Corridor",
+    "nameReference": "https://www.americandragon.com/Points/KI-22.html"
+  },
+  "KI23": {
+    "englishName": "Spirit Seal",
+    "nameReference": "https://www.americandragon.com/Points/KI-23.html"
+  },
+  "KI24": {
+    "englishName": "Spirit Ruin",
+    "nameReference": "https://www.americandragon.com/Points/KI-24.html"
+  },
+  "KI25": {
+    "englishName": "Spirit Storehouse",
+    "nameReference": "https://www.americandragon.com/Points/KI-25.html"
+  },
+  "KI26": {
+    "englishName": "Comfortable Chest",
+    "nameReference": "https://www.americandragon.com/Points/KI-26.html"
+  },
+  "KI27": {
+    "englishName": "Shu Mansion",
+    "nameReference": "https://www.americandragon.com/Points/KI-27.html"
+  },
+  "PC1": {
+    "englishName": "Heavenly Pool",
+    "nameReference": "https://www.americandragon.com/Points/PC-1.html"
+  },
+  "PC2": {
+    "englishName": "Heavenly Spring",
+    "nameReference": "https://www.americandragon.com/Points/PC-2.html"
+  },
+  "PC3": {
+    "englishName": "Marsh at the Crook",
+    "nameReference": "https://www.americandragon.com/Points/PC-3.html"
+  },
+  "PC4": {
+    "englishName": "Xi- Cleft Gate",
+    "nameReference": "https://www.americandragon.com/Points/PC-4.html"
+  },
+  "PC5": {
+    "englishName": "Intermediate Messenger",
+    "nameReference": "https://www.americandragon.com/Points/PC-5.html"
+  },
+  "PC6": {
+    "englishName": "Inner Pass",
+    "nameReference": "https://www.americandragon.com/Points/PC-6.html"
+  },
+  "PC7": {
+    "englishName": "Great Mound",
+    "nameReference": "https://www.americandragon.com/Points/PC-7.html"
+  },
+  "PC8": {
+    "englishName": "Palace of Toil",
+    "nameReference": "https://www.americandragon.com/Points/PC-8.html"
+  },
+  "PC9": {
+    "englishName": "Middle Rushing",
+    "nameReference": "https://www.americandragon.com/Points/PC-9.html"
+  },
+  "TE1": {
+    "englishName": "Rushing Pass",
+    "nameReference": "https://www.americandragon.com/Points/SJ-1.html"
+  },
+  "TE2": {
+    "englishName": "Fluid Gate",
+    "nameReference": "https://www.americandragon.com/Points/SJ-2.html"
+  },
+  "TE3": {
+    "englishName": "Central Islet",
+    "nameReference": "https://www.americandragon.com/Points/SJ-3.html"
+  },
+  "TE4": {
+    "englishName": "Yang Pool",
+    "nameReference": "https://www.americandragon.com/Points/SJ-4.html"
+  },
+  "TE5": {
+    "englishName": "Outer Pass",
+    "nameReference": "https://www.americandragon.com/Points/SJ-5.html"
+  },
+  "TE6": {
+    "englishName": "Branch Ditch",
+    "nameReference": "https://www.americandragon.com/Points/SJ-6.html"
+  },
+  "TE7": {
+    "englishName": "Ancestral Meeting",
+    "nameReference": "https://www.americandragon.com/Points/SJ-7.html"
+  },
+  "TE8": {
+    "englishName": "Three Yang Luo",
+    "nameReference": "https://www.americandragon.com/Points/SJ-8.html"
+  },
+  "TE9": {
+    "englishName": "Four Rivers",
+    "nameReference": "https://www.americandragon.com/Points/SJ-9.html"
+  },
+  "TE10": {
+    "englishName": "Heavenly Well",
+    "nameReference": "https://www.americandragon.com/Points/SJ-10.html"
+  },
+  "TE11": {
+    "englishName": "Clear Cold Abyss",
+    "nameReference": "https://www.americandragon.com/Points/SJ-11.html"
+  },
+  "TE12": {
+    "englishName": "Dispersing Luo River",
+    "nameReference": "https://www.americandragon.com/Points/SJ-12.html"
+  },
+  "TE13": {
+    "englishName": "Upper Arm Meeting",
+    "nameReference": "https://www.americandragon.com/Points/SJ-13.html"
+  },
+  "TE14": {
+    "englishName": "Shoulder Crevice",
+    "nameReference": "https://www.americandragon.com/Points/SJ-14.html"
+  },
+  "TE15": {
+    "englishName": "Heavenly Crevice",
+    "nameReference": "https://www.americandragon.com/Points/SJ-15.html"
+  },
+  "TE16": {
+    "englishName": "Window of Heaven",
+    "nameReference": "https://www.americandragon.com/Points/SJ-16.html"
+  },
+  "TE17": {
+    "englishName": "Wind Screen",
+    "nameReference": "https://www.americandragon.com/Points/SJ-17.html"
+  },
+  "TE18": {
+    "englishName": "Spasm Vessel",
+    "nameReference": "https://www.americandragon.com/Points/SJ-18.html"
+  },
+  "TE19": {
+    "englishName": "Skull's Rest",
+    "nameReference": "https://www.americandragon.com/Points/SJ-19.html"
+  },
+  "TE20": {
+    "englishName": "Minute Angle",
+    "nameReference": "https://www.americandragon.com/Points/SJ-20.html"
+  },
+  "TE21": {
+    "englishName": "Ear Gate",
+    "nameReference": "https://www.americandragon.com/Points/SJ-21.html"
+  },
+  "TE22": {
+    "englishName": "Ear Harmony Crevice",
+    "nameReference": "https://www.americandragon.com/Points/SJ-22.html"
+  },
+  "TE23": {
+    "englishName": "Silken Bamboo Hollow",
+    "nameReference": "https://www.americandragon.com/Points/SJ-23.html"
+  },
+  "GB1": {
+    "englishName": "Pupil Crevice",
+    "nameReference": "https://www.americandragon.com/Points/GB-1.html"
+  },
+  "GB2": {
+    "englishName": "Meeting of Hearing",
+    "nameReference": "https://www.americandragon.com/Points/GB-2.html"
+  },
+  "GB3": {
+    "englishName": "Above the Joint",
+    "nameReference": "https://www.americandragon.com/Points/GB-3.html"
+  },
+  "GB4": {
+    "englishName": "Jaw Serenity",
+    "nameReference": "https://www.americandragon.com/Points/GB-4.html"
+  },
+  "GB5": {
+    "englishName": "Suspended skull",
+    "nameReference": "https://www.americandragon.com/Points/GB-5.html"
+  },
+  "GB6": {
+    "englishName": "Suspended Hair",
+    "nameReference": "https://www.americandragon.com/Points/GB-6.html"
+  },
+  "GB7": {
+    "englishName": "Crook of the Temple",
+    "nameReference": "https://www.americandragon.com/Points/GB-7.html"
+  },
+  "GB8": {
+    "englishName": "Leading Valley",
+    "nameReference": "https://www.americandragon.com/Points/GB-8.html"
+  },
+  "GB9": {
+    "englishName": "Heavenly Rushing",
+    "nameReference": "https://www.americandragon.com/Points/GB-9.html"
+  },
+  "GB10": {
+    "englishName": "Floating White",
+    "nameReference": "https://www.americandragon.com/Points/GB-10.html"
+  },
+  "GB11": {
+    "englishName": "Yin Portals of the Head",
+    "nameReference": "https://www.americandragon.com/Points/GB-11.html"
+  },
+  "GB12": {
+    "englishName": "Mastoid Process",
+    "nameReference": "https://www.americandragon.com/Points/GB-12.html"
+  },
+  "GB13": {
+    "englishName": "Root of the Spirit",
+    "nameReference": "https://www.americandragon.com/Points/GB-13.html"
+  },
+  "GB14": {
+    "englishName": "Yang White",
+    "nameReference": "https://www.americandragon.com/Points/GB-14.html"
+  },
+  "GB15": {
+    "englishName": "Head Governor of Tears",
+    "nameReference": "https://www.americandragon.com/Points/GB-15.html"
+  },
+  "GB16": {
+    "englishName": "Window of the Eye",
+    "nameReference": "https://www.americandragon.com/Points/GB-16.html"
+  },
+  "GB17": {
+    "englishName": "Upper Nutrition",
+    "nameReference": "https://www.americandragon.com/Points/GB-17.html"
+  },
+  "GB18": {
+    "englishName": "Support Spirit",
+    "nameReference": "https://www.americandragon.com/Points/GB-18.html"
+  },
+  "GB19": {
+    "englishName": "Brain Hollow",
+    "nameReference": "https://www.americandragon.com/Points/GB-19.html"
+  },
+  "GB20": {
+    "englishName": "Wind Pool",
+    "nameReference": "https://www.americandragon.com/Points/GB-20.html"
+  },
+  "GB21": {
+    "englishName": "Shoulder Well",
+    "nameReference": "https://www.americandragon.com/Points/GB-21.html"
+  },
+  "GB22": {
+    "englishName": "Armpit Abyss",
+    "nameReference": "https://www.americandragon.com/Points/GB-22.html"
+  },
+  "GB23": {
+    "englishName": "Flank Sinews",
+    "nameReference": "https://www.americandragon.com/Points/GB-23.html"
+  },
+  "GB24": {
+    "englishName": "Sun and Moon",
+    "nameReference": "https://www.americandragon.com/Points/GB-24.html"
+  },
+  "GB25": {
+    "englishName": "Capital Gate",
+    "nameReference": "https://www.americandragon.com/Points/GB-25.html"
+  },
+  "GB26": {
+    "englishName": "Girdling Vessel",
+    "nameReference": "https://www.americandragon.com/Points/GB-26.html"
+  },
+  "GB27": {
+    "englishName": "Five Pivots",
+    "nameReference": "https://www.americandragon.com/Points/GB-27.html"
+  },
+  "GB28": {
+    "englishName": "Linking Path",
+    "nameReference": "https://www.americandragon.com/Points/GB-28.html"
+  },
+  "GB29": {
+    "englishName": "Stationary Crevice",
+    "nameReference": "https://www.americandragon.com/Points/GB-29.html"
+  },
+  "GB30": {
+    "englishName": "Jumping Circle",
+    "nameReference": "https://www.americandragon.com/Points/GB-30.html"
+  },
+  "GB31": {
+    "englishName": "Wind Market",
+    "nameReference": "https://www.americandragon.com/Points/GB-31.html"
+  },
+  "GB33": {
+    "englishName": "Knee Yang Gate",
+    "nameReference": "https://www.americandragon.com/Points/GB-33.html"
+  },
+  "GB34": {
+    "englishName": "Yang Mound Spring",
+    "nameReference": "https://www.americandragon.com/Points/GB-34.html"
+  },
+  "GB35": {
+    "englishName": "Yang Intersection",
+    "nameReference": "https://www.americandragon.com/Points/GB-35.html"
+  },
+  "GB36": {
+    "englishName": "Outer Hill",
+    "nameReference": "https://www.americandragon.com/Points/GB-36.html"
+  },
+  "GB37": {
+    "englishName": "Bright Light",
+    "nameReference": "https://www.americandragon.com/Points/GB-37.html"
+  },
+  "GB38": {
+    "englishName": "Yang Assistance",
+    "nameReference": "https://www.americandragon.com/Points/GB-38.html"
+  },
+  "GB39": {
+    "englishName": "Suspended Bell",
+    "nameReference": "https://www.americandragon.com/Points/GB-39.html"
+  },
+  "GB40": {
+    "englishName": "Mound of Ruins",
+    "nameReference": "https://www.americandragon.com/Points/GB-40.html"
+  },
+  "GB42": {
+    "englishName": "Earth Five Meetings",
+    "nameReference": "https://www.americandragon.com/Points/GB-42.html"
+  },
+  "GB43": {
+    "englishName": "Clamped Stream",
+    "nameReference": "https://www.americandragon.com/Points/GB-43.html"
+  },
+  "GB44": {
+    "englishName": "Yin Portals of the Foot",
+    "nameReference": "https://www.americandragon.com/Points/GB-44.html"
+  },
+  "GV1": {
+    "englishName": "Long Strong",
+    "nameReference": "https://www.americandragon.com/Points/DU-1.html"
+  },
+  "GV2": {
+    "englishName": "Lumbar Shu",
+    "nameReference": "https://www.americandragon.com/Points/DU-2.html"
+  },
+  "GV3": {
+    "englishName": "Lumbar Yang Gate",
+    "nameReference": "https://www.americandragon.com/Points/DU-3.html"
+  },
+  "GV4": {
+    "englishName": "Gate of Life",
+    "nameReference": "https://www.americandragon.com/Points/DU-4.html"
+  },
+  "GV5": {
+    "englishName": "Suspended Pivot",
+    "nameReference": "https://www.americandragon.com/Points/DU-5.html"
+  },
+  "GV6": {
+    "englishName": "Center of the Spine",
+    "nameReference": "https://www.americandragon.com/Points/DU-6.html"
+  },
+  "GV7": {
+    "englishName": "Central Pivot",
+    "nameReference": "https://www.americandragon.com/Points/DU-7.html"
+  },
+  "GV8": {
+    "englishName": "Sinew Contraction",
+    "nameReference": "https://www.americandragon.com/Points/DU-8.html"
+  },
+  "GV9": {
+    "englishName": "Reaching Yang",
+    "nameReference": "https://www.americandragon.com/Points/DU-9.html"
+  },
+  "GV10": {
+    "englishName": "Spirit Tower",
+    "nameReference": "https://www.americandragon.com/Points/DU-10.html"
+  },
+  "GV11": {
+    "englishName": "Spirit Pathway",
+    "nameReference": "https://www.americandragon.com/Points/DU-11.html"
+  },
+  "GV12": {
+    "englishName": "Body Pillar",
+    "nameReference": "https://www.americandragon.com/Points/DU-12.html"
+  },
+  "GV13": {
+    "englishName": "Way of Happiness",
+    "nameReference": "https://www.americandragon.com/Points/DU-13.html"
+  },
+  "GV14": {
+    "englishName": "Great Vertebra",
+    "nameReference": "https://www.americandragon.com/Points/DU-14.html"
+  },
+  "GV15": {
+    "englishName": "Gate of Muteness",
+    "nameReference": "https://www.americandragon.com/Points/DU-15.html"
+  },
+  "GV16": {
+    "englishName": "Palace of Wind",
+    "nameReference": "https://www.americandragon.com/Points/DU-16.html"
+  },
+  "GV17": {
+    "englishName": "Brain Door",
+    "nameReference": "https://www.americandragon.com/Points/DU-17.html"
+  },
+  "GV18": {
+    "englishName": "Unyielding Space",
+    "nameReference": "https://www.americandragon.com/Points/DU-18.html"
+  },
+  "GV19": {
+    "englishName": "Behind the Crown",
+    "nameReference": "https://www.americandragon.com/Points/DU-19.html"
+  },
+  "GV20": {
+    "englishName": "Hundred Meetings",
+    "nameReference": "https://www.americandragon.com/Points/DU-20.html"
+  },
+  "GV21": {
+    "englishName": "In Front of the Crown",
+    "nameReference": "https://www.americandragon.com/Points/DU-21.html"
+  },
+  "GV22": {
+    "englishName": "Fontanelle Meeting",
+    "nameReference": "https://www.americandragon.com/Points/DU-22.html"
+  },
+  "GV23": {
+    "englishName": "Upper Star",
+    "nameReference": "https://www.americandragon.com/Points/DU-23.html"
+  },
+  "GV24": {
+    "englishName": "Courtyard of the Spirit",
+    "nameReference": "https://www.americandragon.com/Points/DU-24.html"
+  },
+  "GV25": {
+    "englishName": "White Crevice",
+    "nameReference": "https://www.americandragon.com/Points/DU-25.html"
+  },
+  "GV26": {
+    "englishName": "Man's Middle",
+    "nameReference": "https://www.americandragon.com/Points/DU-26.html"
+  },
+  "GV27": {
+    "englishName": "Extremity of the Mouth",
+    "nameReference": "https://www.americandragon.com/Points/DU-27.html"
+  },
+  "GV28": {
+    "englishName": "Gum Intersection",
+    "nameReference": "https://www.americandragon.com/Points/DU-28.html"
+  },
+  "CV1": {
+    "englishName": "Meeting of Yin",
+    "nameReference": "https://www.americandragon.com/Points/REN-1.html"
+  },
+  "CV2": {
+    "englishName": "Curved Bone",
+    "nameReference": "https://www.americandragon.com/Points/REN-2.html"
+  },
+  "CV3": {
+    "englishName": "Middle Pole",
+    "nameReference": "https://www.americandragon.com/Points/REN-3.html"
+  },
+  "CV4": {
+    "englishName": "Gate of Origin",
+    "nameReference": "https://www.americandragon.com/Points/REN-4.html"
+  },
+  "CV5": {
+    "englishName": "Stone Gate",
+    "nameReference": "https://www.americandragon.com/Points/REN-5.html"
+  },
+  "CV6": {
+    "englishName": "Sea of Qi",
+    "nameReference": "https://www.americandragon.com/Points/REN-6.html"
+  },
+  "CV7": {
+    "englishName": "Yin Intersection",
+    "nameReference": "https://www.americandragon.com/Points/REN-7.html"
+  },
+  "CV8": {
+    "englishName": "Spirit Gateway",
+    "nameReference": "https://www.americandragon.com/Points/REN-8.html"
+  },
+  "CV9": {
+    "englishName": "Water Separation",
+    "nameReference": "https://www.americandragon.com/Points/REN-9.html"
+  },
+  "CV10": {
+    "englishName": "Lower Cavity",
+    "nameReference": "https://www.americandragon.com/Points/REN-10.html"
+  },
+  "CV11": {
+    "englishName": "Strengthen the Interior",
+    "nameReference": "https://www.americandragon.com/Points/REN-11.html"
+  },
+  "CV12": {
+    "englishName": "Middle Cavity",
+    "nameReference": "https://www.americandragon.com/Points/REN-12.html"
+  },
+  "CV13": {
+    "englishName": "Upper Cavity",
+    "nameReference": "https://www.americandragon.com/Points/REN-13.html"
+  },
+  "CV14": {
+    "englishName": "Great Gateway",
+    "nameReference": "https://www.americandragon.com/Points/REN-14.html"
+  },
+  "CV15": {
+    "englishName": "Turtledove Tail",
+    "nameReference": "https://www.americandragon.com/Points/REN-15.html"
+  },
+  "CV16": {
+    "englishName": "Central Courtyard",
+    "nameReference": "https://www.americandragon.com/Points/REN-16.html"
+  },
+  "CV17": {
+    "englishName": "Chest Center",
+    "nameReference": "https://www.americandragon.com/Points/REN-17.html"
+  },
+  "CV18": {
+    "englishName": "Jade Hall",
+    "nameReference": "https://www.americandragon.com/Points/REN-18.html"
+  },
+  "CV19": {
+    "englishName": "Purple Palace",
+    "nameReference": "https://www.americandragon.com/Points/REN-19.html"
+  },
+  "CV20": {
+    "englishName": "Magnificent Canopy",
+    "nameReference": "https://www.americandragon.com/Points/REN-20.html"
+  },
+  "CV21": {
+    "englishName": "Jade Pivot",
+    "nameReference": "https://www.americandragon.com/Points/REN-21.html"
+  },
+  "CV22": {
+    "englishName": "Heavenly Prominence",
+    "nameReference": "https://www.americandragon.com/Points/REN-22.html"
+  },
+  "CV23": {
+    "englishName": "Corner Spring",
+    "nameReference": "https://www.americandragon.com/Points/REN-23.html"
+  },
+  "CV24": {
+    "englishName": "Container of Fluids",
+    "nameReference": "https://www.americandragon.com/Points/REN-24.html"
+  },
+  "EX-HN1": {
+    "englishName": "Four Alert Spirit",
+    "nameReference": "https://www.americandragon.com/Points/Sishencong.html",
+    "chinese": "四神聰"
+  },
+  "EX-HN3": {
+    "englishName": "Hall of Impression",
+    "nameReference": "https://www.americandragon.com/Points/Yintang.html",
+    "chinese": "印堂"
+  },
+  "EX-HN4": {
+    "englishName": "Fish Waist",
+    "nameReference": "https://www.americandragon.com/Points/Yuyao.html",
+    "chinese": "魚腰"
+  },
+  "EX-HN5": {
+    "englishName": "Sun (Supreme Yang)",
+    "nameReference": "https://www.americandragon.com/Points/Taiyang.html",
+    "chinese": "太陽"
+  },
+  "EX-B1": {
+    "englishName": "Calm Dyspnea",
+    "nameReference": "https://www.americandragon.com/Points/Dingchuan.html",
+    "chinese": "定喘"
+  },
+  "EX-UE9": {
+    "englishName": "Eight Pathogens",
+    "nameReference": "https://www.americandragon.com/Points/Baxie.html",
+    "chinese": "八邪"
+  },
+  "EX-UE10": {
+    "englishName": "Four Seams",
+    "nameReference": "https://www.americandragon.com/Points/Sifeng.html",
+    "chinese": "四縫"
+  },
+  "EX-UE11": {
+    "englishName": "Ten Diffusions",
+    "nameReference": "https://www.americandragon.com/Points/Shixuan.html",
+    "chinese": "十宣"
+  },
+  "EX-LE4": {
+    "englishName": "Inner Eye of the Knee",
+    "nameReference": "https://www.americandragon.com/Points/Neixiyan.html",
+    "chinese": "內膝眼"
+  },
+  "EX-LE10": {
+    "englishName": "Eight Winds",
+    "nameReference": "https://www.americandragon.com/Points/Bafeng.html",
+    "chinese": "八風"
+  },
+  "GB41": {
+    "englishName": "Foot Governor of Tears",
+    "nameReference": "https://www.americandragon.com/Points/GB-41.html"
+  },
+  "LR1": {
+    "englishName": "Big Mound",
+    "nameReference": "https://www.americandragon.com/Points/LIV-1.html"
+  },
+  "LR2": {
+    "englishName": "Moving Between",
+    "nameReference": "https://www.americandragon.com/Points/LIV-2.html"
+  },
+  "LR3": {
+    "englishName": "Great Rushing",
+    "nameReference": "https://www.americandragon.com/Points/LIV-3.html"
+  },
+  "LR4": {
+    "englishName": "Middle Seal",
+    "nameReference": "https://www.americandragon.com/Points/LIV-4.html"
+  },
+  "LR5": {
+    "englishName": "Woodworm Canal",
+    "nameReference": "https://www.americandragon.com/Points/LIV-5.html"
+  },
+  "LR6": {
+    "englishName": "Central Capital",
+    "nameReference": "https://www.americandragon.com/Points/LIV-6.html"
+  },
+  "LR7": {
+    "englishName": "Knee Joint",
+    "nameReference": "https://www.americandragon.com/Points/LIV-7.html"
+  },
+  "LR8": {
+    "englishName": "Spring at the Crook",
+    "nameReference": "https://www.americandragon.com/Points/LIV-8.html"
+  },
+  "LR9": {
+    "englishName": "Yin Wrapping",
+    "nameReference": "https://www.americandragon.com/Points/LIV-9.html"
+  },
+  "LR10": {
+    "englishName": "Leg Five Miles",
+    "nameReference": "https://www.americandragon.com/Points/LIV-10.html"
+  },
+  "LR11": {
+    "englishName": "Yin Corner",
+    "nameReference": "https://www.americandragon.com/Points/LIV-11.html"
+  },
+  "LR12": {
+    "englishName": "Urgent Pulse",
+    "nameReference": "https://www.americandragon.com/Points/LIV-12.html"
+  },
+  "LR13": {
+    "englishName": "Completion Gate",
+    "nameReference": "https://www.americandragon.com/Points/LIV-13.html"
+  },
+  "LR14": {
+    "englishName": "Cyclic Gate",
+    "nameReference": "https://www.americandragon.com/Points/LIV-14.html"
+  },
+  "EX-B2": {
+    "englishName": "Hua Tuo's Paravertebral Points",
+    "nameReference": "https://www.americandragon.com/Points/Huatuojiaji.html",
+    "chinese": "夾脊"
+  },
+  "EX-UE7": {
+    "englishName": "Low Back Pain #1",
+    "nameReference": "https://www.americandragon.com/Points/Yaotong1.html",
+    "chinese": "腰痛點"
+  },
+  "EX-LE6": {
+    "englishName": "Gall Bladder Point",
+    "nameReference": "https://www.americandragon.com/Points/Dannangxue.html",
+    "chinese": "膽囊"
+  },
+  "EX-LE7": {
+    "englishName": "Appendix Point",
+    "nameReference": "https://www.americandragon.com/Points/Lanweixue.html",
+    "chinese": "闌尾"
+  },
+  "ST5": {
+    "englishName": "Great Welcome",
+    "nameReference": "https://www.americandragon.com/Points/ST-5.htm"
+  },
+  "SP10": {
+    "englishName": "Sea of Blood",
+    "nameReference": "https://www.americandragon.com/Points/SP-10.htm"
+  },
+  "SI15": {
+    "englishName": "Middle Shoulder Shu",
+    "nameReference": "https://www.americandragon.com/Points/SI-15.htm"
+  },
+  "ST26": {
+    "englishName": "Outer Mound",
+    "nameReference": "https://acumed.org/wp-content/uploads/2018/11/PL_StomachMeridian.pdf"
+  },
+  "BL4": {
+    "englishName": "Crooked Curve",
+    "nameReference": "https://steve-woodley.co.uk/Point+Notes/point/Bl-4"
+  },
+  "KI18": {
+    "englishName": "Stone Pass",
+    "nameReference": "https://steve-woodley.co.uk/Point+Notes/point/Kid-18"
+  },
+  "GB32": {
+    "englishName": "Middle Ditch",
+    "nameReference": "https://steve-woodley.co.uk/Point+Notes/point/GB-32"
+  }
+}

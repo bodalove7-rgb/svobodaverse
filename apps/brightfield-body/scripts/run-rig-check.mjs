@@ -1,0 +1,1 @@
+import {build} from 'esbuild';import {pathToFileURL} from 'node:url';import {resolve} from 'node:path';const file=resolve('node_modules/.cache/rig-check.mjs');await build({entryPoints:['scripts/check-rig.mjs'],bundle:true,platform:'node',format:'esm',packages:'external',outfile:file});await import(pathToFileURL(file));

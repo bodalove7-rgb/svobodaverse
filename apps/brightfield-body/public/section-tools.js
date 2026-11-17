@@ -1,0 +1,9 @@
+import * as THREE from 'three';
+export const sectionAxes={axial:{index:1,min:0,max:1.73,label:'Horizontal · axial'},coronal:{index:2,min:-.18,max:.18,label:'Front / back · coronal'},sagittal:{index:0,min:-.36,max:.36,label:'Left / right · sagittal'}};
+export function sectionLevel(settings){const a=sectionAxes[settings.sectionAxis]||sectionAxes.axial;return a.min+(a.max-a.min)*Math.max(0,Math.min(1,(settings.sectionPosition??64)/100));}
+export function sectionPlanes(settings){if(!settings.sectionEnabled)return [];const a=sectionAxes[settings.sectionAxis]||sectionAxes.axial,level=sectionLevel(settings),normal=new THREE.Vector3().setComponent(a.index,1);
+ if(settings.sectionMode==='slab'){const half=(settings.sectionThickness??.04)/2;return [new THREE.Plane(normal.clone(),-level+half),new THREE.Plane(normal.clone().negate(),level+half)];}
+ const sign=settings.sectionFlip?1:-1;return [new THREE.Plane(normal.multiplyScalar(sign),-level*sign)];
+}
+export function sectionContains(point,planes){return planes.every(plane=>plane.distanceToPoint(point)>=-.0001);}
+export function rebuildSectionGuide(group,settings){for(const child of [...group.children]){child.geometry?.dispose();child.material?.dispose();group.remove(child)}group.visible=!!settings.sectionEnabled&&!!settings.sectionGuide;if(!group.visible)return;const a=settings.sectionAxis,level=sectionLevel(settings),vertices=a==='axial'?[[-.38,level,-.19],[.38,level,-.19],[.38,level,.19],[-.38,level,.19]]:a==='sagittal'?[[level,0,-.19],[level,1.73,-.19],[level,1.73,.19],[level,0,.19]]:[[-.38,0,level],[.38,0,level],[.38,1.73,level],[-.38,1.73,level]];const geometry=new THREE.BufferGeometry().setFromPoints(vertices.map(p=>new THREE.Vector3(...p)));const line=new THREE.LineLoop(geometry,new THREE.LineBasicMaterial({color:'#2F63E8',transparent:true,opacity:.8,depthTest:false,toneMapped:false}));line.renderOrder=160;group.add(line);}

@@ -1,0 +1,8 @@
+.codex/
+reference/
+validation/
+*.tar.gz
+node_modules/
+dist/
+deploy-stage/
+research/

@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/nqwrc/3d-anatomy",
+  "commit": "8ca3b7421bcfbe88b85859eb1983d5cf79f21749",
+  "license": "CC BY-SA 4.0; see licenses/ATTRIBUTION.html",
+  "layers": {
+    "fascia": {
+      "namedStructures": 54,
+      "uniqueMeshes": 28,
+      "bytes": 260608
+    },
+    "ligaments": {
+      "namedStructures": 353,
+      "uniqueMeshes": 186,
+      "bytes": 1010824
+    },
+    "lymphatic": {
+      "namedStructures": 158,
+      "uniqueMeshes": 100,
+      "bytes": 380356
+    }
+  }
+}

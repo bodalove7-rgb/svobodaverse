@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {build} from 'esbuild';import {JSDOM} from 'jsdom';import {readFile,mkdtemp,rm} from 'node:fs/promises';import {join} from 'node:path';import {tmpdir} from 'node:os';import {pathToFileURL} from 'node:url';
+import {StudyWorkspace} from '../public/study-workspace.js';
+const dom=new JSDOM(await readFile('public/index.html','utf8'),{url:'https://brightfield.example',pretendToBeVisual:true});globalThis.document=dom.window.document;const doc=document,root=doc.querySelector('#explorer'),study=doc.querySelector('#study');let resized=0;
+const ws=new StudyWorkspace(root,{onResize:()=>resized++});const frames=()=>new Promise(r=>setTimeout(r,0));
+// Browser denying the optional Fullscreen API must still leave a usable viewport workspace.
+root.requestFullscreen=()=>Promise.reject(Error('Unsupported device'));ws.enter();await frames();assert(ws.active);assert.equal(study.closest('#focus-workspace')?.id,'focus-workspace');ws.exit();assert.equal(study.parentNode,doc.querySelector('main'));
+let activeElement=null;Object.defineProperty(doc,'fullscreenElement',{get:()=>activeElement,configurable:true});root.requestFullscreen=()=>{activeElement=root;return Promise.resolve()};doc.exitFullscreen=()=>{activeElement=null;doc.dispatchEvent(new dom.window.Event('fullscreenchange'));return Promise.resolve()};ws.enter();await frames();assert(ws.native);activeElement=null;doc.dispatchEvent(new dom.window.Event('fullscreenchange'));assert(!ws.active);assert.equal(study.parentNode,doc.querySelector('main'));assert(resized>=4);
+console.log('PASS Fullscreen API success, browser Escape, denied API fallback and exact DOM restoration');
+// Raycast real Three.js point geometry, without replacing the viewer hover or badge methods.
+const dir=await mkdtemp(join(tmpdir(),'brightfield-workspace-'));try{
+const file=join(dir,'viewer.mjs');await build({stdin:{contents:"export {AnatomyViewer} from './public/viewer.js';export * as THREE from 'three';",resolveDir:process.cwd()},bundle:true,platform:'node',format:'esm',outfile:file});const {AnatomyViewer,THREE:T}=await import(pathToFileURL(file));
+const camera=new T.PerspectiveCamera(35,1,.01,10);camera.position.set(0,0,2);camera.lookAt(0,0,0);camera.updateMatrixWorld();
+const p={code:'HT4',name:'Lingdao',englishName:'Spirit Path',chinese:'靈(灵,霊)道(道)',side:'left',region:'arm',position3:new T.Vector3(),normal:new T.Vector3(0,0,1)};
+const material=new T.MeshBasicMaterial(),mesh=new T.InstancedMesh(new T.SphereGeometry(.06),material,1);mesh.setMatrixAt(0,new T.Matrix4());mesh.userData.pointEntries=[p];mesh.updateMatrixWorld();
+const container=doc.createElement('div');container.getBoundingClientRect=()=>({left:0,top:0,width:500,height:500});const tip=doc.createElement('div'),badge=doc.createElement('div');container.append(tip,badge);doc.body.append(container);
+const v=Object.create(AnatomyViewer.prototype);Object.assign(v,{ready:true,visual:{hoverNames:true,visibility:'surface'},anatomy:{peel:false},camera,container,renderer:{domElement:container},hoverTip:tip,pickables:[mesh],meshes:[],study:{front:()=>true},inSection:()=>true,annotation:badge,pointIndex:new Map([['HT4:left',p]]),look(){},render(){},side:'left',kind:'body'});
+v.hoverPoint({clientX:250,clientY:250});assert(!tip.hidden);assert(tip.textContent.includes('HT4 · Spirit Path'));assert(tip.textContent.includes('Lingdao')&&tip.textContent.includes('灵道'));assert.equal(badge.textContent,'');
+v.lastHover=0;v.visual.hoverNames=false;v.hoverPoint({clientX:250,clientY:250});assert(tip.hidden);v.visual.hoverNames=true;v.anatomy.peel=true;v.hoverPoint({clientX:250,clientY:250});assert(tip.hidden);v.anatomy.peel=false;v.inSection=()=>false;v.lastHover=0;v.hoverPoint({clientX:250,clientY:250});assert(tip.hidden);v.inSection=()=>true;v.study.front=()=>false;v.lastHover=0;v.hoverPoint({clientX:250,clientY:250});assert(tip.hidden);v.study.front=()=>true;v.lastHover=0;v.hoverPoint({clientX:450,clientY:450});assert(tip.hidden);
+v.focusPoint('HT4','left');assert.equal(badge.textContent,'HT4 · Lingdao · left');assert(!badge.hidden);assert.equal(badge.style.top,'12px');assert.equal(badge.style.left,'12px');
+mesh.geometry.dispose();material.dispose();console.log('PASS Real point hover raycast, English and Chinese tooltip, off toggle, peeling, section and facing exclusions; selection badge preserved');
+}finally{await rm(dir,{recursive:true,force:true});dom.window.close();delete globalThis.document}

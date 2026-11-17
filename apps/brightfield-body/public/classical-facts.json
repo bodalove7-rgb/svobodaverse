@@ -1,0 +1,4094 @@
+[
+ {
+  "code": "LU1",
+  "name": "Zhongfu",
+  "chinese": "中府",
+  "landmarks": [
+   "anterior thoracic region",
+   "first intercostal space",
+   "infraclavicular fossa",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "LU2",
+  "name": "Yunmen",
+  "chinese": "雲(云)門(门)",
+  "landmarks": [
+   "infraclavicular fossa",
+   "scapula",
+   "deltopectoral triangle",
+   "clavicle",
+   "anterior thoracic region",
+   "infraclavicular fossa",
+   "scapula"
+  ]
+ },
+ {
+  "code": "LU3",
+  "name": "Tianfu",
+  "chinese": "天府",
+  "landmarks": [
+   "arm",
+   "biceps brachii muscle",
+   "arm",
+   "biceps brachii muscle",
+   "anterior axillary fold"
+  ]
+ },
+ {
+  "code": "LU4",
+  "name": "Xiabai",
+  "chinese": "俠(侠)白",
+  "landmarks": [
+   "arm",
+   "biceps brachii muscle",
+   "arm",
+   "biceps brachii muscle",
+   "anterior axillary fold"
+  ]
+ },
+ {
+  "code": "LU5",
+  "name": "Chize",
+  "chinese": "尺澤(泽,沢)",
+  "landmarks": [
+   "elbow",
+   "elbow",
+   "cubital crease",
+   "biceps brachii tendon"
+  ]
+ },
+ {
+  "code": "LU6",
+  "name": "Kongzui",
+  "chinese": "孔最",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "LU7",
+  "name": "Lieque",
+  "chinese": "列缺",
+  "landmarks": [
+   "forearm",
+   "abductor pollicis longus",
+   "forearm",
+   "abductor pollicis longus",
+   "extensor pollicis brevis muscles",
+   "abductor pollicis longus tendon",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "LU8",
+  "name": "Jingqu",
+  "chinese": "經(经,経)渠",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "radial styloid process",
+   "radial artery",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "LU9",
+  "name": "Taiyuan",
+  "chinese": "太淵(渊)",
+  "landmarks": [
+   "wrist",
+   "palmar wrist crease",
+   "wrist",
+   "radial styloid process",
+   "scaphoid bone",
+   "abductor pollicis longus tendon",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "LU10",
+  "name": "Yuji",
+  "chinese": "魚(鱼)際(际)",
+  "landmarks": [
+   "first metacarpal bone",
+   "palm",
+   "first metacarpal bone",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "LU11",
+  "name": "Shaoshang",
+  "chinese": "少商",
+  "landmarks": [
+   "thumb nail",
+   "radial border",
+   "thumb",
+   "distal phalanx",
+   "thumb nail",
+   "radial border"
+  ]
+ },
+ {
+  "code": "LI1",
+  "name": "Shangyang",
+  "chinese": "商陽(阳)",
+  "landmarks": [
+   "index fingernail",
+   "fingernail",
+   "index finger",
+   "distal phalanx",
+   "index fingernail",
+   "fingernail"
+  ]
+ },
+ {
+  "code": "LI2",
+  "name": "Erjian",
+  "chinese": "二間(间)",
+  "landmarks": [
+   "second metacarpophalangeal",
+   "index finger",
+   "second metacarpophalangeal",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "LI3",
+  "name": "Sanjian",
+  "chinese": "三間(间)",
+  "landmarks": [
+   "hand",
+   "hand",
+   "second metacarpophalangeal joint"
+  ]
+ },
+ {
+  "code": "LI4",
+  "name": "Hegu",
+  "chinese": "合谷",
+  "landmarks": [
+   "second metacarpal bone",
+   "hand",
+   "hand",
+   "second metacarpal bone"
+  ]
+ },
+ {
+  "code": "LI5",
+  "name": "Yangxi",
+  "chinese": "陽(阳)谿(溪)",
+  "landmarks": [
+   "wrist",
+   "dorsal wrist crease",
+   "anatomical snuffbox",
+   "extensor pollicis longus",
+   "extensor pollicis brevis",
+   "wrist",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "LI6",
+  "name": "Pianli",
+  "chinese": "偏歷(历)",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "LI7",
+  "name": "Wenliu",
+  "chinese": "溫(温)溜",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "LI8",
+  "name": "Xialian",
+  "chinese": "下廉",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "LI9",
+  "name": "Shanglian",
+  "chinese": "上廉",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "LI10",
+  "name": "Shousanli",
+  "chinese": "手三里",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "LI11",
+  "name": "Quchi",
+  "chinese": "曲池",
+  "landmarks": [
+   "elbow",
+   "humerus",
+   "cubital crease",
+   "elbow",
+   "humerus",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "LI12",
+  "name": "Zhouliao",
+  "chinese": "肘髎(髎)",
+  "landmarks": [
+   "humerus",
+   "elbow",
+   "elbow",
+   "humerus",
+   "lateral supraepicondylar ridge"
+  ]
+ },
+ {
+  "code": "LI13",
+  "name": "Shouwuli",
+  "chinese": "手五里",
+  "landmarks": [
+   "arm",
+   "arm",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "LI14",
+  "name": "Binao",
+  "chinese": "臂臑",
+  "landmarks": [
+   "deltoid muscle",
+   "arm",
+   "deltoid muscle"
+  ]
+ },
+ {
+  "code": "LI15",
+  "name": "Jianyu",
+  "chinese": "肩髃(髃)",
+  "landmarks": [
+   "acromion",
+   "humerus",
+   "shoulder girdle",
+   "acromion",
+   "humerus"
+  ]
+ },
+ {
+  "code": "LI16",
+  "name": "Jugu",
+  "chinese": "巨骨(骨)",
+  "landmarks": [
+   "clavicle",
+   "scapula",
+   "shoulder girdle",
+   "clavicle",
+   "scapula"
+  ]
+ },
+ {
+  "code": "LI17",
+  "name": "Tianding",
+  "chinese": "天鼎",
+  "landmarks": [
+   "neck",
+   "sternocleidomastoid muscle",
+   "neck",
+   "cricoid cartilage",
+   "sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "code": "LI18",
+  "name": "Futu",
+  "chinese": "扶突",
+  "landmarks": [
+   "neck",
+   "thyroid cartilage",
+   "sternocleidomastoid muscle",
+   "neck",
+   "thyroid cartilage",
+   "sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "code": "LI19",
+  "name": "Kouheliao",
+  "chinese": "口禾髎(髎)",
+  "landmarks": [
+   "nostril",
+   "philtrum",
+   "face",
+   "philtrum",
+   "nostril"
+  ]
+ },
+ {
+  "code": "LI20",
+  "name": "Yingxiang",
+  "chinese": "迎(迎)香",
+  "landmarks": [
+   "nose",
+   "face",
+   "nasolabial sulcus",
+   "nose"
+  ]
+ },
+ {
+  "code": "ST1",
+  "name": "Chengqi",
+  "chinese": "承泣",
+  "landmarks": [
+   "face",
+   "eyeball",
+   "infraorbital margin",
+   "pupil"
+  ]
+ },
+ {
+  "code": "ST2",
+  "name": "Sibai",
+  "chinese": "四白",
+  "landmarks": [
+   "face",
+   "infraorbital foramen"
+  ]
+ },
+ {
+  "code": "ST3",
+  "name": "Juliao",
+  "chinese": "巨髎(髎)",
+  "landmarks": [
+   "nose",
+   "pupil",
+   "face",
+   "pupil",
+   "nose"
+  ]
+ },
+ {
+  "code": "ST4",
+  "name": "Dicang",
+  "chinese": "地倉(仓)",
+  "landmarks": [
+   "mouth",
+   "nasolabial sulcus",
+   "face",
+   "mouth"
+  ]
+ },
+ {
+  "code": "ST5",
+  "name": "Daying",
+  "chinese": "大迎(迎)",
+  "landmarks": [
+   "mandible",
+   "face",
+   "mandible",
+   "masseter attachment",
+   "facial artery"
+  ]
+ },
+ {
+  "code": "ST6",
+  "name": "Jiache",
+  "chinese": "頰(颊)車(车)",
+  "landmarks": [
+   "mandible",
+   "face",
+   "mandible"
+  ]
+ },
+ {
+  "code": "ST7",
+  "name": "Xiaguan",
+  "chinese": "下關(关,関)",
+  "landmarks": [
+   "zygomatic arch",
+   "mandibular notch",
+   "face",
+   "zygomatic arch",
+   "mandibular notch"
+  ]
+ },
+ {
+  "code": "ST8",
+  "name": "Touwei",
+  "chinese": "頭(头)維(维)",
+  "landmarks": [
+   "forehead",
+   "head",
+   "anterior hairline",
+   "forehead",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST9",
+  "name": "Renying",
+  "chinese": "人迎(迎)",
+  "landmarks": [
+   "neck",
+   "thyroid cartilage",
+   "sternocleidomastoid muscle",
+   "neck",
+   "thyroid cartilage",
+   "sternocleidomastoid muscle",
+   "common carotid artery"
+  ]
+ },
+ {
+  "code": "ST10",
+  "name": "Shuitu",
+  "chinese": "水突",
+  "landmarks": [
+   "neck",
+   "sternocleidomastoid muscle",
+   "neck",
+   "cricoid cartilage",
+   "sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "code": "ST11",
+  "name": "Qishe",
+  "chinese": "氣(气,気)舍(舎)",
+  "landmarks": [
+   "neck",
+   "clavicle",
+   "sternocleidomastoid muscle",
+   "neck",
+   "lesser supraclavicular fossa",
+   "clavicle",
+   "sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "code": "ST12",
+  "name": "Quepen",
+  "chinese": "缺盆",
+  "landmarks": [
+   "neck",
+   "greater supraclavicular fossa",
+   "anterior median line",
+   "clavicle"
+  ]
+ },
+ {
+  "code": "ST13",
+  "name": "Qihu",
+  "chinese": "氣(气,気)戶",
+  "landmarks": [
+   "anterior thoracic region",
+   "clavicle",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST14",
+  "name": "Kufang",
+  "chinese": "庫(库)房",
+  "landmarks": [
+   "anterior thoracic region",
+   "first intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST15",
+  "name": "Wuyi",
+  "chinese": "屋翳",
+  "landmarks": [
+   "anterior thoracic region",
+   "second intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST16",
+  "name": "Yingchuang",
+  "chinese": "膺窗(窓)",
+  "landmarks": [
+   "anterior thoracic region",
+   "third intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST17",
+  "name": "Ruzhong",
+  "chinese": "(乳)中",
+  "landmarks": [
+   "nipple",
+   "anterior thoracic region",
+   "nipple"
+  ]
+ },
+ {
+  "code": "ST18",
+  "name": "Rugen",
+  "chinese": "(乳)根",
+  "landmarks": [
+   "nipple line",
+   "fifth intercostal space",
+   "breast",
+   "anterior thoracic region",
+   "fifth intercostal space",
+   "anterior median line",
+   "nipple line"
+  ]
+ },
+ {
+  "code": "ST19",
+  "name": "Burong",
+  "chinese": "不容",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST20",
+  "name": "Chengman",
+  "chinese": "承滿(满,満)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST21",
+  "name": "Liangmen",
+  "chinese": "梁門(门)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST22",
+  "name": "Guanmen",
+  "chinese": "關(关,関)門(门)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST23",
+  "name": "Taiyi",
+  "chinese": "太乙",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST24",
+  "name": "Huaroumen",
+  "chinese": "滑(滑)肉門(门)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST25",
+  "name": "Tianshu",
+  "chinese": "天樞(枢)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus"
+  ]
+ },
+ {
+  "code": "ST26",
+  "name": "Wailing",
+  "chinese": "外陵",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST27",
+  "name": "Daju",
+  "chinese": "大巨",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST28",
+  "name": "Shuidao",
+  "chinese": "水道(道)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST29",
+  "name": "Guilai",
+  "chinese": "歸(归,帰)來(来)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "ST30",
+  "name": "Qichong",
+  "chinese": "氣(气,気)衝(冲)",
+  "landmarks": [
+   "pubic symphysis",
+   "groin region",
+   "pubic symphysis",
+   "anterior median line",
+   "femoral artery"
+  ]
+ },
+ {
+  "code": "ST31",
+  "name": "Biguan",
+  "chinese": "髀(髀)關(关,関)",
+  "landmarks": [
+   "thigh",
+   "rectus femoris muscle",
+   "sartorius muscle",
+   "tensor fasciae latae muscle",
+   "patella",
+   "anterior superior iliac spine",
+   "pubic symphysis"
+  ]
+ },
+ {
+  "code": "ST32",
+  "name": "Futu",
+  "chinese": "伏兎(兔)",
+  "landmarks": [
+   "thigh",
+   "patella",
+   "thigh",
+   "patella",
+   "anterior superior iliac spine"
+  ]
+ },
+ {
+  "code": "ST33",
+  "name": "Yinshi",
+  "chinese": "陰(阴)市",
+  "landmarks": [
+   "thigh",
+   "patella",
+   "thigh",
+   "rectus femoris tendon",
+   "patella"
+  ]
+ },
+ {
+  "code": "ST34",
+  "name": "Liangqiu",
+  "chinese": "梁丘",
+  "landmarks": [
+   "thigh",
+   "rectus femoris tendon",
+   "patella",
+   "thigh",
+   "vastus lateralis muscle",
+   "rectus femoris tendon",
+   "patella"
+  ]
+ },
+ {
+  "code": "ST35",
+  "name": "Dubi",
+  "chinese": "犢(犊)鼻",
+  "landmarks": [
+   "knee",
+   "knee",
+   "patellar ligament",
+   "patella"
+  ]
+ },
+ {
+  "code": "ST36",
+  "name": "Zusanli",
+  "chinese": "足三里",
+  "landmarks": [
+   "leg",
+   "tibialis anterior muscle"
+  ]
+ },
+ {
+  "code": "ST37",
+  "name": "Shangjuxu",
+  "chinese": "上巨虛(虚)",
+  "landmarks": [
+   "leg",
+   "leg",
+   "tibialis anterior muscle"
+  ]
+ },
+ {
+  "code": "ST38",
+  "name": "Tiaokou",
+  "chinese": "條(条)口",
+  "landmarks": [
+   "leg",
+   "leg",
+   "tibialis anterior muscle"
+  ]
+ },
+ {
+  "code": "ST39",
+  "name": "Xiajuxu",
+  "chinese": "下巨虛(虚)",
+  "landmarks": [
+   "leg",
+   "leg",
+   "tibialis anterior muscle"
+  ]
+ },
+ {
+  "code": "ST40",
+  "name": "Fenglong",
+  "chinese": "豐(丰,豊)隆(隆)",
+  "landmarks": [
+   "leg",
+   "tibialis anterior muscle",
+   "lateral malleolus",
+   "leg",
+   "tibialis anterior muscle",
+   "lateral malleolus"
+  ]
+ },
+ {
+  "code": "ST41",
+  "name": "Jiexi",
+  "chinese": "解谿(溪)",
+  "landmarks": [
+   "ankle",
+   "ankle joint",
+   "extensor hallucis longus",
+   "extensor digitorum longus",
+   "lateral malleolus",
+   "medial malleolus",
+   "dorsum of the foot"
+  ]
+ },
+ {
+  "code": "ST42",
+  "name": "Chongyang",
+  "chinese": "衝(冲)陽(阳)",
+  "landmarks": [
+   "foot",
+   "second metatarsal bone",
+   "foot",
+   "second metatarsal bone",
+   "intermediate cuneiform bone",
+   "dorsalis pedis artery"
+  ]
+ },
+ {
+  "code": "ST43",
+  "name": "Xiangu",
+  "chinese": "陷(陥)谷",
+  "landmarks": [
+   "foot",
+   "foot",
+   "second and third metatarsal bones",
+   "second metatarsophalangeal joint"
+  ]
+ },
+ {
+  "code": "ST44",
+  "name": "Neiting",
+  "chinese": "内庭",
+  "landmarks": [
+   "foot",
+   "foot",
+   "second and third toes",
+   "web margin",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "ST45",
+  "name": "Lidui",
+  "chinese": "厲(厉)兌(兑)",
+  "landmarks": [
+   "second toenail",
+   "second toe",
+   "distal phalanx",
+   "second toenail"
+  ]
+ },
+ {
+  "code": "SP1",
+  "name": "Yinbai",
+  "chinese": "隱(隐,隠)白",
+  "landmarks": [
+   "toenail",
+   "great toe",
+   "distal phalanx",
+   "toenail"
+  ]
+ },
+ {
+  "code": "SP2",
+  "name": "Dadu",
+  "chinese": "大都(都)",
+  "landmarks": [
+   "great toe",
+   "first metatarsophalangeal joint",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "SP3",
+  "name": "Taibai",
+  "chinese": "太白",
+  "landmarks": [
+   "foot",
+   "foot",
+   "first metatarsophalangeal joint",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "SP4",
+  "name": "Gongsun",
+  "chinese": "公孫(孙)",
+  "landmarks": [
+   "first metatarsal bone",
+   "foot",
+   "foot",
+   "first metatarsal bone",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "SP5",
+  "name": "Shangqiu",
+  "chinese": "商丘",
+  "landmarks": [
+   "foot",
+   "navicular bone",
+   "medial malleolus",
+   "foot",
+   "medial malleolus",
+   "navicular bone"
+  ]
+ },
+ {
+  "code": "SP6",
+  "name": "Sanyinjiao",
+  "chinese": "三陰(阴)交",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "medial malleolus",
+   "leg",
+   "tibia",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "SP7",
+  "name": "Lougu",
+  "chinese": "漏谷",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "medial malleolus",
+   "leg",
+   "tibia",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "SP8",
+  "name": "Diji",
+  "chinese": "地機(机)",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "patella",
+   "medial malleolus",
+   "leg",
+   "tibia",
+   "patella"
+  ]
+ },
+ {
+  "code": "SP9",
+  "name": "Yinlingquan",
+  "chinese": "陰(阴)陵泉",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "leg",
+   "tibia"
+  ]
+ },
+ {
+  "code": "SP10",
+  "name": "Xuehai",
+  "chinese": "血海(海)",
+  "landmarks": [
+   "thigh",
+   "vastus medialis muscle",
+   "patella",
+   "thigh",
+   "vastus medialis muscle",
+   "patella"
+  ]
+ },
+ {
+  "code": "SP11",
+  "name": "Jimen",
+  "chinese": "箕門(门)",
+  "landmarks": [
+   "thigh",
+   "patella",
+   "thigh",
+   "patella",
+   "sartorius muscle",
+   "adductor longus muscle",
+   "femoral artery"
+  ]
+ },
+ {
+  "code": "SP12",
+  "name": "Chongmen",
+  "chinese": "衝(冲)門(门)",
+  "landmarks": [
+   "groin region",
+   "inguinal crease",
+   "femoral artery"
+  ]
+ },
+ {
+  "code": "SP13",
+  "name": "Fushe",
+  "chinese": "府舍(舎)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP14",
+  "name": "Fujie",
+  "chinese": "腹結(结)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP15",
+  "name": "Daheng",
+  "chinese": "大橫",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus"
+  ]
+ },
+ {
+  "code": "SP16",
+  "name": "Fuai",
+  "chinese": "腹哀",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP17",
+  "name": "Shidou",
+  "chinese": "食竇(窦)",
+  "landmarks": [
+   "fifth intercostal space",
+   "anterior thoracic region",
+   "fifth intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP18",
+  "name": "Tianxi",
+  "chinese": "天谿(溪)",
+  "landmarks": [
+   "fourth intercostal space",
+   "anterior thoracic region",
+   "fourth intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP19",
+  "name": "Xiongxiang",
+  "chinese": "胸鄉(乡,郷)",
+  "landmarks": [
+   "third intercostal space",
+   "anterior thoracic region",
+   "third intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP20",
+  "name": "Zhourong",
+  "chinese": "周榮(荣,栄)",
+  "landmarks": [
+   "second intercostal space",
+   "anterior thoracic region",
+   "second intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "SP21",
+  "name": "Dabao",
+  "chinese": "大包(包)",
+  "landmarks": [
+   "midaxillary line",
+   "sixth intercostal space",
+   "lateral thoracic region",
+   "sixth intercostal space",
+   "midaxillary line"
+  ]
+ },
+ {
+  "code": "HT1",
+  "name": "Jiquan",
+  "chinese": "極(极)泉",
+  "landmarks": [
+   "axillary fossa",
+   "axilla",
+   "axillary fossa",
+   "axillary artery"
+  ]
+ },
+ {
+  "code": "HT2",
+  "name": "Qingling",
+  "chinese": "靑(青)靈(灵,霊)",
+  "landmarks": [
+   "arm",
+   "arm",
+   "biceps brachii muscle",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "HT3",
+  "name": "Shaohai",
+  "chinese": "少海(海)",
+  "landmarks": [
+   "humerus",
+   "elbow",
+   "cubital crease",
+   "elbow",
+   "humerus",
+   "cubital crease"
+  ]
+ },
+ {
+  "code": "HT4",
+  "name": "Lingdao",
+  "chinese": "靈(灵,霊)道(道)",
+  "landmarks": [
+   "forearm",
+   "ulna",
+   "pisiform bone",
+   "forearm",
+   "flexor carpi ulnaris tendon",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "HT5",
+  "name": "Tongli",
+  "chinese": "通(通)里",
+  "landmarks": [
+   "forearm",
+   "ulna",
+   "pisiform bone",
+   "forearm",
+   "flexor carpi ulnaris tendon",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "HT6",
+  "name": "Yinxi",
+  "chinese": "陰(阴)郄",
+  "landmarks": [
+   "forearm",
+   "ulna",
+   "pisiform bone",
+   "forearm",
+   "flexor carpi ulnaris tendon",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "HT7",
+  "name": "Shenmen",
+  "chinese": "神(神)門(门)",
+  "landmarks": [
+   "wrist",
+   "pisiform bone",
+   "wrist",
+   "flexor carpi ulnaris tendon",
+   "palmar wrist crease"
+  ]
+ },
+ {
+  "code": "HT8",
+  "name": "Shaofu",
+  "chinese": "少府",
+  "landmarks": [
+   "hand",
+   "little finger",
+   "hand",
+   "fourth and fifth metacarpal bones",
+   "fifth metacarpophalangeal joint"
+  ]
+ },
+ {
+  "code": "HT9",
+  "name": "Shaochong",
+  "chinese": "少衝(冲)",
+  "landmarks": [
+   "little fingernail",
+   "nail",
+   "little finger",
+   "distal phalanx",
+   "little fingernail",
+   "nail"
+  ]
+ },
+ {
+  "code": "SI1",
+  "name": "Shaoze",
+  "chinese": "少澤(泽,沢)",
+  "landmarks": [
+   "little fingernail",
+   "nail",
+   "little finger",
+   "distal phalanx",
+   "little fingernail",
+   "nail"
+  ]
+ },
+ {
+  "code": "SI2",
+  "name": "Qiangu",
+  "chinese": "前谷",
+  "landmarks": [
+   "fifth metacarpophalangeal joint",
+   "little finger",
+   "little finger",
+   "fifth metacarpophalangeal joint",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "SI3",
+  "name": "Houxi",
+  "chinese": "後(后)谿(溪)",
+  "landmarks": [
+   "hand",
+   "fifth metacarpophalangeal joint",
+   "palm",
+   "hand",
+   "fifth metacarpophalangeal joint",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "SI4",
+  "name": "Wangu",
+  "chinese": "腕骨(骨)",
+  "landmarks": [
+   "wrist",
+   "fifth metacarpal bone",
+   "wrist",
+   "fifth metacarpal bone",
+   "triquetrum bone"
+  ]
+ },
+ {
+  "code": "SI5",
+  "name": "Yanggu",
+  "chinese": "陽(阳)谷",
+  "landmarks": [
+   "wrist",
+   "wrist",
+   "triquetrum bone",
+   "ulnar styloid process"
+  ]
+ },
+ {
+  "code": "SI6",
+  "name": "Yanglao",
+  "chinese": "養(养)老",
+  "landmarks": [
+   "forearm",
+   "ulnar bone",
+   "forearm",
+   "ulnar bone",
+   "dorsal wrist crease",
+   "finger"
+  ]
+ },
+ {
+  "code": "SI7",
+  "name": "Zhizheng",
+  "chinese": "支正",
+  "landmarks": [
+   "forearm",
+   "ulnar bone",
+   "forearm",
+   "ulnar bone",
+   "flexor carpi ulnaris muscle",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "SI8",
+  "name": "Xiaohai",
+  "chinese": "小海(海)",
+  "landmarks": [
+   "elbow",
+   "humerus bone",
+   "elbow",
+   "olecranon",
+   "humerus bone"
+  ]
+ },
+ {
+  "code": "SI9",
+  "name": "Jianzhen",
+  "chinese": "肩貞(贞)",
+  "landmarks": [
+   "shoulder girdle",
+   "shoulder joint",
+   "posterior axillary fold"
+  ]
+ },
+ {
+  "code": "SI10",
+  "name": "Naoshu",
+  "chinese": "臑兪(俞)",
+  "landmarks": [
+   "scapula",
+   "shoulder girdle",
+   "posterior axillary fold",
+   "scapula"
+  ]
+ },
+ {
+  "code": "SI11",
+  "name": "Tianzong",
+  "chinese": "天宗",
+  "landmarks": [
+   "scapula",
+   "scapular region",
+   "scapula"
+  ]
+ },
+ {
+  "code": "SI12",
+  "name": "Bingfeng",
+  "chinese": "秉風(风)",
+  "landmarks": [
+   "scapula",
+   "scapular region",
+   "supraspinatous fossa",
+   "scapula"
+  ]
+ },
+ {
+  "code": "SI13",
+  "name": "Quyuan",
+  "chinese": "曲垣",
+  "landmarks": [
+   "scapula",
+   "second thoracic vertebra (T2)",
+   "scapular region",
+   "scapula",
+   "second thoracic vertebra (T2)"
+  ]
+ },
+ {
+  "code": "SI14",
+  "name": "Jianwaishu",
+  "chinese": "肩外兪(俞)",
+  "landmarks": [
+   "first thoracic vertebra (T1)",
+   "scapula",
+   "upper back region",
+   "first thoracic vertebra (T1)",
+   "posterior median line",
+   "scapula"
+  ]
+ },
+ {
+  "code": "SI15",
+  "name": "Jianzhongshu",
+  "chinese": "肩中兪(俞)",
+  "landmarks": [
+   "seventh cervical vertebra (C7)",
+   "scapula",
+   "upper back region",
+   "seventh cervical vertebra (C7)",
+   "posterior median line",
+   "scapula"
+  ]
+ },
+ {
+  "code": "SI16",
+  "name": "Tianchuang",
+  "chinese": "天窗(窓)",
+  "landmarks": [
+   "neck",
+   "thyroid cartilage",
+   "sternocleidomastoid muscle",
+   "neck",
+   "sternocleidomastoid muscle",
+   "thyroid cartilage"
+  ]
+ },
+ {
+  "code": "SI17",
+  "name": "Tianrong",
+  "chinese": "天容",
+  "landmarks": [
+   "neck",
+   "mandible",
+   "neck",
+   "mandible",
+   "sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "code": "SI18",
+  "name": "Quanliao",
+  "chinese": "顴(颧)髎(髎)",
+  "landmarks": [
+   "eye",
+   "face",
+   "zygomatic bone",
+   "eye"
+  ]
+ },
+ {
+  "code": "SI19",
+  "name": "Tinggong",
+  "chinese": "聽(听,聴)宮(宫)",
+  "landmarks": [
+   "tragus",
+   "mandible",
+   "face",
+   "tragus",
+   "mandible"
+  ]
+ },
+ {
+  "code": "BL1",
+  "name": "Jingming",
+  "chinese": "睛(睛)明",
+  "landmarks": [
+   "eye",
+   "orbit",
+   "face",
+   "eye",
+   "orbit",
+   "eyebrow",
+   "frontal notch"
+  ]
+ },
+ {
+  "code": "BL2",
+  "name": "Cuanzhu",
+  "chinese": "攢(攒,攅)竹",
+  "landmarks": [
+   "eyebrow",
+   "head",
+   "eyebrow"
+  ]
+ },
+ {
+  "code": "BL3",
+  "name": "Meichong",
+  "chinese": "眉衝(冲)",
+  "landmarks": [
+   "head",
+   "frontal notch",
+   "anterior hairline"
+  ]
+ },
+ {
+  "code": "BL4",
+  "name": "Qucha",
+  "chinese": "曲差",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "BL5",
+  "name": "Wuchu",
+  "chinese": "五處(处,処)",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "BL6",
+  "name": "Chengguang",
+  "chinese": "承光",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "BL7",
+  "name": "Tongtian",
+  "chinese": "通(通)天",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "BL8",
+  "name": "Luoque",
+  "chinese": "絡(络)卻(却)",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "BL9",
+  "name": "Yuzhen",
+  "chinese": "玉枕",
+  "landmarks": [
+   "external occipital protuberance",
+   "trapezius muscle",
+   "head",
+   "external occipital protuberance",
+   "posterior median line",
+   "trapezius muscle"
+  ]
+ },
+ {
+  "code": "BL10",
+  "name": "Tianzhu",
+  "chinese": "天柱",
+  "landmarks": [
+   "neck",
+   "second cervical vertebra (C2)",
+   "neck",
+   "second cervical vertebra (C2)",
+   "trapezius muscle"
+  ]
+ },
+ {
+  "code": "BL11",
+  "name": "Dazhu",
+  "chinese": "大杼",
+  "landmarks": [
+   "first thoracic vertebra (T1)",
+   "upper back region",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "BL12",
+  "name": "Fengmen",
+  "chinese": "風(风)門(门)",
+  "landmarks": [
+   "second thoracic vertebra (T2)",
+   "upper back region",
+   "posterior median line",
+   "second thoracic vertebra (T2)"
+  ]
+ },
+ {
+  "code": "BL13",
+  "name": "Feishu",
+  "chinese": "肺兪(俞)",
+  "landmarks": [
+   "third thoracic vertebra (T3)",
+   "upper back region",
+   "posterior median line",
+   "third thoracic vertebra (T3)"
+  ]
+ },
+ {
+  "code": "BL14",
+  "name": "Jueyinshu",
+  "chinese": "厥陰(阴)兪(俞)",
+  "landmarks": [
+   "fourth thoracic vertebra (T4)",
+   "upper back region",
+   "posterior median line",
+   "fourth thoracic vertebra (T4)"
+  ]
+ },
+ {
+  "code": "BL15",
+  "name": "Xinshu",
+  "chinese": "心兪(俞)",
+  "landmarks": [
+   "fifth thoracic vertebra (T5)",
+   "upper back region",
+   "posterior median line",
+   "fifth thoracic vertebra (T5)"
+  ]
+ },
+ {
+  "code": "BL16",
+  "name": "Dushu",
+  "chinese": "督兪(俞)",
+  "landmarks": [
+   "sixth thoracic vertebra (T6)",
+   "sixth thoracic vertebra (T6)"
+  ]
+ },
+ {
+  "code": "BL17",
+  "name": "Geshu",
+  "chinese": "膈兪(俞)",
+  "landmarks": [
+   "scapula",
+   "seventh thoracic vertebra",
+   "seventh thoracic vertebra (T7)",
+   "upper back region",
+   "posterior median line",
+   "seventh thoracic vertebra (T7)"
+  ]
+ },
+ {
+  "code": "BL18",
+  "name": "Ganshu",
+  "chinese": "肝兪(俞)",
+  "landmarks": [
+   "ninth thoracic vertebra (T9)",
+   "upper back region",
+   "posterior median line",
+   "ninth thoracic vertebra (T9)"
+  ]
+ },
+ {
+  "code": "BL19",
+  "name": "Danshu",
+  "chinese": "膽兪(俞)",
+  "landmarks": [
+   "tenth thoracic vertebra (T10)",
+   "upper back region",
+   "posterior median line",
+   "tenth thoracic vertebra (T10)"
+  ]
+ },
+ {
+  "code": "BL20",
+  "name": "Pishu",
+  "chinese": "脾兪(俞)",
+  "landmarks": [
+   "11th thoracic vertebra (T11)",
+   "upper back region",
+   "posterior median line",
+   "11th thoracic vertebra (T11)"
+  ]
+ },
+ {
+  "code": "BL21",
+  "name": "Weishu",
+  "chinese": "胃兪(俞)",
+  "landmarks": [
+   "12th thoracic vertebra (T12)",
+   "upper back region",
+   "posterior median line",
+   "12th thoracic vertebra (T12)"
+  ]
+ },
+ {
+  "code": "BL22",
+  "name": "Sanjiaoshu",
+  "chinese": "三焦兪(俞)",
+  "landmarks": [
+   "first lumbar vertebra (L1)",
+   "lumbar region",
+   "posterior median line",
+   "first lumbar vertebra (L1)"
+  ]
+ },
+ {
+  "code": "BL23",
+  "name": "Shenshu",
+  "chinese": "腎兪(俞)",
+  "landmarks": [
+   "second lumbar vertebra (L2)",
+   "lumbar region",
+   "posterior median line",
+   "second lumbar vertebra (L2)"
+  ]
+ },
+ {
+  "code": "BL24",
+  "name": "Qihaishu",
+  "chinese": "氣(气,気)海(海)兪(俞)",
+  "landmarks": [
+   "third lumbar vertebra (L3)",
+   "lumbar region",
+   "posterior median line",
+   "third lumbar vertebra (L3)"
+  ]
+ },
+ {
+  "code": "BL25",
+  "name": "Dachangshu",
+  "chinese": "大腸兪(俞)",
+  "landmarks": [
+   "fourth lumbar vertebra (L4)",
+   "lumbar region",
+   "posterior median line",
+   "fourth lumbar vertebra (L4)"
+  ]
+ },
+ {
+  "code": "BL26",
+  "name": "Guanyuanshu",
+  "chinese": "關(关,関)元兪(俞)",
+  "landmarks": [
+   "fifth lumbar vertebra (L5)",
+   "lumbar region",
+   "fifth lumbar vertebra (L5)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "BL27",
+  "name": "Xiaochangshu",
+  "chinese": "小腸(肠)兪(俞)",
+  "landmarks": [
+   "sacral region",
+   "first posterior sacral foramen",
+   "median sacral crest"
+  ]
+ },
+ {
+  "code": "BL28",
+  "name": "Pangguangshu",
+  "chinese": "膀胱兪(俞)",
+  "landmarks": [
+   "sacral region",
+   "second posterior sacral foramen",
+   "median sacral crest"
+  ]
+ },
+ {
+  "code": "BL29",
+  "name": "Zhonglushu",
+  "chinese": "中膂兪(俞)",
+  "landmarks": [
+   "sacral region",
+   "third posterior sacral foramen",
+   "median sacral crest"
+  ]
+ },
+ {
+  "code": "BL30",
+  "name": "Baihuanshu",
+  "chinese": "白環(环)兪(俞)",
+  "landmarks": [
+   "sacral region",
+   "fourth posterior sacral foramen",
+   "median sacral crest"
+  ]
+ },
+ {
+  "code": "BL31",
+  "name": "Shangliao",
+  "chinese": "上髎(髎)",
+  "landmarks": [
+   "sacral region",
+   "first posterior sacral foramen"
+  ]
+ },
+ {
+  "code": "BL32",
+  "name": "Ciliao",
+  "chinese": "次髎(髎)",
+  "landmarks": [
+   "second sacral vertebra",
+   "sacral region",
+   "second posterior sacral foramen",
+   "third posterior sacral foramen"
+  ]
+ },
+ {
+  "code": "BL33",
+  "name": "Zhongliao",
+  "chinese": "中髎(髎)",
+  "landmarks": [
+   "sacral region",
+   "third posterior sacral foramen"
+  ]
+ },
+ {
+  "code": "BL34",
+  "name": "Xialiao",
+  "chinese": "下髎(髎)",
+  "landmarks": [
+   "sacral hiatus",
+   "sacral region",
+   "fourth posterior sacral foramen"
+  ]
+ },
+ {
+  "code": "BL35",
+  "name": "Huiyang",
+  "chinese": "會(会)陽(阳)",
+  "landmarks": [
+   "coccyx",
+   "buttock region",
+   "coccyx"
+  ]
+ },
+ {
+  "code": "BL36",
+  "name": "Chengfu",
+  "chinese": "承扶",
+  "landmarks": [
+   "gluteal fold",
+   "buttock region",
+   "gluteal fold"
+  ]
+ },
+ {
+  "code": "BL37",
+  "name": "Yinmen",
+  "chinese": "殷門(门)",
+  "landmarks": [
+   "thigh",
+   "thigh",
+   "biceps femoris",
+   "semitendinosus muscles",
+   "gluteal fold"
+  ]
+ },
+ {
+  "code": "BL38",
+  "name": "Fuxi",
+  "chinese": "(浮)郄",
+  "landmarks": [
+   "knee",
+   "knee",
+   "biceps femoris tendon",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "BL39",
+  "name": "Weiyang",
+  "chinese": "委陽(阳)",
+  "landmarks": [
+   "knee",
+   "knee",
+   "biceps femoris tendon",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "BL40",
+  "name": "Weizhong",
+  "chinese": "委中",
+  "landmarks": [
+   "knee",
+   "popliteal crease",
+   "knee",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "BL41",
+  "name": "Fufen",
+  "chinese": "附分",
+  "landmarks": [
+   "second thoracic vertebra (T2)",
+   "upper back region",
+   "posterior median line",
+   "second thoracic vertebra (T2)"
+  ]
+ },
+ {
+  "code": "BL42",
+  "name": "Pohu",
+  "chinese": "魄户",
+  "landmarks": [
+   "third thoracic vertebra (T3)",
+   "upper back region",
+   "posterior median line",
+   "third thoracic vertebra (T3)"
+  ]
+ },
+ {
+  "code": "BL43",
+  "name": "Gaohuang",
+  "chinese": "膏肓",
+  "landmarks": [
+   "fourth thoracic vertebra (T4)",
+   "upper back region",
+   "posterior median line",
+   "fourth thoracic vertebra (T4)"
+  ]
+ },
+ {
+  "code": "BL44",
+  "name": "Shentang",
+  "chinese": "神(神)堂",
+  "landmarks": [
+   "fifth thoracic vertebra (T5)",
+   "upper back region",
+   "posterior median line",
+   "fifth thoracic vertebra (T5)"
+  ]
+ },
+ {
+  "code": "BL45",
+  "name": "Yixi",
+  "chinese": "譩譆",
+  "landmarks": [
+   "sixth thoracic vertebra (T6)",
+   "upper back region",
+   "posterior median line",
+   "sixth thoracic vertebra (T6)"
+  ]
+ },
+ {
+  "code": "BL46",
+  "name": "Geguan",
+  "chinese": "膈關(关,関)",
+  "landmarks": [
+   "seventh thoracic vertebra (T7)",
+   "upper back region",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "BL47",
+  "name": "Hunmen",
+  "chinese": "魂門(门)",
+  "landmarks": [
+   "ninth thoracic vertebra (T9)",
+   "upper back region",
+   "posterior median line",
+   "ninth thoracic vertebra (T9)"
+  ]
+ },
+ {
+  "code": "BL48",
+  "name": "Yanggang",
+  "chinese": "陽(阳)綱(纲)",
+  "landmarks": [
+   "tenth thoracic vertebra (T10)",
+   "upper back region",
+   "posterior median line",
+   "tenth thoracic vertebra (T10)"
+  ]
+ },
+ {
+  "code": "BL49",
+  "name": "Yishe",
+  "chinese": "意舍(舎)",
+  "landmarks": [
+   "11th thoracic vertebra (T11)",
+   "upper back region",
+   "posterior median line",
+   "11th thoracic vertebra (T11)"
+  ]
+ },
+ {
+  "code": "BL50",
+  "name": "Weicang",
+  "chinese": "胃倉(仓)",
+  "landmarks": [
+   "12th thoracic vertebra (T12)",
+   "upper back region",
+   "posterior median line",
+   "12th thoracic vertebra (T12)"
+  ]
+ },
+ {
+  "code": "BL51",
+  "name": "Huangmen",
+  "chinese": "肓門(门)",
+  "landmarks": [
+   "first lumbar vertebra (L1)",
+   "lumbar region",
+   "first lumbar vertebra (L1)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "BL52",
+  "name": "Zhishi",
+  "chinese": "志室",
+  "landmarks": [
+   "second lumbar vertebra (L2)",
+   "lumbar region",
+   "second lumbar vertebra (L2)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "BL53",
+  "name": "Baohuang",
+  "chinese": "胞(胞)肓",
+  "landmarks": [
+   "buttock region",
+   "second posterior sacral foramen",
+   "median sacral crest"
+  ]
+ },
+ {
+  "code": "BL54",
+  "name": "Zhibian",
+  "chinese": "秩邊(边,辺)",
+  "landmarks": [
+   "buttock region",
+   "fourth posterior sacral foramen",
+   "median sacral crest"
+  ]
+ },
+ {
+  "code": "BL55",
+  "name": "Heyang",
+  "chinese": "合陽(阳)",
+  "landmarks": [
+   "leg",
+   "gastrocnemius muscle",
+   "leg",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "BL56",
+  "name": "Chengjin",
+  "chinese": "承筋",
+  "landmarks": [
+   "leg",
+   "gastrocnemius muscle",
+   "leg",
+   "gastrocnemius muscle",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "BL57",
+  "name": "Chengshan",
+  "chinese": "承山",
+  "landmarks": [
+   "leg",
+   "calcaneal tendon",
+   "gastrocnemius muscle",
+   "leg",
+   "calcaneal tendon",
+   "gastrocnemius muscle"
+  ]
+ },
+ {
+  "code": "BL58",
+  "name": "Feiyang",
+  "chinese": "飛(飞)揚(扬)",
+  "landmarks": [
+   "leg",
+   "gastrocnemius muscle",
+   "leg",
+   "gastrocnemius muscle",
+   "calcaneal tendon"
+  ]
+ },
+ {
+  "code": "BL59",
+  "name": "Fuyang",
+  "chinese": "跗陽(阳)",
+  "landmarks": [
+   "leg",
+   "leg",
+   "fibula",
+   "calcaneal tendon"
+  ]
+ },
+ {
+  "code": "BL60",
+  "name": "Kunlun",
+  "chinese": "崑(昆)崙(侖,仑)",
+  "landmarks": [
+   "ankle",
+   "lateral malleolus",
+   "ankle",
+   "lateral malleolus",
+   "calcaneal tendon"
+  ]
+ },
+ {
+  "code": "BL61",
+  "name": "Pucan (Pushen)",
+  "chinese": "僕(仆)參(参)",
+  "landmarks": [
+   "foot",
+   "foot",
+   "calcaneus",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "BL62",
+  "name": "Shenmai",
+  "chinese": "申脈(脉)",
+  "landmarks": [
+   "lateral malleolus",
+   "foot",
+   "lateral malleolus",
+   "foot"
+  ]
+ },
+ {
+  "code": "BL63",
+  "name": "Jinmen",
+  "chinese": "金門(门)",
+  "landmarks": [
+   "foot",
+   "lateral malleolus",
+   "fifth metatarsal bone",
+   "foot",
+   "lateral malleolus",
+   "fifth metatarsal bone",
+   "cuboid bone"
+  ]
+ },
+ {
+  "code": "BL64",
+  "name": "Jinggu",
+  "chinese": "京骨(骨)",
+  "landmarks": [
+   "foot",
+   "fifth metatarsal bone",
+   "foot",
+   "fifth metatarsal bone",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "BL65",
+  "name": "Shugu",
+  "chinese": "束骨(骨)",
+  "landmarks": [
+   "foot",
+   "foot",
+   "fifth metatarsophalangeal joint",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "BL66",
+  "name": "Zutonggu",
+  "chinese": "足通(通)谷",
+  "landmarks": [
+   "little toe",
+   "fifth metatarsophalangeal joint",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "BL67",
+  "name": "Zhiyin",
+  "chinese": "至陰(阴)",
+  "landmarks": [
+   "toenail",
+   "nail",
+   "little toe",
+   "toenail"
+  ]
+ },
+ {
+  "code": "KI1",
+  "name": "Yongquan",
+  "chinese": "湧(涌)泉",
+  "landmarks": [
+   "foot",
+   "toes",
+   "second and third toes",
+   "foot",
+   "toes",
+   "heel",
+   "second and third toes"
+  ]
+ },
+ {
+  "code": "KI2",
+  "name": "Rangu",
+  "chinese": "然谷",
+  "landmarks": [
+   "foot",
+   "navicular bone",
+   "foot",
+   "navicular bone",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "KI3",
+  "name": "Taixi",
+  "chinese": "太谿(溪)",
+  "landmarks": [
+   "ankle",
+   "medial malleolus",
+   "ankle",
+   "medial malleolus",
+   "calcaneal tendon"
+  ]
+ },
+ {
+  "code": "KI4",
+  "name": "Dazhong",
+  "chinese": "大鍾(钟)",
+  "landmarks": [
+   "foot",
+   "calcaneal tendon",
+   "foot",
+   "medial malleolus",
+   "calcaneus",
+   "calcaneal tendon"
+  ]
+ },
+ {
+  "code": "KI5",
+  "name": "Shuiquan",
+  "chinese": "水泉",
+  "landmarks": [
+   "foot",
+   "foot",
+   "calcaneal tuberosity"
+  ]
+ },
+ {
+  "code": "KI6",
+  "name": "Zhaohai",
+  "chinese": "照海(海)",
+  "landmarks": [
+   "foot",
+   "medial malleolus",
+   "foot",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "KI7",
+  "name": "Fuliu",
+  "chinese": "復(复)溜",
+  "landmarks": [
+   "leg",
+   "medial malleolus",
+   "leg",
+   "calcaneal tendon",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "KI8",
+  "name": "Jiaoxin",
+  "chinese": "交信",
+  "landmarks": [
+   "leg",
+   "tibial bone",
+   "medial malleolus",
+   "leg",
+   "tibial bone",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "KI9",
+  "name": "Zhubin",
+  "chinese": "築(筑)賓(宾)",
+  "landmarks": [
+   "leg",
+   "medial malleolus",
+   "tibia bone",
+   "leg",
+   "soleus muscle",
+   "calcaneal tendon",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "KI10",
+  "name": "Yingu",
+  "chinese": "陰(阴)谷",
+  "landmarks": [
+   "knee",
+   "knee",
+   "semitendinosus tendon",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "KI11",
+  "name": "Henggu",
+  "chinese": "橫骨(骨)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI12",
+  "name": "Dahe",
+  "chinese": "大赫",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI13",
+  "name": "Qixue",
+  "chinese": "氣(气,気)穴",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI14",
+  "name": "Siman",
+  "chinese": "四滿(满,満)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI15",
+  "name": "Zhongzhu",
+  "chinese": "中注",
+  "landmarks": [
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI16",
+  "name": "Huangshu",
+  "chinese": "肓兪(俞)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus"
+  ]
+ },
+ {
+  "code": "KI17",
+  "name": "Shangqu",
+  "chinese": "商曲",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI18",
+  "name": "Shiguan",
+  "chinese": "石關(关,関)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI19",
+  "name": "Yindu",
+  "chinese": "陰(阴)都(都)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI20",
+  "name": "Futonggu",
+  "chinese": "腹通(通)谷",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI21",
+  "name": "Youmen",
+  "chinese": "幽門(门)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI22",
+  "name": "Bulang",
+  "chinese": "步(歩)廊",
+  "landmarks": [
+   "anterior thoracic region",
+   "fifth intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI23",
+  "name": "Shenfeng",
+  "chinese": "神(神)封",
+  "landmarks": [
+   "anterior thoracic region",
+   "fourth intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI24",
+  "name": "Lingxu",
+  "chinese": "靈(灵,霊)墟(墟)",
+  "landmarks": [
+   "anterior thoracic region",
+   "third intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI25",
+  "name": "Shencang",
+  "chinese": "神(神)藏(蔵)",
+  "landmarks": [
+   "anterior thoracic region",
+   "second intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI26",
+  "name": "Yuzhong",
+  "chinese": "彧中",
+  "landmarks": [
+   "anterior thoracic region",
+   "first intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "KI27",
+  "name": "Shufu",
+  "chinese": "兪(俞)府",
+  "landmarks": [
+   "anterior thoracic region",
+   "clavicle",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "PC1",
+  "name": "Tianchi",
+  "chinese": "天池",
+  "landmarks": [
+   "anterior thoracic region",
+   "fourth intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "PC2",
+  "name": "Tianquan",
+  "chinese": "天泉",
+  "landmarks": [
+   "arm",
+   "biceps brachii muscle",
+   "arm",
+   "biceps brachii muscle",
+   "anterior axillary fold"
+  ]
+ },
+ {
+  "code": "PC3",
+  "name": "Quze",
+  "chinese": "曲澤(泽,沢)",
+  "landmarks": [
+   "elbow",
+   "elbow",
+   "cubital crease",
+   "biceps brachii tendon"
+  ]
+ },
+ {
+  "code": "PC4",
+  "name": "Ximen",
+  "chinese": "郄門(门)",
+  "landmarks": [
+   "forearm",
+   "palmaris longus",
+   "forearm",
+   "palmaris longus",
+   "flexor carpi radialis",
+   "palmar wrist crease",
+   "flexor carpi radialis tendon"
+  ]
+ },
+ {
+  "code": "PC5",
+  "name": "Jianshi",
+  "chinese": "間(间)使",
+  "landmarks": [
+   "forearm",
+   "palmaris longus",
+   "forearm",
+   "palmaris longus",
+   "flexor carpi radialis",
+   "palmar wrist crease",
+   "flexor carpi radialis tendon"
+  ]
+ },
+ {
+  "code": "PC6",
+  "name": "Neiguan",
+  "chinese": "內關(关,関)",
+  "landmarks": [
+   "forearm",
+   "palmaris longus",
+   "forearm",
+   "palmaris longus",
+   "flexor carpi radialis",
+   "palmar wrist crease",
+   "flexor carpi radialis tendon"
+  ]
+ },
+ {
+  "code": "PC7",
+  "name": "Daling",
+  "chinese": "大陵",
+  "landmarks": [
+   "wrist",
+   "palmaris longus",
+   "palmar wrist crease",
+   "pisiform bone",
+   "wrist",
+   "palmaris longus",
+   "flexor carpi radialis"
+  ]
+ },
+ {
+  "code": "PC8",
+  "name": "Laogong",
+  "chinese": "勞(劳,労)宮(宫)",
+  "landmarks": [
+   "hand",
+   "hand",
+   "second and third metacarpal bones",
+   "metacarpophalangeal joints",
+   "third and fourth metacarpal bones"
+  ]
+ },
+ {
+  "code": "PC9",
+  "name": "Zhongchong",
+  "chinese": "中衝(冲)",
+  "landmarks": [
+   "middle finger",
+   "middle fingernail",
+   "fingernail",
+   "nail",
+   "middle finger",
+   "middle fingernail",
+   "nail"
+  ]
+ },
+ {
+  "code": "TE1",
+  "name": "Guanchong",
+  "chinese": "關(关,関)衝(冲)",
+  "landmarks": [
+   "fingernail",
+   "nail",
+   "ring finger",
+   "distal phalanx",
+   "fingernail",
+   "nail"
+  ]
+ },
+ {
+  "code": "TE2",
+  "name": "Yemen",
+  "chinese": "液門(门)",
+  "landmarks": [
+   "hand",
+   "hand",
+   "ring and little fingers",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "TE3",
+  "name": "Zhongzhu",
+  "chinese": "中渚(渚)",
+  "landmarks": [
+   "hand",
+   "hand",
+   "fourth and fifth metacarpal bones",
+   "fourth metacarpophalangeal joint"
+  ]
+ },
+ {
+  "code": "TE4",
+  "name": "Yangchi",
+  "chinese": "陽(阳)池",
+  "landmarks": [
+   "wrist",
+   "wrist",
+   "extensor digitorum tendon",
+   "dorsal wrist crease",
+   "fifth and fourth metacarpal bones"
+  ]
+ },
+ {
+  "code": "TE5",
+  "name": "Waiguan",
+  "chinese": "外關(关,関)",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "radius",
+   "ulna",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "TE6",
+  "name": "Zhigou",
+  "chinese": "支溝(沟)",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "radius",
+   "ulna",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "TE7",
+  "name": "Huizong",
+  "chinese": "會(会)宗",
+  "landmarks": [
+   "forearm",
+   "forearm",
+   "ulna",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "TE8",
+  "name": "Sanyangluo",
+  "chinese": "三陽(阳)絡(络)",
+  "landmarks": [
+   "forearm",
+   "elbow",
+   "forearm",
+   "radius",
+   "ulna",
+   "dorsal wrist crease"
+  ]
+ },
+ {
+  "code": "TE9",
+  "name": "Sidu",
+  "chinese": "四瀆(渎)",
+  "landmarks": [
+   "forearm",
+   "olecranon",
+   "forearm",
+   "radius",
+   "ulna",
+   "olecranon"
+  ]
+ },
+ {
+  "code": "TE10",
+  "name": "Tianjing",
+  "chinese": "天井",
+  "landmarks": [
+   "elbow",
+   "olecranon",
+   "elbow",
+   "olecranon",
+   "olecranon fossa"
+  ]
+ },
+ {
+  "code": "TE11",
+  "name": "Qinglengyuan",
+  "chinese": "淸(清)冷(令)淵(渊)",
+  "landmarks": [
+   "arm",
+   "olecranon",
+   "arm",
+   "olecranon",
+   "acromial angle"
+  ]
+ },
+ {
+  "code": "TE12",
+  "name": "Xiaoluo",
+  "chinese": "消濼(泺)",
+  "landmarks": [
+   "arm",
+   "olecranon",
+   "arm",
+   "olecranon",
+   "acromial angle"
+  ]
+ },
+ {
+  "code": "TE13",
+  "name": "Naohui",
+  "chinese": "臑會(会)",
+  "landmarks": [
+   "arm",
+   "arm",
+   "deltoid muscle",
+   "acromial angle"
+  ]
+ },
+ {
+  "code": "TE14",
+  "name": "Jianliao",
+  "chinese": "肩髎(髎)",
+  "landmarks": [
+   "humerus",
+   "shoulder girdle",
+   "acromial angle",
+   "humerus"
+  ]
+ },
+ {
+  "code": "TE15",
+  "name": "Tianliao",
+  "chinese": "天髎(髎)",
+  "landmarks": [
+   "scapula",
+   "scapular region",
+   "scapula"
+  ]
+ },
+ {
+  "code": "TE16",
+  "name": "Tianyou",
+  "chinese": "天牖",
+  "landmarks": [
+   "neck",
+   "mandible",
+   "neck",
+   "mandible",
+   "sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "code": "TE17",
+  "name": "Yifeng",
+  "chinese": "翳風(风)",
+  "landmarks": [
+   "neck",
+   "mastoid process",
+   "neck",
+   "ear lobe",
+   "mastoid process"
+  ]
+ },
+ {
+  "code": "TE18",
+  "name": "Chimai (Qimai)",
+  "chinese": "瘈脈(脉)",
+  "landmarks": [
+   "mastoid process",
+   "head",
+   "mastoid process"
+  ]
+ },
+ {
+  "code": "TE19",
+  "name": "Luxi",
+  "chinese": "顱(颅)息",
+  "landmarks": [
+   "head"
+  ]
+ },
+ {
+  "code": "TE20",
+  "name": "Jiaosun",
+  "chinese": "角孫(孙)",
+  "landmarks": [
+   "head",
+   "auricular apex"
+  ]
+ },
+ {
+  "code": "TE21",
+  "name": "Ermen",
+  "chinese": "耳門(门)",
+  "landmarks": [
+   "mandible",
+   "face",
+   "supratragic notch",
+   "mandible"
+  ]
+ },
+ {
+  "code": "TE22",
+  "name": "Erheliao",
+  "chinese": "耳和髎(髎)",
+  "landmarks": [
+   "head",
+   "temple hairline",
+   "auricular root",
+   "superficial temporal artery"
+  ]
+ },
+ {
+  "code": "TE23",
+  "name": "Sizhukong",
+  "chinese": "絲(丝)竹空",
+  "landmarks": [
+   "eyebrow",
+   "head",
+   "eyebrow"
+  ]
+ },
+ {
+  "code": "GB1",
+  "name": "Tongziliao",
+  "chinese": "瞳子髎(髎)",
+  "landmarks": [
+   "eye",
+   "head",
+   "eye"
+  ]
+ },
+ {
+  "code": "GB2",
+  "name": "Tinghui",
+  "chinese": "聽(听,聴)會(会)",
+  "landmarks": [
+   "mandible",
+   "face",
+   "intertragic notch",
+   "mandible"
+  ]
+ },
+ {
+  "code": "GB3",
+  "name": "Shangguan",
+  "chinese": "上關(关,関)",
+  "landmarks": [
+   "zygomatic arch",
+   "head",
+   "zygomatic arch"
+  ]
+ },
+ {
+  "code": "GB4",
+  "name": "Hanyan",
+  "chinese": "頷(颔)厭(厌)",
+  "landmarks": [
+   "head"
+  ]
+ },
+ {
+  "code": "GB5",
+  "name": "Xuanlu",
+  "chinese": "懸(悬)顱(颅)",
+  "landmarks": [
+   "head"
+  ]
+ },
+ {
+  "code": "GB6",
+  "name": "Xuanli",
+  "chinese": "懸(悬)釐(厘)",
+  "landmarks": [
+   "head"
+  ]
+ },
+ {
+  "code": "GB7",
+  "name": "Qubin",
+  "chinese": "曲鬢(鬓)",
+  "landmarks": [
+   "temple hairline",
+   "auricle",
+   "head",
+   "temple hairline",
+   "auricle"
+  ]
+ },
+ {
+  "code": "GB8",
+  "name": "Shuaigu",
+  "chinese": "率谷",
+  "landmarks": [
+   "head",
+   "auricular apex",
+   "temporal hairline"
+  ]
+ },
+ {
+  "code": "GB9",
+  "name": "Tianchong",
+  "chinese": "天衝(冲)",
+  "landmarks": [
+   "auricular root",
+   "head",
+   "auricular root",
+   "hairline"
+  ]
+ },
+ {
+  "code": "GB10",
+  "name": "Fubai",
+  "chinese": "(浮)白",
+  "landmarks": [
+   "head",
+   "mastoid process"
+  ]
+ },
+ {
+  "code": "GB11",
+  "name": "Touqiaoyin",
+  "chinese": "頭(头)竅(窍)陰(阴)",
+  "landmarks": [
+   "head",
+   "mastoid process"
+  ]
+ },
+ {
+  "code": "GB12",
+  "name": "Wangu",
+  "chinese": "完骨(骨)",
+  "landmarks": [
+   "neck",
+   "neck",
+   "mastoid process"
+  ]
+ },
+ {
+  "code": "GB13",
+  "name": "Benshen",
+  "chinese": "本神(神)",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "GB14",
+  "name": "Yangbai",
+  "chinese": "陽(阳)白",
+  "landmarks": [
+   "pupil",
+   "head",
+   "eyebrow",
+   "pupil"
+  ]
+ },
+ {
+  "code": "GB15",
+  "name": "Toulinqi",
+  "chinese": "頭(头)臨(临)泣",
+  "landmarks": [
+   "pupil",
+   "head",
+   "anterior hairline",
+   "pupil"
+  ]
+ },
+ {
+  "code": "GB16",
+  "name": "Muchuang",
+  "chinese": "目窗(窓)",
+  "landmarks": [
+   "pupil",
+   "head",
+   "anterior hairline",
+   "pupil"
+  ]
+ },
+ {
+  "code": "GB17",
+  "name": "Zhengying",
+  "chinese": "正營(营,営)",
+  "landmarks": [
+   "pupil",
+   "head",
+   "anterior hairline",
+   "pupil"
+  ]
+ },
+ {
+  "code": "GB18",
+  "name": "Chengling",
+  "chinese": "承靈(灵,霊)",
+  "landmarks": [
+   "pupil",
+   "head",
+   "anterior hairline",
+   "pupil"
+  ]
+ },
+ {
+  "code": "GB19",
+  "name": "Naokong",
+  "chinese": "腦(脑,脳)空",
+  "landmarks": [
+   "external occipital protuberance",
+   "head",
+   "external occipital protuberance"
+  ]
+ },
+ {
+  "code": "GB20",
+  "name": "Fengchi",
+  "chinese": "風(风)池",
+  "landmarks": [
+   "neck",
+   "sternocleidomastoid",
+   "neck",
+   "occipital bone",
+   "sternocleidomastoid",
+   "trapezius muscles"
+  ]
+ },
+ {
+  "code": "GB21",
+  "name": "Jianjing",
+  "chinese": "肩井",
+  "landmarks": [
+   "neck",
+   "seventh cervical vertebra (C7)",
+   "acromion",
+   "neck",
+   "seventh cervical vertebra (C7)",
+   "acromion"
+  ]
+ },
+ {
+  "code": "GB22",
+  "name": "Yuanye",
+  "chinese": "淵(渊)液",
+  "landmarks": [
+   "lateral thoracic region",
+   "fourth intercostal space",
+   "midaxillary line"
+  ]
+ },
+ {
+  "code": "GB23",
+  "name": "Zhejin",
+  "chinese": "輒(辄)筋",
+  "landmarks": [
+   "lateral thoracic region",
+   "fourth intercostal space",
+   "midaxillary line"
+  ]
+ },
+ {
+  "code": "GB24",
+  "name": "Riyue",
+  "chinese": "日月",
+  "landmarks": [
+   "nipple",
+   "midclavicular line",
+   "anterior thoracic region",
+   "seventh intercostal space",
+   "anterior median line",
+   "nipple",
+   "midclavicular line"
+  ]
+ },
+ {
+  "code": "GB25",
+  "name": "Jingmen",
+  "chinese": "京門(门)",
+  "landmarks": [
+   "12th rib",
+   "costal arch",
+   "lateral abdomen",
+   "12th rib",
+   "costal arch",
+   "posterior axillary line"
+  ]
+ },
+ {
+  "code": "GB26",
+  "name": "Daimai",
+  "chinese": "帶(带,帯)脈(脉)",
+  "landmarks": [
+   "11th rib",
+   "umbilicus",
+   "costal arch",
+   "lateral abdomen",
+   "11th rib",
+   "tenth rib",
+   "costal arch"
+  ]
+ },
+ {
+  "code": "GB27",
+  "name": "Wushu",
+  "chinese": "五樞(枢)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior superior iliac spine"
+  ]
+ },
+ {
+  "code": "GB28",
+  "name": "Weidao",
+  "chinese": "維(维)道(道)",
+  "landmarks": [
+   "lower abdomen",
+   "anterior superior iliac spine"
+  ]
+ },
+ {
+  "code": "GB29",
+  "name": "Juliao",
+  "chinese": "居髎(髎)",
+  "landmarks": [
+   "greater trochanter",
+   "buttock region",
+   "anterior superior iliac spine",
+   "greater trochanter"
+  ]
+ },
+ {
+  "code": "GB30",
+  "name": "Huantiao",
+  "chinese": "環(环)跳",
+  "landmarks": [
+   "greater trochanter",
+   "buttock region",
+   "greater trochanter",
+   "sacral hiatus",
+   "thigh",
+   "anterior superior iliac spine"
+  ]
+ },
+ {
+  "code": "GB31",
+  "name": "Fengshi",
+  "chinese": "風(风)市",
+  "landmarks": [
+   "thigh",
+   "middle finger",
+   "thigh",
+   "iliotibial band",
+   "middle finger"
+  ]
+ },
+ {
+  "code": "GB32",
+  "name": "Zhongdu",
+  "chinese": "中瀆(渎)",
+  "landmarks": [
+   "thigh",
+   "thigh",
+   "iliotibial band",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "GB33",
+  "name": "Xiyangguan",
+  "chinese": "膝陽(阳)關(关,関)",
+  "landmarks": [
+   "knee",
+   "knee",
+   "biceps femoris tendon",
+   "iliotibial band",
+   "femur"
+  ]
+ },
+ {
+  "code": "GB34",
+  "name": "Yanglingquan",
+  "chinese": "陽(阳)陵泉",
+  "landmarks": [
+   "leg",
+   "fibula",
+   "leg",
+   "fibula"
+  ]
+ },
+ {
+  "code": "GB35",
+  "name": "Yangjiao",
+  "chinese": "陽(阳)交",
+  "landmarks": [
+   "leg",
+   "lateral malleolus",
+   "popliteal crease",
+   "leg",
+   "fibula",
+   "lateral malleolus",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "GB36",
+  "name": "Waiqiu",
+  "chinese": "外丘(邱)",
+  "landmarks": [
+   "leg",
+   "lateral malleolus",
+   "popliteal crease",
+   "leg",
+   "fibula",
+   "lateral malleolus",
+   "popliteal crease"
+  ]
+ },
+ {
+  "code": "GB37",
+  "name": "Guangming",
+  "chinese": "光明",
+  "landmarks": [
+   "leg",
+   "lateral malleolus",
+   "leg",
+   "fibula",
+   "lateral malleolus"
+  ]
+ },
+ {
+  "code": "GB38",
+  "name": "Yangfu",
+  "chinese": "陽(阳)輔(辅)",
+  "landmarks": [
+   "lateral malleolus",
+   "leg",
+   "leg",
+   "fibula",
+   "lateral malleolus"
+  ]
+ },
+ {
+  "code": "GB39",
+  "name": "Xuanzhong",
+  "chinese": "懸(悬)鍾(钟)",
+  "landmarks": [
+   "lateral malleolus",
+   "leg",
+   "leg",
+   "fibula",
+   "lateral malleolus"
+  ]
+ },
+ {
+  "code": "GB40",
+  "name": "Qiuxu",
+  "chinese": "丘(坵)墟(墟)",
+  "landmarks": [
+   "ankle",
+   "ankle",
+   "extensor digitorum longus tendon",
+   "lateral malleolus",
+   "second to fifth toes"
+  ]
+ },
+ {
+  "code": "GB41",
+  "name": "Zulinqi",
+  "chinese": "足臨(临)泣",
+  "landmarks": [
+   "foot",
+   "fourth and fifth metatarsal bones",
+   "foot",
+   "fourth and fifth metatarsal bones",
+   "fifth extensor digitorum longus tendon"
+  ]
+ },
+ {
+  "code": "GB42",
+  "name": "Diwuhui",
+  "chinese": "地五會(会)",
+  "landmarks": [
+   "foot",
+   "foot",
+   "fourth and fifth metatarsal bones",
+   "fourth metatarsophalangeal joint"
+  ]
+ },
+ {
+  "code": "GB43",
+  "name": "Xiaxi",
+  "chinese": "俠(侠)谿(溪)",
+  "landmarks": [
+   "foot",
+   "foot",
+   "fourth and fifth toes",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "GB44",
+  "name": "Zuqiaoyin",
+  "chinese": "足竅(窍)陰(阴)",
+  "landmarks": [
+   "toenail",
+   "nail",
+   "fourth toenail",
+   "fourth toe",
+   "distal phalanx",
+   "toenail",
+   "nail"
+  ]
+ },
+ {
+  "code": "LR1",
+  "name": "Dadun",
+  "chinese": "大敦",
+  "landmarks": [
+   "toenail",
+   "nail",
+   "great toe",
+   "distal phalanx",
+   "toenail",
+   "nail"
+  ]
+ },
+ {
+  "code": "LR2",
+  "name": "Xingjian",
+  "chinese": "行間(间)",
+  "landmarks": [
+   "foot",
+   "foot",
+   "first and second toes",
+   "red and white flesh"
+  ]
+ },
+ {
+  "code": "LR3",
+  "name": "Taichong",
+  "chinese": "太衝(冲)",
+  "landmarks": [
+   "foot",
+   "two bones",
+   "two metatarsal bones",
+   "foot",
+   "first and second metatarsal bones",
+   "two bones",
+   "dorsalis pedis artery"
+  ]
+ },
+ {
+  "code": "LR4",
+  "name": "Zhongfeng",
+  "chinese": "中封",
+  "landmarks": [
+   "ankle",
+   "ankle",
+   "tibialis anterior tendon",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "LR5",
+  "name": "Ligou",
+  "chinese": "蠡溝(沟)",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "medial malleolus",
+   "patella",
+   "leg",
+   "tibia",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "LR6",
+  "name": "Zhongdu",
+  "chinese": "中都(都)",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "medial malleolus",
+   "patella",
+   "leg",
+   "tibia",
+   "medial malleolus"
+  ]
+ },
+ {
+  "code": "LR7",
+  "name": "Xiguan",
+  "chinese": "膝關(关,関)",
+  "landmarks": [
+   "leg",
+   "tibia",
+   "leg",
+   "tibia"
+  ]
+ },
+ {
+  "code": "LR8",
+  "name": "Ququan",
+  "chinese": "曲泉",
+  "landmarks": [
+   "knee",
+   "semitendinosus and the semimembranosus muscles",
+   "popliteal crease",
+   "knee",
+   "semitendinosus and the semimembranosus muscles",
+   "popliteal crease",
+   "most prominent tendon"
+  ]
+ },
+ {
+  "code": "LR9",
+  "name": "Yinbao",
+  "chinese": "陰(阴)包(包)",
+  "landmarks": [
+   "thigh",
+   "patella",
+   "thigh",
+   "gracilis",
+   "sartorius muscles",
+   "patella"
+  ]
+ },
+ {
+  "code": "LR10",
+  "name": "Zuwuli",
+  "chinese": "足五里",
+  "landmarks": [
+   "thigh",
+   "artery"
+  ]
+ },
+ {
+  "code": "LR11",
+  "name": "Yinlian",
+  "chinese": "陰(阴)廉",
+  "landmarks": [
+   "thigh",
+   "thigh",
+   "adductor longus muscle"
+  ]
+ },
+ {
+  "code": "LR12",
+  "name": "Jimai",
+  "chinese": "急脈(脉)",
+  "landmarks": [
+   "pubic symphysis",
+   "groin region",
+   "pubic symphysis",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "LR13",
+  "name": "Zhangmen",
+  "chinese": "章門(门)",
+  "landmarks": [
+   "11th rib",
+   "costal arch",
+   "lateral abdomen",
+   "11th rib",
+   "shoulder"
+  ]
+ },
+ {
+  "code": "LR14",
+  "name": "Qimen",
+  "chinese": "期門(门)",
+  "landmarks": [
+   "nipple",
+   "midclavicular line",
+   "sixth intercostal space",
+   "anterior thoracic region",
+   "sixth intercostal space",
+   "anterior median line",
+   "nipple"
+  ]
+ },
+ {
+  "code": "GV1",
+  "name": "Changqiang",
+  "chinese": "長(长)強",
+  "landmarks": [
+   "coccyx",
+   "anus",
+   "perineal region",
+   "coccyx",
+   "anus"
+  ]
+ },
+ {
+  "code": "GV2",
+  "name": "Yaoshu",
+  "chinese": "腰兪(俞)",
+  "landmarks": [
+   "sacral region",
+   "sacral hiatus",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV3",
+  "name": "Yaoyangguan",
+  "chinese": "腰陽(阳)關(关,関)",
+  "landmarks": [
+   "fourth lumbar vertebra (L4)",
+   "iliac crests",
+   "both iliac crests",
+   "lumbar region",
+   "fourth lumbar vertebra (L4)",
+   "posterior median line",
+   "iliac crests"
+  ]
+ },
+ {
+  "code": "GV4",
+  "name": "Mingmen",
+  "chinese": "命門(门)",
+  "landmarks": [
+   "second lumbar vertebra (L2)",
+   "lumbar region",
+   "second lumbar vertebra (L2)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV5",
+  "name": "Xuanshu",
+  "chinese": "懸(悬)樞(枢)",
+  "landmarks": [
+   "first lumbar vertebra (L1)",
+   "lumbar region",
+   "first lumbar vertebra (L1)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV6",
+  "name": "Jizhong",
+  "chinese": "脊中",
+  "landmarks": [
+   "11th thoracic vertebra (T11)",
+   "upper back region",
+   "11th thoracic vertebra (T11)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV7",
+  "name": "Zhongshu",
+  "chinese": "中樞(枢)",
+  "landmarks": [
+   "tenth thoracic vertebra (T10)",
+   "upper back region",
+   "tenth thoracic vertebra (T10)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV8",
+  "name": "Jinsuo",
+  "chinese": "筋縮(缩)",
+  "landmarks": [
+   "ninth thoracic vertebra (T9)",
+   "upper back region",
+   "ninth thoracic vertebra (T9)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV9",
+  "name": "Zhiyang",
+  "chinese": "至陽(阳)",
+  "landmarks": [
+   "seventh thoracic vertebra (T7)",
+   "scapula",
+   "upper back region",
+   "seventh thoracic vertebra (T7)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV10",
+  "name": "Lingtai",
+  "chinese": "靈(灵,霊)臺(台)",
+  "landmarks": [
+   "sixth thoracic vertebra (T6)",
+   "sixth thoracic vertebra (T6)",
+   "upper back region",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV11",
+  "name": "Shendao",
+  "chinese": "神(神)道(道)",
+  "landmarks": [
+   "fifth thoracic vertebra (T5)",
+   "fifth thoracic vertebra (T5)",
+   "upper back region",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV12",
+  "name": "Shenzhu",
+  "chinese": "身柱",
+  "landmarks": [
+   "third thoracic vertebra (T3)",
+   "scapula",
+   "third thoracic vertebra (T3)",
+   "upper back region",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV13",
+  "name": "Taodao",
+  "chinese": "陶道(道)",
+  "landmarks": [
+   "first thoracic vertebra (T1)",
+   "upper back region",
+   "posterior median line",
+   "first thoracic vertebra (T1)"
+  ]
+ },
+ {
+  "code": "GV14",
+  "name": "Dazhui",
+  "chinese": "大椎",
+  "landmarks": [
+   "neck",
+   "seventh cervical vertebra (C7)",
+   "neck",
+   "seventh cervical vertebra (C7)",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV15",
+  "name": "Yamen",
+  "chinese": "瘂(哑)門(门)",
+  "landmarks": [
+   "second cervical vertebra (C2)",
+   "neck",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV16",
+  "name": "Fengfu",
+  "chinese": "風(风)府",
+  "landmarks": [
+   "neck",
+   "posterior hairline",
+   "occipital bone",
+   "neck",
+   "external occipital protuberance",
+   "trapezius muscles"
+  ]
+ },
+ {
+  "code": "GV17",
+  "name": "Naohu",
+  "chinese": "腦(脑,脳)戶",
+  "landmarks": [
+   "posterior median line",
+   "external occipital protuberance",
+   "head",
+   "external occipital protuberance",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV18",
+  "name": "Qiangjian",
+  "chinese": "強間(间)",
+  "landmarks": [
+   "head",
+   "posterior hairline"
+  ]
+ },
+ {
+  "code": "GV19",
+  "name": "Houding",
+  "chinese": "後(后)頂(顶)",
+  "landmarks": [
+   "head",
+   "posterior hairline",
+   "posterior median line"
+  ]
+ },
+ {
+  "code": "GV20",
+  "name": "Baihui",
+  "chinese": "百會(会)",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line",
+   "posterior hairline",
+   "auricular apices"
+  ]
+ },
+ {
+  "code": "GV21",
+  "name": "Qianding",
+  "chinese": "前頂(顶)",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "GV22",
+  "name": "Xinhui",
+  "chinese": "顖(囟)會(会)",
+  "landmarks": [
+   "head",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "GV23",
+  "name": "Shangxing",
+  "chinese": "上星",
+  "landmarks": [
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "GV24",
+  "name": "Shenting",
+  "chinese": "神(神)庭",
+  "landmarks": [
+   "eyebrows",
+   "head",
+   "anterior hairline",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "GV25",
+  "name": "Suliao",
+  "chinese": "素髎(髎)",
+  "landmarks": [
+   "nose",
+   "face",
+   "nose"
+  ]
+ },
+ {
+  "code": "GV26",
+  "name": "Shuigou",
+  "chinese": "水溝(沟)",
+  "landmarks": [
+   "philtrum midline",
+   "philtrum midline"
+  ]
+ },
+ {
+  "code": "GV27",
+  "name": "Duiduan",
+  "chinese": "兌(兑)端",
+  "landmarks": [
+   "upper lip",
+   "face",
+   "upper lip"
+  ]
+ },
+ {
+  "code": "GV28",
+  "name": "Yinjiao",
+  "chinese": "齦(龈)交",
+  "landmarks": [
+   "upper lip",
+   "upper gum",
+   "face",
+   "upper lip",
+   "upper gum"
+  ]
+ },
+ {
+  "code": "CV1",
+  "name": "Huiyin",
+  "chinese": "會(会)陰(阴)",
+  "landmarks": [
+   "scrotum",
+   "labium majoris",
+   "perineal region",
+   "anus",
+   "scrotum",
+   "labium majoris",
+   "genital organ"
+  ]
+ },
+ {
+  "code": "CV2",
+  "name": "Qugu",
+  "chinese": "曲骨(骨)",
+  "landmarks": [
+   "lower abdomen",
+   "pubic symphysis",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV3",
+  "name": "Zhongji",
+  "chinese": "中極(极)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV4",
+  "name": "Guanyuan",
+  "chinese": "關(关,関)元",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV5",
+  "name": "Shimen",
+  "chinese": "石門(门)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV6",
+  "name": "Qihai",
+  "chinese": "氣(气,気)海(海)",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV7",
+  "name": "Yinjiao",
+  "chinese": "陰(阴)交",
+  "landmarks": [
+   "umbilicus",
+   "lower abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV8",
+  "name": "Shenque",
+  "chinese": "神(神)闕(阙)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus"
+  ]
+ },
+ {
+  "code": "CV9",
+  "name": "Shuifen",
+  "chinese": "水分",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV10",
+  "name": "Xiawan",
+  "chinese": "下脘",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV11",
+  "name": "Jianli",
+  "chinese": "建里",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV12",
+  "name": "Zhongwan",
+  "chinese": "中脘",
+  "landmarks": [
+   "umbilicus",
+   "umbilicus",
+   "upper abdomen",
+   "anterior median line",
+   "xiphisternal junction"
+  ]
+ },
+ {
+  "code": "CV13",
+  "name": "Shangwan",
+  "chinese": "上脘",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV14",
+  "name": "Juque",
+  "chinese": "巨闕(阙)",
+  "landmarks": [
+   "umbilicus",
+   "upper abdomen",
+   "umbilicus",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV15",
+  "name": "Jiuwei",
+  "chinese": "鳩(鸠)尾",
+  "landmarks": [
+   "upper abdomen",
+   "xiphisternal junction",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV16",
+  "name": "Zhongting",
+  "chinese": "中庭",
+  "landmarks": [
+   "xiphisternal junction",
+   "anterior thoracic region",
+   "xiphisternal junction",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV17",
+  "name": "Danzhong",
+  "chinese": "膻中",
+  "landmarks": [
+   "anterior thoracic region",
+   "fourth intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV18",
+  "name": "Yutang",
+  "chinese": "玉堂",
+  "landmarks": [
+   "anterior thoracic region",
+   "third intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV19",
+  "name": "Zigong",
+  "chinese": "紫宮(宫)",
+  "landmarks": [
+   "anterior thoracic region",
+   "second intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV20",
+  "name": "Huagai",
+  "chinese": "華(华)蓋(盖)",
+  "landmarks": [
+   "anterior thoracic region",
+   "first intercostal space",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV21",
+  "name": "Xuanji",
+  "chinese": "璇璣(玑)",
+  "landmarks": [
+   "anterior thoracic region",
+   "suprasternal fossa",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV22",
+  "name": "Tiantu",
+  "chinese": "天突",
+  "landmarks": [
+   "neck",
+   "suprasternal fossa",
+   "each clavicle",
+   "neck",
+   "suprasternal fossa",
+   "anterior median line",
+   "each clavicle"
+  ]
+ },
+ {
+  "code": "CV23",
+  "name": "Lianquan",
+  "chinese": "廉泉",
+  "landmarks": [
+   "neck",
+   "neck",
+   "thyroid cartilage",
+   "hyoid bone",
+   "anterior median line"
+  ]
+ },
+ {
+  "code": "CV24",
+  "name": "Chengjiang",
+  "chinese": "承漿(浆)",
+  "landmarks": [
+   "mentolabial sulcus",
+   "face",
+   "mentolabial sulcus"
+  ]
+ }
+]

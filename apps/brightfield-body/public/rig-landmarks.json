@@ -1,0 +1,1437 @@
+{
+  "provenance": "Derived from existing skeleton GLB by scripts/build-rig-landmarks.mjs; approximate segment end averages, not clinical joint registration.",
+  "digits": [
+    {
+      "side": "r",
+      "kind": "hand",
+      "digit": 1,
+      "metaName": "First metacarpal bone.r",
+      "meta": [
+        [
+          -0.28948362833923763,
+          0.8450676004091898,
+          0.03075614178346263
+        ],
+        [
+          -0.3107053968641493,
+          0.8108049366209241,
+          0.042957012438111834
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of first finger of hand.r",
+          "ends": [
+            [
+              -0.31752300759156543,
+              0.8146741290887196,
+              0.050395024526450366
+            ],
+            [
+              -0.32314963307645583,
+              0.7857617239157358,
+              0.05752228283219867
+            ]
+          ],
+          "id": "rfinger1p"
+        },
+        {
+          "name": "Distal phalanx of first finger of hand.r",
+          "ends": [
+            [
+              -0.32537280874592917,
+              0.7902039289474487,
+              0.06602323534233229
+            ],
+            [
+              -0.33242623082229067,
+              0.7679693571158818,
+              0.07080129640442984
+            ]
+          ],
+          "id": "rfinger1d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "hand",
+      "digit": 2,
+      "metaName": "Second metacarpal bone.r",
+      "meta": [
+        [
+          -0.2778695900189249,
+          0.8351839027906719,
+          0.024715477698727655
+        ],
+        [
+          -0.2926022614303388,
+          0.7688408117545278,
+          0.035556574008966745
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of second finger of hand.r",
+          "ends": [
+            [
+              -0.30186203122138977,
+              0.7700126038657295,
+              0.0399373686975903
+            ],
+            [
+              -0.30749426450994277,
+              0.733769651916292,
+              0.053406906210713916
+            ]
+          ],
+          "id": "rfinger2p"
+        },
+        {
+          "name": "Middle phalanx of second finger of hand.r",
+          "ends": [
+            [
+              -0.3113049533632066,
+              0.7364181412590874,
+              0.05771502500606907
+            ],
+            [
+              -0.314811572432518,
+              0.7184405889776018,
+              0.07041219580504629
+            ]
+          ],
+          "id": "rfinger2m"
+        },
+        {
+          "name": "Distal phalanx of second finger of hand.r",
+          "ends": [
+            [
+              -0.3157482167085012,
+              0.7217761516571045,
+              0.07335228224595387
+            ],
+            [
+              -0.317626275618871,
+              0.7093202273050944,
+              0.0865914598107338
+            ]
+          ],
+          "id": "rfinger2d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "hand",
+      "digit": 3,
+      "metaName": "Third metacarpal bone.r",
+      "meta": [
+        [
+          -0.2686131331655714,
+          0.8341038955582513,
+          0.018962707008338634
+        ],
+        [
+          -0.2733362880018022,
+          0.7704710397455427,
+          0.036214759573340416
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of third finger of hand.r",
+          "ends": [
+            [
+              -0.2763065050045649,
+              0.7714193264643351,
+              0.04232207747797171
+            ],
+            [
+              -0.2803051869074503,
+              0.7321304115984174,
+              0.061617294533385165
+            ]
+          ],
+          "id": "rfinger3p"
+        },
+        {
+          "name": "Middle phalanx of third finger of hand.r",
+          "ends": [
+            [
+              -0.28185785975721145,
+              0.7335641450352138,
+              0.06598571894897355
+            ],
+            [
+              -0.2845185216930177,
+              0.7093791696760389,
+              0.07954682161410649
+            ]
+          ],
+          "id": "rfinger3m"
+        },
+        {
+          "name": "Distal phalanx of third finger of hand.r",
+          "ends": [
+            [
+              -0.2850039352973302,
+              0.7121330549319584,
+              0.08239499852061272
+            ],
+            [
+              -0.2861103340983391,
+              0.6999209076166153,
+              0.09511505626142025
+            ]
+          ],
+          "id": "rfinger3d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "hand",
+      "digit": 4,
+      "metaName": "Fourth metacarpal bone.r",
+      "meta": [
+        [
+          -0.2577520294321908,
+          0.8331838481956058,
+          0.021963967683000695
+        ],
+        [
+          -0.25613786776860553,
+          0.7751875718434651,
+          0.03403006349172857
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fourth finger of hand.r",
+          "ends": [
+            [
+              -0.2545447614457872,
+              0.776593589120441,
+              0.04369548459847768
+            ],
+            [
+              -0.2569833050171534,
+              0.737521231174469,
+              0.05783831555810239
+            ]
+          ],
+          "id": "rfinger4p"
+        },
+        {
+          "name": "Middle phalanx of fourth finger of hand.r",
+          "ends": [
+            [
+              -0.25547632740603554,
+              0.7396691706445482,
+              0.06354871268073717
+            ],
+            [
+              -0.2579210069444444,
+              0.7166313462787204,
+              0.07927191174692577
+            ]
+          ],
+          "id": "rfinger4m"
+        },
+        {
+          "name": "Distal phalanx of fourth finger of hand.r",
+          "ends": [
+            [
+              -0.256630253046751,
+              0.7197727188467979,
+              0.0833211038261652
+            ],
+            [
+              -0.2591075301170349,
+              0.7114457562565804,
+              0.09392609260976315
+            ]
+          ],
+          "id": "rfinger4d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "hand",
+      "digit": 5,
+      "metaName": "Fifth metacarpal bone.r",
+      "meta": [
+        [
+          -0.24806835254033405,
+          0.8353545433945125,
+          0.025689749150640432
+        ],
+        [
+          -0.23940697477923498,
+          0.7812489933437771,
+          0.03850787691771984
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fifth finger of hand.r",
+          "ends": [
+            [
+              -0.23601398699813417,
+              0.7837330102920532,
+              0.04541812961300214
+            ],
+            [
+              -0.23429831945233873,
+              0.7511794567108154,
+              0.056311920285224915
+            ]
+          ],
+          "id": "rfinger5p"
+        },
+        {
+          "name": "Middle phalanx of fifth finger of hand.r",
+          "ends": [
+            [
+              -0.23166192819674808,
+              0.7533007363478342,
+              0.06087660127215915
+            ],
+            [
+              -0.22999664727184507,
+              0.7354449298646715,
+              0.06999835454755358
+            ]
+          ],
+          "id": "rfinger5m"
+        },
+        {
+          "name": "Distal phalanx of fifth finger of hand.r",
+          "ends": [
+            [
+              -0.22981152062614757,
+              0.7354861795902252,
+              0.07286680365602174
+            ],
+            [
+              -0.22948437556624413,
+              0.7234975000222523,
+              0.08143573130170503
+            ]
+          ],
+          "id": "rfinger5d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "foot",
+      "digit": 1,
+      "metaName": "First metatarsal bone.r",
+      "meta": [
+        [
+          -0.07339980027505329,
+          0.04190483995314155,
+          0.023899953479745557
+        ],
+        [
+          -0.06925773673823901,
+          0.02442384005657264,
+          0.08133722761912004
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of first finger of foot.r",
+          "ends": [
+            [
+              -0.07155669931518403,
+              0.019039776470316083,
+              0.081707506195495
+            ],
+            [
+              -0.07315071515346828,
+              0.017190277723497464,
+              0.11220127069636394
+            ]
+          ],
+          "id": "rtoe1p"
+        },
+        {
+          "name": "Distal phalanx of first finger of foot.r",
+          "ends": [
+            [
+              -0.083168711927202,
+              0.015039741527289152,
+              0.1094365550412072
+            ],
+            [
+              -0.08480520339475738,
+              0.014353883349233203,
+              0.13356456408898035
+            ]
+          ],
+          "id": "rtoe1d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "foot",
+      "digit": 2,
+      "metaName": "Second metatarsal bone.r",
+      "meta": [
+        [
+          -0.08824884229236178,
+          0.05038801332314809,
+          0.01694157864484522
+        ],
+        [
+          -0.09228612358371416,
+          0.022188707772228453,
+          0.08235571699010001
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of second finger of foot.r",
+          "ends": [
+            [
+              -0.09647667366597387,
+              0.02112075655410687,
+              0.08333100005984306
+            ],
+            [
+              -0.09743203760849105,
+              0.017425640693141353,
+              0.11083651582400003
+            ]
+          ],
+          "id": "rtoe2p"
+        },
+        {
+          "name": "Middle phalanx of second finger of foot.r",
+          "ends": [
+            [
+              -0.1014754506094115,
+              0.01569467539056426,
+              0.1102642903015727
+            ],
+            [
+              -0.10104697126717795,
+              0.015163213812879153,
+              0.1256897435301826
+            ]
+          ],
+          "id": "rtoe2m"
+        },
+        {
+          "name": "Distal phalanx of second finger of foot.r",
+          "ends": [
+            [
+              -0.10397673824003764,
+              0.012549991386809518,
+              0.12405440849917275
+            ],
+            [
+              -0.10352740490010806,
+              0.0127543685292559,
+              0.13631846862179892
+            ]
+          ],
+          "id": "rtoe2d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "foot",
+      "digit": 3,
+      "metaName": "Third metatarsal bone.r",
+      "meta": [
+        [
+          -0.0979851551708721,
+          0.045029413487230024,
+          0.015425778260188443
+        ],
+        [
+          -0.10692352056503296,
+          0.02129160799086094,
+          0.07863231535468783
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of third finger of foot.r",
+          "ends": [
+            [
+              -0.11077801883220673,
+              0.01649356498900387,
+              0.07678229030635621
+            ],
+            [
+              -0.11329993315868907,
+              0.015406050771060916,
+              0.10531123437815242
+            ]
+          ],
+          "id": "rtoe3p"
+        },
+        {
+          "name": "Middle phalanx of third finger of foot.r",
+          "ends": [
+            [
+              -0.11735521852970124,
+              0.013162326719611884,
+              0.10416839942336083
+            ],
+            [
+              -0.1151819795370102,
+              0.013447745610028506,
+              0.12024696357548237
+            ]
+          ],
+          "id": "rtoe3m"
+        },
+        {
+          "name": "Distal phalanx of third finger of foot.r",
+          "ends": [
+            [
+              -0.11983870425158076,
+              0.012057700453119146,
+              0.11890248581767082
+            ],
+            [
+              -0.11902883897225061,
+              0.01193302750794424,
+              0.12998039192623562
+            ]
+          ],
+          "id": "rtoe3d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "foot",
+      "digit": 4,
+      "metaName": "Fourth metatarsal bone.r",
+      "meta": [
+        [
+          -0.10456678909914834,
+          0.04107769348082088,
+          0.007209561554537642
+        ],
+        [
+          -0.11894408223174867,
+          0.019510756291094278,
+          0.06985169507208325
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fourth finger of foot.r",
+          "ends": [
+            [
+              -0.12354453777273496,
+              0.016758671082142327,
+              0.0692115252216657
+            ],
+            [
+              -0.12758235053883657,
+              0.015104926967372496,
+              0.09333206547631158
+            ]
+          ],
+          "id": "rtoe4p"
+        },
+        {
+          "name": "Middle phalanx of fourth finger of foot.r",
+          "ends": [
+            [
+              -0.12977972850203515,
+              0.012167077884078026,
+              0.09261428862810135
+            ],
+            [
+              -0.12924430891871452,
+              0.014502283837646247,
+              0.10549703799188137
+            ]
+          ],
+          "id": "rtoe4m"
+        },
+        {
+          "name": "Distal phalanx of fourth finger of foot.r",
+          "ends": [
+            [
+              -0.13346614031230702,
+              0.012192337609389248,
+              0.10432057389441658
+            ],
+            [
+              -0.13367110052529504,
+              0.011165813981171916,
+              0.1147389547789798
+            ]
+          ],
+          "id": "rtoe4d"
+        }
+      ]
+    },
+    {
+      "side": "r",
+      "kind": "foot",
+      "digit": 5,
+      "metaName": "Fifth metatarsal bone.r",
+      "meta": [
+        [
+          -0.11317613591318545,
+          0.027568514337358265,
+          -0.01055940546338325
+        ],
+        [
+          -0.13118519504433093,
+          0.01755876575961061,
+          0.057237312845561814
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fifth finger of foot.r",
+          "ends": [
+            [
+              -0.1362779488166173,
+              0.013661617309682898,
+              0.05613567907777097
+            ],
+            [
+              -0.13945551796091926,
+              0.013359216611004537,
+              0.081089462671015
+            ]
+          ],
+          "id": "rtoe5p"
+        },
+        {
+          "name": "Middle phalanx of fifth finger of foot.r",
+          "ends": [
+            [
+              -0.13994715420099407,
+              0.010720242101412553,
+              0.08026883865778263
+            ],
+            [
+              -0.14090055915025565,
+              0.012745587441783685,
+              0.08652585114424045
+            ]
+          ],
+          "id": "rtoe5m"
+        },
+        {
+          "name": "Distal phalanx of fifth finger of foot.r",
+          "ends": [
+            [
+              -0.1426618184362139,
+              0.011296328024140425,
+              0.08597502804228237
+            ],
+            [
+              -0.14305741978543143,
+              0.011747532524168491,
+              0.09620341179626328
+            ]
+          ],
+          "id": "rtoe5d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "hand",
+      "digit": 1,
+      "metaName": "First metacarpal bone.l",
+      "meta": [
+        [
+          0.28948362833923763,
+          0.8450676004091898,
+          0.030756143853068352
+        ],
+        [
+          0.31070539851983386,
+          0.8108049366209241,
+          0.042956882880793676
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of first finger of hand.l",
+          "ends": [
+            [
+              0.31752321786350673,
+              0.8146741290887196,
+              0.050395024526450366
+            ],
+            [
+              0.32314984169271255,
+              0.7857617239157358,
+              0.05752228283219867
+            ]
+          ],
+          "id": "lfinger1p"
+        },
+        {
+          "name": "Distal phalanx of first finger of hand.l",
+          "ends": [
+            [
+              0.32537272572517395,
+              0.7902039289474487,
+              0.06602323534233229
+            ],
+            [
+              0.3324264628546578,
+              0.7679693571158818,
+              0.07080129640442984
+            ]
+          ],
+          "id": "lfinger1d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "hand",
+      "digit": 2,
+      "metaName": "Second metacarpal bone.l",
+      "meta": [
+        [
+          0.27786977667557566,
+          0.8351839027906719,
+          0.024715477698727655
+        ],
+        [
+          0.29260221594258357,
+          0.7688408117545278,
+          0.035556574008966745
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of second finger of hand.l",
+          "ends": [
+            [
+              0.30186216202047134,
+              0.7700126038657295,
+              0.03993736517926057
+            ],
+            [
+              0.3074943919976552,
+              0.733769651916292,
+              0.05340690289934476
+            ]
+          ],
+          "id": "lfinger2p"
+        },
+        {
+          "name": "Middle phalanx of second finger of hand.l",
+          "ends": [
+            [
+              0.3113046867979897,
+              0.7364181412590874,
+              0.05771502500606907
+            ],
+            [
+              0.3148115956121021,
+              0.7184405889776018,
+              0.07041219580504629
+            ]
+          ],
+          "id": "lfinger2m"
+        },
+        {
+          "name": "Distal phalanx of second finger of hand.l",
+          "ends": [
+            [
+              0.3157481471697489,
+              0.7217761516571045,
+              0.07335228224595387
+            ],
+            [
+              0.31762649019559225,
+              0.7093202273050944,
+              0.0865914598107338
+            ]
+          ],
+          "id": "lfinger2d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "hand",
+      "digit": 3,
+      "metaName": "Third metacarpal bone.l",
+      "meta": [
+        [
+          0.26861245267921025,
+          0.8341038955582513,
+          0.018962702041284904
+        ],
+        [
+          0.2733362979359097,
+          0.7704710397455427,
+          0.03621475543412897
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of third finger of hand.l",
+          "ends": [
+            [
+              0.2763061738676495,
+              0.7714193264643351,
+              0.04232207747797171
+            ],
+            [
+              0.28030500478214687,
+              0.7321304115984174,
+              0.061617294533385165
+            ]
+          ],
+          "id": "lfinger3p"
+        },
+        {
+          "name": "Middle phalanx of third finger of hand.l",
+          "ends": [
+            [
+              0.2818575468328264,
+              0.7335641450352138,
+              0.06598571894897355
+            ],
+            [
+              0.2845187468661202,
+              0.7093791696760389,
+              0.07954682161410649
+            ]
+          ],
+          "id": "lfinger3m"
+        },
+        {
+          "name": "Distal phalanx of third finger of hand.l",
+          "ends": [
+            [
+              0.2850038632750511,
+              0.7121330549319584,
+              0.08239499852061272
+            ],
+            [
+              0.2861102571090062,
+              0.6999209076166153,
+              0.09511505626142025
+            ]
+          ],
+          "id": "lfinger3d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "hand",
+      "digit": 4,
+      "metaName": "Fourth metacarpal bone.l",
+      "meta": [
+        [
+          0.257752345667945,
+          0.8331838481956058,
+          0.021963967683000695
+        ],
+        [
+          0.25613797538810307,
+          0.7751875718434651,
+          0.03403006349172857
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fourth finger of hand.l",
+          "ends": [
+            [
+              0.2545444576276673,
+              0.7765936487250857,
+              0.043695360215173826
+            ],
+            [
+              0.2569831394486957,
+              0.737521231174469,
+              0.05783834908571508
+            ]
+          ],
+          "id": "lfinger4p"
+        },
+        {
+          "name": "Middle phalanx of fourth finger of hand.l",
+          "ends": [
+            [
+              0.2554762479331758,
+              0.7396691706445482,
+              0.06354871268073717
+            ],
+            [
+              0.2579210168785519,
+              0.7166313462787204,
+              0.07927199660076036
+            ]
+          ],
+          "id": "lfinger4m"
+        },
+        {
+          "name": "Distal phalanx of fourth finger of hand.l",
+          "ends": [
+            [
+              0.2566302642226219,
+              0.7197727188467979,
+              0.0833211038261652
+            ],
+            [
+              0.25910741090774536,
+              0.7114457562565804,
+              0.09392609260976315
+            ]
+          ],
+          "id": "lfinger4d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "hand",
+      "digit": 5,
+      "metaName": "Fifth metacarpal bone.l",
+      "meta": [
+        [
+          0.24806911829445097,
+          0.8353543513351016,
+          0.025689948350191116
+        ],
+        [
+          0.2394063878390524,
+          0.7812489933437771,
+          0.038507883126537
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fifth finger of hand.l",
+          "ends": [
+            [
+              0.23601425025198194,
+              0.7837330102920532,
+              0.04541812961300214
+            ],
+            [
+              0.23429823997947904,
+              0.7511794567108154,
+              0.056311920285224915
+            ]
+          ],
+          "id": "lfinger5p"
+        },
+        {
+          "name": "Middle phalanx of fifth finger of hand.l",
+          "ends": [
+            [
+              0.23166193813085556,
+              0.7533007363478342,
+              0.06087660127215915
+            ],
+            [
+              0.22999672757254705,
+              0.7354449298646715,
+              0.06999835454755358
+            ]
+          ],
+          "id": "lfinger5m"
+        },
+        {
+          "name": "Distal phalanx of fifth finger of hand.l",
+          "ends": [
+            [
+              0.22981147468090057,
+              0.7354861795902252,
+              0.07286680365602174
+            ],
+            [
+              0.2294844053685665,
+              0.7234975000222523,
+              0.08143573130170503
+            ]
+          ],
+          "id": "lfinger5d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "foot",
+      "digit": 1,
+      "metaName": "First metatarsal bone.l",
+      "meta": [
+        [
+          0.07340054240609918,
+          0.04190483995314155,
+          0.023899951550577368
+        ],
+        [
+          0.06925806230200188,
+          0.02442384005657264,
+          0.08133722522429057
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of first finger of foot.l",
+          "ends": [
+            [
+              0.071556416977393,
+              0.01903977759770657,
+              0.081707506195495
+            ],
+            [
+              0.07315065672523097,
+              0.017190167582348773,
+              0.11220127069636394
+            ]
+          ],
+          "id": "ltoe1p"
+        },
+        {
+          "name": "Distal phalanx of first finger of foot.l",
+          "ends": [
+            [
+              0.08316864611374007,
+              0.015039741527289152,
+              0.1094365550412072
+            ],
+            [
+              0.0848052269882626,
+              0.014353883349233203,
+              0.13356456408898035
+            ]
+          ],
+          "id": "ltoe1d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "foot",
+      "digit": 2,
+      "metaName": "Second metatarsal bone.l",
+      "meta": [
+        [
+          0.08824915604458915,
+          0.05038801642755667,
+          0.016941576989160642
+        ],
+        [
+          0.09228667699628405,
+          0.02218870896225174,
+          0.08235571699010001
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of second finger of foot.l",
+          "ends": [
+            [
+              0.0964764112399684,
+              0.02112075655410687,
+              0.08333100005984306
+            ],
+            [
+              0.09743167666925323,
+              0.017425640693141353,
+              0.11083651582400003
+            ]
+          ],
+          "id": "ltoe2p"
+        },
+        {
+          "name": "Middle phalanx of second finger of foot.l",
+          "ends": [
+            [
+              0.10147538213502792,
+              0.01569467539056426,
+              0.1102642903015727
+            ],
+            [
+              0.10104695494685853,
+              0.015163213812879153,
+              0.1256897435301826
+            ]
+          ],
+          "id": "ltoe2m"
+        },
+        {
+          "name": "Distal phalanx of second finger of foot.l",
+          "ends": [
+            [
+              0.10397688352635928,
+              0.012549991386809518,
+              0.12405440849917275
+            ],
+            [
+              0.10352755231516701,
+              0.0127543685292559,
+              0.13631846862179892
+            ]
+          ],
+          "id": "ltoe2d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "foot",
+      "digit": 3,
+      "metaName": "Third metatarsal bone.l",
+      "meta": [
+        [
+          0.09798492136455716,
+          0.04502941703512555,
+          0.01542577746191195
+        ],
+        [
+          0.106924274847621,
+          0.021291608966532205,
+          0.07863231854779379
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of third finger of foot.l",
+          "ends": [
+            [
+              0.11077793935934702,
+              0.01649356498900387,
+              0.07678239295879999
+            ],
+            [
+              0.113299955924352,
+              0.015406050771060916,
+              0.10531123437815242
+            ]
+          ],
+          "id": "ltoe3p"
+        },
+        {
+          "name": "Middle phalanx of third finger of foot.l",
+          "ends": [
+            [
+              0.11735531352460385,
+              0.013162326719611884,
+              0.10416839942336083
+            ],
+            [
+              0.11518202237784864,
+              0.013447745610028506,
+              0.12024696357548237
+            ]
+          ],
+          "id": "ltoe3m"
+        },
+        {
+          "name": "Distal phalanx of third finger of foot.l",
+          "ends": [
+            [
+              0.11983870673510763,
+              0.012057700453119146,
+              0.11890248581767082
+            ],
+            [
+              0.11902888202004962,
+              0.01193302750794424,
+              0.12998039192623562
+            ]
+          ],
+          "id": "ltoe3d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "foot",
+      "digit": 4,
+      "metaName": "Fourth metatarsal bone.l",
+      "meta": [
+        [
+          0.10456660283463341,
+          0.04107769294863655,
+          0.007209561920414368
+        ],
+        [
+          0.11894469246977851,
+          0.019510755581515174,
+          0.06985169507208325
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fourth finger of foot.l",
+          "ends": [
+            [
+              0.12354445043537352,
+              0.0167586720134649,
+              0.0692115252216657
+            ],
+            [
+              0.12758243911796147,
+              0.015104927795214785,
+              0.09333206547631158
+            ]
+          ],
+          "id": "ltoe4p"
+        },
+        {
+          "name": "Middle phalanx of fourth finger of foot.l",
+          "ends": [
+            [
+              0.12977950870990754,
+              0.012167076952755452,
+              0.09261428862810135
+            ],
+            [
+              0.12924413233995438,
+              0.014502282720059156,
+              0.10549703799188137
+            ]
+          ],
+          "id": "ltoe4m"
+        },
+        {
+          "name": "Distal phalanx of fourth finger of foot.l",
+          "ends": [
+            [
+              0.13346616573193493,
+              0.012192337609389248,
+              0.10432057389441658
+            ],
+            [
+              0.13367091645212734,
+              0.011165813981171916,
+              0.1147389547789798
+            ]
+          ],
+          "id": "ltoe4d"
+        }
+      ]
+    },
+    {
+      "side": "l",
+      "kind": "foot",
+      "digit": 5,
+      "metaName": "Fifth metatarsal bone.l",
+      "meta": [
+        [
+          0.11317621851744859,
+          0.02756851360849712,
+          -0.01055940546338325
+        ],
+        [
+          0.13118488665508188,
+          0.017558764949764893,
+          0.057237312845561814
+        ]
+      ],
+      "parts": [
+        {
+          "name": "Proximal phalanx of fifth finger of foot.l",
+          "ends": [
+            [
+              0.13627786272101933,
+              0.013661617309682898,
+              0.05613567907777097
+            ],
+            [
+              0.1394557033975919,
+              0.013359307414955562,
+              0.081089462671015
+            ]
+          ],
+          "id": "ltoe5p"
+        },
+        {
+          "name": "Middle phalanx of fifth finger of foot.l",
+          "ends": [
+            [
+              0.1399471530547509,
+              0.010720242101412553,
+              0.08026883865778263
+            ],
+            [
+              0.14090055915025565,
+              0.012745587441783685,
+              0.08652585114424045
+            ]
+          ],
+          "id": "ltoe5m"
+        },
+        {
+          "name": "Distal phalanx of fifth finger of foot.l",
+          "ends": [
+            [
+              0.14266195680413926,
+              0.011296328024140425,
+              0.08597502804228237
+            ],
+            [
+              0.1430575091923986,
+              0.011747532524168491,
+              0.09620341179626328
+            ]
+          ],
+          "id": "ltoe5d"
+        }
+      ]
+    }
+  ],
+  "rigid": {
+    "Proximal phalanx of first finger of hand.r": "rfinger1p",
+    "Distal phalanx of first finger of hand.r": "rfinger1d",
+    "First metacarpal bone.r": "rthumb",
+    "Proximal phalanx of second finger of hand.r": "rfinger2p",
+    "Middle phalanx of second finger of hand.r": "rfinger2m",
+    "Distal phalanx of second finger of hand.r": "rfinger2d",
+    "Proximal phalanx of third finger of hand.r": "rfinger3p",
+    "Middle phalanx of third finger of hand.r": "rfinger3m",
+    "Distal phalanx of third finger of hand.r": "rfinger3d",
+    "Proximal phalanx of fourth finger of hand.r": "rfinger4p",
+    "Middle phalanx of fourth finger of hand.r": "rfinger4m",
+    "Distal phalanx of fourth finger of hand.r": "rfinger4d",
+    "Proximal phalanx of fifth finger of hand.r": "rfinger5p",
+    "Middle phalanx of fifth finger of hand.r": "rfinger5m",
+    "Distal phalanx of fifth finger of hand.r": "rfinger5d",
+    "Proximal phalanx of first finger of foot.r": "rtoe1p",
+    "Distal phalanx of first finger of foot.r": "rtoe1d",
+    "Proximal phalanx of second finger of foot.r": "rtoe2p",
+    "Middle phalanx of second finger of foot.r": "rtoe2m",
+    "Distal phalanx of second finger of foot.r": "rtoe2d",
+    "Proximal phalanx of third finger of foot.r": "rtoe3p",
+    "Middle phalanx of third finger of foot.r": "rtoe3m",
+    "Distal phalanx of third finger of foot.r": "rtoe3d",
+    "Proximal phalanx of fourth finger of foot.r": "rtoe4p",
+    "Middle phalanx of fourth finger of foot.r": "rtoe4m",
+    "Distal phalanx of fourth finger of foot.r": "rtoe4d",
+    "Proximal phalanx of fifth finger of foot.r": "rtoe5p",
+    "Middle phalanx of fifth finger of foot.r": "rtoe5m",
+    "Distal phalanx of fifth finger of foot.r": "rtoe5d",
+    "Proximal phalanx of first finger of hand.l": "lfinger1p",
+    "Distal phalanx of first finger of hand.l": "lfinger1d",
+    "First metacarpal bone.l": "lthumb",
+    "Proximal phalanx of second finger of hand.l": "lfinger2p",
+    "Middle phalanx of second finger of hand.l": "lfinger2m",
+    "Distal phalanx of second finger of hand.l": "lfinger2d",
+    "Proximal phalanx of third finger of hand.l": "lfinger3p",
+    "Middle phalanx of third finger of hand.l": "lfinger3m",
+    "Distal phalanx of third finger of hand.l": "lfinger3d",
+    "Proximal phalanx of fourth finger of hand.l": "lfinger4p",
+    "Middle phalanx of fourth finger of hand.l": "lfinger4m",
+    "Distal phalanx of fourth finger of hand.l": "lfinger4d",
+    "Proximal phalanx of fifth finger of hand.l": "lfinger5p",
+    "Middle phalanx of fifth finger of hand.l": "lfinger5m",
+    "Distal phalanx of fifth finger of hand.l": "lfinger5d",
+    "Proximal phalanx of first finger of foot.l": "ltoe1p",
+    "Distal phalanx of first finger of foot.l": "ltoe1d",
+    "Proximal phalanx of second finger of foot.l": "ltoe2p",
+    "Middle phalanx of second finger of foot.l": "ltoe2m",
+    "Distal phalanx of second finger of foot.l": "ltoe2d",
+    "Proximal phalanx of third finger of foot.l": "ltoe3p",
+    "Middle phalanx of third finger of foot.l": "ltoe3m",
+    "Distal phalanx of third finger of foot.l": "ltoe3d",
+    "Proximal phalanx of fourth finger of foot.l": "ltoe4p",
+    "Middle phalanx of fourth finger of foot.l": "ltoe4m",
+    "Distal phalanx of fourth finger of foot.l": "ltoe4d",
+    "Proximal phalanx of fifth finger of foot.l": "ltoe5p",
+    "Middle phalanx of fifth finger of foot.l": "ltoe5m",
+    "Distal phalanx of fifth finger of foot.l": "ltoe5d"
+  },
+  "arms": {
+    "r": {
+      "radius": [
+        [
+          -0.23964098617434504,
+          1.0904964089393616,
+          -0.029019259940832855
+        ],
+        [
+          -0.27486304342746737,
+          0.8597623229026795,
+          0.012051678635179997
+        ]
+      ],
+      "ulna": [
+        [
+          -0.21510916365229565,
+          1.1063770522242007,
+          -0.04834812879562378
+        ],
+        [
+          -0.2460546778595966,
+          0.8606983319572781,
+          0.011885966457750486
+        ]
+      ],
+      "scapula": [
+        -0.11708557978272438,
+        1.336066484451294,
+        -0.055770862847566605
+      ]
+    },
+    "l": {
+      "radius": [
+        [
+          0.23963956907391548,
+          1.0904964089393616,
+          -0.029019259940832855
+        ],
+        [
+          0.2748630777001381,
+          0.8597623229026795,
+          0.012051678635179997
+        ]
+      ],
+      "ulna": [
+        [
+          0.21510900362678195,
+          1.1063770522242007,
+          -0.04834812879562378
+        ],
+        [
+          0.24605452172134232,
+          0.8606983319572781,
+          0.011885966457750486
+        ]
+      ],
+      "scapula": [
+        0.11708671413362026,
+        1.336066484451294,
+        -0.055770862847566605
+      ]
+    }
+  },
+  "jaw": [
+    [
+      -0.04406491166620112,
+      1.5718824543170076,
+      0.007509646468114719
+    ],
+    [
+      0.044064915280288726,
+      1.5718824543170076,
+      0.007509646468114719
+    ]
+  ]
+}

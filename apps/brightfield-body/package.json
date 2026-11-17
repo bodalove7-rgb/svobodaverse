@@ -1,0 +1,31 @@
+{
+  "name": "brightfield-meridian-explorer",
+  "version": "2.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 3000 --directory public",
+    "build": "node build.mjs",
+    "check": "node --check public/app.js && node --check public/surface-reference.js && node --check public/viewer.js && node --check public/meridian-layer.js && node --check public/sacred-floor.js && node --check public/anatomy-config.js && node --check public/organ-anchors.js && node --check public/section-tools.js && node --check public/study-views.js && node --check public/study-workspace.js && node --check public/point-names.js && node scripts/check-data.mjs && node --check public/atlas-studio.js && node --check public/navigation.js && node --check public/anatomy-labels.js && node --check public/personal-aura.js && node --check public/anatomy-knowledge.js && node --check public/body-rig.js && node --check public/movement-studio.js && node --check public/fine-rig.js && node --check public/skin-influences.js && node --check public/rig-skinning.js && node --check public/joint-controls.js && node --check public/movement-study.js && node --check public/movement-presets.js && node --check public/movement-timing.js && node --check public/rig-bindings.js && node --check public/render-recovery.js && node --check public/qi-flow.js && node --check public/mudra-data.js && node --check public/mudra-rig.js && node --check public/spiritual-study.js && node --check public/crystal-cord.js && node --check public/chakra-glyphs.js",
+    "test:interactions": "node scripts/check-interactions.mjs",
+    "test:anatomy": "node scripts/check-anatomy.mjs",
+    "test:study": "node scripts/check-study-tools.mjs",
+    "test:workspace": "node scripts/check-workspace.mjs",
+    "test:alignment": "node scripts/check-alignment.mjs",
+    "test:studio": "node scripts/check-studio.mjs",
+    "test:contrast": "node scripts/check-contrast.mjs",
+    "test:encyclopedia": "node scripts/check-encyclopedia.mjs",
+    "test:rig": "node scripts/run-rig-check.mjs",
+    "test:flow": "node scripts/check-flow-performance.mjs",
+    "test:render": "node scripts/check-render-recovery.mjs",
+    "test:qi": "node scripts/check-qi-flow.mjs",
+    "test:mudras": "node scripts/check-mudras.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
